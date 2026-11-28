@@ -19656,6 +19656,469 @@
       "sources": [
         "rising:games"
       ]
+    },
+    "jeremiah smith": {
+      "status": "rejected",
+      "first_seen": "2026-11-28T16:53:21+00:00",
+      "game_name": "",
+      "slug": "jeremiah-smith",
+      "confidence": 0.98,
+      "reason": "College football athlete, not a game.",
+      "traffic": "2000+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "tina fey": {
+      "status": "rejected",
+      "first_seen": "2026-11-28T16:53:21+00:00",
+      "game_name": "",
+      "slug": "tina-fey",
+      "confidence": 0.99,
+      "reason": "Celebrity, not a game.",
+      "traffic": "1000+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "illinois vs northwestern": {
+      "status": "rejected",
+      "first_seen": "2026-11-28T16:53:21+00:00",
+      "game_name": "",
+      "slug": "illinois-vs-northwestern",
+      "confidence": 0.99,
+      "reason": "College football matchup.",
+      "traffic": "500+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "kalshi": {
+      "status": "rejected",
+      "first_seen": "2026-11-28T16:53:21+00:00",
+      "game_name": "",
+      "slug": "kalshi",
+      "confidence": 0.95,
+      "reason": "Prediction market platform, not a video game.",
+      "traffic": "5000+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "the game football": {
+      "status": "rejected",
+      "first_seen": "2026-11-28T16:53:21+00:00",
+      "game_name": "",
+      "slug": "the-game-football",
+      "confidence": 0.97,
+      "reason": "Generic/sports football reference.",
+      "traffic": "200+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "what college football games are on today": {
+      "status": "rejected",
+      "first_seen": "2026-11-28T16:53:21+00:00",
+      "game_name": "",
+      "slug": "what-college-football-games-are-on-today",
+      "confidence": 0.99,
+      "reason": "Generic sports schedule query.",
+      "traffic": "200+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "torino vs lazio": {
+      "status": "rejected",
+      "first_seen": "2026-11-28T16:53:21+00:00",
+      "game_name": "",
+      "slug": "torino-vs-lazio",
+      "confidence": 0.99,
+      "reason": "Serie A football match.",
+      "traffic": "200+",
+      "sources": [
+        "daily:US",
+        "daily:GB"
+      ]
+    },
+    "nc state vs unc": {
+      "status": "rejected",
+      "first_seen": "2026-11-28T16:53:21+00:00",
+      "game_name": "",
+      "slug": "nc-state-vs-unc",
+      "confidence": 0.99,
+      "reason": "College football matchup.",
+      "traffic": "5000+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "a38": {
+      "status": "rejected",
+      "first_seen": "2026-11-28T16:53:21+00:00",
+      "game_name": "",
+      "slug": "a38",
+      "confidence": 0.98,
+      "reason": "Road scheme/news, not a game.",
+      "traffic": "200+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "miracle on 34th street": {
+      "status": "rejected",
+      "first_seen": "2026-11-28T16:53:21+00:00",
+      "game_name": "",
+      "slug": "miracle-on-34th-street",
+      "confidence": 0.99,
+      "reason": "Film/holiday property, not a game.",
+      "traffic": "200+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "leicester city fc": {
+      "status": "rejected",
+      "first_seen": "2026-11-28T16:53:21+00:00",
+      "game_name": "",
+      "slug": "leicester-city-fc",
+      "confidence": 0.99,
+      "reason": "Football club.",
+      "traffic": "200+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "stoke city standings": {
+      "status": "rejected",
+      "first_seen": "2026-11-28T16:53:21+00:00",
+      "game_name": "",
+      "slug": "stoke-city-standings",
+      "confidence": 0.99,
+      "reason": "Football standings query.",
+      "traffic": "200+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "dunfermline fc": {
+      "status": "rejected",
+      "first_seen": "2026-11-28T16:53:21+00:00",
+      "game_name": "",
+      "slug": "dunfermline-fc",
+      "confidence": 0.99,
+      "reason": "Football club.",
+      "traffic": "100+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "jonah lomu": {
+      "status": "rejected",
+      "first_seen": "2026-11-28T16:53:21+00:00",
+      "game_name": "",
+      "slug": "jonah-lomu",
+      "confidence": 0.99,
+      "reason": "Rugby athlete, not a game.",
+      "traffic": "200+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "crystal palace fc": {
+      "status": "rejected",
+      "first_seen": "2026-11-28T16:53:21+00:00",
+      "game_name": "",
+      "slug": "crystal-palace-fc",
+      "confidence": 0.99,
+      "reason": "Football club.",
+      "traffic": "200+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "bayern": {
+      "status": "rejected",
+      "first_seen": "2026-11-28T16:53:21+00:00",
+      "game_name": "",
+      "slug": "bayern",
+      "confidence": 0.99,
+      "reason": "Football club reference.",
+      "traffic": "200+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "council": {
+      "status": "rejected",
+      "first_seen": "2026-11-28T16:53:21+00:00",
+      "game_name": "",
+      "slug": "council",
+      "confidence": 0.99,
+      "reason": "Generic/local government term.",
+      "traffic": "200+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "hamburger sv vs bayern munich standings": {
+      "status": "rejected",
+      "first_seen": "2026-11-28T16:53:21+00:00",
+      "game_name": "",
+      "slug": "hamburger-sv-vs-bayern-munich-standings",
+      "confidence": 0.99,
+      "reason": "Football match/standings query.",
+      "traffic": "200+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "rougeole": {
+      "status": "rejected",
+      "first_seen": "2026-11-28T16:53:21+00:00",
+      "game_name": "",
+      "slug": "rougeole",
+      "confidence": 0.99,
+      "reason": "Measles health news, not a game.",
+      "traffic": "100+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "michigan vs ohio state": {
+      "status": "rejected",
+      "first_seen": "2026-11-28T16:53:21+00:00",
+      "game_name": "",
+      "slug": "michigan-vs-ohio-state",
+      "confidence": 0.99,
+      "reason": "College football rivalry game.",
+      "traffic": "1000+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "england vs new zealand": {
+      "status": "rejected",
+      "first_seen": "2026-11-28T16:53:21+00:00",
+      "game_name": "",
+      "slug": "england-vs-new-zealand",
+      "confidence": 0.99,
+      "reason": "Rugby match, not a video game.",
+      "traffic": "500+",
+      "sources": [
+        "daily:CA",
+        "daily:AU"
+      ]
+    },
+    "west ham vs stoke city": {
+      "status": "rejected",
+      "first_seen": "2026-11-28T16:53:21+00:00",
+      "game_name": "",
+      "slug": "west-ham-vs-stoke-city",
+      "confidence": 0.99,
+      "reason": "Football match.",
+      "traffic": "100+",
+      "sources": [
+        "daily:CA",
+        "daily:AU"
+      ]
+    },
+    "manchester united f.c.": {
+      "status": "rejected",
+      "first_seen": "2026-11-28T16:53:21+00:00",
+      "game_name": "",
+      "slug": "manchester-united-f-c",
+      "confidence": 0.99,
+      "reason": "Football club.",
+      "traffic": "200+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "al-ettifaq vs al-hilal": {
+      "status": "rejected",
+      "first_seen": "2026-11-28T16:53:21+00:00",
+      "game_name": "",
+      "slug": "al-ettifaq-vs-al-hilal",
+      "confidence": 0.99,
+      "reason": "Saudi Pro League football match.",
+      "traffic": "200+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "taipei mayor election results": {
+      "status": "rejected",
+      "first_seen": "2026-11-28T16:53:21+00:00",
+      "game_name": "",
+      "slug": "taipei-mayor-election-results",
+      "confidence": 0.99,
+      "reason": "Election/politics query.",
+      "traffic": "200+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "fubo": {
+      "status": "rejected",
+      "first_seen": "2026-11-28T16:53:21+00:00",
+      "game_name": "",
+      "slug": "fubo",
+      "confidence": 0.99,
+      "reason": "Streaming service, not a game.",
+      "traffic": "200+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "bayern munich": {
+      "status": "rejected",
+      "first_seen": "2026-11-28T16:53:21+00:00",
+      "game_name": "",
+      "slug": "bayern-munich",
+      "confidence": 0.99,
+      "reason": "Football club.",
+      "traffic": "500+",
+      "sources": [
+        "daily:CA",
+        "daily:AU"
+      ]
+    },
+    "man utd": {
+      "status": "rejected",
+      "first_seen": "2026-11-28T16:53:21+00:00",
+      "game_name": "",
+      "slug": "man-utd",
+      "confidence": 0.99,
+      "reason": "Football club.",
+      "traffic": "1000+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "wrexham vs portsmouth": {
+      "status": "rejected",
+      "first_seen": "2026-11-28T16:53:21+00:00",
+      "game_name": "",
+      "slug": "wrexham-vs-portsmouth",
+      "confidence": 0.99,
+      "reason": "Football match.",
+      "traffic": "2000+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "al-hazem f.c. vs al-nassr standings": {
+      "status": "rejected",
+      "first_seen": "2026-11-28T16:53:21+00:00",
+      "game_name": "",
+      "slug": "al-hazem-f-c-vs-al-nassr-standings",
+      "confidence": 0.99,
+      "reason": "Football match/standings query.",
+      "traffic": "200+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "leeds vs coventry": {
+      "status": "rejected",
+      "first_seen": "2026-11-28T16:53:21+00:00",
+      "game_name": "",
+      "slug": "leeds-vs-coventry",
+      "confidence": 0.99,
+      "reason": "Football match.",
+      "traffic": "500+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "man utd vs brentford": {
+      "status": "rejected",
+      "first_seen": "2026-11-28T16:53:21+00:00",
+      "game_name": "",
+      "slug": "man-utd-vs-brentford",
+      "confidence": 0.99,
+      "reason": "Football match.",
+      "traffic": "5000+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "hamburg vs bayern": {
+      "status": "rejected",
+      "first_seen": "2026-11-28T16:53:21+00:00",
+      "game_name": "",
+      "slug": "hamburg-vs-bayern",
+      "confidence": 0.99,
+      "reason": "Football match.",
+      "traffic": "500+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "sou": {
+      "status": "rejected",
+      "first_seen": "2026-11-28T16:53:21+00:00",
+      "game_name": "",
+      "slug": "sou",
+      "confidence": 0.95,
+      "reason": "Ambiguous non-game term/news.",
+      "traffic": "1000+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "steelers game": {
+      "status": "rejected",
+      "first_seen": "2026-11-28T16:53:21+00:00",
+      "game_name": "",
+      "slug": "steelers-game",
+      "confidence": 0.99,
+      "reason": "NFL team game query.",
+      "traffic": "+110%",
+      "sources": [
+        "rising:game"
+      ]
+    },
+    "new halo game": {
+      "status": "rejected",
+      "first_seen": "2026-11-28T16:53:21+00:00",
+      "game_name": "",
+      "slug": "new-halo-game",
+      "confidence": 0.9,
+      "reason": "Huge AAA franchise/generic upcoming game query.",
+      "traffic": "+40%",
+      "sources": [
+        "rising:new game"
+      ]
+    },
+    "unblocked browser": {
+      "status": "rejected",
+      "first_seen": "2026-11-28T16:53:21+00:00",
+      "game_name": "",
+      "slug": "unblocked-browser",
+      "confidence": 0.97,
+      "reason": "Generic browser/unblocked phrase.",
+      "traffic": "+50%",
+      "sources": [
+        "rising:unblocked games"
+      ]
+    },
+    "basket random": {
+      "status": "abandoned",
+      "first_seen": "2026-11-28T16:53:21+00:00",
+      "game_name": "Basket Random",
+      "slug": "basket-random",
+      "confidence": 0.92,
+      "reason": "已经火了 92 天，超过 30 天",
+      "traffic": "+40%",
+      "sources": [
+        "rising:unblocked games"
+      ],
+      "news": [],
+      "age_days": 92,
+      "age_measured": true
     }
   },
   "domains": {
