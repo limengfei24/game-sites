@@ -20119,6 +20119,634 @@
       "news": [],
       "age_days": 92,
       "age_measured": true
+    },
+    "alabama score": {
+      "status": "rejected",
+      "first_seen": "2026-11-29T01:16:09+00:00",
+      "game_name": "",
+      "slug": "alabama-score",
+      "confidence": 0.99,
+      "reason": "College football score query, not a game.",
+      "traffic": "10000+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "ryan williams": {
+      "status": "rejected",
+      "first_seen": "2026-11-29T01:16:09+00:00",
+      "game_name": "",
+      "slug": "ryan-williams",
+      "confidence": 0.98,
+      "reason": "Athlete/celebrity query.",
+      "traffic": "500+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "holiday ever after": {
+      "status": "rejected",
+      "first_seen": "2026-11-29T01:16:09+00:00",
+      "game_name": "",
+      "slug": "holiday-ever-after",
+      "confidence": 0.98,
+      "reason": "Hallmark movie/TV special.",
+      "traffic": "500+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "dante moore": {
+      "status": "rejected",
+      "first_seen": "2026-11-29T01:16:09+00:00",
+      "game_name": "",
+      "slug": "dante-moore",
+      "confidence": 0.98,
+      "reason": "College football athlete.",
+      "traffic": "500+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "sitcom": {
+      "status": "rejected",
+      "first_seen": "2026-11-29T01:16:09+00:00",
+      "game_name": "",
+      "slug": "sitcom",
+      "confidence": 0.99,
+      "reason": "Generic TV genre.",
+      "traffic": "200+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "cyberpunk 2077": {
+      "status": "rejected",
+      "first_seen": "2026-11-29T01:16:09+00:00",
+      "game_name": "",
+      "slug": "cyberpunk-2077",
+      "confidence": 0.95,
+      "reason": "Big AAA evergreen franchise; no new viral game term.",
+      "traffic": "500+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "uh football": {
+      "status": "rejected",
+      "first_seen": "2026-11-29T01:16:09+00:00",
+      "game_name": "",
+      "slug": "uh-football",
+      "confidence": 0.98,
+      "reason": "University of Houston football.",
+      "traffic": "200+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "kalen deboer": {
+      "status": "rejected",
+      "first_seen": "2026-11-29T01:16:09+00:00",
+      "game_name": "",
+      "slug": "kalen-deboer",
+      "confidence": 0.98,
+      "reason": "Coach/celebrity query.",
+      "traffic": "500+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "black": {
+      "status": "rejected",
+      "first_seen": "2026-11-29T01:16:09+00:00",
+      "game_name": "",
+      "slug": "black",
+      "confidence": 0.99,
+      "reason": "Black Friday generic query.",
+      "traffic": "100+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "laser": {
+      "status": "rejected",
+      "first_seen": "2026-11-29T01:16:09+00:00",
+      "game_name": "",
+      "slug": "laser",
+      "confidence": 0.98,
+      "reason": "Military technology news.",
+      "traffic": "100+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "netflix bbc licence fee": {
+      "status": "rejected",
+      "first_seen": "2026-11-29T01:16:09+00:00",
+      "game_name": "",
+      "slug": "netflix-bbc-licence-fee",
+      "confidence": 0.99,
+      "reason": "Media policy news.",
+      "traffic": "1000+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "rey mysterio": {
+      "status": "rejected",
+      "first_seen": "2026-11-29T01:16:09+00:00",
+      "game_name": "",
+      "slug": "rey-mysterio",
+      "confidence": 0.99,
+      "reason": "WWE wrestler.",
+      "traffic": "500+",
+      "sources": [
+        "daily:GB",
+        "daily:CA"
+      ]
+    },
+    "wwe shop": {
+      "status": "rejected",
+      "first_seen": "2026-11-29T01:16:09+00:00",
+      "game_name": "",
+      "slug": "wwe-shop",
+      "confidence": 0.99,
+      "reason": "Wrestling merchandise.",
+      "traffic": "500+",
+      "sources": [
+        "daily:GB",
+        "daily:CA"
+      ]
+    },
+    "kevin owens": {
+      "status": "rejected",
+      "first_seen": "2026-11-29T01:16:09+00:00",
+      "game_name": "",
+      "slug": "kevin-owens",
+      "confidence": 0.99,
+      "reason": "WWE wrestler.",
+      "traffic": "500+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "mohammed ben sulayem": {
+      "status": "rejected",
+      "first_seen": "2026-11-29T01:16:09+00:00",
+      "game_name": "",
+      "slug": "mohammed-ben-sulayem",
+      "confidence": 0.98,
+      "reason": "FIA official/celebrity.",
+      "traffic": "100+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "tate modern u2": {
+      "status": "rejected",
+      "first_seen": "2026-11-29T01:16:09+00:00",
+      "game_name": "",
+      "slug": "tate-modern-u2",
+      "confidence": 0.99,
+      "reason": "TV/music event.",
+      "traffic": "1000+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "strictly come dancing instant dance": {
+      "status": "rejected",
+      "first_seen": "2026-11-29T01:16:09+00:00",
+      "game_name": "",
+      "slug": "strictly-come-dancing-instant-dance",
+      "confidence": 0.99,
+      "reason": "TV dance show.",
+      "traffic": "20000+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "hayley atwell": {
+      "status": "rejected",
+      "first_seen": "2026-11-29T01:16:09+00:00",
+      "game_name": "",
+      "slug": "hayley-atwell",
+      "confidence": 0.99,
+      "reason": "Actress/celebrity.",
+      "traffic": "100+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "76ers vs rockets": {
+      "status": "rejected",
+      "first_seen": "2026-11-29T01:16:09+00:00",
+      "game_name": "",
+      "slug": "76ers-vs-rockets",
+      "confidence": 0.99,
+      "reason": "NBA matchup.",
+      "traffic": "200+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "kris letang": {
+      "status": "rejected",
+      "first_seen": "2026-11-29T01:16:09+00:00",
+      "game_name": "",
+      "slug": "kris-letang",
+      "confidence": 0.99,
+      "reason": "NHL player.",
+      "traffic": "1000+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "france en récession": {
+      "status": "rejected",
+      "first_seen": "2026-11-29T01:16:09+00:00",
+      "game_name": "",
+      "slug": "france-en-recession",
+      "confidence": 0.99,
+      "reason": "Economic news.",
+      "traffic": "100+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "pacers vs bulls": {
+      "status": "rejected",
+      "first_seen": "2026-11-29T01:16:09+00:00",
+      "game_name": "",
+      "slug": "pacers-vs-bulls",
+      "confidence": 0.99,
+      "reason": "NBA matchup.",
+      "traffic": "200+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "auburn vs alabama": {
+      "status": "rejected",
+      "first_seen": "2026-11-29T01:16:09+00:00",
+      "game_name": "",
+      "slug": "auburn-vs-alabama",
+      "confidence": 0.99,
+      "reason": "College football rivalry.",
+      "traffic": "200+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "washington vs oregon": {
+      "status": "rejected",
+      "first_seen": "2026-11-29T01:16:09+00:00",
+      "game_name": "",
+      "slug": "washington-vs-oregon",
+      "confidence": 0.99,
+      "reason": "College football matchup.",
+      "traffic": "200+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "jumanji open world": {
+      "status": "rejected",
+      "first_seen": "2026-11-29T01:16:09+00:00",
+      "game_name": "",
+      "slug": "jumanji-open-world",
+      "confidence": 0.75,
+      "reason": "Movie/VR experience, not a specific new video game.",
+      "traffic": "100+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "rockets vs 76ers": {
+      "status": "rejected",
+      "first_seen": "2026-11-29T01:16:09+00:00",
+      "game_name": "",
+      "slug": "rockets-vs-76ers",
+      "confidence": 0.99,
+      "reason": "NBA matchup.",
+      "traffic": "500+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "collingwood football club": {
+      "status": "rejected",
+      "first_seen": "2026-11-29T01:16:09+00:00",
+      "game_name": "",
+      "slug": "collingwood-football-club",
+      "confidence": 0.99,
+      "reason": "AFL club.",
+      "traffic": "100+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "bulls vs pacers": {
+      "status": "rejected",
+      "first_seen": "2026-11-29T01:16:09+00:00",
+      "game_name": "",
+      "slug": "bulls-vs-pacers",
+      "confidence": 0.99,
+      "reason": "NBA matchup.",
+      "traffic": "500+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "bucks vs thunder": {
+      "status": "rejected",
+      "first_seen": "2026-11-29T01:16:09+00:00",
+      "game_name": "",
+      "slug": "bucks-vs-thunder",
+      "confidence": 0.99,
+      "reason": "NBA matchup.",
+      "traffic": "200+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "ana de armas": {
+      "status": "rejected",
+      "first_seen": "2026-11-29T01:16:09+00:00",
+      "game_name": "",
+      "slug": "ana-de-armas",
+      "confidence": 0.99,
+      "reason": "Actress/celebrity.",
+      "traffic": "500+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "brandon miller": {
+      "status": "rejected",
+      "first_seen": "2026-11-29T01:16:09+00:00",
+      "game_name": "",
+      "slug": "brandon-miller",
+      "confidence": 0.98,
+      "reason": "NBA player.",
+      "traffic": "200+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "russell crowe": {
+      "status": "rejected",
+      "first_seen": "2026-11-29T01:16:09+00:00",
+      "game_name": "",
+      "slug": "russell-crowe",
+      "confidence": 0.99,
+      "reason": "Actor/celebrity.",
+      "traffic": "200+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "harry cunningham": {
+      "status": "rejected",
+      "first_seen": "2026-11-29T01:16:09+00:00",
+      "game_name": "",
+      "slug": "harry-cunningham",
+      "confidence": 0.97,
+      "reason": "AFL player.",
+      "traffic": "200+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "dhruv jurel": {
+      "status": "rejected",
+      "first_seen": "2026-11-29T01:16:09+00:00",
+      "game_name": "",
+      "slug": "dhruv-jurel",
+      "confidence": 0.98,
+      "reason": "Cricket player/match.",
+      "traffic": "200+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "gta vi unreleased game mechanics": {
+      "status": "rejected",
+      "first_seen": "2026-11-29T01:16:09+00:00",
+      "game_name": "",
+      "slug": "gta-vi-unreleased-game-mechanics",
+      "confidence": 0.95,
+      "reason": "Huge AAA GTA franchise; no small-site opportunity.",
+      "traffic": "+13850%",
+      "sources": [
+        "rising:game"
+      ]
+    },
+    "japanese strategy game nyt": {
+      "status": "rejected",
+      "first_seen": "2026-11-29T01:16:09+00:00",
+      "game_name": "",
+      "slug": "japanese-strategy-game-nyt",
+      "confidence": 0.8,
+      "reason": "NYT/crossword-like query, not a specific game.",
+      "traffic": "+2450%",
+      "sources": [
+        "rising:game"
+      ]
+    },
+    "japanese strategy game": {
+      "status": "rejected",
+      "first_seen": "2026-11-29T01:16:09+00:00",
+      "game_name": "",
+      "slug": "japanese-strategy-game",
+      "confidence": 0.95,
+      "reason": "Generic genre phrase.",
+      "traffic": "+2050%",
+      "sources": [
+        "rising:game"
+      ]
+    },
+    "big ten title game scenarios": {
+      "status": "rejected",
+      "first_seen": "2026-11-29T01:16:09+00:00",
+      "game_name": "",
+      "slug": "big-ten-title-game-scenarios",
+      "confidence": 0.99,
+      "reason": "Sports scenarios.",
+      "traffic": "+1450%",
+      "sources": [
+        "rising:game"
+      ]
+    },
+    "what time is war games 2026": {
+      "status": "rejected",
+      "first_seen": "2026-11-29T01:16:09+00:00",
+      "game_name": "",
+      "slug": "what-time-is-war-games-2026",
+      "confidence": 0.85,
+      "reason": "Event timing query, not a specific video game.",
+      "traffic": "+1250%",
+      "sources": [
+        "rising:games"
+      ]
+    },
+    "first person shooter games": {
+      "status": "rejected",
+      "first_seen": "2026-11-29T01:16:09+00:00",
+      "game_name": "",
+      "slug": "first-person-shooter-games",
+      "confidence": 0.99,
+      "reason": "Generic genre phrase.",
+      "traffic": "+170%",
+      "sources": [
+        "rising:games",
+        "rising:io games"
+      ]
+    },
+    "games on today": {
+      "status": "rejected",
+      "first_seen": "2026-11-29T01:16:09+00:00",
+      "game_name": "",
+      "slug": "games-on-today",
+      "confidence": 0.95,
+      "reason": "Generic phrase, not one specific game",
+      "traffic": "+130%",
+      "sources": [
+        "rising:games"
+      ]
+    },
+    "war games": {
+      "status": "rejected",
+      "first_seen": "2026-11-29T01:16:09+00:00",
+      "game_name": "",
+      "slug": "war-games",
+      "confidence": 0.95,
+      "reason": "Generic phrase, not a specific game",
+      "traffic": "+90%",
+      "sources": [
+        "rising:games"
+      ]
+    },
+    "nintendo switch 2 games": {
+      "status": "rejected",
+      "first_seen": "2026-11-29T01:16:09+00:00",
+      "game_name": "",
+      "slug": "nintendo-switch-2-games",
+      "confidence": 0.95,
+      "reason": "Generic console/game-catalog search",
+      "traffic": "+80%",
+      "sources": [
+        "rising:games"
+      ]
+    },
+    "is there a new game plus in gta 6": {
+      "status": "rejected",
+      "first_seen": "2026-11-29T01:16:09+00:00",
+      "game_name": "",
+      "slug": "is-there-a-new-game-plus-in-gta-6",
+      "confidence": 0.98,
+      "reason": "Huge AAA franchise/GTA 6 query",
+      "traffic": "+200%",
+      "sources": [
+        "rising:new game"
+      ]
+    },
+    "find the anomaly roblox codes": {
+      "status": "live",
+      "first_seen": "2026-11-29T01:16:09+00:00",
+      "game_name": "Find the Anomaly",
+      "slug": "find-the-anomaly",
+      "confidence": 0.95,
+      "reason": "Specific Roblox game codes spike",
+      "traffic": "+8950%",
+      "sources": [
+        "rising:roblox"
+      ],
+      "news": [],
+      "age_days": 2,
+      "age_measured": true,
+      "competitors": {
+        "pages": 0,
+        "dedicated": 0,
+        "oldest_days": null
+      },
+      "built_at": "2026-11-29T01:17:54+00:00",
+      "url": "https://find-the-anomaly.many.pw/",
+      "live_at": "2026-11-29T01:18:21+00:00"
+    },
+    "parasite simulator roblox codes": {
+      "status": "abandoned",
+      "first_seen": "2026-11-29T01:16:09+00:00",
+      "game_name": "Parasite Simulator",
+      "slug": "parasite-simulator",
+      "confidence": 0.95,
+      "reason": "已经火了 77 天，超过 30 天",
+      "traffic": "+400%",
+      "sources": [
+        "rising:roblox"
+      ],
+      "news": [],
+      "age_days": 77,
+      "age_measured": true
+    },
+    "roblox gta 6": {
+      "status": "rejected",
+      "first_seen": "2026-11-29T01:16:09+00:00",
+      "game_name": "",
+      "slug": "roblox-gta-6",
+      "confidence": 0.85,
+      "reason": "Ambiguous and tied to GTA 6 franchise",
+      "traffic": "+100%",
+      "sources": [
+        "rising:roblox"
+      ]
+    },
+    "evil crawling things roblox codes": {
+      "status": "abandoned",
+      "first_seen": "2026-11-29T01:16:09+00:00",
+      "game_name": "Evil Crawling Things",
+      "slug": "evil-crawling-things",
+      "confidence": 0.9,
+      "reason": "谷歌前 10 已有 5 篇同游戏的攻略/资讯",
+      "traffic": "+60%",
+      "sources": [
+        "rising:roblox"
+      ],
+      "news": [],
+      "age_days": 14,
+      "age_measured": true,
+      "competitors": {
+        "pages": 5,
+        "dedicated": 0,
+        "oldest_days": 10
+      }
+    },
+    "steam games on sale": {
+      "status": "rejected",
+      "first_seen": "2026-11-29T01:16:09+00:00",
+      "game_name": "",
+      "slug": "steam-games-on-sale",
+      "confidence": 0.95,
+      "reason": "Generic store sale phrase",
+      "traffic": "+70%",
+      "sources": [
+        "rising:steam"
+      ]
+    },
+    "diep io": {
+      "status": "abandoned",
+      "first_seen": "2026-11-29T01:16:09+00:00",
+      "game_name": "Diep.io",
+      "slug": "diep-io",
+      "confidence": 0.9,
+      "reason": "已经火了 89 天，超过 30 天",
+      "traffic": "+150%",
+      "sources": [
+        "rising:io games"
+      ],
+      "news": [],
+      "age_days": 89,
+      "age_measured": true
     }
   },
   "domains": {
