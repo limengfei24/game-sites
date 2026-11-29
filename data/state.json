@@ -20748,6 +20748,705 @@
       "news": [],
       "age_days": 89,
       "age_measured": true
+    },
+    "old mount vernon road": {
+      "status": "rejected",
+      "first_seen": "2026-11-29T13:23:52+00:00",
+      "game_name": "",
+      "slug": "old-mount-vernon-road",
+      "confidence": 0.98,
+      "reason": "Local crime/traffic news, not a game.",
+      "traffic": "100+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "jack grealish": {
+      "status": "rejected",
+      "first_seen": "2026-11-29T13:23:52+00:00",
+      "game_name": "",
+      "slug": "jack-grealish",
+      "confidence": 0.99,
+      "reason": "Football athlete, not a game.",
+      "traffic": "100+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "cleveland weather": {
+      "status": "rejected",
+      "first_seen": "2026-11-29T13:23:52+00:00",
+      "game_name": "",
+      "slug": "cleveland-weather",
+      "confidence": 0.99,
+      "reason": "Weather search, not a game.",
+      "traffic": "100+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "weather houston": {
+      "status": "rejected",
+      "first_seen": "2026-11-29T13:23:52+00:00",
+      "game_name": "",
+      "slug": "weather-houston",
+      "confidence": 0.99,
+      "reason": "Weather search, not a game.",
+      "traffic": "200+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "crystal palace": {
+      "status": "rejected",
+      "first_seen": "2026-11-29T13:23:52+00:00",
+      "game_name": "",
+      "slug": "crystal-palace",
+      "confidence": 0.98,
+      "reason": "Football club/sports news, not a game.",
+      "traffic": "500+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "radar": {
+      "status": "rejected",
+      "first_seen": "2026-11-29T13:23:52+00:00",
+      "game_name": "",
+      "slug": "radar",
+      "confidence": 0.97,
+      "reason": "Generic/defense news term, not a game.",
+      "traffic": "100+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "elecciones españa 2026": {
+      "status": "rejected",
+      "first_seen": "2026-11-29T13:23:52+00:00",
+      "game_name": "",
+      "slug": "elecciones-espana-2026",
+      "confidence": 0.99,
+      "reason": "Election news, not a game.",
+      "traffic": "100+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "albania": {
+      "status": "rejected",
+      "first_seen": "2026-11-29T13:23:52+00:00",
+      "game_name": "",
+      "slug": "albania",
+      "confidence": 0.98,
+      "reason": "Country/protest news, not a game.",
+      "traffic": "200+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "2026 sec football standings": {
+      "status": "rejected",
+      "first_seen": "2026-11-29T13:23:52+00:00",
+      "game_name": "",
+      "slug": "2026-sec-football-standings",
+      "confidence": 0.99,
+      "reason": "College football standings, not a game.",
+      "traffic": "2000+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "sudan": {
+      "status": "rejected",
+      "first_seen": "2026-11-29T13:23:52+00:00",
+      "game_name": "",
+      "slug": "sudan",
+      "confidence": 0.99,
+      "reason": "News/geopolitics, not a game.",
+      "traffic": "100+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "uk national supercomputer shutdown archer2": {
+      "status": "rejected",
+      "first_seen": "2026-11-29T13:23:52+00:00",
+      "game_name": "",
+      "slug": "uk-national-supercomputer-shutdown-archer2",
+      "confidence": 0.99,
+      "reason": "Technology/news topic, not a game.",
+      "traffic": "100+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "talk sport radio": {
+      "status": "rejected",
+      "first_seen": "2026-11-29T13:23:52+00:00",
+      "game_name": "",
+      "slug": "talk-sport-radio",
+      "confidence": 0.98,
+      "reason": "Radio/sports media, not a game.",
+      "traffic": "100+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "qatar gp": {
+      "status": "rejected",
+      "first_seen": "2026-11-29T13:23:52+00:00",
+      "game_name": "",
+      "slug": "qatar-gp",
+      "confidence": 0.99,
+      "reason": "Formula 1 race, not a game.",
+      "traffic": "500+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "isl": {
+      "status": "rejected",
+      "first_seen": "2026-11-29T13:23:52+00:00",
+      "game_name": "",
+      "slug": "isl",
+      "confidence": 0.95,
+      "reason": "Indian Super League football, not a game.",
+      "traffic": "100+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "george clooney": {
+      "status": "rejected",
+      "first_seen": "2026-11-29T13:23:52+00:00",
+      "game_name": "",
+      "slug": "george-clooney",
+      "confidence": 0.99,
+      "reason": "Celebrity, not a game.",
+      "traffic": "100+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "jordan pickford": {
+      "status": "rejected",
+      "first_seen": "2026-11-29T13:23:52+00:00",
+      "game_name": "",
+      "slug": "jordan-pickford",
+      "confidence": 0.99,
+      "reason": "Football athlete, not a game.",
+      "traffic": "200+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "valencia vs osasuna": {
+      "status": "rejected",
+      "first_seen": "2026-11-29T13:23:52+00:00",
+      "game_name": "",
+      "slug": "valencia-vs-osasuna",
+      "confidence": 0.99,
+      "reason": "Football match, not a game.",
+      "traffic": "200+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "grealish": {
+      "status": "rejected",
+      "first_seen": "2026-11-29T13:23:52+00:00",
+      "game_name": "",
+      "slug": "grealish",
+      "confidence": 0.99,
+      "reason": "Football athlete, not a game.",
+      "traffic": "200+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "ai mathematics": {
+      "status": "rejected",
+      "first_seen": "2026-11-29T13:23:52+00:00",
+      "game_name": "",
+      "slug": "ai-mathematics",
+      "confidence": 0.97,
+      "reason": "AI/math news topic, not a game.",
+      "traffic": "1000+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "davis cup": {
+      "status": "rejected",
+      "first_seen": "2026-11-29T13:23:52+00:00",
+      "game_name": "",
+      "slug": "davis-cup",
+      "confidence": 0.99,
+      "reason": "Tennis competition, not a game.",
+      "traffic": "200+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "le journal de québec": {
+      "status": "rejected",
+      "first_seen": "2026-11-29T13:23:52+00:00",
+      "game_name": "",
+      "slug": "le-journal-de-quebec",
+      "confidence": 0.99,
+      "reason": "News outlet, not a game.",
+      "traffic": "100+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "st johns santa claus parade": {
+      "status": "rejected",
+      "first_seen": "2026-11-29T13:23:52+00:00",
+      "game_name": "",
+      "slug": "st-johns-santa-claus-parade",
+      "confidence": 0.99,
+      "reason": "Holiday parade event, not a game.",
+      "traffic": "1000+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "cyberattaque": {
+      "status": "rejected",
+      "first_seen": "2026-11-29T13:23:52+00:00",
+      "game_name": "",
+      "slug": "cyberattaque",
+      "confidence": 0.98,
+      "reason": "Cybersecurity news, not a game.",
+      "traffic": "200+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "taylor sheridan": {
+      "status": "rejected",
+      "first_seen": "2026-11-29T13:23:52+00:00",
+      "game_name": "",
+      "slug": "taylor-sheridan",
+      "confidence": 0.98,
+      "reason": "TV creator/celebrity, not a game.",
+      "traffic": "100+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "cyber monday deals": {
+      "status": "rejected",
+      "first_seen": "2026-11-29T13:23:52+00:00",
+      "game_name": "",
+      "slug": "cyber-monday-deals",
+      "confidence": 0.99,
+      "reason": "Shopping deals, not a game.",
+      "traffic": "100+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "al jardine": {
+      "status": "rejected",
+      "first_seen": "2026-11-29T13:23:52+00:00",
+      "game_name": "",
+      "slug": "al-jardine",
+      "confidence": 0.98,
+      "reason": "Musician/celebrity, not a game.",
+      "traffic": "100+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "josh allen": {
+      "status": "rejected",
+      "first_seen": "2026-11-29T13:23:52+00:00",
+      "game_name": "",
+      "slug": "josh-allen",
+      "confidence": 0.99,
+      "reason": "NFL athlete, not a game.",
+      "traffic": "200+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "天气": {
+      "status": "rejected",
+      "first_seen": "2026-11-29T13:23:52+00:00",
+      "game_name": "",
+      "slug": "",
+      "confidence": 0.99,
+      "reason": "Weather search, not a game.",
+      "traffic": "100+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "scotland vs argentina": {
+      "status": "rejected",
+      "first_seen": "2026-11-29T13:23:52+00:00",
+      "game_name": "",
+      "slug": "scotland-vs-argentina",
+      "confidence": 0.99,
+      "reason": "Rugby match, not a game.",
+      "traffic": "200+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "lego": {
+      "status": "rejected",
+      "first_seen": "2026-11-29T13:23:52+00:00",
+      "game_name": "",
+      "slug": "lego",
+      "confidence": 0.98,
+      "reason": "Toy/shopping term, not a specific game.",
+      "traffic": "500+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "apple iphone duo": {
+      "status": "rejected",
+      "first_seen": "2026-11-29T13:23:52+00:00",
+      "game_name": "",
+      "slug": "apple-iphone-duo",
+      "confidence": 0.99,
+      "reason": "Hardware product news, not a game.",
+      "traffic": "100+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "when do black friday sales end": {
+      "status": "rejected",
+      "first_seen": "2026-11-29T13:23:52+00:00",
+      "game_name": "",
+      "slug": "when-do-black-friday-sales-end",
+      "confidence": 0.99,
+      "reason": "Shopping query, not a game.",
+      "traffic": "100+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "buntine": {
+      "status": "rejected",
+      "first_seen": "2026-11-29T13:23:52+00:00",
+      "game_name": "",
+      "slug": "buntine",
+      "confidence": 0.98,
+      "reason": "Property/news location, not a game.",
+      "traffic": "500+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "udinese vs fiorentina": {
+      "status": "rejected",
+      "first_seen": "2026-11-29T13:23:52+00:00",
+      "game_name": "",
+      "slug": "udinese-vs-fiorentina",
+      "confidence": 0.99,
+      "reason": "Football match, not a game.",
+      "traffic": "100+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "when does amazon black friday end": {
+      "status": "rejected",
+      "first_seen": "2026-11-29T13:23:52+00:00",
+      "game_name": "",
+      "slug": "when-does-amazon-black-friday-end",
+      "confidence": 0.99,
+      "reason": "Shopping query, not a game.",
+      "traffic": "100+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "mitchell marsh jamie overton altercation": {
+      "status": "rejected",
+      "first_seen": "2026-11-29T13:23:52+00:00",
+      "game_name": "",
+      "slug": "mitchell-marsh-jamie-overton-altercation",
+      "confidence": 0.99,
+      "reason": "Cricket sports incident, not a game.",
+      "traffic": "500+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "aus cricket": {
+      "status": "rejected",
+      "first_seen": "2026-11-29T13:23:52+00:00",
+      "game_name": "",
+      "slug": "aus-cricket",
+      "confidence": 0.99,
+      "reason": "Cricket team/sport, not a game.",
+      "traffic": "200+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "red bull racing": {
+      "status": "rejected",
+      "first_seen": "2026-11-29T13:23:52+00:00",
+      "game_name": "",
+      "slug": "red-bull-racing",
+      "confidence": 0.99,
+      "reason": "Formula 1 team, not a game.",
+      "traffic": "200+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "catan board game": {
+      "status": "rejected",
+      "first_seen": "2026-11-29T13:23:52+00:00",
+      "game_name": "",
+      "slug": "catan-board-game",
+      "confidence": 0.85,
+      "reason": "Evergreen board game, not a specific new video/web/mobile game release.",
+      "traffic": "+100%",
+      "sources": [
+        "rising:game"
+      ]
+    },
+    "green dinosaur mario games": {
+      "status": "rejected",
+      "first_seen": "2026-11-29T13:23:52+00:00",
+      "game_name": "",
+      "slug": "green-dinosaur-mario-games",
+      "confidence": 0.92,
+      "reason": "Generic evergreen franchise search phrase, not a specific new game.",
+      "traffic": "+3850%",
+      "sources": [
+        "rising:games"
+      ]
+    },
+    "nintendo switch games": {
+      "status": "rejected",
+      "first_seen": "2026-11-29T13:23:52+00:00",
+      "game_name": "",
+      "slug": "nintendo-switch-games",
+      "confidence": 0.98,
+      "reason": "Generic console game category, not one specific title.",
+      "traffic": "+80%",
+      "sources": [
+        "rising:games"
+      ]
+    },
+    "switch 2 games": {
+      "status": "rejected",
+      "first_seen": "2026-11-29T13:23:52+00:00",
+      "game_name": "",
+      "slug": "switch-2-games",
+      "confidence": 0.97,
+      "reason": "Generic upcoming console category, not one specific game.",
+      "traffic": "+80%",
+      "sources": [
+        "rising:games"
+      ]
+    },
+    "games today": {
+      "status": "rejected",
+      "first_seen": "2026-11-29T13:23:52+00:00",
+      "game_name": "",
+      "slug": "games-today",
+      "confidence": 0.99,
+      "reason": "Generic phrase, not a specific game.",
+      "traffic": "+70%",
+      "sources": [
+        "rising:games"
+      ]
+    },
+    "best new board games 2026": {
+      "status": "rejected",
+      "first_seen": "2026-11-29T13:23:52+00:00",
+      "game_name": "",
+      "slug": "best-new-board-games-2026",
+      "confidence": 0.96,
+      "reason": "Generic board-game list, not a specific video game.",
+      "traffic": "+100%",
+      "sources": [
+        "rising:new game"
+      ]
+    },
+    "stage tour game": {
+      "status": "rejected",
+      "first_seen": "2026-11-29T13:23:52+00:00",
+      "game_name": "",
+      "slug": "stage-tour-game",
+      "confidence": 0.66,
+      "reason": "Ambiguous phrase; not confirmed as one specific game title.",
+      "traffic": "+70%",
+      "sources": [
+        "rising:new game"
+      ]
+    },
+    "stage tour": {
+      "status": "rejected",
+      "first_seen": "2026-11-29T13:23:52+00:00",
+      "game_name": "",
+      "slug": "stage-tour",
+      "confidence": 0.72,
+      "reason": "Ambiguous phrase; not clearly a specific game.",
+      "traffic": "+70%",
+      "sources": [
+        "rising:new game"
+      ]
+    },
+    "animal crossing new horizons": {
+      "status": "rejected",
+      "first_seen": "2026-11-29T13:23:52+00:00",
+      "game_name": "",
+      "slug": "animal-crossing-new-horizons",
+      "confidence": 0.98,
+      "reason": "Big evergreen Nintendo title with no new release.",
+      "traffic": "+50%",
+      "sources": [
+        "rising:new game"
+      ]
+    },
+    "new guitar hero game": {
+      "status": "rejected",
+      "first_seen": "2026-11-29T13:23:52+00:00",
+      "game_name": "",
+      "slug": "new-guitar-hero-game",
+      "confidence": 0.9,
+      "reason": "Franchise/rumor query, not a specific released title.",
+      "traffic": "+50%",
+      "sources": [
+        "rising:new game"
+      ]
+    },
+    "new mario game": {
+      "status": "rejected",
+      "first_seen": "2026-11-29T13:23:52+00:00",
+      "game_name": "",
+      "slug": "new-mario-game",
+      "confidence": 0.97,
+      "reason": "Generic Mario franchise query, not one specific game.",
+      "traffic": "+40%",
+      "sources": [
+        "rising:new game"
+      ]
+    },
+    "cyberpsychosis codes roblox": {
+      "status": "duplicate",
+      "first_seen": "2026-11-29T13:23:52+00:00",
+      "game_name": "Cyberpsychosis",
+      "slug": "cyberpsychosis",
+      "confidence": 0.92,
+      "reason": "Specific Roblox game codes search.",
+      "traffic": "+160%",
+      "sources": [
+        "rising:roblox"
+      ],
+      "news": []
+    },
+    "elden ring steam": {
+      "status": "rejected",
+      "first_seen": "2026-11-29T13:23:52+00:00",
+      "game_name": "",
+      "slug": "elden-ring-steam",
+      "confidence": 0.95,
+      "reason": "Big AAA franchise, not a new small/viral game.",
+      "traffic": "+50%",
+      "sources": [
+        "rising:steam"
+      ]
+    },
+    "blox io crazy games": {
+      "status": "candidate",
+      "first_seen": "2026-11-29T13:23:52+00:00",
+      "game_name": "Blox.io",
+      "slug": "blox-io",
+      "confidence": 0.7,
+      "reason": "Specific .io web game on CrazyGames.",
+      "traffic": "+90%",
+      "sources": [
+        "rising:io games"
+      ],
+      "news": [],
+      "age_days": 26,
+      "age_measured": true,
+      "competitors": {
+        "pages": 0,
+        "dedicated": 0,
+        "oldest_days": null
+      }
+    },
+    "krunker": {
+      "status": "abandoned",
+      "first_seen": "2026-11-29T13:23:52+00:00",
+      "game_name": "Krunker",
+      "slug": "krunker",
+      "confidence": 0.82,
+      "reason": "已经火了 92 天，超过 30 天",
+      "traffic": "+50%",
+      "sources": [
+        "rising:io games"
+      ],
+      "news": [],
+      "age_days": 92,
+      "age_measured": true
+    },
+    "among us": {
+      "status": "rejected",
+      "first_seen": "2026-11-29T13:23:52+00:00",
+      "game_name": "",
+      "slug": "among-us",
+      "confidence": 0.86,
+      "reason": "Evergreen hit with no new release; not a new/viral title.",
+      "traffic": "+50%",
+      "sources": [
+        "rising:io games"
+      ]
+    },
+    "itch io games": {
+      "status": "rejected",
+      "first_seen": "2026-11-29T13:23:52+00:00",
+      "game_name": "",
+      "slug": "itch-io-games",
+      "confidence": 0.97,
+      "reason": "Generic platform/category phrase.",
+      "traffic": "+40%",
+      "sources": [
+        "rising:io games"
+      ]
+    },
+    "browser games": {
+      "status": "rejected",
+      "first_seen": "2026-11-29T13:23:52+00:00",
+      "game_name": "",
+      "slug": "browser-games",
+      "confidence": 0.99,
+      "reason": "Generic phrase, not a specific game.",
+      "traffic": "+40%",
+      "sources": [
+        "rising:io games"
+      ]
+    },
+    "skribbl io": {
+      "status": "abandoned",
+      "first_seen": "2026-11-29T13:23:52+00:00",
+      "game_name": "Skribbl.io",
+      "slug": "skribbl-io",
+      "confidence": 0.78,
+      "reason": "已经火了 91 天，超过 30 天",
+      "traffic": "+40%",
+      "sources": [
+        "rising:io games"
+      ],
+      "news": [],
+      "age_days": 91,
+      "age_measured": true
     }
   },
   "domains": {
