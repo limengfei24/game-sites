@@ -1,0 +1,140 @@
+{
+  "slug": "blox-io",
+  "game_name": "Blox.io",
+  "keyword": "blox io crazy games",
+  "created_at": "2026-11-29T22:43:36+00:00",
+  "links": [],
+  "image": null,
+  "videos": [
+    {
+      "id": "AeoXcA_lXMM",
+      "title": "Bedwars Traps in Bloxd.io",
+      "channel": "BloxdKrazy"
+    },
+    {
+      "id": "Ucpus7Vun1g",
+      "title": "[Bloxd.io]The saddest thing about playing Bloxd is...#bloxdio #bloxd #minecraft #roblox #memes",
+      "channel": "KO_bloxd"
+    },
+    {
+      "id": "sOiLYplOAaQ",
+      "title": "The best survival lobbies in bloxd.io",
+      "channel": "Bloxd_staristal"
+    }
+  ],
+  "news": [],
+  "page": {
+    "title": "Blox.io: Bloxd.io Voxel Sandbox & Bedwars Guide",
+    "meta_description": "Blox.io landing page for the voxel multiplayer game sources call Bloxd.io: Bedwars Squads traps, Sandbox Survival, items, commands, and tips.",
+    "tagline": "A voxel multiplayer sandbox where Bedwars bridges, traps, and survival lobbies drive the action.",
+    "overview": [
+      "The sources provided for this page use the name Bloxd.io. They describe a voxel/block-based online multiplayer game with footage of Bedwars Squads and Sandbox Survival. In Bedwars Squads, squads build bridges, defend their beds, and try to eliminate opponents across floating islands. The videos show maps including Ahoy! (Boom), Knaul (Launch Rush), and Pagoda (Risky Business), with team bed status displayed for Red, Blue, Green, and Yellow.",
+      "Sandbox Survival appears as a lobby-based survival mode. The HUD shows a numeric health bar, hotbar items, chat, and server labels such as “Bloxd.io Lobby Sandbox Survival 10.” Players are seen using armor, a pickaxe, a sword, and ore blocks including Diamond Ore. A combat/logout warning and combat lock timer are also visible, discouraging players from logging out mid-fight.",
+      "Supported gameplay details include a first-hit knockback bonus while running, a toggle between first- and third-person view, and the chat command /tp [username]. Bedwars item play includes wood swords, red and blue wool, charged stone crossbows, and shears. No developer, release date, price, or platform details are provided in the sources, so those fields are omitted."
+    ],
+    "facts": [
+      {
+        "label": "Genre",
+        "value": "Voxel/block-based online multiplayer; block survival/sandbox"
+      },
+      {
+        "label": "Modes shown",
+        "value": "Bedwars Squads; Sandbox Survival"
+      },
+      {
+        "label": "Bedwars teams",
+        "value": "Red, Blue, Green, Yellow"
+      },
+      {
+        "label": "Bedwars maps shown",
+        "value": "Ahoy! (Boom), Knaul (Launch Rush), Pagoda (Risky Business)"
+      },
+      {
+        "label": "Perspective",
+        "value": "Toggleable first-person and third-person view"
+      },
+      {
+        "label": "Health display",
+        "value": "Numeric, e.g. 100/100 HP"
+      },
+      {
+        "label": "Combat lock",
+        "value": "Timer warns “You log out when less than 6 seconds.”"
+      },
+      {
+        "label": "Chat command",
+        "value": "/tp [username]"
+      },
+      {
+        "label": "Items shown",
+        "value": "Wood Sword, red/blue wool, charged stone crossbow, shears, pickaxe, armor, Diamond Ore"
+      },
+      {
+        "label": "Redeem codes",
+        "value": "None shown or spoken in the provided videos"
+      }
+    ],
+    "how_to_play": [
+      "Launch the game through the Bloxd.io link given in the source videos.",
+      "Choose a mode or lobby shown in the sources, such as Bedwars Squads or Sandbox Survival.",
+      "In Bedwars Squads, build bridges, defend your bed, and work with your squad to eliminate enemy teams across floating islands.",
+      "Use wool to bridge and block chasers, a charged stone crossbow for knockback, shears to break wool, and a wood sword for melee fights.",
+      "In Sandbox Survival, use your hotbar, armor, pickaxe, sword, and ore blocks while watching your health and the combat/logout timer.",
+      "Use the /tp [username] chat command to teleport to players, and toggle between first- and third-person view as needed."
+    ],
+    "controls": [
+      {
+        "input": "/tp [username]",
+        "action": "Teleports you to the named player via chat command"
+      },
+      {
+        "input": "Perspective toggle",
+        "action": "Switch between first-person and third-person view"
+      }
+    ],
+    "tips": [
+      "On narrow bridges, place wool blocks behind you to block or disorient a chaser and make them fall.",
+      "Use a charged stone crossbow on long straight bridges to knock incoming enemies into the void.",
+      "Lure opponents into doorways or tight hallways, then quickly place wool behind them to trap them inside.",
+      "When building a raised bridge or staircase, leave a missing block in the path so sprinting pursuers can fall through.",
+      "Remember that your first hit while running deals increased knockback.",
+      "Use shears to break wool blocks quickly during Bedwars fights.",
+      "Pay attention to the combat lock timer; the game warns that you log out when less than 6 seconds remain.",
+      "Check team bed status and event timers such as Unfortify Beds and Diamond/Ore Spawner upgrades."
+    ],
+    "faq": [
+      {
+        "q": "What is this game?",
+        "a": "The provided sources describe Bloxd.io as a voxel/block-based online multiplayer game with modes such as Bedwars Squads and Sandbox Survival."
+      },
+      {
+        "q": "Is it like Minecraft?",
+        "a": "One source video describes the game as a voxel-based block survival/sandbox game similar to Minecraft."
+      },
+      {
+        "q": "What modes are shown in the videos?",
+        "a": "The videos show Bedwars Squads and Sandbox Survival."
+      },
+      {
+        "q": "Are there redeem codes?",
+        "a": "No redeem codes were shown or spoken in the provided videos."
+      },
+      {
+        "q": "Does the game have first- and third-person view?",
+        "a": "Yes, the sources note that perspective is toggleable between first-person and third-person point of view."
+      },
+      {
+        "q": "What does /tp do?",
+        "a": "The chat command /tp [username] is used to teleport to another player."
+      },
+      {
+        "q": "What items appear in Bedwars footage?",
+        "a": "Shown items include a Wood Sword, red and blue wool, a charged Stone Crossbow, and Shears."
+      },
+      {
+        "q": "Why does the page mention Bloxd.io?",
+        "a": "All gameplay details in the supplied sources use the name Bloxd.io; no separate Blox.io store page, news, or video source was provided."
+      }
+    ]
+  }
+}

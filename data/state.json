@@ -21363,7 +21363,7 @@
       ]
     },
     "blox io crazy games": {
-      "status": "candidate",
+      "status": "live",
       "first_seen": "2026-11-29T13:23:52+00:00",
       "game_name": "Blox.io",
       "slug": "blox-io",
@@ -21380,7 +21380,10 @@
         "pages": 0,
         "dedicated": 0,
         "oldest_days": null
-      }
+      },
+      "built_at": "2026-11-29T22:43:36+00:00",
+      "url": "https://blox-io.many.pw/",
+      "live_at": "2026-11-29T22:43:36+00:00"
     },
     "krunker": {
       "status": "abandoned",
@@ -21446,6 +21449,639 @@
       ],
       "news": [],
       "age_days": 91,
+      "age_measured": true
+    },
+    "quenton nelson": {
+      "status": "rejected",
+      "first_seen": "2026-11-29T22:41:24+00:00",
+      "game_name": "",
+      "slug": "quenton-nelson",
+      "confidence": 0.98,
+      "reason": "NFL player news",
+      "traffic": "500+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "serpiente": {
+      "status": "rejected",
+      "first_seen": "2026-11-29T22:41:24+00:00",
+      "game_name": "",
+      "slug": "serpiente",
+      "confidence": 0.98,
+      "reason": "Animal/weather news",
+      "traffic": "200+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "nuggets vs raptors": {
+      "status": "rejected",
+      "first_seen": "2026-11-29T22:41:24+00:00",
+      "game_name": "",
+      "slug": "nuggets-vs-raptors",
+      "confidence": 0.99,
+      "reason": "NBA matchup",
+      "traffic": "2000+",
+      "sources": [
+        "daily:US",
+        "daily:CA"
+      ]
+    },
+    "magic vs pistons": {
+      "status": "rejected",
+      "first_seen": "2026-11-29T22:41:24+00:00",
+      "game_name": "",
+      "slug": "magic-vs-pistons",
+      "confidence": 0.99,
+      "reason": "NBA matchup",
+      "traffic": "2000+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "pelicans vs trail blazers": {
+      "status": "rejected",
+      "first_seen": "2026-11-29T22:41:24+00:00",
+      "game_name": "",
+      "slug": "pelicans-vs-trail-blazers",
+      "confidence": 0.99,
+      "reason": "NBA matchup",
+      "traffic": "2000+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "tyler allgeier": {
+      "status": "rejected",
+      "first_seen": "2026-11-29T22:41:24+00:00",
+      "game_name": "",
+      "slug": "tyler-allgeier",
+      "confidence": 0.98,
+      "reason": "NFL player",
+      "traffic": "10000+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "slade nagle": {
+      "status": "rejected",
+      "first_seen": "2026-11-29T22:41:24+00:00",
+      "game_name": "",
+      "slug": "slade-nagle",
+      "confidence": 0.95,
+      "reason": "Sports/coaching news",
+      "traffic": "1000+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "jaxon smith njigba": {
+      "status": "rejected",
+      "first_seen": "2026-11-29T22:41:24+00:00",
+      "game_name": "",
+      "slug": "jaxon-smith-njigba",
+      "confidence": 0.98,
+      "reason": "NFL player",
+      "traffic": "1000+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "jeff traylor": {
+      "status": "rejected",
+      "first_seen": "2026-11-29T22:41:24+00:00",
+      "game_name": "",
+      "slug": "jeff-traylor",
+      "confidence": 0.98,
+      "reason": "College football coach",
+      "traffic": "10000+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "olivia wilde": {
+      "status": "rejected",
+      "first_seen": "2026-11-29T22:41:24+00:00",
+      "game_name": "",
+      "slug": "olivia-wilde",
+      "confidence": 0.99,
+      "reason": "Celebrity/film",
+      "traffic": "500+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "i'm a celebrity vote": {
+      "status": "rejected",
+      "first_seen": "2026-11-29T22:41:24+00:00",
+      "game_name": "",
+      "slug": "i-m-a-celebrity-vote",
+      "confidence": 0.99,
+      "reason": "TV show voting",
+      "traffic": "200+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "pastor": {
+      "status": "rejected",
+      "first_seen": "2026-11-29T22:41:24+00:00",
+      "game_name": "",
+      "slug": "pastor",
+      "confidence": 0.95,
+      "reason": "Generic/religious news",
+      "traffic": "100+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "olympique lyon vs as monaco fc standings": {
+      "status": "rejected",
+      "first_seen": "2026-11-29T22:41:24+00:00",
+      "game_name": "",
+      "slug": "olympique-lyon-vs-as-monaco-fc-standings",
+      "confidence": 0.99,
+      "reason": "Football match/standings",
+      "traffic": "200+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "morgan freeman": {
+      "status": "rejected",
+      "first_seen": "2026-11-29T22:41:24+00:00",
+      "game_name": "",
+      "slug": "morgan-freeman",
+      "confidence": 0.99,
+      "reason": "Actor",
+      "traffic": "200+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "brasileirao": {
+      "status": "rejected",
+      "first_seen": "2026-11-29T22:41:24+00:00",
+      "game_name": "",
+      "slug": "brasileirao",
+      "confidence": 0.99,
+      "reason": "Football league",
+      "traffic": "200+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "matthew selt": {
+      "status": "rejected",
+      "first_seen": "2026-11-29T22:41:24+00:00",
+      "game_name": "",
+      "slug": "matthew-selt",
+      "confidence": 0.98,
+      "reason": "Snooker player",
+      "traffic": "200+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "department for work and pensions": {
+      "status": "rejected",
+      "first_seen": "2026-11-29T22:41:24+00:00",
+      "game_name": "",
+      "slug": "department-for-work-and-pensions",
+      "confidence": 0.99,
+      "reason": "Government department",
+      "traffic": "1000+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "how old is mariella frostrup": {
+      "status": "rejected",
+      "first_seen": "2026-11-29T22:41:24+00:00",
+      "game_name": "",
+      "slug": "how-old-is-mariella-frostrup",
+      "confidence": 0.99,
+      "reason": "Celebrity query",
+      "traffic": "1000+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "girls aloud": {
+      "status": "rejected",
+      "first_seen": "2026-11-29T22:41:24+00:00",
+      "game_name": "",
+      "slug": "girls-aloud",
+      "confidence": 0.99,
+      "reason": "Music group",
+      "traffic": "200+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "josh johnson": {
+      "status": "rejected",
+      "first_seen": "2026-11-29T22:41:24+00:00",
+      "game_name": "",
+      "slug": "josh-johnson",
+      "confidence": 0.95,
+      "reason": "Athlete news",
+      "traffic": "200+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "bombe": {
+      "status": "rejected",
+      "first_seen": "2026-11-29T22:41:24+00:00",
+      "game_name": "",
+      "slug": "bombe",
+      "confidence": 0.95,
+      "reason": "News/generic term",
+      "traffic": "200+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "hawks vs knicks": {
+      "status": "rejected",
+      "first_seen": "2026-11-29T22:41:24+00:00",
+      "game_name": "",
+      "slug": "hawks-vs-knicks",
+      "confidence": 0.99,
+      "reason": "NBA matchup",
+      "traffic": "200+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "rain": {
+      "status": "rejected",
+      "first_seen": "2026-11-29T22:41:24+00:00",
+      "game_name": "",
+      "slug": "rain",
+      "confidence": 0.99,
+      "reason": "Weather/generic",
+      "traffic": "100+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "heure de verite od": {
+      "status": "rejected",
+      "first_seen": "2026-11-29T22:41:24+00:00",
+      "game_name": "",
+      "slug": "heure-de-verite-od",
+      "confidence": 0.95,
+      "reason": "Reality TV",
+      "traffic": "100+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "bruins lines": {
+      "status": "rejected",
+      "first_seen": "2026-11-29T22:41:24+00:00",
+      "game_name": "",
+      "slug": "bruins-lines",
+      "confidence": 0.98,
+      "reason": "NHL lines/news",
+      "traffic": "100+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "49ers vs seahawks": {
+      "status": "rejected",
+      "first_seen": "2026-11-29T22:41:24+00:00",
+      "game_name": "",
+      "slug": "49ers-vs-seahawks",
+      "confidence": 0.99,
+      "reason": "NFL matchup",
+      "traffic": "100+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "behemoth movie": {
+      "status": "rejected",
+      "first_seen": "2026-11-29T22:41:24+00:00",
+      "game_name": "",
+      "slug": "behemoth-movie",
+      "confidence": 0.99,
+      "reason": "Movie",
+      "traffic": "100+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "como 1907 vs juventus fc standings": {
+      "status": "rejected",
+      "first_seen": "2026-11-29T22:41:24+00:00",
+      "game_name": "",
+      "slug": "como-1907-vs-juventus-fc-standings",
+      "confidence": 0.99,
+      "reason": "Football match/standings",
+      "traffic": "1000+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "knicks vs hawks": {
+      "status": "rejected",
+      "first_seen": "2026-11-29T22:41:24+00:00",
+      "game_name": "",
+      "slug": "knicks-vs-hawks",
+      "confidence": 0.99,
+      "reason": "NBA matchup",
+      "traffic": "200+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "chris minns": {
+      "status": "rejected",
+      "first_seen": "2026-11-29T22:41:24+00:00",
+      "game_name": "",
+      "slug": "chris-minns",
+      "confidence": 0.99,
+      "reason": "Politician",
+      "traffic": "100+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "brock purdy": {
+      "status": "rejected",
+      "first_seen": "2026-11-29T22:41:24+00:00",
+      "game_name": "",
+      "slug": "brock-purdy",
+      "confidence": 0.99,
+      "reason": "NFL player",
+      "traffic": "100+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "real sociedad vs sevilla": {
+      "status": "rejected",
+      "first_seen": "2026-11-29T22:41:24+00:00",
+      "game_name": "",
+      "slug": "real-sociedad-vs-sevilla",
+      "confidence": 0.99,
+      "reason": "Football match",
+      "traffic": "100+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "jazz vs suns": {
+      "status": "rejected",
+      "first_seen": "2026-11-29T22:41:24+00:00",
+      "game_name": "",
+      "slug": "jazz-vs-suns",
+      "confidence": 0.99,
+      "reason": "NBA matchup",
+      "traffic": "200+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "sony playstation": {
+      "status": "rejected",
+      "first_seen": "2026-11-29T22:41:24+00:00",
+      "game_name": "",
+      "slug": "sony-playstation",
+      "confidence": 0.98,
+      "reason": "Evergreen platform/brand",
+      "traffic": "100+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "lululemon": {
+      "status": "rejected",
+      "first_seen": "2026-11-29T22:41:24+00:00",
+      "game_name": "",
+      "slug": "lululemon",
+      "confidence": 0.99,
+      "reason": "Brand/retail",
+      "traffic": "500+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "cardinals vs commanders": {
+      "status": "rejected",
+      "first_seen": "2026-11-29T22:41:24+00:00",
+      "game_name": "",
+      "slug": "cardinals-vs-commanders",
+      "confidence": 0.99,
+      "reason": "NFL matchup",
+      "traffic": "200+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "debt": {
+      "status": "rejected",
+      "first_seen": "2026-11-29T22:41:24+00:00",
+      "game_name": "",
+      "slug": "debt",
+      "confidence": 0.98,
+      "reason": "Generic finance term",
+      "traffic": "100+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "gold coast flash flooding": {
+      "status": "rejected",
+      "first_seen": "2026-11-29T22:41:24+00:00",
+      "game_name": "",
+      "slug": "gold-coast-flash-flooding",
+      "confidence": 0.99,
+      "reason": "Weather news",
+      "traffic": "200+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "vikings game": {
+      "status": "rejected",
+      "first_seen": "2026-11-29T22:41:24+00:00",
+      "game_name": "",
+      "slug": "vikings-game",
+      "confidence": 0.9,
+      "reason": "Likely NFL team game, not video game",
+      "traffic": "+110%",
+      "sources": [
+        "rising:game"
+      ]
+    },
+    "weaver game": {
+      "status": "abandoned",
+      "first_seen": "2026-11-29T22:41:24+00:00",
+      "game_name": "Weaver",
+      "slug": "weaver",
+      "confidence": 0.62,
+      "reason": "已经火了 92 天，超过 30 天",
+      "traffic": "+100%",
+      "sources": [
+        "rising:game"
+      ],
+      "news": [],
+      "age_days": 92,
+      "age_measured": true
+    },
+    "rummy card game": {
+      "status": "rejected",
+      "first_seen": "2026-11-29T22:41:24+00:00",
+      "game_name": "",
+      "slug": "rummy-card-game",
+      "confidence": 0.9,
+      "reason": "Generic card-game phrase, not a specific new/viral title",
+      "traffic": "+90%",
+      "sources": [
+        "rising:game"
+      ]
+    },
+    "ride the bus drinking game": {
+      "status": "rejected",
+      "first_seen": "2026-11-29T22:41:24+00:00",
+      "game_name": "",
+      "slug": "ride-the-bus-drinking-game",
+      "confidence": 0.95,
+      "reason": "Drinking-game rules query, not a video game",
+      "traffic": "+90%",
+      "sources": [
+        "rising:game"
+      ]
+    },
+    "america game": {
+      "status": "rejected",
+      "first_seen": "2026-11-29T22:41:24+00:00",
+      "game_name": "",
+      "slug": "america-game",
+      "confidence": 0.85,
+      "reason": "Ambiguous generic phrase, not clearly one specific game",
+      "traffic": "+90%",
+      "sources": [
+        "rising:game"
+      ]
+    },
+    "switch games": {
+      "status": "rejected",
+      "first_seen": "2026-11-29T22:41:24+00:00",
+      "game_name": "",
+      "slug": "switch-games",
+      "confidence": 0.95,
+      "reason": "Generic Nintendo Switch games phrase",
+      "traffic": "+70%",
+      "sources": [
+        "rising:games"
+      ]
+    },
+    "rock band new game": {
+      "status": "rejected",
+      "first_seen": "2026-11-29T22:41:24+00:00",
+      "game_name": "",
+      "slug": "rock-band-new-game",
+      "confidence": 0.85,
+      "reason": "Big franchise/news query, not a small specific new game",
+      "traffic": "+70%",
+      "sources": [
+        "rising:new game"
+      ]
+    },
+    "new starcraft game": {
+      "status": "rejected",
+      "first_seen": "2026-11-29T22:41:24+00:00",
+      "game_name": "",
+      "slug": "new-starcraft-game",
+      "confidence": 0.9,
+      "reason": "Huge franchise news query, not a small specific game",
+      "traffic": "+50%",
+      "sources": [
+        "rising:new game"
+      ]
+    },
+    "codes for overflow roblox": {
+      "status": "abandoned",
+      "first_seen": "2026-11-29T22:41:24+00:00",
+      "game_name": "Overflow",
+      "slug": "overflow-roblox",
+      "confidence": 0.9,
+      "reason": "已经火了 75 天，超过 30 天",
+      "traffic": "+400%",
+      "sources": [
+        "rising:roblox"
+      ],
+      "news": [],
+      "age_days": 75,
+      "age_measured": true
+    },
+    "kizuna roblox codes": {
+      "status": "abandoned",
+      "first_seen": "2026-11-29T22:41:24+00:00",
+      "game_name": "Kizuna",
+      "slug": "kizuna-roblox",
+      "confidence": 0.88,
+      "reason": "已经火了 83 天，超过 30 天",
+      "traffic": "+350%",
+      "sources": [
+        "rising:roblox"
+      ],
+      "news": [],
+      "age_days": 83,
+      "age_measured": true
+    },
+    "cyberpsychosis roblox codes": {
+      "status": "abandoned",
+      "first_seen": "2026-11-29T22:41:24+00:00",
+      "game_name": "Cyberpsychosis",
+      "slug": "cyberpsychosis-roblox",
+      "confidence": 0.88,
+      "reason": "谷歌前 10 已有 7 篇同游戏的攻略/资讯",
+      "traffic": "+180%",
+      "sources": [
+        "rising:roblox"
+      ],
+      "news": [],
+      "age_days": 14,
+      "age_measured": true,
+      "competitors": {
+        "pages": 7,
+        "dedicated": 0,
+        "oldest_days": 5
+      }
+    },
+    "ragdoll games": {
+      "status": "rejected",
+      "first_seen": "2026-11-29T22:41:24+00:00",
+      "game_name": "",
+      "slug": "ragdoll-games",
+      "confidence": 0.9,
+      "reason": "Generic genre phrase, not one specific game",
+      "traffic": "+70%",
+      "sources": [
+        "rising:io games"
+      ]
+    },
+    "paper io 2": {
+      "status": "abandoned",
+      "first_seen": "2026-11-29T22:41:24+00:00",
+      "game_name": "Paper.io 2",
+      "slug": "paper-io-2",
+      "confidence": 0.95,
+      "reason": "已经火了 90 天，超过 30 天",
+      "traffic": "+50%",
+      "sources": [
+        "rising:io games"
+      ],
+      "news": [],
+      "age_days": 90,
       "age_measured": true
     }
   },
