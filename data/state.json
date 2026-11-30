@@ -22084,6 +22084,575 @@
       "news": [],
       "age_days": 90,
       "age_measured": true
+    },
+    "bank": {
+      "status": "rejected",
+      "first_seen": "2026-11-30T08:18:52+00:00",
+      "game_name": "",
+      "slug": "bank",
+      "confidence": 0.98,
+      "reason": "News about a bank failure, not a game.",
+      "traffic": "500+",
+      "sources": [
+        "daily:US",
+        "daily:CA"
+      ]
+    },
+    "allison saul boulder city": {
+      "status": "rejected",
+      "first_seen": "2026-11-30T08:18:52+00:00",
+      "game_name": "",
+      "slug": "allison-saul-boulder-city",
+      "confidence": 0.99,
+      "reason": "Missing-person news story, not a game.",
+      "traffic": "500+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "boss": {
+      "status": "rejected",
+      "first_seen": "2026-11-30T08:18:52+00:00",
+      "game_name": "",
+      "slug": "boss",
+      "confidence": 0.97,
+      "reason": "Refers to Bigg Boss reality show, not a game.",
+      "traffic": "100+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "delimitation bill": {
+      "status": "rejected",
+      "first_seen": "2026-11-30T08:18:52+00:00",
+      "game_name": "",
+      "slug": "delimitation-bill",
+      "confidence": 0.99,
+      "reason": "Political news topic, not a game.",
+      "traffic": "200+",
+      "sources": [
+        "daily:US",
+        "daily:GB",
+        "daily:CA"
+      ]
+    },
+    "sunday post thanksgiving flight status": {
+      "status": "rejected",
+      "first_seen": "2026-11-30T08:18:52+00:00",
+      "game_name": "",
+      "slug": "sunday-post-thanksgiving-flight-status",
+      "confidence": 0.99,
+      "reason": "Travel/flight status query, not a game.",
+      "traffic": "200+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "iran news": {
+      "status": "rejected",
+      "first_seen": "2026-11-30T08:18:52+00:00",
+      "game_name": "",
+      "slug": "iran-news",
+      "confidence": 0.99,
+      "reason": "Geopolitical news, not a game.",
+      "traffic": "5000+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "kenley jansen": {
+      "status": "rejected",
+      "first_seen": "2026-11-30T08:18:52+00:00",
+      "game_name": "",
+      "slug": "kenley-jansen",
+      "confidence": 0.99,
+      "reason": "Baseball player, not a game.",
+      "traffic": "2000+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "russia news": {
+      "status": "rejected",
+      "first_seen": "2026-11-30T08:18:52+00:00",
+      "game_name": "",
+      "slug": "russia-news",
+      "confidence": 0.99,
+      "reason": "Geopolitical news, not a game.",
+      "traffic": "1000+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "christchurch weather": {
+      "status": "rejected",
+      "first_seen": "2026-11-30T08:18:52+00:00",
+      "game_name": "",
+      "slug": "christchurch-weather",
+      "confidence": 0.99,
+      "reason": "Weather query tied to cricket, not a game.",
+      "traffic": "200+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "polly james": {
+      "status": "rejected",
+      "first_seen": "2026-11-30T08:18:52+00:00",
+      "game_name": "",
+      "slug": "polly-james",
+      "confidence": 0.99,
+      "reason": "Darts presenter, not a game.",
+      "traffic": "100+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "max verstappen qatar grand prix damage": {
+      "status": "rejected",
+      "first_seen": "2026-11-30T08:18:52+00:00",
+      "game_name": "",
+      "slug": "max-verstappen-qatar-grand-prix-damage",
+      "confidence": 0.99,
+      "reason": "Motorsport news, not a game.",
+      "traffic": "100+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "ricky hatton": {
+      "status": "rejected",
+      "first_seen": "2026-11-30T08:18:52+00:00",
+      "game_name": "",
+      "slug": "ricky-hatton",
+      "confidence": 0.99,
+      "reason": "Boxing athlete news, not a game.",
+      "traffic": "1000+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "when is spotify wrapped 2026": {
+      "status": "rejected",
+      "first_seen": "2026-11-30T08:18:52+00:00",
+      "game_name": "",
+      "slug": "when-is-spotify-wrapped-2026",
+      "confidence": 0.99,
+      "reason": "Music service feature release, not a game.",
+      "traffic": "500+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "robert wagner": {
+      "status": "rejected",
+      "first_seen": "2026-11-30T08:18:52+00:00",
+      "game_name": "",
+      "slug": "robert-wagner",
+      "confidence": 0.99,
+      "reason": "Celebrity news, not a game.",
+      "traffic": "100+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "weather edinburgh": {
+      "status": "rejected",
+      "first_seen": "2026-11-30T08:18:52+00:00",
+      "game_name": "",
+      "slug": "weather-edinburgh",
+      "confidence": 0.99,
+      "reason": "Weather query, not a game.",
+      "traffic": "500+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "haissem hassan": {
+      "status": "rejected",
+      "first_seen": "2026-11-30T08:18:52+00:00",
+      "game_name": "",
+      "slug": "haissem-hassan",
+      "confidence": 0.99,
+      "reason": "Football player news, not a game.",
+      "traffic": "100+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "martin lewis money saving expert": {
+      "status": "rejected",
+      "first_seen": "2026-11-30T08:18:52+00:00",
+      "game_name": "",
+      "slug": "martin-lewis-money-saving-expert",
+      "confidence": 0.99,
+      "reason": "Personal-finance celebrity, not a game.",
+      "traffic": "100+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "dakota johnson": {
+      "status": "rejected",
+      "first_seen": "2026-11-30T08:18:52+00:00",
+      "game_name": "",
+      "slug": "dakota-johnson",
+      "confidence": 0.99,
+      "reason": "Celebrity news, not a game.",
+      "traffic": "100+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "policier": {
+      "status": "rejected",
+      "first_seen": "2026-11-30T08:18:52+00:00",
+      "game_name": "",
+      "slug": "policier",
+      "confidence": 0.99,
+      "reason": "French police news, not a game.",
+      "traffic": "100+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "flight": {
+      "status": "rejected",
+      "first_seen": "2026-11-30T08:18:52+00:00",
+      "game_name": "",
+      "slug": "flight",
+      "confidence": 0.98,
+      "reason": "Generic travel/flight query, not a game.",
+      "traffic": "1000+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "michael mayer": {
+      "status": "rejected",
+      "first_seen": "2026-11-30T08:18:52+00:00",
+      "game_name": "",
+      "slug": "michael-mayer",
+      "confidence": 0.99,
+      "reason": "NFL player, not a game.",
+      "traffic": "100+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "cruz azul": {
+      "status": "rejected",
+      "first_seen": "2026-11-30T08:18:52+00:00",
+      "game_name": "",
+      "slug": "cruz-azul",
+      "confidence": 0.99,
+      "reason": "Football club, not a video game.",
+      "traffic": "200+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "carson schwesinger": {
+      "status": "rejected",
+      "first_seen": "2026-11-30T08:18:52+00:00",
+      "game_name": "",
+      "slug": "carson-schwesinger",
+      "confidence": 0.99,
+      "reason": "NFL-related news, not a game.",
+      "traffic": "100+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "alaska earthquake": {
+      "status": "rejected",
+      "first_seen": "2026-11-30T08:18:52+00:00",
+      "game_name": "",
+      "slug": "alaska-earthquake",
+      "confidence": 0.99,
+      "reason": "Natural disaster news, not a game.",
+      "traffic": "10000+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "brandon ingram": {
+      "status": "rejected",
+      "first_seen": "2026-11-30T08:18:52+00:00",
+      "game_name": "",
+      "slug": "brandon-ingram",
+      "confidence": 0.99,
+      "reason": "NBA player, not a game.",
+      "traffic": "200+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "pedro pascal interview": {
+      "status": "rejected",
+      "first_seen": "2026-11-30T08:18:52+00:00",
+      "game_name": "",
+      "slug": "pedro-pascal-interview",
+      "confidence": 0.99,
+      "reason": "Celebrity interview, not a game.",
+      "traffic": "200+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "cricket news": {
+      "status": "rejected",
+      "first_seen": "2026-11-30T08:18:52+00:00",
+      "game_name": "",
+      "slug": "cricket-news",
+      "confidence": 0.99,
+      "reason": "Generic sports news, not a video game.",
+      "traffic": "200+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "princess kate three peaks documentary": {
+      "status": "rejected",
+      "first_seen": "2026-11-30T08:18:52+00:00",
+      "game_name": "",
+      "slug": "princess-kate-three-peaks-documentary",
+      "confidence": 0.99,
+      "reason": "Royal documentary news, not a game.",
+      "traffic": "100+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "ai cold calling australian superannuation": {
+      "status": "rejected",
+      "first_seen": "2026-11-30T08:18:52+00:00",
+      "game_name": "",
+      "slug": "ai-cold-calling-australian-superannuation",
+      "confidence": 0.99,
+      "reason": "Finance/scam news, not a game.",
+      "traffic": "500+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "heytea": {
+      "status": "rejected",
+      "first_seen": "2026-11-30T08:18:52+00:00",
+      "game_name": "",
+      "slug": "heytea",
+      "confidence": 0.99,
+      "reason": "Tea/bakery brand, not a game.",
+      "traffic": "200+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "we are mobilise australia homeless charity": {
+      "status": "rejected",
+      "first_seen": "2026-11-30T08:18:52+00:00",
+      "game_name": "",
+      "slug": "we-are-mobilise-australia-homeless-charity",
+      "confidence": 0.99,
+      "reason": "Charity news, not a game.",
+      "traffic": "100+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "elijah hollands": {
+      "status": "rejected",
+      "first_seen": "2026-11-30T08:18:52+00:00",
+      "game_name": "",
+      "slug": "elijah-hollands",
+      "confidence": 0.99,
+      "reason": "Australian football player, not a game.",
+      "traffic": "500+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "john wayne": {
+      "status": "rejected",
+      "first_seen": "2026-11-30T08:18:52+00:00",
+      "game_name": "",
+      "slug": "john-wayne",
+      "confidence": 0.99,
+      "reason": "Celebrity/airport naming news, not a game.",
+      "traffic": "200+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "water cooling": {
+      "status": "rejected",
+      "first_seen": "2026-11-30T08:18:52+00:00",
+      "game_name": "",
+      "slug": "water-cooling",
+      "confidence": 0.98,
+      "reason": "PC hardware topic, not a game.",
+      "traffic": "100+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "martin alciaturi": {
+      "status": "rejected",
+      "first_seen": "2026-11-30T08:18:52+00:00",
+      "game_name": "",
+      "slug": "martin-alciaturi",
+      "confidence": 0.99,
+      "reason": "Mining-business news, not a game.",
+      "traffic": "200+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "elefun game": {
+      "status": "rejected",
+      "first_seen": "2026-11-30T08:18:52+00:00",
+      "game_name": "",
+      "slug": "elefun-game",
+      "confidence": 0.85,
+      "reason": "Children's board/toy game, not a specific new video/web/mobile game.",
+      "traffic": "+90%",
+      "sources": [
+        "rising:game"
+      ]
+    },
+    "green dinosaur of the mario games nyt": {
+      "status": "rejected",
+      "first_seen": "2026-11-30T08:18:52+00:00",
+      "game_name": "",
+      "slug": "green-dinosaur-of-the-mario-games-nyt",
+      "confidence": 0.9,
+      "reason": "NYT puzzle clue about Mario, not a new game.",
+      "traffic": "+3000%",
+      "sources": [
+        "rising:games"
+      ]
+    },
+    "alexa bliss injury war games": {
+      "status": "rejected",
+      "first_seen": "2026-11-30T08:18:52+00:00",
+      "game_name": "",
+      "slug": "alexa-bliss-injury-war-games",
+      "confidence": 0.98,
+      "reason": "WWE event/injury news, not a video game.",
+      "traffic": "+2900%",
+      "sources": [
+        "rising:games"
+      ]
+    },
+    "christmas games for family": {
+      "status": "rejected",
+      "first_seen": "2026-11-30T08:18:52+00:00",
+      "game_name": "",
+      "slug": "christmas-games-for-family",
+      "confidence": 0.97,
+      "reason": "Generic phrase, not one specific game.",
+      "traffic": "+100%",
+      "sources": [
+        "rising:games"
+      ]
+    },
+    "new digimon game": {
+      "status": "rejected",
+      "first_seen": "2026-11-30T08:18:52+00:00",
+      "game_name": "",
+      "slug": "new-digimon-game",
+      "confidence": 0.8,
+      "reason": "Generic franchise query, not one specific newly released title.",
+      "traffic": "+120%",
+      "sources": [
+        "rising:new game"
+      ]
+    },
+    "new warhammer game": {
+      "status": "rejected",
+      "first_seen": "2026-11-30T08:18:52+00:00",
+      "game_name": "",
+      "slug": "new-warhammer-game",
+      "confidence": 0.85,
+      "reason": "Generic franchise query, multiple Warhammer titles, no single new release",
+      "traffic": "+50%",
+      "sources": [
+        "rising:new game"
+      ]
+    },
+    "guitar hero new game": {
+      "status": "rejected",
+      "first_seen": "2026-11-30T08:18:52+00:00",
+      "game_name": "",
+      "slug": "guitar-hero-new-game",
+      "confidence": 0.85,
+      "reason": "Generic franchise/rumor query, no specific newly released title",
+      "traffic": "+40%",
+      "sources": [
+        "rising:new game"
+      ]
+    },
+    "square up codes roblox": {
+      "status": "abandoned",
+      "first_seen": "2026-11-30T08:18:52+00:00",
+      "game_name": "Square Up",
+      "slug": "square-up",
+      "confidence": 0.82,
+      "reason": "已经火了 69 天，超过 30 天",
+      "traffic": "+2850%",
+      "sources": [
+        "rising:roblox"
+      ],
+      "news": [],
+      "age_days": 69,
+      "age_measured": true
+    },
+    "build a bank roblox codes": {
+      "status": "live",
+      "first_seen": "2026-11-30T08:18:52+00:00",
+      "game_name": "Build a Bank",
+      "slug": "build-a-bank",
+      "confidence": 0.8,
+      "reason": "Codes searches for a specific Roblox game spiking",
+      "traffic": "+2200%",
+      "sources": [
+        "rising:roblox"
+      ],
+      "news": [],
+      "age_days": 5,
+      "age_measured": true,
+      "competitors": {
+        "pages": 2,
+        "dedicated": 1,
+        "oldest_days": 4
+      },
+      "built_at": "2026-11-30T08:20:48+00:00",
+      "url": "https://build-a-bank.many.pw/",
+      "live_at": "2026-11-30T08:20:48+00:00"
+    },
+    "scary roblox games to play with friends": {
+      "status": "rejected",
+      "first_seen": "2026-11-30T08:18:52+00:00",
+      "game_name": "",
+      "slug": "scary-roblox-games-to-play-with-friends",
+      "confidence": 0.9,
+      "reason": "Generic listicle-style phrase, not a specific game",
+      "traffic": "+40%",
+      "sources": [
+        "rising:roblox"
+      ]
+    },
+    "steam pub": {
+      "status": "rejected",
+      "first_seen": "2026-11-30T08:18:52+00:00",
+      "game_name": "",
+      "slug": "steam-pub",
+      "confidence": 0.6,
+      "reason": "Ambiguous phrase, no identifiable specific game",
+      "traffic": "+40%",
+      "sources": [
+        "rising:steam"
+      ]
     }
   },
   "domains": {
