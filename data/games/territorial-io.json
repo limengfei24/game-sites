@@ -1,0 +1,142 @@
+{
+  "slug": "territorial-io",
+  "game_name": "Territorial.io",
+  "keyword": "territorial io",
+  "created_at": "2026-12-01T02:03:52+00:00",
+  "links": [],
+  "image": null,
+  "videos": [
+    {
+      "id": "xT8erek-z78",
+      "title": "They ALL Teamed Up On Me But I Still Won! Territory Games io - Territorial IO",
+      "channel": "CG Plays"
+    },
+    {
+      "id": "vAHF67d9cVE",
+      "title": "This Is the Best Strategy To Dominate The World Map   Territorial IO",
+      "channel": "Corgi Circus"
+    },
+    {
+      "id": "IzdKICSJ1Dw",
+      "title": "I Turned All Of Europe Against Him! - Territorial IO",
+      "channel": "CG Plays"
+    }
+  ],
+  "news": [],
+  "page": {
+    "title": "Territorial.io: Free Map Conquest Strategy",
+    "meta_description": "Territorial.io is a free real-time map conquest game on PC and mobile. Expand territory, form pacts, launch boats, and outlast bots and players.",
+    "tagline": "Claim land, make pacts, and outlast everyone else on real-world maps.",
+    "overview": [
+      "Territorial.io is a free real-time strategy map conquest game on PC and mobile. Matches are played on real-world geographical maps such as World and Europe, and the goal is simple: expand your territory, grow your troop count, and outlast the bots and human players around you.",
+      "You start by choosing a spawn point, then push into neutral land and bot territory while watching your troop reserves. The interface shows your leaderboard position, troop generation, land-control percentage, interest, income, and match timer. You can play free-for-all/Battle Royale or color-coded Teams, use a communication wheel for non-aggression pacts and attack suggestions, and send boats across water to invade islands or separate continents.",
+      "Territorial.io rewards timing and diplomacy as much as raw expansion. Overextending leaves you vulnerable, while patient troop growth, smart pacts, and coordinated attacks can turn a small start into map dominance. Victory comes from controlling the map or eliminating rival empires."
+    ],
+    "facts": [
+      {
+        "label": "Genre",
+        "value": "Real-time strategy map conquest / .io multiplayer"
+      },
+      {
+        "label": "Platforms",
+        "value": "PC and mobile"
+      },
+      {
+        "label": "Price",
+        "value": "Free"
+      },
+      {
+        "label": "Game modes",
+        "value": "Free For All / Battle Royale; Teams"
+      },
+      {
+        "label": "Maps",
+        "value": "Real-world geographical maps, including World and Europe"
+      },
+      {
+        "label": "Win condition",
+        "value": "Map dominance or eliminating competing empires"
+      }
+    ],
+    "how_to_play": [
+      "Choose a mode: Free For All / Battle Royale or Teams.",
+      "Pick a starting spawn. An isolated or uncrowded spot gives you room to expand before meeting rivals.",
+      "Use the attack/expansion slider to send troops into neutral land and bot-controlled territory.",
+      "Watch your troop count, income, and interest; expanding too hard leaves you with no reserve.",
+      "Build boats to cross water and claim islands or separate continents.",
+      "Open the communication wheel to request non-aggression pacts, suggest targets, or ask teammates for help.",
+      "Defend your coastline and counterattack players who drain their troops on full-send attacks.",
+      "Keep expanding until you control the map or eliminate the competition."
+    ],
+    "controls": [
+      {
+        "input": "Attack/expansion slider",
+        "action": "Sets the percentage of troops committed to expanding or attacking."
+      },
+      {
+        "input": "Boat/ship control",
+        "action": "Launches troops across water to invade islands or distant coastlines."
+      },
+      {
+        "input": "Zoom + / - buttons",
+        "action": "Zoom in on borders or zoom out to view the full map."
+      },
+      {
+        "input": "Communication wheel",
+        "action": "Send non-aggression pact requests, suggest attack targets, ask for help, or use emotes."
+      },
+      {
+        "input": "Team troop support",
+        "action": "Allows teammates to donate troops to an ally."
+      }
+    ],
+    "tips": [
+      "Start in an isolated or uncrowded area so you can claim land before hitting rival borders.",
+      "Target weak AI bots early to absorb land and boost income.",
+      "Time expansions so you don't completely drain your troop reserve.",
+      "Send boats early to grab nearby continents or islands before rivals do.",
+      "Expand along choke points to cut off rivals from vacant land.",
+      "Use non-aggression pacts with key neighbors as buffer states.",
+      "Take back coastal landing points to make enemy boat invasions waste troops.",
+      "Counterattack immediately when an opponent full-sends and leaves their military depleted.",
+      "Avoid full-sending yourself; keep reserves for defense.",
+      "Conserve troops to let interest and income build before major offensives.",
+      "In team games, rally players to attack the largest team before it snowballs.",
+      "Coordinate attacks from multiple sides with allies."
+    ],
+    "faq": [
+      {
+        "q": "What is Territorial.io?",
+        "a": "It is a free real-time strategy map conquest game where you expand territory, fight bots and human players, and try to dominate real-world maps."
+      },
+      {
+        "q": "Is Territorial.io free?",
+        "a": "Yes. The game descriptions describe it as a free game on PC and mobile."
+      },
+      {
+        "q": "What platforms is Territorial.io on?",
+        "a": "The sources list PC and mobile."
+      },
+      {
+        "q": "Does Territorial.io have teams?",
+        "a": "Yes. Teams mode divides players into color-coded teams competing for global dominance."
+      },
+      {
+        "q": "What game modes does Territorial.io have?",
+        "a": "The videos cover Free For All / Battle Royale and Teams modes."
+      },
+      {
+        "q": "How do you win in Territorial.io?",
+        "a": "Win by reaching total dominance or eliminating competing empires; team matches end with a victory screen for the winning team."
+      },
+      {
+        "q": "Can you use boats in Territorial.io?",
+        "a": "Yes. You can launch ships across water to invade islands or separate continents."
+      },
+      {
+        "q": "Are there redeem codes for Territorial.io?",
+        "a": "The provided sources do not show or mention any redeem codes."
+      }
+    ]
+  }
+}

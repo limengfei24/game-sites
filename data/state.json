@@ -22654,6 +22654,571 @@
       "sources": [
         "rising:steam"
       ]
+    },
+    "jaelan phillips": {
+      "status": "rejected",
+      "first_seen": "2026-12-01T02:00:29+00:00",
+      "game_name": "",
+      "slug": "jaelan-phillips",
+      "confidence": 0.98,
+      "reason": "NFL player, not a game",
+      "traffic": "1000+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "sandro mamukelashvili": {
+      "status": "rejected",
+      "first_seen": "2026-12-01T02:00:29+00:00",
+      "game_name": "",
+      "slug": "sandro-mamukelashvili",
+      "confidence": 0.98,
+      "reason": "NBA player, not a game",
+      "traffic": "1000+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "elijah simmons": {
+      "status": "rejected",
+      "first_seen": "2026-12-01T02:00:29+00:00",
+      "game_name": "",
+      "slug": "elijah-simmons",
+      "confidence": 0.98,
+      "reason": "NFL player, not a game",
+      "traffic": "500+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "xavier legette": {
+      "status": "rejected",
+      "first_seen": "2026-12-01T02:00:29+00:00",
+      "game_name": "",
+      "slug": "xavier-legette",
+      "confidence": 0.98,
+      "reason": "NFL player, not a game",
+      "traffic": "500+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "canadiens vs mammoth": {
+      "status": "rejected",
+      "first_seen": "2026-12-01T02:00:29+00:00",
+      "game_name": "",
+      "slug": "canadiens-vs-mammoth",
+      "confidence": 0.99,
+      "reason": "NHL match query",
+      "traffic": "500+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "fire tv": {
+      "status": "rejected",
+      "first_seen": "2026-12-01T02:00:29+00:00",
+      "game_name": "",
+      "slug": "fire-tv",
+      "confidence": 0.99,
+      "reason": "Streaming device, not a game",
+      "traffic": "500+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "tormenta": {
+      "status": "rejected",
+      "first_seen": "2026-12-01T02:00:29+00:00",
+      "game_name": "",
+      "slug": "tormenta",
+      "confidence": 0.98,
+      "reason": "Weather news, not a game",
+      "traffic": "20000+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "anthony ramos": {
+      "status": "rejected",
+      "first_seen": "2026-12-01T02:00:29+00:00",
+      "game_name": "",
+      "slug": "anthony-ramos",
+      "confidence": 0.98,
+      "reason": "Actor/musician, not a game",
+      "traffic": "1000+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "quentin tarantino": {
+      "status": "rejected",
+      "first_seen": "2026-12-01T02:00:29+00:00",
+      "game_name": "",
+      "slug": "quentin-tarantino",
+      "confidence": 0.99,
+      "reason": "Director/celebrity, not a game",
+      "traffic": "1000+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "game of thrones": {
+      "status": "rejected",
+      "first_seen": "2026-12-01T02:00:29+00:00",
+      "game_name": "",
+      "slug": "game-of-thrones",
+      "confidence": 0.99,
+      "reason": "TV franchise, not a video game",
+      "traffic": "500+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "buccaneers vs panthers": {
+      "status": "rejected",
+      "first_seen": "2026-12-01T02:00:29+00:00",
+      "game_name": "",
+      "slug": "buccaneers-vs-panthers",
+      "confidence": 0.99,
+      "reason": "NFL match query",
+      "traffic": "200+",
+      "sources": [
+        "daily:GB",
+        "daily:AU"
+      ]
+    },
+    "bucks vs spurs": {
+      "status": "rejected",
+      "first_seen": "2026-12-01T02:00:29+00:00",
+      "game_name": "",
+      "slug": "bucks-vs-spurs",
+      "confidence": 0.99,
+      "reason": "NBA match query",
+      "traffic": "200+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "nets vs thunder": {
+      "status": "rejected",
+      "first_seen": "2026-12-01T02:00:29+00:00",
+      "game_name": "",
+      "slug": "nets-vs-thunder",
+      "confidence": 0.99,
+      "reason": "NBA match query",
+      "traffic": "100+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "derbion": {
+      "status": "rejected",
+      "first_seen": "2026-12-01T02:00:29+00:00",
+      "game_name": "",
+      "slug": "derbion",
+      "confidence": 0.98,
+      "reason": "Shopping centre news",
+      "traffic": "200+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "december": {
+      "status": "rejected",
+      "first_seen": "2026-12-01T02:00:29+00:00",
+      "game_name": "",
+      "slug": "december",
+      "confidence": 0.99,
+      "reason": "Generic month term",
+      "traffic": "100+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "chi": {
+      "status": "rejected",
+      "first_seen": "2026-12-01T02:00:29+00:00",
+      "game_name": "",
+      "slug": "chi",
+      "confidence": 0.95,
+      "reason": "Ambiguous Italian TV/query, not a game",
+      "traffic": "1000+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "nme": {
+      "status": "rejected",
+      "first_seen": "2026-12-01T02:00:29+00:00",
+      "game_name": "",
+      "slug": "nme",
+      "confidence": 0.97,
+      "reason": "Music publication/news, not a game",
+      "traffic": "1000+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "mo": {
+      "status": "rejected",
+      "first_seen": "2026-12-01T02:00:29+00:00",
+      "game_name": "",
+      "slug": "mo",
+      "confidence": 0.95,
+      "reason": "Ambiguous abbreviation/name, not a game",
+      "traffic": "1000+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "rockets vs lakers": {
+      "status": "rejected",
+      "first_seen": "2026-12-01T02:00:29+00:00",
+      "game_name": "",
+      "slug": "rockets-vs-lakers",
+      "confidence": 0.99,
+      "reason": "NBA match query",
+      "traffic": "500+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "travel tuesday": {
+      "status": "rejected",
+      "first_seen": "2026-12-01T02:00:29+00:00",
+      "game_name": "",
+      "slug": "travel-tuesday",
+      "confidence": 0.98,
+      "reason": "Travel deals, not a game",
+      "traffic": "200+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "haloti ngata": {
+      "status": "rejected",
+      "first_seen": "2026-12-01T02:00:29+00:00",
+      "game_name": "",
+      "slug": "haloti-ngata",
+      "confidence": 0.98,
+      "reason": "NFL player news",
+      "traffic": "500+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "leafs score tonight": {
+      "status": "rejected",
+      "first_seen": "2026-12-01T02:00:29+00:00",
+      "game_name": "",
+      "slug": "leafs-score-tonight",
+      "confidence": 0.99,
+      "reason": "Sports score query",
+      "traffic": "100+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "travis sanheim": {
+      "status": "rejected",
+      "first_seen": "2026-12-01T02:00:29+00:00",
+      "game_name": "",
+      "slug": "travis-sanheim",
+      "confidence": 0.98,
+      "reason": "NHL player, not a game",
+      "traffic": "100+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "canadiens – mammoth": {
+      "status": "rejected",
+      "first_seen": "2026-12-01T02:00:29+00:00",
+      "game_name": "",
+      "slug": "canadiens-mammoth",
+      "confidence": 0.99,
+      "reason": "NHL match query",
+      "traffic": "2000+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "repentigny": {
+      "status": "rejected",
+      "first_seen": "2026-12-01T02:00:29+00:00",
+      "game_name": "",
+      "slug": "repentigny",
+      "confidence": 0.98,
+      "reason": "Location/news, not a game",
+      "traffic": "500+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "tyrel bauer": {
+      "status": "rejected",
+      "first_seen": "2026-12-01T02:00:29+00:00",
+      "game_name": "",
+      "slug": "tyrel-bauer",
+      "confidence": 0.98,
+      "reason": "Hockey player, not a game",
+      "traffic": "200+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "evgeni malkin": {
+      "status": "rejected",
+      "first_seen": "2026-12-01T02:00:29+00:00",
+      "game_name": "",
+      "slug": "evgeni-malkin",
+      "confidence": 0.98,
+      "reason": "NHL player, not a game",
+      "traffic": "200+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "ketel marte": {
+      "status": "rejected",
+      "first_seen": "2026-12-01T02:00:29+00:00",
+      "game_name": "",
+      "slug": "ketel-marte",
+      "confidence": 0.98,
+      "reason": "MLB player, not a game",
+      "traffic": "200+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "экономика": {
+      "status": "rejected",
+      "first_seen": "2026-12-01T02:00:29+00:00",
+      "game_name": "",
+      "slug": "",
+      "confidence": 0.99,
+      "reason": "Generic economy term",
+      "traffic": "200+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "aldi": {
+      "status": "rejected",
+      "first_seen": "2026-12-01T02:00:29+00:00",
+      "game_name": "",
+      "slug": "aldi",
+      "confidence": 0.99,
+      "reason": "Retailer/brand, not a game",
+      "traffic": "1000+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "gasoline": {
+      "status": "rejected",
+      "first_seen": "2026-12-01T02:00:29+00:00",
+      "game_name": "",
+      "slug": "gasoline",
+      "confidence": 0.99,
+      "reason": "Commodity/news term",
+      "traffic": "100+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "cameron munster": {
+      "status": "rejected",
+      "first_seen": "2026-12-01T02:00:29+00:00",
+      "game_name": "",
+      "slug": "cameron-munster",
+      "confidence": 0.98,
+      "reason": "Rugby player, not a game",
+      "traffic": "500+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "queensland": {
+      "status": "rejected",
+      "first_seen": "2026-12-01T02:00:29+00:00",
+      "game_name": "",
+      "slug": "queensland",
+      "confidence": 0.99,
+      "reason": "Location/news, not a game",
+      "traffic": "500+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "airbus a380": {
+      "status": "rejected",
+      "first_seen": "2026-12-01T02:00:29+00:00",
+      "game_name": "",
+      "slug": "airbus-a380",
+      "confidence": 0.99,
+      "reason": "Aircraft, not a game",
+      "traffic": "100+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "mavericks vs celtics": {
+      "status": "rejected",
+      "first_seen": "2026-12-01T02:00:29+00:00",
+      "game_name": "",
+      "slug": "mavericks-vs-celtics",
+      "confidence": 0.99,
+      "reason": "NBA match query",
+      "traffic": "500+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "ion hazzikostas": {
+      "status": "rejected",
+      "first_seen": "2026-12-01T02:00:29+00:00",
+      "game_name": "",
+      "slug": "ion-hazzikostas",
+      "confidence": 0.98,
+      "reason": "Blizzard executive, not a game",
+      "traffic": "200+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "fee": {
+      "status": "rejected",
+      "first_seen": "2026-12-01T02:00:29+00:00",
+      "game_name": "",
+      "slug": "fee",
+      "confidence": 0.99,
+      "reason": "Generic news term",
+      "traffic": "2000+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "no asteroids new game plus": {
+      "status": "candidate",
+      "first_seen": "2026-12-01T02:00:29+00:00",
+      "game_name": "No Asteroids",
+      "slug": "no-asteroids",
+      "confidence": 0.72,
+      "reason": "Specific game/update query",
+      "traffic": "+20400%",
+      "sources": [
+        "rising:new game"
+      ],
+      "news": []
+    },
+    "halo new game": {
+      "status": "rejected",
+      "first_seen": "2026-12-01T02:00:29+00:00",
+      "game_name": "",
+      "slug": "halo-new-game",
+      "confidence": 0.95,
+      "reason": "Big AAA franchise, no specific small game",
+      "traffic": "+40%",
+      "sources": [
+        "rising:new game"
+      ]
+    },
+    "vestige roblox codes": {
+      "status": "live",
+      "first_seen": "2026-12-01T02:00:29+00:00",
+      "game_name": "Vestige",
+      "slug": "vestige",
+      "confidence": 0.82,
+      "reason": "Roblox game codes query",
+      "traffic": "+350%",
+      "sources": [
+        "rising:roblox"
+      ],
+      "news": [],
+      "age_days": 9,
+      "age_measured": true,
+      "competitors": {
+        "pages": 4,
+        "dedicated": 2,
+        "oldest_days": 9
+      },
+      "built_at": "2026-12-01T02:02:07+00:00",
+      "url": "https://vestige.many.pw/",
+      "live_at": "2026-12-01T02:03:52+00:00"
+    },
+    "steam next october edition": {
+      "status": "rejected",
+      "first_seen": "2026-12-01T02:00:29+00:00",
+      "game_name": "",
+      "slug": "steam-next-october-edition",
+      "confidence": 0.9,
+      "reason": "Steam Next Fest event, not a specific game",
+      "traffic": "+3300%",
+      "sources": [
+        "rising:steam"
+      ]
+    },
+    "dawn of war 4 steam": {
+      "status": "candidate",
+      "first_seen": "2026-12-01T02:00:29+00:00",
+      "game_name": "Warhammer 40,000: Dawn of War IV",
+      "slug": "dawn-of-war-4",
+      "confidence": 0.6,
+      "reason": "Newly announced entry in the Dawn of War RTS franchise; specific title, not a mega-AAA search magnet",
+      "traffic": "+350%",
+      "sources": [
+        "rising:steam"
+      ],
+      "news": []
+    },
+    "when is steam winter sale 2026": {
+      "status": "rejected",
+      "first_seen": "2026-12-01T02:00:29+00:00",
+      "game_name": "",
+      "slug": "when-is-steam-winter-sale-2026",
+      "confidence": 0.95,
+      "reason": "Sale date query, not a game",
+      "traffic": "+40%",
+      "sources": [
+        "rising:steam"
+      ]
+    },
+    "krillion unlimited": {
+      "status": "rejected",
+      "first_seen": "2026-12-01T02:00:29+00:00",
+      "game_name": "Krillion Unlimited",
+      "slug": "krillion-unlimited",
+      "confidence": 0.4,
+      "reason": "Looks like a specific small/new game title gaining traction, but unverified",
+      "traffic": "+50%",
+      "sources": [
+        "rising:unblocked games"
+      ]
+    },
+    "territorial io": {
+      "status": "live",
+      "first_seen": "2026-12-01T02:00:29+00:00",
+      "game_name": "Territorial.io",
+      "slug": "territorial-io",
+      "confidence": 0.85,
+      "reason": "Specific viral browser .io strategy game",
+      "traffic": "+120%",
+      "sources": [
+        "rising:io games"
+      ],
+      "news": [],
+      "age_days": 14,
+      "age_measured": true,
+      "competitors": {
+        "pages": 1,
+        "dedicated": 2,
+        "oldest_days": null
+      },
+      "built_at": "2026-12-01T02:03:52+00:00",
+      "url": "https://territorial-io.many.pw/",
+      "live_at": "2026-12-01T02:03:52+00:00"
     }
   },
   "domains": {
