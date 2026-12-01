@@ -1,0 +1,136 @@
+{
+  "slug": "dawn-of-war-4",
+  "game_name": "Warhammer 40,000: Dawn of War IV",
+  "keyword": "dawn of war 4 steam",
+  "created_at": "2026-12-01T22:39:05+00:00",
+  "links": [
+    {
+      "label": "Steam store",
+      "url": "https://store.steampowered.com/app/2272360/"
+    },
+    {
+      "label": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Warhammer_40,000:_Dawn_of_War_IV"
+    }
+  ],
+  "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2272360/f50a309da98ef75cbdae400a7d492e36314ce415/header.jpg?t=1796146711",
+  "videos": [
+    {
+      "id": "OFasnBBgme0",
+      "title": "Dawn of War 4 Gameplay Walkthrough Part 1 - Prologue (Full Game) 4K 60fps",
+      "channel": "GameRiot"
+    },
+    {
+      "id": "TokEBTDxO5U",
+      "title": "WARHAMMER 40K DAWN OF WAR 4 Gameplay Walkthrough FULL GAME [4K 60FPS] No Commentary",
+      "channel": "Shirrako"
+    },
+    {
+      "id": "prVVefh2UQ0",
+      "title": "Dawn of War 4: SWEATY Multiplayer Ladder PVP | Top 50 Diamond League Matches",
+      "channel": "Turin"
+    }
+  ],
+  "news": [],
+  "page": {
+    "title": "Warhammer 40,000: Dawn of War IV - RTS Returns",
+    "meta_description": "Dawn of War IV returns to RTS roots with four factions, 70+ campaign missions, co-op, Last Stand, and 1v1–3v3 multiplayer. Release, price, and modes.",
+    "tagline": "Dawn of War IV brings the classic RTS formula back to Kronus with four factions and multiple ways to play.",
+    "overview": [
+      "Warhammer 40,000: Dawn of War IV is an upcoming real-time strategy game from King Art Games and Deep Silver. It is scheduled for Windows PC via Steam on December 3, 2026, and returns the series to its RTS roots with base building, unit command, and four playable factions.",
+      "Set on Kronus, the world used in Dark Crusade, Dawn of War IV launches with Space Marines, Adeptus Mechanicus, Necrons, and Orks. Each faction has distinct abilities and its own campaign, and the Adeptus Mechanicus appears in the series for the first time. Steam lists 70+ epic campaign missions.",
+      "Campaign decisions can change the story and unlock different missions on later playthroughs. The package also includes campaign co-op, Skirmish, Last Stand returning from Dawn of War II, and 1v1, 2v2, and 3v3 competitive multiplayer."
+    ],
+    "facts": [
+      {
+        "label": "Developer",
+        "value": "King Art Games (KING Art on Steam)"
+      },
+      {
+        "label": "Publisher",
+        "value": "Deep Silver"
+      },
+      {
+        "label": "Release",
+        "value": "December 3, 2026"
+      },
+      {
+        "label": "Platforms",
+        "value": "Windows PC via Steam"
+      },
+      {
+        "label": "Genre",
+        "value": "Action, Strategy"
+      },
+      {
+        "label": "Price",
+        "value": "53,99€"
+      },
+      {
+        "label": "Setting",
+        "value": "Kronus"
+      },
+      {
+        "label": "Factions",
+        "value": "Space Marines, Adeptus Mechanicus, Necrons, Orks"
+      },
+      {
+        "label": "Modes",
+        "value": "Campaign co-op, Skirmish, Last Stand, competitive multiplayer (1v1, 2v2, 3v3)"
+      }
+    ],
+    "how_to_play": [
+      "Choose a faction and start its campaign.",
+      "Command units in direct confrontations and complete mission objectives.",
+      "Construct and reinforce your base and capture requisition.",
+      "Make critical decisions in campaign segments; choices can change which missions appear.",
+      "Play campaign co-op or jump into Skirmish, Last Stand, and 1v1–3v3 multiplayer."
+    ],
+    "controls": [],
+    "tips": [
+      "Each faction has distinct abilities and its own campaign; try more than one.",
+      "Replay campaign decisions to see missions tied to alternate choices.",
+      "Campaign co-op lets another player join the story.",
+      "Last Stand returns from Dawn of War II as an additional mode.",
+      "Competitive multiplayer includes 1v1, 2v2, and 3v3."
+    ],
+    "faq": [
+      {
+        "q": "When is Dawn of War IV released?",
+        "a": "December 3, 2026."
+      },
+      {
+        "q": "What platforms is Dawn of War IV on?",
+        "a": "Windows PC via Steam."
+      },
+      {
+        "q": "Who develops and publishes Dawn of War IV?",
+        "a": "King Art Games develops; Deep Silver publishes."
+      },
+      {
+        "q": "How much does Dawn of War IV cost?",
+        "a": "53,99€ on Steam."
+      },
+      {
+        "q": "Which factions are included?",
+        "a": "Space Marines, Adeptus Mechanicus, Necrons, and Orks. Adeptus Mechanicus makes its series debut."
+      },
+      {
+        "q": "Does Dawn of War IV have co-op and multiplayer?",
+        "a": "Yes. The campaign supports co-op with another player, and competitive multiplayer has 1v1, 2v2, and 3v3 modes."
+      },
+      {
+        "q": "Is Last Stand included?",
+        "a": "Yes. Last Stand returns from Dawn of War II, alongside Skirmish."
+      },
+      {
+        "q": "Where is Dawn of War IV set?",
+        "a": "Kronus, the setting of Dark Crusade."
+      },
+      {
+        "q": "Does Dawn of War IV have base building?",
+        "a": "Yes. Players construct and reinforce bases and capture requisition during missions."
+      }
+    ]
+  }
+}

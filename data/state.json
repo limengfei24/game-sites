@@ -23101,17 +23101,19 @@
       ]
     },
     "no asteroids new game plus": {
-      "status": "candidate",
+      "status": "abandoned",
       "first_seen": "2026-12-01T02:00:29+00:00",
       "game_name": "No Asteroids",
       "slug": "no-asteroids",
       "confidence": 0.72,
-      "reason": "Specific game/update query",
+      "reason": "已经火了 63 天，超过 30 天",
       "traffic": "+20400%",
       "sources": [
         "rising:new game"
       ],
-      "news": []
+      "news": [],
+      "age_days": 63,
+      "age_measured": true
     },
     "halo new game": {
       "status": "rejected",
@@ -23162,7 +23164,7 @@
       ]
     },
     "dawn of war 4 steam": {
-      "status": "candidate",
+      "status": "live",
       "first_seen": "2026-12-01T02:00:29+00:00",
       "game_name": "Warhammer 40,000: Dawn of War IV",
       "slug": "dawn-of-war-4",
@@ -23172,7 +23174,17 @@
       "sources": [
         "rising:steam"
       ],
-      "news": []
+      "news": [],
+      "age_days": 2,
+      "age_measured": true,
+      "competitors": {
+        "pages": 0,
+        "dedicated": 0,
+        "oldest_days": null
+      },
+      "built_at": "2026-12-01T22:39:05+00:00",
+      "url": "https://dawn-of-war-4.many.pw/",
+      "live_at": "2026-12-01T22:39:05+00:00"
     },
     "when is steam winter sale 2026": {
       "status": "rejected",
@@ -23221,6 +23233,639 @@
       "url": "https://territorial-io.many.pw/",
       "live_at": "2026-12-01T02:03:52+00:00",
       "indexnow_at": "2026-12-01T02:09:22+00:00"
+    },
+    "marcus stokes": {
+      "status": "rejected",
+      "first_seen": "2026-12-01T22:37:49+00:00",
+      "game_name": "",
+      "slug": "marcus-stokes",
+      "confidence": 0.97,
+      "reason": "College football QB transfer news, not a game",
+      "traffic": "500+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "wow forever patch notes": {
+      "status": "rejected",
+      "first_seen": "2026-12-01T22:37:49+00:00",
+      "game_name": "",
+      "slug": "wow-forever-patch-notes",
+      "confidence": 0.7,
+      "reason": "Patch notes for a huge AAA live-service franchise; big outlets own this and it's an update log, not a new game",
+      "traffic": "1000+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "warren sapp": {
+      "status": "rejected",
+      "first_seen": "2026-12-01T22:37:49+00:00",
+      "game_name": "",
+      "slug": "warren-sapp",
+      "confidence": 0.97,
+      "reason": "NFL Hall of Famer arrest news",
+      "traffic": "500+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "jason pinnock": {
+      "status": "rejected",
+      "first_seen": "2026-12-01T22:37:49+00:00",
+      "game_name": "",
+      "slug": "jason-pinnock",
+      "confidence": 0.97,
+      "reason": "NFL safety roster news",
+      "traffic": "200+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "boston college basketball": {
+      "status": "rejected",
+      "first_seen": "2026-12-01T22:37:49+00:00",
+      "game_name": "",
+      "slug": "boston-college-basketball",
+      "confidence": 0.97,
+      "reason": "College basketball team/matchup",
+      "traffic": "1000+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "jose chameleone": {
+      "status": "rejected",
+      "first_seen": "2026-12-01T22:37:49+00:00",
+      "game_name": "",
+      "slug": "jose-chameleone",
+      "confidence": 0.97,
+      "reason": "Musician obituary news",
+      "traffic": "500+",
+      "sources": [
+        "daily:US",
+        "daily:CA"
+      ]
+    },
+    "2011 nba finals": {
+      "status": "rejected",
+      "first_seen": "2026-12-01T22:37:49+00:00",
+      "game_name": "",
+      "slug": "2011-nba-finals",
+      "confidence": 0.97,
+      "reason": "Sports history discussion",
+      "traffic": "200+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "bobby wagner": {
+      "status": "rejected",
+      "first_seen": "2026-12-01T22:37:49+00:00",
+      "game_name": "",
+      "slug": "bobby-wagner",
+      "confidence": 0.97,
+      "reason": "NFL free agent news",
+      "traffic": "2000+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "prisoner of war": {
+      "status": "rejected",
+      "first_seen": "2026-12-01T22:37:49+00:00",
+      "game_name": "",
+      "slug": "prisoner-of-war",
+      "confidence": 0.93,
+      "reason": "Generic phrase tied to military remains news",
+      "traffic": "500+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "fin smith": {
+      "status": "rejected",
+      "first_seen": "2026-12-01T22:37:49+00:00",
+      "game_name": "",
+      "slug": "fin-smith",
+      "confidence": 0.96,
+      "reason": "Rugby player news",
+      "traffic": "200+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "aj": {
+      "status": "rejected",
+      "first_seen": "2026-12-01T22:37:49+00:00",
+      "game_name": "",
+      "slug": "aj",
+      "confidence": 0.9,
+      "reason": "Boxing (Fury vs Joshua) coverage",
+      "traffic": "1000+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "europa vs rayo": {
+      "status": "rejected",
+      "first_seen": "2026-12-01T22:37:49+00:00",
+      "game_name": "",
+      "slug": "europa-vs-rayo",
+      "confidence": 0.97,
+      "reason": "Football fixture",
+      "traffic": "100+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "ester expósito": {
+      "status": "rejected",
+      "first_seen": "2026-12-01T22:37:49+00:00",
+      "game_name": "",
+      "slug": "ester-exposito",
+      "confidence": 0.96,
+      "reason": "Actress/celebrity gossip",
+      "traffic": "100+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "brittany snow": {
+      "status": "rejected",
+      "first_seen": "2026-12-01T22:37:49+00:00",
+      "game_name": "",
+      "slug": "brittany-snow",
+      "confidence": 0.96,
+      "reason": "Actress interview news",
+      "traffic": "200+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "cameroon": {
+      "status": "rejected",
+      "first_seen": "2026-12-01T22:37:49+00:00",
+      "game_name": "",
+      "slug": "cameroon",
+      "confidence": 0.95,
+      "reason": "Geopolitical/deportation news",
+      "traffic": "100+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "york city f.c. vs shrewsbury town f.c. standings": {
+      "status": "rejected",
+      "first_seen": "2026-12-01T22:37:49+00:00",
+      "game_name": "",
+      "slug": "york-city-f-c-vs-shrewsbury-town-f-c-standings",
+      "confidence": 0.98,
+      "reason": "Football fixture/standings",
+      "traffic": "500+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "fire": {
+      "status": "rejected",
+      "first_seen": "2026-12-01T22:37:49+00:00",
+      "game_name": "",
+      "slug": "fire",
+      "confidence": 0.95,
+      "reason": "News event (West Bank arson), generic word",
+      "traffic": "500+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "numancia vs athletic": {
+      "status": "rejected",
+      "first_seen": "2026-12-01T22:37:49+00:00",
+      "game_name": "",
+      "slug": "numancia-vs-athletic",
+      "confidence": 0.97,
+      "reason": "Football match result",
+      "traffic": "200+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "bourassa alimentation": {
+      "status": "rejected",
+      "first_seen": "2026-12-01T22:37:49+00:00",
+      "game_name": "",
+      "slug": "bourassa-alimentation",
+      "confidence": 0.95,
+      "reason": "Local business death news",
+      "traffic": "500+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "crimean peninsula": {
+      "status": "rejected",
+      "first_seen": "2026-12-01T22:37:49+00:00",
+      "game_name": "",
+      "slug": "crimean-peninsula",
+      "confidence": 0.95,
+      "reason": "War/geopolitics news",
+      "traffic": "100+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "décembre": {
+      "status": "rejected",
+      "first_seen": "2026-12-01T22:37:49+00:00",
+      "game_name": "",
+      "slug": "decembre",
+      "confidence": 0.95,
+      "reason": "Generic calendar/culture term",
+      "traffic": "100+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "von miller": {
+      "status": "rejected",
+      "first_seen": "2026-12-01T22:37:49+00:00",
+      "game_name": "",
+      "slug": "von-miller",
+      "confidence": 0.97,
+      "reason": "NFL player waived",
+      "traffic": "100+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "phil kessel": {
+      "status": "rejected",
+      "first_seen": "2026-12-01T22:37:49+00:00",
+      "game_name": "",
+      "slug": "phil-kessel",
+      "confidence": 0.96,
+      "reason": "Hockey Hall of Fame news",
+      "traffic": "100+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "ergo": {
+      "status": "rejected",
+      "first_seen": "2026-12-01T22:37:49+00:00",
+      "game_name": "",
+      "slug": "ergo",
+      "confidence": 0.93,
+      "reason": "Amazon AI model launch",
+      "traffic": "100+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "ian happ": {
+      "status": "rejected",
+      "first_seen": "2026-12-01T22:37:49+00:00",
+      "game_name": "",
+      "slug": "ian-happ",
+      "confidence": 0.96,
+      "reason": "MLB player rumors",
+      "traffic": "100+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "kirby joy cons": {
+      "status": "rejected",
+      "first_seen": "2026-12-01T22:37:49+00:00",
+      "game_name": "",
+      "slug": "kirby-joy-cons",
+      "confidence": 0.72,
+      "reason": "Nintendo hardware accessory for a major franchise; big-outlet territory",
+      "traffic": "100+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "kyle francis kennedy": {
+      "status": "rejected",
+      "first_seen": "2026-12-01T22:37:49+00:00",
+      "game_name": "",
+      "slug": "kyle-francis-kennedy",
+      "confidence": 0.95,
+      "reason": "Death/coroner news",
+      "traffic": "1000+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "planet rugby": {
+      "status": "rejected",
+      "first_seen": "2026-12-01T22:37:49+00:00",
+      "game_name": "",
+      "slug": "planet-rugby",
+      "confidence": 0.95,
+      "reason": "Rugby news site/topic",
+      "traffic": "100+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "tupolev tu-95": {
+      "status": "rejected",
+      "first_seen": "2026-12-01T22:37:49+00:00",
+      "game_name": "",
+      "slug": "tupolev-tu-95",
+      "confidence": 0.96,
+      "reason": "Military aircraft news",
+      "traffic": "100+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "christmas ham": {
+      "status": "rejected",
+      "first_seen": "2026-12-01T22:37:49+00:00",
+      "game_name": "",
+      "slug": "christmas-ham",
+      "confidence": 0.96,
+      "reason": "Food/holiday shopping",
+      "traffic": "100+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "aus open golf": {
+      "status": "rejected",
+      "first_seen": "2026-12-01T22:37:49+00:00",
+      "game_name": "",
+      "slug": "aus-open-golf",
+      "confidence": 0.96,
+      "reason": "Golf tournament",
+      "traffic": "100+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "david jason": {
+      "status": "rejected",
+      "first_seen": "2026-12-01T22:37:49+00:00",
+      "game_name": "",
+      "slug": "david-jason",
+      "confidence": 0.96,
+      "reason": "Actor casting news",
+      "traffic": "100+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "coppa italia": {
+      "status": "rejected",
+      "first_seen": "2026-12-01T22:37:49+00:00",
+      "game_name": "",
+      "slug": "coppa-italia",
+      "confidence": 0.96,
+      "reason": "Football cup competition",
+      "traffic": "100+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "extremadura vs betis": {
+      "status": "rejected",
+      "first_seen": "2026-12-01T22:37:49+00:00",
+      "game_name": "",
+      "slug": "extremadura-vs-betis",
+      "confidence": 0.97,
+      "reason": "Copa del Rey fixture",
+      "traffic": "200+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "schizle": {
+      "status": "rejected",
+      "first_seen": "2026-12-01T22:37:49+00:00",
+      "game_name": "Schizle",
+      "slug": "schizle",
+      "confidence": 0.55,
+      "reason": "Sudden viral spike with no news; paired with 'schizle game' suggests a small viral web/Roblox game",
+      "traffic": "+3700%",
+      "sources": [
+        "rising:game"
+      ]
+    },
+    "schizle game": {
+      "status": "rejected",
+      "first_seen": "2026-12-01T22:37:49+00:00",
+      "game_name": "Schizle",
+      "slug": "schizle",
+      "confidence": 0.58,
+      "reason": "Searches explicitly for the game 'Schizle' after a viral spike",
+      "traffic": "+3700%",
+      "sources": [
+        "rising:game"
+      ]
+    },
+    "vice city video game": {
+      "status": "rejected",
+      "first_seen": "2026-12-01T22:37:49+00:00",
+      "game_name": "",
+      "slug": "vice-city-video-game",
+      "confidence": 0.85,
+      "reason": "GTA/Vice City is a huge AAA franchise; generic descriptive phrase dominated by major media",
+      "traffic": "+1200%",
+      "sources": [
+        "rising:game"
+      ]
+    },
+    "christmas games": {
+      "status": "rejected",
+      "first_seen": "2026-12-01T22:37:49+00:00",
+      "game_name": "",
+      "slug": "christmas-games",
+      "confidence": 0.95,
+      "reason": "Generic phrase, no specific title",
+      "traffic": "+70%",
+      "sources": [
+        "rising:games"
+      ]
+    },
+    "nintendo games": {
+      "status": "rejected",
+      "first_seen": "2026-12-01T22:37:49+00:00",
+      "game_name": "",
+      "slug": "nintendo-games",
+      "confidence": 0.95,
+      "reason": "Generic evergreen phrase",
+      "traffic": "+50%",
+      "sources": [
+        "rising:games"
+      ]
+    },
+    "board games": {
+      "status": "rejected",
+      "first_seen": "2026-12-01T22:37:49+00:00",
+      "game_name": "",
+      "slug": "board-games",
+      "confidence": 0.95,
+      "reason": "Generic product category",
+      "traffic": "+50%",
+      "sources": [
+        "rising:games"
+      ]
+    },
+    "card games": {
+      "status": "rejected",
+      "first_seen": "2026-12-01T22:37:49+00:00",
+      "game_name": "",
+      "slug": "card-games",
+      "confidence": 0.98,
+      "reason": "Generic phrase, not one specific game.",
+      "traffic": "+50%",
+      "sources": [
+        "rising:games"
+      ]
+    },
+    "new rayman game": {
+      "status": "rejected",
+      "first_seen": "2026-12-01T22:37:49+00:00",
+      "game_name": "",
+      "slug": "new-rayman-game",
+      "confidence": 0.9,
+      "reason": "Franchise/upcoming-rumor query, not a specific released or viral title.",
+      "traffic": "+70%",
+      "sources": [
+        "rising:new game"
+      ]
+    },
+    "new metroid game": {
+      "status": "rejected",
+      "first_seen": "2026-12-01T22:37:49+00:00",
+      "game_name": "",
+      "slug": "new-metroid-game",
+      "confidence": 0.95,
+      "reason": "Big franchise news/rumor query, not a specific new small game.",
+      "traffic": "+50%",
+      "sources": [
+        "rising:new game"
+      ]
+    },
+    "new zelda game for switch 2": {
+      "status": "rejected",
+      "first_seen": "2026-12-01T22:37:49+00:00",
+      "game_name": "",
+      "slug": "new-zelda-game-for-switch-2",
+      "confidence": 0.98,
+      "reason": "Huge franchise news/rumor query; no specific new title.",
+      "traffic": "+50%",
+      "sources": [
+        "rising:new game"
+      ]
+    },
+    "hoyoverse new game": {
+      "status": "rejected",
+      "first_seen": "2026-12-01T22:37:49+00:00",
+      "game_name": "",
+      "slug": "hoyoverse-new-game",
+      "confidence": 0.95,
+      "reason": "Company/upcoming query, not one specific named game.",
+      "traffic": "+40%",
+      "sources": [
+        "rising:new game"
+      ]
+    },
+    "vestige codes roblox": {
+      "status": "duplicate",
+      "first_seen": "2026-12-01T22:37:49+00:00",
+      "game_name": "Vestige",
+      "slug": "vestige",
+      "confidence": 0.93,
+      "reason": "Codes query for a specific Roblox game.",
+      "traffic": "+300%",
+      "sources": [
+        "rising:roblox"
+      ],
+      "news": []
+    },
+    "aero codes": {
+      "status": "abandoned",
+      "first_seen": "2026-12-01T22:37:49+00:00",
+      "game_name": "Aero",
+      "slug": "aero",
+      "confidence": 0.72,
+      "reason": "已经火了 91 天，超过 30 天",
+      "traffic": "+250%",
+      "sources": [
+        "rising:roblox"
+      ],
+      "news": [],
+      "age_days": 91,
+      "age_measured": true
+    },
+    "crazy 8 ball roblox codes": {
+      "status": "abandoned",
+      "first_seen": "2026-12-01T22:37:49+00:00",
+      "game_name": "Crazy 8 Ball",
+      "slug": "crazy-8-ball",
+      "confidence": 0.93,
+      "reason": "谷歌前 10 已有 5 篇同游戏的攻略/资讯",
+      "traffic": "+40%",
+      "sources": [
+        "rising:roblox"
+      ],
+      "news": [],
+      "age_days": 14,
+      "age_measured": true,
+      "competitors": {
+        "pages": 5,
+        "dedicated": 0,
+        "oldest_days": 13
+      }
+    },
+    "io games list": {
+      "status": "rejected",
+      "first_seen": "2026-12-01T22:37:49+00:00",
+      "game_name": "",
+      "slug": "io-games-list",
+      "confidence": 0.98,
+      "reason": "Generic list phrase, not a specific game.",
+      "traffic": "+90%",
+      "sources": [
+        "rising:io games"
+      ]
+    },
+    "y8 games": {
+      "status": "rejected",
+      "first_seen": "2026-12-01T22:37:49+00:00",
+      "game_name": "",
+      "slug": "y8-games",
+      "confidence": 0.98,
+      "reason": "Generic web-game portal, not a specific game.",
+      "traffic": "+60%",
+      "sources": [
+        "rising:io games"
+      ]
+    },
+    "meeland io": {
+      "status": "abandoned",
+      "first_seen": "2026-12-01T22:37:49+00:00",
+      "game_name": "Meeland.io",
+      "slug": "meeland-io",
+      "confidence": 0.9,
+      "reason": "谷歌前 10 已有 7 篇同游戏的攻略/资讯",
+      "traffic": "+50%",
+      "sources": [
+        "rising:io games"
+      ],
+      "news": [],
+      "age_days": 14,
+      "age_measured": true,
+      "competitors": {
+        "pages": 7,
+        "dedicated": 1,
+        "oldest_days": 189
+      }
     }
   },
   "domains": {
