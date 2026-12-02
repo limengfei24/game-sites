@@ -23867,6 +23867,491 @@
         "dedicated": 1,
         "oldest_days": 189
       }
+    },
+    "liverpool vs": {
+      "status": "rejected",
+      "first_seen": "2026-12-02T21:38:20+00:00",
+      "game_name": "",
+      "slug": "liverpool-vs",
+      "confidence": 0.97,
+      "reason": "Premier League match search, not a game",
+      "traffic": "1000+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "now stock": {
+      "status": "rejected",
+      "first_seen": "2026-12-02T21:38:20+00:00",
+      "game_name": "",
+      "slug": "now-stock",
+      "confidence": 0.98,
+      "reason": "ServiceNow stock news, not a game",
+      "traffic": "200+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "raphinha": {
+      "status": "rejected",
+      "first_seen": "2026-12-02T21:38:20+00:00",
+      "game_name": "",
+      "slug": "raphinha",
+      "confidence": 0.98,
+      "reason": "Football player, not a game",
+      "traffic": "500+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "crm stock": {
+      "status": "rejected",
+      "first_seen": "2026-12-02T21:38:20+00:00",
+      "game_name": "",
+      "slug": "crm-stock",
+      "confidence": 0.98,
+      "reason": "Salesforce stock news, not a game",
+      "traffic": "2000+",
+      "sources": [
+        "daily:US",
+        "daily:CA"
+      ]
+    },
+    "snow stock": {
+      "status": "rejected",
+      "first_seen": "2026-12-02T21:38:20+00:00",
+      "game_name": "",
+      "slug": "snow-stock",
+      "confidence": 0.98,
+      "reason": "Snowflake stock news, not a game",
+      "traffic": "2000+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "taylor swift sherry lansing leadership award": {
+      "status": "rejected",
+      "first_seen": "2026-12-02T21:38:20+00:00",
+      "game_name": "",
+      "slug": "taylor-swift-sherry-lansing-leadership-award",
+      "confidence": 0.99,
+      "reason": "Celebrity award event, not a game",
+      "traffic": "2000+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "fcb": {
+      "status": "rejected",
+      "first_seen": "2026-12-02T21:38:20+00:00",
+      "game_name": "",
+      "slug": "fcb",
+      "confidence": 0.95,
+      "reason": "FC Barcelona football abbreviation, not a game",
+      "traffic": "200+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "man u": {
+      "status": "rejected",
+      "first_seen": "2026-12-02T21:38:20+00:00",
+      "game_name": "",
+      "slug": "man-u",
+      "confidence": 0.97,
+      "reason": "Manchester United football, not a game",
+      "traffic": "2000+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "barcelona vs": {
+      "status": "rejected",
+      "first_seen": "2026-12-02T21:38:20+00:00",
+      "game_name": "",
+      "slug": "barcelona-vs",
+      "confidence": 0.98,
+      "reason": "Football match search, not a game",
+      "traffic": "10000+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "barca vs": {
+      "status": "rejected",
+      "first_seen": "2026-12-02T21:38:20+00:00",
+      "game_name": "",
+      "slug": "barca-vs",
+      "confidence": 0.98,
+      "reason": "Football match search, not a game",
+      "traffic": "2000+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "estêvão willian": {
+      "status": "rejected",
+      "first_seen": "2026-12-02T21:38:20+00:00",
+      "game_name": "",
+      "slug": "estevao-willian",
+      "confidence": 0.98,
+      "reason": "Football player, not a game",
+      "traffic": "500+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "bradley barcola": {
+      "status": "rejected",
+      "first_seen": "2026-12-02T21:38:20+00:00",
+      "game_name": "",
+      "slug": "bradley-barcola",
+      "confidence": 0.98,
+      "reason": "Football player, not a game",
+      "traffic": "500+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "dentist meningitis": {
+      "status": "rejected",
+      "first_seen": "2026-12-02T21:38:20+00:00",
+      "game_name": "",
+      "slug": "dentist-meningitis",
+      "confidence": 0.99,
+      "reason": "Health news story, not a game",
+      "traffic": "500+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "estevao": {
+      "status": "rejected",
+      "first_seen": "2026-12-02T21:38:20+00:00",
+      "game_name": "",
+      "slug": "estevao",
+      "confidence": 0.98,
+      "reason": "Football player, not a game",
+      "traffic": "200+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "barcola": {
+      "status": "rejected",
+      "first_seen": "2026-12-02T21:38:20+00:00",
+      "game_name": "",
+      "slug": "barcola",
+      "confidence": 0.98,
+      "reason": "Football player, not a game",
+      "traffic": "200+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "boeing 787-10": {
+      "status": "rejected",
+      "first_seen": "2026-12-02T21:38:20+00:00",
+      "game_name": "",
+      "slug": "boeing-787-10",
+      "confidence": 0.99,
+      "reason": "Aviation news, not a game",
+      "traffic": "200+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "cpfc": {
+      "status": "rejected",
+      "first_seen": "2026-12-02T21:38:20+00:00",
+      "game_name": "",
+      "slug": "cpfc",
+      "confidence": 0.97,
+      "reason": "Crystal Palace football club, not a game",
+      "traffic": "200+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "perdita rivals": {
+      "status": "rejected",
+      "first_seen": "2026-12-02T21:38:20+00:00",
+      "game_name": "",
+      "slug": "perdita-rivals",
+      "confidence": 0.98,
+      "reason": "TV show character, not a game",
+      "traffic": "200+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "premiership": {
+      "status": "rejected",
+      "first_seen": "2026-12-02T21:38:20+00:00",
+      "game_name": "",
+      "slug": "premiership",
+      "confidence": 0.98,
+      "reason": "Football league, not a game",
+      "traffic": "100+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "prem league": {
+      "status": "rejected",
+      "first_seen": "2026-12-02T21:38:20+00:00",
+      "game_name": "",
+      "slug": "prem-league",
+      "confidence": 0.98,
+      "reason": "Premier League football, not a game",
+      "traffic": "200+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "radio-canada info": {
+      "status": "rejected",
+      "first_seen": "2026-12-02T21:38:20+00:00",
+      "game_name": "",
+      "slug": "radio-canada-info",
+      "confidence": 0.99,
+      "reason": "News outlet, not a game",
+      "traffic": "200+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "grey cup 2027": {
+      "status": "rejected",
+      "first_seen": "2026-12-02T21:38:20+00:00",
+      "game_name": "",
+      "slug": "grey-cup-2027",
+      "confidence": 0.99,
+      "reason": "CFL championship event, not a game",
+      "traffic": "500+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "سوريا": {
+      "status": "rejected",
+      "first_seen": "2026-12-02T21:38:20+00:00",
+      "game_name": "",
+      "slug": "",
+      "confidence": 0.99,
+      "reason": "Syria news, not a game",
+      "traffic": "100+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "koora": {
+      "status": "rejected",
+      "first_seen": "2026-12-02T21:38:20+00:00",
+      "game_name": "",
+      "slug": "koora",
+      "confidence": 0.97,
+      "reason": "Football match schedule site/term, not a game",
+      "traffic": "100+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "chantier": {
+      "status": "rejected",
+      "first_seen": "2026-12-02T21:38:20+00:00",
+      "game_name": "",
+      "slug": "chantier",
+      "confidence": 0.95,
+      "reason": "Construction/news term, not a game",
+      "traffic": "200+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "sestao vs villarreal": {
+      "status": "rejected",
+      "first_seen": "2026-12-02T21:38:20+00:00",
+      "game_name": "",
+      "slug": "sestao-vs-villarreal",
+      "confidence": 0.98,
+      "reason": "Copa del Rey football match, not a game",
+      "traffic": "100+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "bbc sport": {
+      "status": "rejected",
+      "first_seen": "2026-12-02T21:38:20+00:00",
+      "game_name": "",
+      "slug": "bbc-sport",
+      "confidence": 0.99,
+      "reason": "Sports news outlet, not a game",
+      "traffic": "200+",
+      "sources": [
+        "daily:CA",
+        "daily:AU"
+      ]
+    },
+    "fc barcelone": {
+      "status": "rejected",
+      "first_seen": "2026-12-02T21:38:20+00:00",
+      "game_name": "",
+      "slug": "fc-barcelone",
+      "confidence": 0.98,
+      "reason": "FC Barcelona football, not a game",
+      "traffic": "200+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "premier league standings": {
+      "status": "rejected",
+      "first_seen": "2026-12-02T21:38:20+00:00",
+      "game_name": "",
+      "slug": "premier-league-standings",
+      "confidence": 0.99,
+      "reason": "Football standings, not a game",
+      "traffic": "500+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "carey hart": {
+      "status": "rejected",
+      "first_seen": "2026-12-02T21:38:20+00:00",
+      "game_name": "",
+      "slug": "carey-hart",
+      "confidence": 0.99,
+      "reason": "Celebrity news, not a game",
+      "traffic": "200+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "taylor swift": {
+      "status": "rejected",
+      "first_seen": "2026-12-02T21:38:20+00:00",
+      "game_name": "",
+      "slug": "taylor-swift",
+      "confidence": 0.99,
+      "reason": "Celebrity, not a game",
+      "traffic": "200+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "barca vs atletico": {
+      "status": "rejected",
+      "first_seen": "2026-12-02T21:38:20+00:00",
+      "game_name": "",
+      "slug": "barca-vs-atletico",
+      "confidence": 0.98,
+      "reason": "Football match, not a game",
+      "traffic": "200+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "chelsea fc": {
+      "status": "rejected",
+      "first_seen": "2026-12-02T21:38:20+00:00",
+      "game_name": "",
+      "slug": "chelsea-fc",
+      "confidence": 0.98,
+      "reason": "Football club, not a game",
+      "traffic": "100+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "jim chalmers mid year budget update": {
+      "status": "rejected",
+      "first_seen": "2026-12-02T21:38:20+00:00",
+      "game_name": "",
+      "slug": "jim-chalmers-mid-year-budget-update",
+      "confidence": 0.99,
+      "reason": "Australian budget news, not a game",
+      "traffic": "500+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "man united": {
+      "status": "rejected",
+      "first_seen": "2026-12-02T21:38:20+00:00",
+      "game_name": "",
+      "slug": "man-united",
+      "confidence": 0.98,
+      "reason": "Manchester United football, not a game",
+      "traffic": "500+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "premier league table": {
+      "status": "rejected",
+      "first_seen": "2026-12-02T21:38:20+00:00",
+      "game_name": "",
+      "slug": "premier-league-table",
+      "confidence": 0.99,
+      "reason": "Football table, not a game",
+      "traffic": "200+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "rory mcilroy": {
+      "status": "rejected",
+      "first_seen": "2026-12-02T21:38:20+00:00",
+      "game_name": "",
+      "slug": "rory-mcilroy",
+      "confidence": 0.99,
+      "reason": "Golfer, not a game",
+      "traffic": "100+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "snipe for animals roblox codes": {
+      "status": "abandoned",
+      "first_seen": "2026-12-02T21:38:20+00:00",
+      "game_name": "Snipe for Animals",
+      "slug": "snipe-for-animals",
+      "confidence": 0.82,
+      "reason": "已经火了 76 天，超过 30 天",
+      "traffic": "+10300%",
+      "sources": [
+        "rising:roblox"
+      ],
+      "news": [],
+      "age_days": 76,
+      "age_measured": true
+    },
+    "roblox advent calendar": {
+      "status": "rejected",
+      "first_seen": "2026-12-02T21:38:20+00:00",
+      "game_name": "",
+      "slug": "roblox-advent-calendar",
+      "confidence": 0.72,
+      "reason": "Generic Roblox event/search, not one specific game",
+      "traffic": "+120%",
+      "sources": [
+        "rising:roblox"
+      ]
+    },
+    "unb": {
+      "status": "rejected",
+      "first_seen": "2026-12-02T21:38:20+00:00",
+      "game_name": "",
+      "slug": "unb",
+      "confidence": 0.85,
+      "reason": "Ambiguous non-game term, likely university/news",
+      "traffic": "+40%",
+      "sources": [
+        "rising:unblocked games"
+      ]
     }
   },
   "domains": {
