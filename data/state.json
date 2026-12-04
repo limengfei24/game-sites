@@ -25570,6 +25570,948 @@
       "sources": [
         "rising:unblocked games"
       ]
+    },
+    "crypto": {
+      "status": "rejected",
+      "first_seen": "2026-12-04T23:16:30+00:00",
+      "game_name": "",
+      "slug": "crypto",
+      "confidence": 0.98,
+      "reason": "cryptocurrency news, not a game",
+      "traffic": "2000+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "william shatner": {
+      "status": "rejected",
+      "first_seen": "2026-12-04T23:16:30+00:00",
+      "game_name": "",
+      "slug": "william-shatner",
+      "confidence": 0.99,
+      "reason": "celebrity news, not a game",
+      "traffic": "500+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "acc championship game": {
+      "status": "rejected",
+      "first_seen": "2026-12-04T23:16:30+00:00",
+      "game_name": "",
+      "slug": "acc-championship-game",
+      "confidence": 0.99,
+      "reason": "college football championship, not a video game",
+      "traffic": "2000+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "north dakota state football": {
+      "status": "rejected",
+      "first_seen": "2026-12-04T23:16:30+00:00",
+      "game_name": "",
+      "slug": "north-dakota-state-football",
+      "confidence": 0.99,
+      "reason": "college football team/game, not a video game",
+      "traffic": "200+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "jay puri": {
+      "status": "rejected",
+      "first_seen": "2026-12-04T23:16:30+00:00",
+      "game_name": "",
+      "slug": "jay-puri",
+      "confidence": 0.95,
+      "reason": "news/person term, not a game",
+      "traffic": "1000+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "tippecanoe football": {
+      "status": "rejected",
+      "first_seen": "2026-12-04T23:16:30+00:00",
+      "game_name": "",
+      "slug": "tippecanoe-football",
+      "confidence": 0.99,
+      "reason": "high school football championship, not a video game",
+      "traffic": "200+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "ashley judd": {
+      "status": "rejected",
+      "first_seen": "2026-12-04T23:16:30+00:00",
+      "game_name": "",
+      "slug": "ashley-judd",
+      "confidence": 0.99,
+      "reason": "actress news, not a game",
+      "traffic": "2000+",
+      "sources": [
+        "daily:US",
+        "daily:CA"
+      ]
+    },
+    "tornado warning columbus ga": {
+      "status": "rejected",
+      "first_seen": "2026-12-04T23:16:30+00:00",
+      "game_name": "",
+      "slug": "tornado-warning-columbus-ga",
+      "confidence": 0.99,
+      "reason": "weather alert, not a game",
+      "traffic": "5000+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "china space interception test october": {
+      "status": "rejected",
+      "first_seen": "2026-12-04T23:16:30+00:00",
+      "game_name": "",
+      "slug": "china-space-interception-test-october",
+      "confidence": 0.99,
+      "reason": "space/defense news, not a game",
+      "traffic": "1000+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "spurs vs mavericks": {
+      "status": "rejected",
+      "first_seen": "2026-12-04T23:16:30+00:00",
+      "game_name": "",
+      "slug": "spurs-vs-mavericks",
+      "confidence": 0.99,
+      "reason": "NBA matchup, not a video game",
+      "traffic": "200+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "the odyssey": {
+      "status": "rejected",
+      "first_seen": "2026-12-04T23:16:30+00:00",
+      "game_name": "",
+      "slug": "the-odyssey",
+      "confidence": 0.95,
+      "reason": "film awards/news term, not a specific game",
+      "traffic": "2000+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "widows bay": {
+      "status": "rejected",
+      "first_seen": "2026-12-04T23:16:30+00:00",
+      "game_name": "",
+      "slug": "widows-bay",
+      "confidence": 0.93,
+      "reason": "TV/film awards term, not a game",
+      "traffic": "200+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "matt damon": {
+      "status": "rejected",
+      "first_seen": "2026-12-04T23:16:30+00:00",
+      "game_name": "",
+      "slug": "matt-damon",
+      "confidence": 0.99,
+      "reason": "celebrity news, not a game",
+      "traffic": "200+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "chelsea vs liverpool": {
+      "status": "rejected",
+      "first_seen": "2026-12-04T23:16:30+00:00",
+      "game_name": "",
+      "slug": "chelsea-vs-liverpool",
+      "confidence": 0.99,
+      "reason": "football match, not a video game",
+      "traffic": "100+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "royal photographer": {
+      "status": "rejected",
+      "first_seen": "2026-12-04T23:16:30+00:00",
+      "game_name": "",
+      "slug": "royal-photographer",
+      "confidence": 0.98,
+      "reason": "royal/family news, not a game",
+      "traffic": "100+",
+      "sources": [
+        "daily:GB",
+        "daily:AU"
+      ]
+    },
+    "larry lamb": {
+      "status": "rejected",
+      "first_seen": "2026-12-04T23:16:30+00:00",
+      "game_name": "",
+      "slug": "larry-lamb",
+      "confidence": 0.98,
+      "reason": "actor news, not a game",
+      "traffic": "200+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "graham norton show tonight": {
+      "status": "rejected",
+      "first_seen": "2026-12-04T23:16:30+00:00",
+      "game_name": "",
+      "slug": "graham-norton-show-tonight",
+      "confidence": 0.99,
+      "reason": "TV show, not a game",
+      "traffic": "500+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "jacob elordi": {
+      "status": "rejected",
+      "first_seen": "2026-12-04T23:16:30+00:00",
+      "game_name": "",
+      "slug": "jacob-elordi",
+      "confidence": 0.99,
+      "reason": "celebrity news, not a game",
+      "traffic": "200+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "mark allen snooker": {
+      "status": "rejected",
+      "first_seen": "2026-12-04T23:16:30+00:00",
+      "game_name": "",
+      "slug": "mark-allen-snooker",
+      "confidence": 0.99,
+      "reason": "snooker player/match, not a video game",
+      "traffic": "200+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "turki alalshikh": {
+      "status": "rejected",
+      "first_seen": "2026-12-04T23:16:30+00:00",
+      "game_name": "",
+      "slug": "turki-alalshikh",
+      "confidence": 0.98,
+      "reason": "sports/boxing business news, not a game",
+      "traffic": "100+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "kevin gausman blue jays trade": {
+      "status": "rejected",
+      "first_seen": "2026-12-04T23:16:30+00:00",
+      "game_name": "",
+      "slug": "kevin-gausman-blue-jays-trade",
+      "confidence": 0.99,
+      "reason": "MLB trade news, not a video game",
+      "traffic": "100+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "drew barrymore": {
+      "status": "rejected",
+      "first_seen": "2026-12-04T23:16:30+00:00",
+      "game_name": "",
+      "slug": "drew-barrymore",
+      "confidence": 0.99,
+      "reason": "celebrity news, not a game",
+      "traffic": "100+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "vladimir tarasenko": {
+      "status": "rejected",
+      "first_seen": "2026-12-04T23:16:30+00:00",
+      "game_name": "",
+      "slug": "vladimir-tarasenko",
+      "confidence": 0.99,
+      "reason": "NHL player news, not a video game",
+      "traffic": "500+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "carte mobilité inclusion": {
+      "status": "rejected",
+      "first_seen": "2026-12-04T23:16:30+00:00",
+      "game_name": "",
+      "slug": "carte-mobilite-inclusion",
+      "confidence": 0.99,
+      "reason": "French disability card policy, not a game",
+      "traffic": "200+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "violent night 2": {
+      "status": "rejected",
+      "first_seen": "2026-12-04T23:16:30+00:00",
+      "game_name": "",
+      "slug": "violent-night-2",
+      "confidence": 0.98,
+      "reason": "movie release, not a game",
+      "traffic": "500+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "cdl": {
+      "status": "rejected",
+      "first_seen": "2026-12-04T23:16:30+00:00",
+      "game_name": "",
+      "slug": "cdl",
+      "confidence": 0.9,
+      "reason": "commercial driver's license news, not a game",
+      "traffic": "100+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "lisa maxwell": {
+      "status": "rejected",
+      "first_seen": "2026-12-04T23:16:30+00:00",
+      "game_name": "",
+      "slug": "lisa-maxwell",
+      "confidence": 0.98,
+      "reason": "actress/personal news, not a game",
+      "traffic": "100+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "vieillesse": {
+      "status": "rejected",
+      "first_seen": "2026-12-04T23:16:30+00:00",
+      "game_name": "",
+      "slug": "vieillesse",
+      "confidence": 0.97,
+      "reason": "French pension policy term, not a game",
+      "traffic": "1000+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "elsinore": {
+      "status": "rejected",
+      "first_seen": "2026-12-04T23:16:30+00:00",
+      "game_name": "",
+      "slug": "elsinore",
+      "confidence": 0.95,
+      "reason": "theater/film review term, not a game",
+      "traffic": "100+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "australian federal police": {
+      "status": "rejected",
+      "first_seen": "2026-12-04T23:16:30+00:00",
+      "game_name": "",
+      "slug": "australian-federal-police",
+      "confidence": 0.99,
+      "reason": "law enforcement news, not a game",
+      "traffic": "100+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "cryptocurrency": {
+      "status": "rejected",
+      "first_seen": "2026-12-04T23:16:30+00:00",
+      "game_name": "",
+      "slug": "cryptocurrency",
+      "confidence": 0.98,
+      "reason": "crypto market news, not a game",
+      "traffic": "200+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "oscar piastri": {
+      "status": "rejected",
+      "first_seen": "2026-12-04T23:16:30+00:00",
+      "game_name": "",
+      "slug": "oscar-piastri",
+      "confidence": 0.99,
+      "reason": "Formula 1 driver news, not a game",
+      "traffic": "500+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "australian football league": {
+      "status": "rejected",
+      "first_seen": "2026-12-04T23:16:30+00:00",
+      "game_name": "",
+      "slug": "australian-football-league",
+      "confidence": 0.99,
+      "reason": "sports league, not a video game",
+      "traffic": "200+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "craig mcrae justin leppitsch fallout": {
+      "status": "rejected",
+      "first_seen": "2026-12-04T23:16:30+00:00",
+      "game_name": "",
+      "slug": "craig-mcrae-justin-leppitsch-fallout",
+      "confidence": 0.98,
+      "reason": "AFL people/news, not a game",
+      "traffic": "500+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "margot robbie": {
+      "status": "rejected",
+      "first_seen": "2026-12-04T23:16:30+00:00",
+      "game_name": "",
+      "slug": "margot-robbie",
+      "confidence": 0.99,
+      "reason": "celebrity news, not a game",
+      "traffic": "200+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "malaysia airlines": {
+      "status": "rejected",
+      "first_seen": "2026-12-04T23:16:30+00:00",
+      "game_name": "",
+      "slug": "malaysia-airlines",
+      "confidence": 0.99,
+      "reason": "airline news, not a game",
+      "traffic": "100+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "sporting vs marítimo": {
+      "status": "rejected",
+      "first_seen": "2026-12-04T23:16:30+00:00",
+      "game_name": "",
+      "slug": "sporting-vs-maritimo",
+      "confidence": 0.99,
+      "reason": "football match, not a video game",
+      "traffic": "1000+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "nintendo kirby game key card": {
+      "status": "rejected",
+      "first_seen": "2026-12-04T23:16:30+00:00",
+      "game_name": "",
+      "slug": "nintendo-kirby-game-key-card",
+      "confidence": 0.72,
+      "reason": "hardware/format topic, not a specific game title",
+      "traffic": "+16900%",
+      "sources": [
+        "rising:game"
+      ]
+    },
+    "game informer vault": {
+      "status": "rejected",
+      "first_seen": "2026-12-04T23:16:30+00:00",
+      "game_name": "",
+      "slug": "game-informer-vault",
+      "confidence": 0.9,
+      "reason": "gaming media/archive term, not a game",
+      "traffic": "+14750%",
+      "sources": [
+        "rising:game"
+      ]
+    },
+    "new iron man game": {
+      "status": "rejected",
+      "first_seen": "2026-12-04T23:16:30+00:00",
+      "game_name": "",
+      "slug": "new-iron-man-game",
+      "confidence": 0.85,
+      "reason": "generic AAA announcement phrase, not a specific viral/released title",
+      "traffic": "+4900%",
+      "sources": [
+        "rising:game"
+      ]
+    },
+    "microsoft bethesda xbox game pass dlc": {
+      "status": "rejected",
+      "first_seen": "2026-12-04T23:16:30+00:00",
+      "game_name": "",
+      "slug": "microsoft-bethesda-xbox-game-pass-dlc",
+      "confidence": 0.95,
+      "reason": "Generic platform/news phrase, not one specific game.",
+      "traffic": "+3900%",
+      "sources": [
+        "rising:game"
+      ]
+    },
+    "iron man game release date": {
+      "status": "rejected",
+      "first_seen": "2026-12-04T23:16:30+00:00",
+      "game_name": "",
+      "slug": "iron-man-game-release-date",
+      "confidence": 0.9,
+      "reason": "Huge Marvel/AAA franchise news; big media owns this.",
+      "traffic": "+3550%",
+      "sources": [
+        "rising:game"
+      ]
+    },
+    "iron man game": {
+      "status": "rejected",
+      "first_seen": "2026-12-04T23:16:30+00:00",
+      "game_name": "",
+      "slug": "iron-man-game",
+      "confidence": 0.9,
+      "reason": "Huge Marvel/AAA franchise, not a small new title.",
+      "traffic": "+3350%",
+      "sources": [
+        "rising:game"
+      ]
+    },
+    "small magic game": {
+      "status": "candidate",
+      "first_seen": "2026-12-04T23:16:30+00:00",
+      "game_name": "Small Magic",
+      "slug": "small-magic",
+      "confidence": 0.7,
+      "reason": "Likely a specific game title rather than a generic phrase.",
+      "traffic": "+3150%",
+      "sources": [
+        "rising:game"
+      ],
+      "news": []
+    },
+    "iron man video game": {
+      "status": "rejected",
+      "first_seen": "2026-12-04T23:16:30+00:00",
+      "game_name": "",
+      "slug": "iron-man-video-game",
+      "confidence": 0.9,
+      "reason": "Huge Marvel/AAA franchise news.",
+      "traffic": "+2150%",
+      "sources": [
+        "rising:game"
+      ]
+    },
+    "ironman game": {
+      "status": "rejected",
+      "first_seen": "2026-12-04T23:16:30+00:00",
+      "game_name": "",
+      "slug": "ironman-game",
+      "confidence": 0.9,
+      "reason": "Huge Marvel/AAA franchise news.",
+      "traffic": "+900%",
+      "sources": [
+        "rising:game"
+      ]
+    },
+    "guillotine card game": {
+      "status": "rejected",
+      "first_seen": "2026-12-04T23:16:30+00:00",
+      "game_name": "",
+      "slug": "guillotine-card-game",
+      "confidence": 0.85,
+      "reason": "Physical card game/generic term, not a specific video game.",
+      "traffic": "+600%",
+      "sources": [
+        "rising:game"
+      ]
+    },
+    "sanke game": {
+      "status": "rejected",
+      "first_seen": "2026-12-04T23:16:30+00:00",
+      "game_name": "",
+      "slug": "sanke-game",
+      "confidence": 0.95,
+      "reason": "Typo/generic snake game phrase.",
+      "traffic": "+180%",
+      "sources": [
+        "rising:game"
+      ]
+    },
+    "game vault": {
+      "status": "rejected",
+      "first_seen": "2026-12-04T23:16:30+00:00",
+      "game_name": "",
+      "slug": "game-vault",
+      "confidence": 0.9,
+      "reason": "Generic app/storefront phrase, not a specific game.",
+      "traffic": "+160%",
+      "sources": [
+        "rising:game"
+      ]
+    },
+    "google snake game": {
+      "status": "rejected",
+      "first_seen": "2026-12-04T23:16:30+00:00",
+      "game_name": "",
+      "slug": "google-snake-game",
+      "confidence": 0.95,
+      "reason": "Generic evergreen Google Snake phrase.",
+      "traffic": "+160%",
+      "sources": [
+        "rising:game"
+      ]
+    },
+    "snake google game": {
+      "status": "rejected",
+      "first_seen": "2026-12-04T23:16:30+00:00",
+      "game_name": "",
+      "slug": "snake-google-game",
+      "confidence": 0.95,
+      "reason": "Generic evergreen Google Snake phrase.",
+      "traffic": "+160%",
+      "sources": [
+        "rising:game"
+      ]
+    },
+    "snake game": {
+      "status": "rejected",
+      "first_seen": "2026-12-04T23:16:30+00:00",
+      "game_name": "",
+      "slug": "snake-game",
+      "confidence": 0.95,
+      "reason": "Generic evergreen game phrase.",
+      "traffic": "+120%",
+      "sources": [
+        "rising:game"
+      ]
+    },
+    "union game": {
+      "status": "rejected",
+      "first_seen": "2026-12-04T23:16:30+00:00",
+      "game_name": "",
+      "slug": "union-game",
+      "confidence": 0.9,
+      "reason": "Ambiguous/generic; not confirmed as one specific game.",
+      "traffic": "+110%",
+      "sources": [
+        "rising:game"
+      ]
+    },
+    "popcorn game": {
+      "status": "rejected",
+      "first_seen": "2026-12-04T23:16:30+00:00",
+      "game_name": "",
+      "slug": "popcorn-game",
+      "confidence": 0.9,
+      "reason": "Generic/ambiguous phrase, not a specific game title.",
+      "traffic": "+100%",
+      "sources": [
+        "rising:game"
+      ]
+    },
+    "google game": {
+      "status": "rejected",
+      "first_seen": "2026-12-04T23:16:30+00:00",
+      "game_name": "",
+      "slug": "google-game",
+      "confidence": 0.95,
+      "reason": "Generic search phrase.",
+      "traffic": "+100%",
+      "sources": [
+        "rising:game"
+      ]
+    },
+    "save one game": {
+      "status": "rejected",
+      "first_seen": "2026-12-04T23:16:30+00:00",
+      "game_name": "",
+      "slug": "save-one-game",
+      "confidence": 0.85,
+      "reason": "Ambiguous phrase; not confirmed as a specific game.",
+      "traffic": "+90%",
+      "sources": [
+        "rising:game"
+      ]
+    },
+    "chess game": {
+      "status": "rejected",
+      "first_seen": "2026-12-04T23:16:30+00:00",
+      "game_name": "",
+      "slug": "chess-game",
+      "confidence": 0.95,
+      "reason": "Generic evergreen game phrase.",
+      "traffic": "+60%",
+      "sources": [
+        "rising:game"
+      ]
+    },
+    "chess cool math games": {
+      "status": "rejected",
+      "first_seen": "2026-12-04T23:16:30+00:00",
+      "game_name": "",
+      "slug": "chess-cool-math-games",
+      "confidence": 0.95,
+      "reason": "Generic site/category phrase.",
+      "traffic": "+140%",
+      "sources": [
+        "rising:games"
+      ]
+    },
+    "unblocked games": {
+      "status": "rejected",
+      "first_seen": "2026-12-04T23:16:30+00:00",
+      "game_name": "",
+      "slug": "unblocked-games",
+      "confidence": 0.95,
+      "reason": "Generic category phrase.",
+      "traffic": "+130%",
+      "sources": [
+        "rising:games"
+      ]
+    },
+    "games google": {
+      "status": "rejected",
+      "first_seen": "2026-12-04T23:16:30+00:00",
+      "game_name": "",
+      "slug": "games-google",
+      "confidence": 0.95,
+      "reason": "Generic search phrase.",
+      "traffic": "+110%",
+      "sources": [
+        "rising:games"
+      ]
+    },
+    "gogle games": {
+      "status": "rejected",
+      "first_seen": "2026-12-04T23:16:30+00:00",
+      "game_name": "",
+      "slug": "gogle-games",
+      "confidence": 0.95,
+      "reason": "Generic/typo search phrase.",
+      "traffic": "+110%",
+      "sources": [
+        "rising:games"
+      ]
+    },
+    "snake games": {
+      "status": "rejected",
+      "first_seen": "2026-12-04T23:16:30+00:00",
+      "game_name": "",
+      "slug": "snake-games",
+      "confidence": 0.95,
+      "reason": "Generic evergreen game phrase.",
+      "traffic": "+100%",
+      "sources": [
+        "rising:games"
+      ]
+    },
+    "cool games": {
+      "status": "rejected",
+      "first_seen": "2026-12-04T23:16:30+00:00",
+      "game_name": "",
+      "slug": "cool-games",
+      "confidence": 0.95,
+      "reason": "Generic category phrase.",
+      "traffic": "+90%",
+      "sources": [
+        "rising:games",
+        "rising:io games"
+      ]
+    },
+    "cool math games": {
+      "status": "rejected",
+      "first_seen": "2026-12-04T23:16:30+00:00",
+      "game_name": "",
+      "slug": "cool-math-games",
+      "confidence": 0.95,
+      "reason": "Generic site/category phrase.",
+      "traffic": "+90%",
+      "sources": [
+        "rising:games"
+      ]
+    },
+    "pbs kids games": {
+      "status": "rejected",
+      "first_seen": "2026-12-04T23:16:30+00:00",
+      "game_name": "",
+      "slug": "pbs-kids-games",
+      "confidence": 0.95,
+      "reason": "Generic kids games portal phrase.",
+      "traffic": "+90%",
+      "sources": [
+        "rising:games"
+      ]
+    },
+    "new zelda game january 2027": {
+      "status": "rejected",
+      "first_seen": "2026-12-04T23:16:30+00:00",
+      "game_name": "",
+      "slug": "new-zelda-game-january-2027",
+      "confidence": 0.95,
+      "reason": "Huge Zelda franchise rumor/news; big media owns this.",
+      "traffic": "+107400%",
+      "sources": [
+        "rising:new game"
+      ]
+    },
+    "professor layton new game announcement": {
+      "status": "rejected",
+      "first_seen": "2026-12-04T23:16:30+00:00",
+      "game_name": "",
+      "slug": "professor-layton-new-game-announcement",
+      "confidence": 0.85,
+      "reason": "Announcement/news for established franchise, not a newly released game.",
+      "traffic": "+6300%",
+      "sources": [
+        "rising:new game"
+      ]
+    },
+    "new iron man video game": {
+      "status": "rejected",
+      "first_seen": "2026-12-04T23:16:30+00:00",
+      "game_name": "",
+      "slug": "new-iron-man-video-game",
+      "confidence": 0.9,
+      "reason": "Huge Marvel/AAA franchise news.",
+      "traffic": "+2700%",
+      "sources": [
+        "rising:new game"
+      ]
+    },
+    "new fortnite game": {
+      "status": "rejected",
+      "first_seen": "2026-12-04T23:16:30+00:00",
+      "game_name": "",
+      "slug": "new-fortnite-game",
+      "confidence": 0.95,
+      "reason": "Huge Fortnite franchise; big media owns this.",
+      "traffic": "+250%",
+      "sources": [
+        "rising:new game"
+      ]
+    },
+    "new divinity game release date": {
+      "status": "rejected",
+      "first_seen": "2026-12-04T23:16:30+00:00",
+      "game_name": "",
+      "slug": "new-divinity-game-release-date",
+      "confidence": 0.85,
+      "reason": "Established Divinity franchise news, not a small new title.",
+      "traffic": "+200%",
+      "sources": [
+        "rising:new game"
+      ]
+    },
+    "new professor layton game": {
+      "status": "rejected",
+      "first_seen": "2026-12-04T23:16:30+00:00",
+      "game_name": "",
+      "slug": "new-professor-layton-game",
+      "confidence": 0.85,
+      "reason": "Established franchise announcement/news.",
+      "traffic": "+200%",
+      "sources": [
+        "rising:new game"
+      ]
+    },
+    "wordle — the new york times": {
+      "status": "rejected",
+      "first_seen": "2026-12-04T23:16:30+00:00",
+      "game_name": "",
+      "slug": "wordle-the-new-york-times",
+      "confidence": 0.95,
+      "reason": "Evergreen NYT game; big media owns this.",
+      "traffic": "+150%",
+      "sources": [
+        "rising:new game"
+      ]
+    },
+    "petit planet steam": {
+      "status": "candidate",
+      "first_seen": "2026-12-04T23:16:30+00:00",
+      "game_name": "Petit Planet",
+      "slug": "petit-planet",
+      "confidence": 0.9,
+      "reason": "Specific indie Steam game title spiking.",
+      "traffic": "+1000%",
+      "sources": [
+        "rising:steam"
+      ],
+      "news": []
+    },
+    "steam hardware survey": {
+      "status": "rejected",
+      "first_seen": "2026-12-04T23:16:30+00:00",
+      "game_name": "",
+      "slug": "steam-hardware-survey",
+      "confidence": 0.95,
+      "reason": "Platform survey, not a game.",
+      "traffic": "+40%",
+      "sources": [
+        "rising:steam"
+      ]
+    },
+    "cosmillion": {
+      "status": "candidate",
+      "first_seen": "2026-12-04T23:16:30+00:00",
+      "game_name": "Cosmillion",
+      "slug": "cosmillion",
+      "confidence": 0.9,
+      "reason": "Distinct game name spiking; likely a new viral title.",
+      "traffic": "+20400%",
+      "sources": [
+        "rising:io games"
+      ],
+      "news": []
+    },
+    "hot games io": {
+      "status": "rejected",
+      "first_seen": "2026-12-04T23:16:30+00:00",
+      "game_name": "",
+      "slug": "hot-games-io",
+      "confidence": 0.95,
+      "reason": "Generic games category/portal phrase.",
+      "traffic": "+70%",
+      "sources": [
+        "rising:io games"
+      ]
+    },
+    "hot games": {
+      "status": "rejected",
+      "first_seen": "2026-12-04T23:16:30+00:00",
+      "game_name": "",
+      "slug": "hot-games",
+      "confidence": 0.95,
+      "reason": "Generic category phrase.",
+      "traffic": "+70%",
+      "sources": [
+        "rising:io games"
+      ]
+    },
+    "classroom games": {
+      "status": "rejected",
+      "first_seen": "2026-12-04T23:16:30+00:00",
+      "game_name": "",
+      "slug": "classroom-games",
+      "confidence": 0.95,
+      "reason": "Generic category phrase.",
+      "traffic": "+60%",
+      "sources": [
+        "rising:io games"
+      ]
     }
   },
   "domains": {
