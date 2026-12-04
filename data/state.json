@@ -24352,6 +24352,415 @@
       "sources": [
         "rising:unblocked games"
       ]
+    },
+    "behemoth": {
+      "status": "rejected",
+      "first_seen": "2026-12-04T01:04:50+00:00",
+      "game_name": "",
+      "slug": "behemoth",
+      "confidence": 0.97,
+      "reason": "News is about a Pedro Pascal film/review, not a game.",
+      "traffic": "1000+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "jon watts": {
+      "status": "rejected",
+      "first_seen": "2026-12-04T01:04:50+00:00",
+      "game_name": "",
+      "slug": "jon-watts",
+      "confidence": 0.99,
+      "reason": "Director/Star Wars casting news, not a game.",
+      "traffic": "200+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "tesla autopilot hardware": {
+      "status": "rejected",
+      "first_seen": "2026-12-04T01:04:50+00:00",
+      "game_name": "",
+      "slug": "tesla-autopilot-hardware",
+      "confidence": 0.99,
+      "reason": "Tesla/FSD hardware news, not a game.",
+      "traffic": "500+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "acc sportsmanship fines clemson virginia": {
+      "status": "rejected",
+      "first_seen": "2026-12-04T01:04:50+00:00",
+      "game_name": "",
+      "slug": "acc-sportsmanship-fines-clemson-virginia",
+      "confidence": 0.99,
+      "reason": "College sports penalties, not a game.",
+      "traffic": "2000+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "kara lawson": {
+      "status": "rejected",
+      "first_seen": "2026-12-04T01:04:50+00:00",
+      "game_name": "",
+      "slug": "kara-lawson",
+      "confidence": 0.98,
+      "reason": "Duke basketball/player coverage, not a game.",
+      "traffic": "200+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "max klare": {
+      "status": "rejected",
+      "first_seen": "2026-12-04T01:04:50+00:00",
+      "game_name": "",
+      "slug": "max-klare",
+      "confidence": 0.98,
+      "reason": "Fantasy football/athlete term, not a game.",
+      "traffic": "200+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "uk volleyball": {
+      "status": "rejected",
+      "first_seen": "2026-12-04T01:04:50+00:00",
+      "game_name": "",
+      "slug": "uk-volleyball",
+      "confidence": 0.99,
+      "reason": "College volleyball tournament coverage, not a game.",
+      "traffic": "200+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "netflix kennedy series": {
+      "status": "rejected",
+      "first_seen": "2026-12-04T01:04:50+00:00",
+      "game_name": "",
+      "slug": "netflix-kennedy-series",
+      "confidence": 0.99,
+      "reason": "Netflix TV series, not a game.",
+      "traffic": "500+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "nebraska volleyball schedule": {
+      "status": "rejected",
+      "first_seen": "2026-12-04T01:04:50+00:00",
+      "game_name": "",
+      "slug": "nebraska-volleyball-schedule",
+      "confidence": 0.99,
+      "reason": "College volleyball schedule, not a game.",
+      "traffic": "1000+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "dawn staley": {
+      "status": "rejected",
+      "first_seen": "2026-12-04T01:04:50+00:00",
+      "game_name": "",
+      "slug": "dawn-staley",
+      "confidence": 0.99,
+      "reason": "Basketball coach/celebrity, not a game.",
+      "traffic": "500+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "rams vs chiefs": {
+      "status": "rejected",
+      "first_seen": "2026-12-04T01:04:50+00:00",
+      "game_name": "",
+      "slug": "rams-vs-chiefs",
+      "confidence": 0.99,
+      "reason": "NFL matchup, not a video game.",
+      "traffic": "200+",
+      "sources": [
+        "daily:GB",
+        "daily:AU"
+      ]
+    },
+    "heat vs wizards": {
+      "status": "rejected",
+      "first_seen": "2026-12-04T01:04:50+00:00",
+      "game_name": "",
+      "slug": "heat-vs-wizards",
+      "confidence": 0.99,
+      "reason": "NBA matchup, not a video game.",
+      "traffic": "100+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "ben davison anthony joshua trainer": {
+      "status": "rejected",
+      "first_seen": "2026-12-04T01:04:50+00:00",
+      "game_name": "",
+      "slug": "ben-davison-anthony-joshua-trainer",
+      "confidence": 0.99,
+      "reason": "Boxing trainer/athlete news, not a game.",
+      "traffic": "200+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "chess": {
+      "status": "rejected",
+      "first_seen": "2026-12-04T01:04:50+00:00",
+      "game_name": "",
+      "slug": "chess",
+      "confidence": 0.92,
+      "reason": "Generic chess/world championship searches, not a specific new game.",
+      "traffic": "1000+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "emma watson": {
+      "status": "rejected",
+      "first_seen": "2026-12-04T01:04:50+00:00",
+      "game_name": "",
+      "slug": "emma-watson",
+      "confidence": 0.99,
+      "reason": "Celebrity news, not a game.",
+      "traffic": "1000+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "civil service pension administration transition": {
+      "status": "rejected",
+      "first_seen": "2026-12-04T01:04:50+00:00",
+      "game_name": "",
+      "slug": "civil-service-pension-administration-transition",
+      "confidence": 0.99,
+      "reason": "UK pensions/government news, not a game.",
+      "traffic": "200+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "pcs union industrial action vote": {
+      "status": "rejected",
+      "first_seen": "2026-12-04T01:04:50+00:00",
+      "game_name": "",
+      "slug": "pcs-union-industrial-action-vote",
+      "confidence": 0.99,
+      "reason": "Union/strike news, not a game.",
+      "traffic": "200+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "bella maclean": {
+      "status": "rejected",
+      "first_seen": "2026-12-04T01:04:50+00:00",
+      "game_name": "",
+      "slug": "bella-maclean",
+      "confidence": 0.99,
+      "reason": "Actor/TV coverage, not a game.",
+      "traffic": "200+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "cargo ship": {
+      "status": "rejected",
+      "first_seen": "2026-12-04T01:04:50+00:00",
+      "game_name": "",
+      "slug": "cargo-ship",
+      "confidence": 0.99,
+      "reason": "Generic news/shipwreck story, not a game.",
+      "traffic": "500+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "in a holidaze cast": {
+      "status": "rejected",
+      "first_seen": "2026-12-04T01:04:50+00:00",
+      "game_name": "",
+      "slug": "in-a-holidaze-cast",
+      "confidence": 0.99,
+      "reason": "Netflix movie cast, not a game.",
+      "traffic": "100+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "blackhawks vs predators": {
+      "status": "rejected",
+      "first_seen": "2026-12-04T01:04:50+00:00",
+      "game_name": "",
+      "slug": "blackhawks-vs-predators",
+      "confidence": 0.99,
+      "reason": "NHL matchup, not a video game.",
+      "traffic": "200+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "supreme court of the united states": {
+      "status": "rejected",
+      "first_seen": "2026-12-04T01:04:50+00:00",
+      "game_name": "",
+      "slug": "supreme-court-of-the-united-states",
+      "confidence": 0.99,
+      "reason": "Legal/news term, not a game.",
+      "traffic": "200+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "doordash data breach": {
+      "status": "rejected",
+      "first_seen": "2026-12-04T01:04:50+00:00",
+      "game_name": "",
+      "slug": "doordash-data-breach",
+      "confidence": 0.99,
+      "reason": "Cybersecurity/business news, not a game.",
+      "traffic": "2000+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "fuite": {
+      "status": "rejected",
+      "first_seen": "2026-12-04T01:04:50+00:00",
+      "game_name": "",
+      "slug": "fuite",
+      "confidence": 0.98,
+      "reason": "French data breach news, not a game.",
+      "traffic": "100+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "capitals vs oilers": {
+      "status": "rejected",
+      "first_seen": "2026-12-04T01:04:50+00:00",
+      "game_name": "",
+      "slug": "capitals-vs-oilers",
+      "confidence": 0.99,
+      "reason": "NHL matchup, not a video game.",
+      "traffic": "2000+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "sabres vs flames": {
+      "status": "rejected",
+      "first_seen": "2026-12-04T01:04:50+00:00",
+      "game_name": "",
+      "slug": "sabres-vs-flames",
+      "confidence": 0.99,
+      "reason": "NHL matchup, not a video game.",
+      "traffic": "500+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "emmanuel macron": {
+      "status": "rejected",
+      "first_seen": "2026-12-04T01:04:50+00:00",
+      "game_name": "",
+      "slug": "emmanuel-macron",
+      "confidence": 0.99,
+      "reason": "Politician/news, not a game.",
+      "traffic": "200+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "josh addo-carr": {
+      "status": "rejected",
+      "first_seen": "2026-12-04T01:04:50+00:00",
+      "game_name": "",
+      "slug": "josh-addo-carr",
+      "confidence": 0.99,
+      "reason": "Rugby league athlete news, not a game.",
+      "traffic": "2000+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "law": {
+      "status": "rejected",
+      "first_seen": "2026-12-04T01:04:50+00:00",
+      "game_name": "",
+      "slug": "law",
+      "confidence": 0.99,
+      "reason": "Generic legal/news term, not a game.",
+      "traffic": "200+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "woolworths group": {
+      "status": "rejected",
+      "first_seen": "2026-12-04T01:04:50+00:00",
+      "game_name": "",
+      "slug": "woolworths-group",
+      "confidence": 0.99,
+      "reason": "Business/supermarket news, not a game.",
+      "traffic": "200+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "south australia vs tasmania": {
+      "status": "rejected",
+      "first_seen": "2026-12-04T01:04:50+00:00",
+      "game_name": "",
+      "slug": "south-australia-vs-tasmania",
+      "confidence": 0.98,
+      "reason": "Sports/state matchup, not a video game.",
+      "traffic": "200+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "mclaren red bull $14m showdown": {
+      "status": "rejected",
+      "first_seen": "2026-12-04T01:04:50+00:00",
+      "game_name": "",
+      "slug": "mclaren-red-bull-14m-showdown",
+      "confidence": 0.99,
+      "reason": "Formula 1 news, not a game.",
+      "traffic": "100+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "andrew mountbatten-windsor": {
+      "status": "rejected",
+      "first_seen": "2026-12-04T01:04:50+00:00",
+      "game_name": "",
+      "slug": "andrew-mountbatten-windsor",
+      "confidence": 0.99,
+      "reason": "Royal family news, not a game.",
+      "traffic": "500+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "new south wales vs western australia": {
+      "status": "rejected",
+      "first_seen": "2026-12-04T01:04:50+00:00",
+      "game_name": "",
+      "slug": "new-south-wales-vs-western-australia",
+      "confidence": 0.98,
+      "reason": "Sports/state matchup, not a video game.",
+      "traffic": "200+",
+      "sources": [
+        "daily:AU"
+      ]
     }
   },
   "domains": {
