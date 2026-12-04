@@ -24761,6 +24761,815 @@
       "sources": [
         "daily:AU"
       ]
+    },
+    "economic calendar": {
+      "status": "rejected",
+      "first_seen": "2026-12-04T13:54:42+00:00",
+      "game_name": "",
+      "slug": "economic-calendar",
+      "confidence": 0.99,
+      "reason": "Financial news term, not a game.",
+      "traffic": "200+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "shelter in place minneapolis": {
+      "status": "rejected",
+      "first_seen": "2026-12-04T13:54:42+00:00",
+      "game_name": "",
+      "slug": "shelter-in-place-minneapolis",
+      "confidence": 0.99,
+      "reason": "Local emergency news, not a game.",
+      "traffic": "200+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "tini younger": {
+      "status": "rejected",
+      "first_seen": "2026-12-04T13:54:42+00:00",
+      "game_name": "",
+      "slug": "tini-younger",
+      "confidence": 0.99,
+      "reason": "TikTok/celebrity chef drama, not a game.",
+      "traffic": "200+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "nasa": {
+      "status": "rejected",
+      "first_seen": "2026-12-04T13:54:42+00:00",
+      "game_name": "",
+      "slug": "nasa",
+      "confidence": 0.99,
+      "reason": "Government agency news, not a game.",
+      "traffic": "200+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "robert downey jr": {
+      "status": "rejected",
+      "first_seen": "2026-12-04T13:54:42+00:00",
+      "game_name": "",
+      "slug": "robert-downey-jr",
+      "confidence": 0.99,
+      "reason": "Celebrity/movie news, not a game.",
+      "traffic": "1000+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "l.l.bean": {
+      "status": "rejected",
+      "first_seen": "2026-12-04T13:54:42+00:00",
+      "game_name": "",
+      "slug": "l-l-bean",
+      "confidence": 0.99,
+      "reason": "Retail brand news, not a game.",
+      "traffic": "1000+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "wlbt weather": {
+      "status": "rejected",
+      "first_seen": "2026-12-04T13:54:42+00:00",
+      "game_name": "",
+      "slug": "wlbt-weather",
+      "confidence": 0.99,
+      "reason": "Weather forecast, not a game.",
+      "traffic": "1000+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "indonesia": {
+      "status": "rejected",
+      "first_seen": "2026-12-04T13:54:42+00:00",
+      "game_name": "",
+      "slug": "indonesia",
+      "confidence": 0.99,
+      "reason": "Country news, not a game.",
+      "traffic": "200+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "al-khaleej vs al-ittihad": {
+      "status": "rejected",
+      "first_seen": "2026-12-04T13:54:42+00:00",
+      "game_name": "",
+      "slug": "al-khaleej-vs-al-ittihad",
+      "confidence": 0.99,
+      "reason": "Soccer match, not a game.",
+      "traffic": "200+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "texas vs georgia": {
+      "status": "rejected",
+      "first_seen": "2026-12-04T13:54:42+00:00",
+      "game_name": "",
+      "slug": "texas-vs-georgia",
+      "confidence": 0.99,
+      "reason": "College football game, not a video game.",
+      "traffic": "200+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "judd trump": {
+      "status": "rejected",
+      "first_seen": "2026-12-04T13:54:42+00:00",
+      "game_name": "",
+      "slug": "judd-trump",
+      "confidence": 0.99,
+      "reason": "Snooker athlete, not a game.",
+      "traffic": "2000+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "secondary schools league tables": {
+      "status": "rejected",
+      "first_seen": "2026-12-04T13:54:42+00:00",
+      "game_name": "",
+      "slug": "secondary-schools-league-tables",
+      "confidence": 0.99,
+      "reason": "School rankings, not a game.",
+      "traffic": "1000+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "christine quinn": {
+      "status": "rejected",
+      "first_seen": "2026-12-04T13:54:42+00:00",
+      "game_name": "",
+      "slug": "christine-quinn",
+      "confidence": 0.99,
+      "reason": "Celebrity news, not a game.",
+      "traffic": "200+",
+      "sources": [
+        "daily:GB",
+        "daily:AU"
+      ]
+    },
+    "roberto fernández": {
+      "status": "rejected",
+      "first_seen": "2026-12-04T13:54:42+00:00",
+      "game_name": "",
+      "slug": "roberto-fernandez",
+      "confidence": 0.99,
+      "reason": "Soccer player transfer news, not a game.",
+      "traffic": "200+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "vogue williams": {
+      "status": "rejected",
+      "first_seen": "2026-12-04T13:54:42+00:00",
+      "game_name": "",
+      "slug": "vogue-williams",
+      "confidence": 0.99,
+      "reason": "Celebrity news, not a game.",
+      "traffic": "500+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "nato": {
+      "status": "rejected",
+      "first_seen": "2026-12-04T13:54:42+00:00",
+      "game_name": "",
+      "slug": "nato",
+      "confidence": 0.99,
+      "reason": "Geopolitical organization, not a game.",
+      "traffic": "2000+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "uk ransomware payment ban public sector": {
+      "status": "rejected",
+      "first_seen": "2026-12-04T13:54:42+00:00",
+      "game_name": "",
+      "slug": "uk-ransomware-payment-ban-public-sector",
+      "confidence": 0.99,
+      "reason": "Policy news, not a game.",
+      "traffic": "500+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "premier league financial charges manchester city": {
+      "status": "rejected",
+      "first_seen": "2026-12-04T13:54:42+00:00",
+      "game_name": "",
+      "slug": "premier-league-financial-charges-manchester-city",
+      "confidence": 0.99,
+      "reason": "Sports legal news, not a game.",
+      "traffic": "2000+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "olio": {
+      "status": "rejected",
+      "first_seen": "2026-12-04T13:54:42+00:00",
+      "game_name": "",
+      "slug": "olio",
+      "confidence": 0.95,
+      "reason": "Italian olive oil news, not a game.",
+      "traffic": "200+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "johnson wen": {
+      "status": "rejected",
+      "first_seen": "2026-12-04T13:54:42+00:00",
+      "game_name": "",
+      "slug": "johnson-wen",
+      "confidence": 0.99,
+      "reason": "Person in red carpet incident, not a game.",
+      "traffic": "100+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "nathalie roy": {
+      "status": "rejected",
+      "first_seen": "2026-12-04T13:54:42+00:00",
+      "game_name": "",
+      "slug": "nathalie-roy",
+      "confidence": 0.99,
+      "reason": "Politician travel controversy, not a game.",
+      "traffic": "200+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "gta vi map": {
+      "status": "rejected",
+      "first_seen": "2026-12-04T13:54:42+00:00",
+      "game_name": "",
+      "slug": "gta-vi-map",
+      "confidence": 0.99,
+      "reason": "Huge AAA franchise; media dominance.",
+      "traffic": "100+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "젠슨 황": {
+      "status": "rejected",
+      "first_seen": "2026-12-04T13:54:42+00:00",
+      "game_name": "",
+      "slug": "",
+      "confidence": 0.99,
+      "reason": "Nvidia CEO Jensen Huang, not a game.",
+      "traffic": "100+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "john wayne airport": {
+      "status": "rejected",
+      "first_seen": "2026-12-04T13:54:42+00:00",
+      "game_name": "",
+      "slug": "john-wayne-airport",
+      "confidence": 0.99,
+      "reason": "Airport renaming news, not a game.",
+      "traffic": "100+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "distillerie": {
+      "status": "rejected",
+      "first_seen": "2026-12-04T13:54:42+00:00",
+      "game_name": "",
+      "slug": "distillerie",
+      "confidence": 0.99,
+      "reason": "Generic French word for distillery, not a game.",
+      "traffic": "200+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "victime": {
+      "status": "rejected",
+      "first_seen": "2026-12-04T13:54:42+00:00",
+      "game_name": "",
+      "slug": "victime",
+      "confidence": 0.99,
+      "reason": "Generic French word for victim, not a game.",
+      "traffic": "200+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "john bolton": {
+      "status": "rejected",
+      "first_seen": "2026-12-04T13:54:42+00:00",
+      "game_name": "",
+      "slug": "john-bolton",
+      "confidence": 0.99,
+      "reason": "Politician sentencing news, not a game.",
+      "traffic": "100+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "australian open golf": {
+      "status": "rejected",
+      "first_seen": "2026-12-04T13:54:42+00:00",
+      "game_name": "",
+      "slug": "australian-open-golf",
+      "confidence": 0.99,
+      "reason": "Golf tournament, not a game.",
+      "traffic": "200+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "revenu canada": {
+      "status": "rejected",
+      "first_seen": "2026-12-04T13:54:42+00:00",
+      "game_name": "",
+      "slug": "revenu-canada",
+      "confidence": 0.99,
+      "reason": "Tax agency news, not a game.",
+      "traffic": "100+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "satya nadella": {
+      "status": "rejected",
+      "first_seen": "2026-12-04T13:54:42+00:00",
+      "game_name": "",
+      "slug": "satya-nadella",
+      "confidence": 0.99,
+      "reason": "Microsoft CEO, not a game.",
+      "traffic": "100+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "oecd warning global economic fallout": {
+      "status": "rejected",
+      "first_seen": "2026-12-04T13:54:42+00:00",
+      "game_name": "",
+      "slug": "oecd-warning-global-economic-fallout",
+      "confidence": 0.99,
+      "reason": "Economic news, not a game.",
+      "traffic": "500+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "nathan fielder": {
+      "status": "rejected",
+      "first_seen": "2026-12-04T13:54:42+00:00",
+      "game_name": "",
+      "slug": "nathan-fielder",
+      "confidence": 0.99,
+      "reason": "Comedian/actor, not a game.",
+      "traffic": "200+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "wnbl": {
+      "status": "rejected",
+      "first_seen": "2026-12-04T13:54:42+00:00",
+      "game_name": "",
+      "slug": "wnbl",
+      "confidence": 0.99,
+      "reason": "Women's basketball league, not a video game.",
+      "traffic": "100+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "rufus sewell": {
+      "status": "rejected",
+      "first_seen": "2026-12-04T13:54:42+00:00",
+      "game_name": "",
+      "slug": "rufus-sewell",
+      "confidence": 0.99,
+      "reason": "Actor in Pride and Prejudice news, not a game.",
+      "traffic": "200+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "skydance network ten sale options": {
+      "status": "rejected",
+      "first_seen": "2026-12-04T13:54:42+00:00",
+      "game_name": "",
+      "slug": "skydance-network-ten-sale-options",
+      "confidence": 0.99,
+      "reason": "Business news about TV network, not a game.",
+      "traffic": "500+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "sarov": {
+      "status": "rejected",
+      "first_seen": "2026-12-04T13:54:42+00:00",
+      "game_name": "",
+      "slug": "sarov",
+      "confidence": 0.99,
+      "reason": "Russian nuclear facility incident news, not a game.",
+      "traffic": "2000+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "methodical games": {
+      "status": "rejected",
+      "first_seen": "2026-12-04T13:54:42+00:00",
+      "game_name": "",
+      "slug": "methodical-games",
+      "confidence": 0.6,
+      "reason": "Unclear if single game; likely studio/platform or generic phrase.",
+      "traffic": "+7850%",
+      "sources": [
+        "rising:games"
+      ]
+    },
+    "purpose games": {
+      "status": "rejected",
+      "first_seen": "2026-12-04T13:54:42+00:00",
+      "game_name": "",
+      "slug": "purpose-games",
+      "confidence": 0.85,
+      "reason": "Generic educational game platform, not a specific new game.",
+      "traffic": "+130%",
+      "sources": [
+        "rising:games"
+      ]
+    },
+    "christmas party games": {
+      "status": "rejected",
+      "first_seen": "2026-12-04T13:54:42+00:00",
+      "game_name": "",
+      "slug": "christmas-party-games",
+      "confidence": 0.99,
+      "reason": "Generic phrase for party activities, not a specific game.",
+      "traffic": "+110%",
+      "sources": [
+        "rising:games"
+      ]
+    },
+    "google games snake": {
+      "status": "rejected",
+      "first_seen": "2026-12-04T13:54:42+00:00",
+      "game_name": "",
+      "slug": "google-games-snake",
+      "confidence": 0.9,
+      "reason": "Evergreen Google easter egg, not newly released or viral.",
+      "traffic": "+60%",
+      "sources": [
+        "rising:games"
+      ]
+    },
+    "google games": {
+      "status": "rejected",
+      "first_seen": "2026-12-04T13:54:42+00:00",
+      "game_name": "",
+      "slug": "google-games",
+      "confidence": 0.95,
+      "reason": "Generic platform/search phrase, not a specific game",
+      "traffic": "+40%",
+      "sources": [
+        "rising:games"
+      ]
+    },
+    "starbreeze new fortnite roguelike game": {
+      "status": "rejected",
+      "first_seen": "2026-12-04T13:54:42+00:00",
+      "game_name": "",
+      "slug": "starbreeze-new-fortnite-roguelike-game",
+      "confidence": 0.85,
+      "reason": "News query about a huge franchise/studio, not a specific named game",
+      "traffic": "+29850%",
+      "sources": [
+        "rising:new game"
+      ]
+    },
+    "the new iron man game": {
+      "status": "rejected",
+      "first_seen": "2026-12-04T13:54:42+00:00",
+      "game_name": "",
+      "slug": "the-new-iron-man-game",
+      "confidence": 0.9,
+      "reason": "AAA Marvel news query, not a small newly viral game",
+      "traffic": "+9400%",
+      "sources": [
+        "rising:new game"
+      ]
+    },
+    "iron man new game": {
+      "status": "rejected",
+      "first_seen": "2026-12-04T13:54:42+00:00",
+      "game_name": "",
+      "slug": "iron-man-new-game",
+      "confidence": 0.9,
+      "reason": "AAA Marvel news query, not a small newly viral game",
+      "traffic": "+5500%",
+      "sources": [
+        "rising:new game"
+      ]
+    },
+    "dan houser new open world game": {
+      "status": "rejected",
+      "first_seen": "2026-12-04T13:54:42+00:00",
+      "game_name": "",
+      "slug": "dan-houser-new-open-world-game",
+      "confidence": 0.9,
+      "reason": "News/celebrity query, no specific game title",
+      "traffic": "+3950%",
+      "sources": [
+        "rising:new game"
+      ]
+    },
+    "whos making the new iron man game": {
+      "status": "rejected",
+      "first_seen": "2026-12-04T13:54:42+00:00",
+      "game_name": "",
+      "slug": "whos-making-the-new-iron-man-game",
+      "confidence": 0.9,
+      "reason": "Question about AAA Marvel game news, not a specific game page",
+      "traffic": "+500%",
+      "sources": [
+        "rising:new game"
+      ]
+    },
+    "new kirby game release date": {
+      "status": "rejected",
+      "first_seen": "2026-12-04T13:54:42+00:00",
+      "game_name": "",
+      "slug": "new-kirby-game-release-date",
+      "confidence": 0.9,
+      "reason": "Big Nintendo franchise news query",
+      "traffic": "+200%",
+      "sources": [
+        "rising:new game"
+      ]
+    },
+    "new fromsoft game": {
+      "status": "rejected",
+      "first_seen": "2026-12-04T13:54:42+00:00",
+      "game_name": "",
+      "slug": "new-fromsoft-game",
+      "confidence": 0.9,
+      "reason": "Big AAA studio news query, not a specific new title",
+      "traffic": "+140%",
+      "sources": [
+        "rising:new game"
+      ]
+    },
+    "new hoyoverse game": {
+      "status": "rejected",
+      "first_seen": "2026-12-04T13:54:42+00:00",
+      "game_name": "",
+      "slug": "new-hoyoverse-game",
+      "confidence": 0.9,
+      "reason": "Big company news query, no specific game title",
+      "traffic": "+80%",
+      "sources": [
+        "rising:new game"
+      ]
+    },
+    "divinity new game release date": {
+      "status": "rejected",
+      "first_seen": "2026-12-04T13:54:42+00:00",
+      "game_name": "",
+      "slug": "divinity-new-game-release-date",
+      "confidence": 0.85,
+      "reason": "Established franchise news query",
+      "traffic": "+80%",
+      "sources": [
+        "rising:new game"
+      ]
+    },
+    "new divinity game": {
+      "status": "rejected",
+      "first_seen": "2026-12-04T13:54:42+00:00",
+      "game_name": "",
+      "slug": "new-divinity-game",
+      "confidence": 0.85,
+      "reason": "Established franchise news query",
+      "traffic": "+60%",
+      "sources": [
+        "rising:new game"
+      ]
+    },
+    "new world game": {
+      "status": "rejected",
+      "first_seen": "2026-12-04T13:54:42+00:00",
+      "game_name": "",
+      "slug": "new-world-game",
+      "confidence": 0.85,
+      "reason": "Generic/ambiguous phrase, not a specific new viral game",
+      "traffic": "+40%",
+      "sources": [
+        "rising:new game"
+      ]
+    },
+    "anime pixel legends roblox codes": {
+      "status": "candidate",
+      "first_seen": "2026-12-04T13:54:42+00:00",
+      "game_name": "Anime Pixel Legends",
+      "slug": "anime-pixel-legends",
+      "confidence": 0.9,
+      "reason": "Specific Roblox game with codes search spike",
+      "traffic": "+1050%",
+      "sources": [
+        "rising:roblox"
+      ],
+      "news": []
+    },
+    "roblox link start codes": {
+      "status": "abandoned",
+      "first_seen": "2026-12-04T13:54:42+00:00",
+      "game_name": "Link Start",
+      "slug": "link-start",
+      "confidence": 0.85,
+      "reason": "已经火了 46 天，超过 30 天",
+      "traffic": "+400%",
+      "sources": [
+        "rising:roblox"
+      ],
+      "news": [],
+      "age_days": 46,
+      "age_measured": true
+    },
+    "steam free single player game": {
+      "status": "rejected",
+      "first_seen": "2026-12-04T13:54:42+00:00",
+      "game_name": "",
+      "slug": "steam-free-single-player-game",
+      "confidence": 0.95,
+      "reason": "Generic phrase, not a specific game",
+      "traffic": "+67250%",
+      "sources": [
+        "rising:steam"
+      ]
+    },
+    "steam off platform game sales": {
+      "status": "rejected",
+      "first_seen": "2026-12-04T13:54:42+00:00",
+      "game_name": "",
+      "slug": "steam-off-platform-game-sales",
+      "confidence": 0.95,
+      "reason": "Platform policy/news phrase, not a game",
+      "traffic": "+24400%",
+      "sources": [
+        "rising:steam"
+      ]
+    },
+    "launchbox steam deck pre order": {
+      "status": "rejected",
+      "first_seen": "2026-12-04T13:54:42+00:00",
+      "game_name": "",
+      "slug": "launchbox-steam-deck-pre-order",
+      "confidence": 0.95,
+      "reason": "Hardware/software query, not a game",
+      "traffic": "+5300%",
+      "sources": [
+        "rising:steam"
+      ]
+    },
+    "dawn of war 4 steam charts": {
+      "status": "rejected",
+      "first_seen": "2026-12-04T13:54:42+00:00",
+      "game_name": "",
+      "slug": "dawn-of-war-4-steam-charts",
+      "confidence": 0.85,
+      "reason": "Big Warhammer franchise news query",
+      "traffic": "+4800%",
+      "sources": [
+        "rising:steam"
+      ]
+    },
+    "steam wrapped 2026": {
+      "status": "rejected",
+      "first_seen": "2026-12-04T13:54:42+00:00",
+      "game_name": "",
+      "slug": "steam-wrapped-2026",
+      "confidence": 0.95,
+      "reason": "Steam feature phrase, not a game",
+      "traffic": "+4750%",
+      "sources": [
+        "rising:steam"
+      ]
+    },
+    "warhammer rts steam best seller": {
+      "status": "rejected",
+      "first_seen": "2026-12-04T13:54:42+00:00",
+      "game_name": "",
+      "slug": "warhammer-rts-steam-best-seller",
+      "confidence": 0.9,
+      "reason": "Generic/big franchise sales query",
+      "traffic": "+2300%",
+      "sources": [
+        "rising:steam"
+      ]
+    },
+    "steam wrapped": {
+      "status": "rejected",
+      "first_seen": "2026-12-04T13:54:42+00:00",
+      "game_name": "",
+      "slug": "steam-wrapped",
+      "confidence": 0.95,
+      "reason": "Steam feature phrase, not a game",
+      "traffic": "+1400%",
+      "sources": [
+        "rising:steam"
+      ]
+    },
+    "steam dawn of war 4": {
+      "status": "rejected",
+      "first_seen": "2026-12-04T13:54:42+00:00",
+      "game_name": "",
+      "slug": "steam-dawn-of-war-4",
+      "confidence": 0.85,
+      "reason": "Big Warhammer franchise news query",
+      "traffic": "+750%",
+      "sources": [
+        "rising:steam"
+      ]
+    },
+    "steam replay": {
+      "status": "rejected",
+      "first_seen": "2026-12-04T13:54:42+00:00",
+      "game_name": "",
+      "slug": "steam-replay",
+      "confidence": 0.95,
+      "reason": "Steam feature phrase, not a game",
+      "traffic": "+140%",
+      "sources": [
+        "rising:steam"
+      ]
+    },
+    "steam game": {
+      "status": "rejected",
+      "first_seen": "2026-12-04T13:54:42+00:00",
+      "game_name": "",
+      "slug": "steam-game",
+      "confidence": 0.95,
+      "reason": "Generic phrase, not a specific game",
+      "traffic": "+60%",
+      "sources": [
+        "rising:steam"
+      ]
+    },
+    "steam academy": {
+      "status": "rejected",
+      "first_seen": "2026-12-04T13:54:42+00:00",
+      "game_name": "",
+      "slug": "steam-academy",
+      "confidence": 0.9,
+      "reason": "Ambiguous/non-specific, not a clear new game",
+      "traffic": "+50%",
+      "sources": [
+        "rising:steam"
+      ]
+    },
+    "steam sales": {
+      "status": "rejected",
+      "first_seen": "2026-12-04T13:54:42+00:00",
+      "game_name": "",
+      "slug": "steam-sales",
+      "confidence": 0.95,
+      "reason": "Generic store phrase, not a game",
+      "traffic": "+50%",
+      "sources": [
+        "rising:steam"
+      ]
+    },
+    "ixl": {
+      "status": "rejected",
+      "first_seen": "2026-12-04T13:54:42+00:00",
+      "game_name": "",
+      "slug": "ixl",
+      "confidence": 0.95,
+      "reason": "Education platform, not a game",
+      "traffic": "+50%",
+      "sources": [
+        "rising:unblocked games"
+      ]
     }
   },
   "domains": {
