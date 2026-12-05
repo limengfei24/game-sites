@@ -25388,17 +25388,24 @@
       ]
     },
     "anime pixel legends roblox codes": {
-      "status": "candidate",
+      "status": "abandoned",
       "first_seen": "2026-12-04T13:54:42+00:00",
       "game_name": "Anime Pixel Legends",
       "slug": "anime-pixel-legends",
       "confidence": 0.9,
-      "reason": "Specific Roblox game with codes search spike",
+      "reason": "谷歌前 10 已有 6 篇同游戏的攻略/资讯",
       "traffic": "+1050%",
       "sources": [
         "rising:roblox"
       ],
-      "news": []
+      "news": [],
+      "age_days": 7,
+      "age_measured": true,
+      "competitors": {
+        "pages": 6,
+        "dedicated": 0,
+        "oldest_days": 0
+      }
     },
     "roblox link start codes": {
       "status": "abandoned",
@@ -26090,17 +26097,19 @@
       ]
     },
     "small magic game": {
-      "status": "candidate",
+      "status": "abandoned",
       "first_seen": "2026-12-04T23:16:30+00:00",
       "game_name": "Small Magic",
       "slug": "small-magic",
       "confidence": 0.7,
-      "reason": "Likely a specific game title rather than a generic phrase.",
+      "reason": "已经火了 91 天，超过 30 天",
       "traffic": "+3150%",
       "sources": [
         "rising:game"
       ],
-      "news": []
+      "news": [],
+      "age_days": 91,
+      "age_measured": true
     },
     "iron man video game": {
       "status": "rejected",
@@ -26440,7 +26449,7 @@
       ]
     },
     "petit planet steam": {
-      "status": "candidate",
+      "status": "live",
       "first_seen": "2026-12-04T23:16:30+00:00",
       "game_name": "Petit Planet",
       "slug": "petit-planet",
@@ -26450,7 +26459,17 @@
       "sources": [
         "rising:steam"
       ],
-      "news": []
+      "news": [],
+      "age_days": 4,
+      "age_measured": true,
+      "competitors": {
+        "pages": 1,
+        "dedicated": 1,
+        "oldest_days": null
+      },
+      "built_at": "2026-12-05T07:45:33+00:00",
+      "url": "https://petit-planet.many.pw/",
+      "live_at": "2026-12-05T07:45:47+00:00"
     },
     "steam hardware survey": {
       "status": "rejected",
@@ -26465,17 +26484,19 @@
       ]
     },
     "cosmillion": {
-      "status": "candidate",
+      "status": "abandoned",
       "first_seen": "2026-12-04T23:16:30+00:00",
       "game_name": "Cosmillion",
       "slug": "cosmillion",
       "confidence": 0.9,
-      "reason": "Distinct game name spiking; likely a new viral title.",
+      "reason": "已经火了 41 天，超过 30 天",
       "traffic": "+20400%",
       "sources": [
         "rising:io games"
       ],
-      "news": []
+      "news": [],
+      "age_days": 41,
+      "age_measured": true
     },
     "hot games io": {
       "status": "rejected",
@@ -26512,6 +26533,558 @@
       "sources": [
         "rising:io games"
       ]
+    },
+    "abdul hussein": {
+      "status": "rejected",
+      "first_seen": "2026-12-05T07:43:51+00:00",
+      "game_name": "",
+      "slug": "abdul-hussein",
+      "confidence": 0.95,
+      "reason": "UFC fighter, not a game",
+      "traffic": "100+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "jafel filho": {
+      "status": "rejected",
+      "first_seen": "2026-12-05T07:43:51+00:00",
+      "game_name": "",
+      "slug": "jafel-filho",
+      "confidence": 0.95,
+      "reason": "UFC fighter, not a game",
+      "traffic": "100+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "riot": {
+      "status": "rejected",
+      "first_seen": "2026-12-05T07:43:51+00:00",
+      "game_name": "",
+      "slug": "riot",
+      "confidence": 0.8,
+      "reason": "Ambiguous news term, not a specific game",
+      "traffic": "100+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "theo james": {
+      "status": "rejected",
+      "first_seen": "2026-12-05T07:43:51+00:00",
+      "game_name": "",
+      "slug": "theo-james",
+      "confidence": 0.95,
+      "reason": "Actor, not a game",
+      "traffic": "200+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "wow forever hotfixes": {
+      "status": "rejected",
+      "first_seen": "2026-12-05T07:43:51+00:00",
+      "game_name": "",
+      "slug": "wow-forever-hotfixes",
+      "confidence": 0.75,
+      "reason": "Big WoW franchise hotfix news, not suitable small game",
+      "traffic": "10000+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "dallas weather forecast": {
+      "status": "rejected",
+      "first_seen": "2026-12-05T07:43:51+00:00",
+      "game_name": "",
+      "slug": "dallas-weather-forecast",
+      "confidence": 0.98,
+      "reason": "Weather, not a game",
+      "traffic": "500+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "magomed tuchalov": {
+      "status": "rejected",
+      "first_seen": "2026-12-05T07:43:51+00:00",
+      "game_name": "",
+      "slug": "magomed-tuchalov",
+      "confidence": 0.95,
+      "reason": "UFC fighter, not a game",
+      "traffic": "200+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "jun yong park": {
+      "status": "rejected",
+      "first_seen": "2026-12-05T07:43:51+00:00",
+      "game_name": "",
+      "slug": "jun-yong-park",
+      "confidence": 0.95,
+      "reason": "UFC fighter, not a game",
+      "traffic": "100+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "christopher walken": {
+      "status": "rejected",
+      "first_seen": "2026-12-05T07:43:51+00:00",
+      "game_name": "",
+      "slug": "christopher-walken",
+      "confidence": 0.95,
+      "reason": "Actor, not a game",
+      "traffic": "200+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "tomi adeyemi": {
+      "status": "rejected",
+      "first_seen": "2026-12-05T07:43:51+00:00",
+      "game_name": "",
+      "slug": "tomi-adeyemi",
+      "confidence": 0.95,
+      "reason": "Author, not a game",
+      "traffic": "100+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "the hunger games: sunrise on the reaping": {
+      "status": "rejected",
+      "first_seen": "2026-12-05T07:43:51+00:00",
+      "game_name": "",
+      "slug": "the-hunger-games-sunrise-on-the-reaping",
+      "confidence": 0.95,
+      "reason": "Movie/film franchise, not a game",
+      "traffic": "200+",
+      "sources": [
+        "daily:GB",
+        "daily:CA"
+      ]
+    },
+    "idris elba king charles interview": {
+      "status": "rejected",
+      "first_seen": "2026-12-05T07:43:51+00:00",
+      "game_name": "",
+      "slug": "idris-elba-king-charles-interview",
+      "confidence": 0.95,
+      "reason": "Celebrity interview, not a game",
+      "traffic": "200+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "strictly come dancing musicals week": {
+      "status": "rejected",
+      "first_seen": "2026-12-05T07:43:51+00:00",
+      "game_name": "",
+      "slug": "strictly-come-dancing-musicals-week",
+      "confidence": 0.95,
+      "reason": "TV show, not a game",
+      "traffic": "500+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "british royal family": {
+      "status": "rejected",
+      "first_seen": "2026-12-05T07:43:51+00:00",
+      "game_name": "",
+      "slug": "british-royal-family",
+      "confidence": 0.95,
+      "reason": "News topic, not a game",
+      "traffic": "100+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "eberechi eze": {
+      "status": "rejected",
+      "first_seen": "2026-12-05T07:43:51+00:00",
+      "game_name": "",
+      "slug": "eberechi-eze",
+      "confidence": 0.95,
+      "reason": "Footballer, not a game",
+      "traffic": "100+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "project hail mary": {
+      "status": "rejected",
+      "first_seen": "2026-12-05T07:43:51+00:00",
+      "game_name": "",
+      "slug": "project-hail-mary",
+      "confidence": 0.95,
+      "reason": "Movie, not a game",
+      "traffic": "200+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "jersey vs uae": {
+      "status": "rejected",
+      "first_seen": "2026-12-05T07:43:51+00:00",
+      "game_name": "",
+      "slug": "jersey-vs-uae",
+      "confidence": 0.95,
+      "reason": "Cricket match, not a game",
+      "traffic": "200+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "covid 19": {
+      "status": "rejected",
+      "first_seen": "2026-12-05T07:43:51+00:00",
+      "game_name": "",
+      "slug": "covid-19",
+      "confidence": 0.98,
+      "reason": "Health news, not a game",
+      "traffic": "500+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "havana cuba": {
+      "status": "rejected",
+      "first_seen": "2026-12-05T07:43:51+00:00",
+      "game_name": "",
+      "slug": "havana-cuba",
+      "confidence": 0.95,
+      "reason": "News location, not a game",
+      "traffic": "2000+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "playstation plus": {
+      "status": "rejected",
+      "first_seen": "2026-12-05T07:43:51+00:00",
+      "game_name": "",
+      "slug": "playstation-plus",
+      "confidence": 0.9,
+      "reason": "Subscription service, not a specific game",
+      "traffic": "200+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "what time is the fortnite live event": {
+      "status": "rejected",
+      "first_seen": "2026-12-05T07:43:51+00:00",
+      "game_name": "",
+      "slug": "what-time-is-the-fortnite-live-event",
+      "confidence": 0.85,
+      "reason": "Big Fortnite event, not a small specific game",
+      "traffic": "100+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "gods don't give gifts": {
+      "status": "rejected",
+      "first_seen": "2026-12-05T07:43:51+00:00",
+      "game_name": "",
+      "slug": "gods-don-t-give-gifts",
+      "confidence": 0.9,
+      "reason": "AI movie, not a game",
+      "traffic": "500+",
+      "sources": [
+        "daily:CA",
+        "daily:AU"
+      ]
+    },
+    "de'aaron fox": {
+      "status": "rejected",
+      "first_seen": "2026-12-05T07:43:51+00:00",
+      "game_name": "",
+      "slug": "de-aaron-fox",
+      "confidence": 0.95,
+      "reason": "NBA player, not a game",
+      "traffic": "100+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "stian solberg": {
+      "status": "rejected",
+      "first_seen": "2026-12-05T07:43:51+00:00",
+      "game_name": "",
+      "slug": "stian-solberg",
+      "confidence": 0.95,
+      "reason": "Hockey player, not a game",
+      "traffic": "200+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "kieran culkin": {
+      "status": "rejected",
+      "first_seen": "2026-12-05T07:43:51+00:00",
+      "game_name": "",
+      "slug": "kieran-culkin",
+      "confidence": 0.95,
+      "reason": "Actor, not a game",
+      "traffic": "100+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "nathan lyon cameron bancroft": {
+      "status": "rejected",
+      "first_seen": "2026-12-05T07:43:51+00:00",
+      "game_name": "",
+      "slug": "nathan-lyon-cameron-bancroft",
+      "confidence": 0.95,
+      "reason": "Cricket players, not a game",
+      "traffic": "2000+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "wbbl finals": {
+      "status": "rejected",
+      "first_seen": "2026-12-05T07:43:51+00:00",
+      "game_name": "",
+      "slug": "wbbl-finals",
+      "confidence": 0.95,
+      "reason": "Sports finals, not a game",
+      "traffic": "200+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "solar power": {
+      "status": "rejected",
+      "first_seen": "2026-12-05T07:43:51+00:00",
+      "game_name": "",
+      "slug": "solar-power",
+      "confidence": 0.95,
+      "reason": "Generic energy topic, not a game",
+      "traffic": "100+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "jake weatherald": {
+      "status": "rejected",
+      "first_seen": "2026-12-05T07:43:51+00:00",
+      "game_name": "",
+      "slug": "jake-weatherald",
+      "confidence": 0.95,
+      "reason": "Cricket player, not a game",
+      "traffic": "100+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "bom": {
+      "status": "rejected",
+      "first_seen": "2026-12-05T07:43:51+00:00",
+      "game_name": "",
+      "slug": "bom",
+      "confidence": 0.9,
+      "reason": "Ambiguous news term, not a game",
+      "traffic": "2000+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "reko diq mine by barrick gold.": {
+      "status": "rejected",
+      "first_seen": "2026-12-05T07:43:51+00:00",
+      "game_name": "",
+      "slug": "reko-diq-mine-by-barrick-gold",
+      "confidence": 0.95,
+      "reason": "Mining news, not a game",
+      "traffic": "1000+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "fire weather warning": {
+      "status": "rejected",
+      "first_seen": "2026-12-05T07:43:51+00:00",
+      "game_name": "",
+      "slug": "fire-weather-warning",
+      "confidence": 0.98,
+      "reason": "Weather warning, not a game",
+      "traffic": "500+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "brisbane weather": {
+      "status": "rejected",
+      "first_seen": "2026-12-05T07:43:51+00:00",
+      "game_name": "",
+      "slug": "brisbane-weather",
+      "confidence": 0.98,
+      "reason": "Weather, not a game",
+      "traffic": "1000+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "tobey maguire": {
+      "status": "rejected",
+      "first_seen": "2026-12-05T07:43:51+00:00",
+      "game_name": "",
+      "slug": "tobey-maguire",
+      "confidence": 0.95,
+      "reason": "Actor, not a game",
+      "traffic": "100+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "game informer": {
+      "status": "rejected",
+      "first_seen": "2026-12-05T07:43:51+00:00",
+      "game_name": "",
+      "slug": "game-informer",
+      "confidence": 0.9,
+      "reason": "Gaming publication, not a game",
+      "traffic": "+450%",
+      "sources": [
+        "rising:game"
+      ]
+    },
+    "cool math game": {
+      "status": "rejected",
+      "first_seen": "2026-12-05T07:43:51+00:00",
+      "game_name": "",
+      "slug": "cool-math-game",
+      "confidence": 0.95,
+      "reason": "Generic phrase, not a specific game",
+      "traffic": "+100%",
+      "sources": [
+        "rising:game"
+      ]
+    },
+    "divinity": {
+      "status": "rejected",
+      "first_seen": "2026-12-05T07:43:51+00:00",
+      "game_name": "",
+      "slug": "divinity",
+      "confidence": 0.8,
+      "reason": "Generic/ambiguous, no specific new game identified",
+      "traffic": "+250%",
+      "sources": [
+        "rising:new game"
+      ]
+    },
+    "link start codes roblox": {
+      "status": "abandoned",
+      "first_seen": "2026-12-05T07:43:51+00:00",
+      "game_name": "Link Start",
+      "slug": "link-start",
+      "confidence": 0.8,
+      "reason": "已经火了 46 天，超过 30 天",
+      "traffic": "+600%",
+      "sources": [
+        "rising:roblox"
+      ],
+      "news": [],
+      "age_days": 46,
+      "age_measured": true
+    },
+    "link start codes": {
+      "status": "abandoned",
+      "first_seen": "2026-12-05T07:43:51+00:00",
+      "game_name": "Link Start",
+      "slug": "link-start",
+      "confidence": 0.8,
+      "reason": "已经火了 91 天，超过 30 天",
+      "traffic": "+600%",
+      "sources": [
+        "rising:roblox"
+      ],
+      "news": [],
+      "age_days": 91,
+      "age_measured": true
+    },
+    "free robux": {
+      "status": "rejected",
+      "first_seen": "2026-12-05T07:43:51+00:00",
+      "game_name": "",
+      "slug": "free-robux",
+      "confidence": 0.95,
+      "reason": "Generic/scam phrase, not a game",
+      "traffic": "+50%",
+      "sources": [
+        "rising:roblox"
+      ]
+    },
+    "fortnite": {
+      "status": "rejected",
+      "first_seen": "2026-12-05T07:43:51+00:00",
+      "game_name": "Fortnite",
+      "slug": "fortnite",
+      "confidence": 0.95,
+      "reason": "Big evergreen AAA franchise; no specific new release/mode spike.",
+      "traffic": "+40%",
+      "sources": [
+        "rising:roblox"
+      ]
+    },
+    "winter sale steam": {
+      "status": "rejected",
+      "first_seen": "2026-12-05T07:43:51+00:00",
+      "game_name": "",
+      "slug": "winter-sale-steam",
+      "confidence": 0.9,
+      "reason": "Generic store sale event, not a specific game.",
+      "traffic": "+70%",
+      "sources": [
+        "rising:steam"
+      ]
+    },
+    "geoguessr": {
+      "status": "rejected",
+      "first_seen": "2026-12-05T07:43:51+00:00",
+      "game_name": "GeoGuessr",
+      "slug": "geoguessr",
+      "confidence": 0.75,
+      "reason": "Established web game; no clear new/viral release.",
+      "traffic": "+40%",
+      "sources": [
+        "rising:unblocked games",
+        "rising:io games"
+      ]
+    },
+    "nitro type": {
+      "status": "rejected",
+      "first_seen": "2026-12-05T07:43:51+00:00",
+      "game_name": "Nitro Type",
+      "slug": "nitro-type",
+      "confidence": 0.75,
+      "reason": "Established web game; no clear new/viral release.",
+      "traffic": "+40%",
+      "sources": [
+        "rising:unblocked games"
+      ]
+    },
+    "snow rider": {
+      "status": "abandoned",
+      "first_seen": "2026-12-05T07:43:51+00:00",
+      "game_name": "Snow Rider 3D",
+      "slug": "snow-rider-3d",
+      "confidence": 0.85,
+      "reason": "已经火了 88 天，超过 30 天",
+      "traffic": "+70%",
+      "sources": [
+        "rising:io games"
+      ],
+      "news": [],
+      "age_days": 88,
+      "age_measured": true
     }
   },
   "domains": {
