@@ -27086,6 +27086,393 @@
       "news": [],
       "age_days": 88,
       "age_measured": true
+    },
+    "north texas football": {
+      "status": "rejected",
+      "first_seen": "2026-12-05T17:13:57+00:00",
+      "game_name": "",
+      "slug": "north-texas-football",
+      "confidence": 0.98,
+      "reason": "College football team/search, not a game",
+      "traffic": "500+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "druski netflix": {
+      "status": "rejected",
+      "first_seen": "2026-12-05T17:13:57+00:00",
+      "game_name": "",
+      "slug": "druski-netflix",
+      "confidence": 0.98,
+      "reason": "Celebrity/Netflix show, not a game",
+      "traffic": "500+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "villarreal - real sociedad": {
+      "status": "rejected",
+      "first_seen": "2026-12-05T17:13:57+00:00",
+      "game_name": "",
+      "slug": "villarreal-real-sociedad",
+      "confidence": 0.99,
+      "reason": "La Liga soccer match",
+      "traffic": "1000+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "villarreal vs real sociedad": {
+      "status": "rejected",
+      "first_seen": "2026-12-05T17:13:57+00:00",
+      "game_name": "",
+      "slug": "villarreal-vs-real-sociedad",
+      "confidence": 0.99,
+      "reason": "La Liga soccer match",
+      "traffic": "1000+",
+      "sources": [
+        "daily:US",
+        "daily:GB",
+        "daily:CA"
+      ]
+    },
+    "nvidia cofounder curtis priem sold shares": {
+      "status": "rejected",
+      "first_seen": "2026-12-05T17:13:57+00:00",
+      "game_name": "",
+      "slug": "nvidia-cofounder-curtis-priem-sold-shares",
+      "confidence": 0.99,
+      "reason": "Business/stock news, not a game",
+      "traffic": "1000+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "darian mensah": {
+      "status": "rejected",
+      "first_seen": "2026-12-05T17:13:57+00:00",
+      "game_name": "",
+      "slug": "darian-mensah",
+      "confidence": 0.98,
+      "reason": "College football player",
+      "traffic": "1000+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "matheus cunha": {
+      "status": "rejected",
+      "first_seen": "2026-12-05T17:13:57+00:00",
+      "game_name": "",
+      "slug": "matheus-cunha",
+      "confidence": 0.98,
+      "reason": "Soccer player",
+      "traffic": "500+",
+      "sources": [
+        "daily:US",
+        "daily:GB"
+      ]
+    },
+    "minneapolis": {
+      "status": "rejected",
+      "first_seen": "2026-12-05T17:13:57+00:00",
+      "game_name": "",
+      "slug": "minneapolis",
+      "confidence": 0.99,
+      "reason": "City/news term, not a game",
+      "traffic": "1000+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "cloud gaming": {
+      "status": "rejected",
+      "first_seen": "2026-12-05T17:13:57+00:00",
+      "game_name": "",
+      "slug": "cloud-gaming",
+      "confidence": 0.97,
+      "reason": "Generic gaming technology phrase",
+      "traffic": "500+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "mercer football": {
+      "status": "rejected",
+      "first_seen": "2026-12-05T17:13:57+00:00",
+      "game_name": "",
+      "slug": "mercer-football",
+      "confidence": 0.98,
+      "reason": "College football team/search",
+      "traffic": "200+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "worthing fc": {
+      "status": "rejected",
+      "first_seen": "2026-12-05T17:13:57+00:00",
+      "game_name": "",
+      "slug": "worthing-fc",
+      "confidence": 0.98,
+      "reason": "Soccer club",
+      "traffic": "100+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "brian madjo": {
+      "status": "rejected",
+      "first_seen": "2026-12-05T17:13:57+00:00",
+      "game_name": "",
+      "slug": "brian-madjo",
+      "confidence": 0.98,
+      "reason": "Soccer player",
+      "traffic": "1000+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "saracens vs northampton": {
+      "status": "rejected",
+      "first_seen": "2026-12-05T17:13:57+00:00",
+      "game_name": "",
+      "slug": "saracens-vs-northampton",
+      "confidence": 0.99,
+      "reason": "Rugby match",
+      "traffic": "500+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "bbc loses major sporting events": {
+      "status": "rejected",
+      "first_seen": "2026-12-05T17:13:57+00:00",
+      "game_name": "",
+      "slug": "bbc-loses-major-sporting-events",
+      "confidence": 0.99,
+      "reason": "Sports media news",
+      "traffic": "500+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "st. mirren vs hearts": {
+      "status": "rejected",
+      "first_seen": "2026-12-05T17:13:57+00:00",
+      "game_name": "",
+      "slug": "st-mirren-vs-hearts",
+      "confidence": 0.99,
+      "reason": "Scottish soccer match",
+      "traffic": "500+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "republic of ireland vs poland": {
+      "status": "rejected",
+      "first_seen": "2026-12-05T17:13:57+00:00",
+      "game_name": "",
+      "slug": "republic-of-ireland-vs-poland",
+      "confidence": 0.99,
+      "reason": "Women's soccer match",
+      "traffic": "200+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "celtic fixtures": {
+      "status": "rejected",
+      "first_seen": "2026-12-05T17:13:57+00:00",
+      "game_name": "",
+      "slug": "celtic-fixtures",
+      "confidence": 0.98,
+      "reason": "Soccer team fixtures",
+      "traffic": "500+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "hull fc": {
+      "status": "rejected",
+      "first_seen": "2026-12-05T17:13:57+00:00",
+      "game_name": "",
+      "slug": "hull-fc",
+      "confidence": 0.98,
+      "reason": "Rugby league club",
+      "traffic": "200+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "canada": {
+      "status": "rejected",
+      "first_seen": "2026-12-05T17:13:57+00:00",
+      "game_name": "",
+      "slug": "canada",
+      "confidence": 0.99,
+      "reason": "Country/news term",
+      "traffic": "500+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "druski": {
+      "status": "rejected",
+      "first_seen": "2026-12-05T17:13:57+00:00",
+      "game_name": "",
+      "slug": "druski",
+      "confidence": 0.98,
+      "reason": "Celebrity, not a game",
+      "traffic": "200+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "gsoc 2026": {
+      "status": "rejected",
+      "first_seen": "2026-12-05T17:13:57+00:00",
+      "game_name": "",
+      "slug": "gsoc-2026",
+      "confidence": 0.98,
+      "reason": "Curling event",
+      "traffic": "100+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "celtic vs st. johnstone": {
+      "status": "rejected",
+      "first_seen": "2026-12-05T17:13:57+00:00",
+      "game_name": "",
+      "slug": "celtic-vs-st-johnstone",
+      "confidence": 0.99,
+      "reason": "Scottish soccer match",
+      "traffic": "100+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "manu": {
+      "status": "rejected",
+      "first_seen": "2026-12-05T17:13:57+00:00",
+      "game_name": "",
+      "slug": "manu",
+      "confidence": 0.9,
+      "reason": "Likely Manchester United reference, not a game",
+      "traffic": "100+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "uran satybaldiev": {
+      "status": "rejected",
+      "first_seen": "2026-12-05T17:13:57+00:00",
+      "game_name": "",
+      "slug": "uran-satybaldiev",
+      "confidence": 0.98,
+      "reason": "UFC fighter",
+      "traffic": "100+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "epicgames": {
+      "status": "rejected",
+      "first_seen": "2026-12-05T17:13:57+00:00",
+      "game_name": "",
+      "slug": "epicgames",
+      "confidence": 0.9,
+      "reason": "Generic Epic Games Store/platform term, not a specific game",
+      "traffic": "100+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "wolves vs southampton": {
+      "status": "rejected",
+      "first_seen": "2026-12-05T17:13:57+00:00",
+      "game_name": "",
+      "slug": "wolves-vs-southampton",
+      "confidence": 0.99,
+      "reason": "Soccer match",
+      "traffic": "100+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "pavel andrusca": {
+      "status": "rejected",
+      "first_seen": "2026-12-05T17:13:57+00:00",
+      "game_name": "",
+      "slug": "pavel-andrusca",
+      "confidence": 0.98,
+      "reason": "UFC fighter",
+      "traffic": "200+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "norwich city vs wrexham": {
+      "status": "rejected",
+      "first_seen": "2026-12-05T17:13:57+00:00",
+      "game_name": "",
+      "slug": "norwich-city-vs-wrexham",
+      "confidence": 0.99,
+      "reason": "Soccer match",
+      "traffic": "200+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "israel adesanya": {
+      "status": "rejected",
+      "first_seen": "2026-12-05T17:13:57+00:00",
+      "game_name": "",
+      "slug": "israel-adesanya",
+      "confidence": 0.98,
+      "reason": "UFC fighter",
+      "traffic": "100+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "premier league games": {
+      "status": "rejected",
+      "first_seen": "2026-12-05T17:13:57+00:00",
+      "game_name": "",
+      "slug": "premier-league-games",
+      "confidence": 0.99,
+      "reason": "Soccer league fixtures, generic sports term",
+      "traffic": "500+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "bournemouth vs hull": {
+      "status": "rejected",
+      "first_seen": "2026-12-05T17:13:57+00:00",
+      "game_name": "",
+      "slug": "bournemouth-vs-hull",
+      "confidence": 0.99,
+      "reason": "Soccer match",
+      "traffic": "500+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "pl": {
+      "status": "rejected",
+      "first_seen": "2026-12-05T17:13:57+00:00",
+      "game_name": "",
+      "slug": "pl",
+      "confidence": 0.9,
+      "reason": "Ambiguous abbreviation, likely Premier League/sports",
+      "traffic": "200+",
+      "sources": [
+        "daily:AU"
+      ]
     }
   },
   "domains": {
