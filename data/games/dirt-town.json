@@ -1,0 +1,147 @@
+{
+  "slug": "dirt-town",
+  "game_name": "Dirt Town",
+  "keyword": "dirt town steam",
+  "created_at": "2026-12-06T13:35:33+00:00",
+  "links": [
+    {
+      "label": "Steam store",
+      "url": "https://store.steampowered.com/app/5275590/"
+    }
+  ],
+  "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5275590/d94a07a1f6798bd0dfda188926617b9156889f25/header.jpg?t=1796392453",
+  "videos": [
+    {
+      "id": "X-wlPQNcG0M",
+      "title": "Dirt Town: All Vehicles, Maps & Performance...",
+      "channel": "TeleMenace"
+    },
+    {
+      "id": "sURwwKTlc_k",
+      "title": "Pushing Down Our First Ramp In Early Access - Dirt Town #1 Early Access",
+      "channel": "Britto"
+    },
+    {
+      "id": "7GFk2ma7hpc",
+      "title": "Dirt Town – 10 TIPS to START the RIGHT WAY!",
+      "channel": "Game Launch Central"
+    }
+  ],
+  "news": [],
+  "page": {
+    "title": "Dirt Town: Early Access Heavy Machinery Sandbox",
+    "meta_description": "Dirt Town is an Early Access physics sandbox where you drive heavy machinery, move dirt, build roads and race with up to four players.",
+    "tagline": "Push dirt, fell trees and reshape the land with heavy machinery in a persistent multiplayer sandbox.",
+    "overview": [
+      "Dirt Town is an Early Access indie simulation game from Skyturns. You drive heavy machinery and move dirt to create roads, fell trees, shift rocks, haul gravel and dig ditches. The Steam page describes it as a sandbox with multiplayer for up to four players, where missions and resource harvesting earn money for better machines.",
+      "The terrain is built around persistent deformation: the whole map is one simulation, and what you do stays in your save. You can plow, dig and stack material anywhere, with different materials layered on top of each other—sand behaves differently from clay in every way—and moisture affects grip and dirt movement. Water flows, rain creates creeks and puddles, and rocks and trees interact with dirt and vehicles.",
+      "The Early Access launch includes a mining-focused map with side missions. Day-one coverage lists nine vehicles and attachments, the Flower Hill demo map and the larger Valley map, where jobs include hauling ironstone, recovering a stranded excavator and draining a swamp to reach quartz. A compactor helps keep roads from turning into tire ruts, and the map editor is also covered."
+    ],
+    "facts": [
+      {
+        "label": "Developer",
+        "value": "Skyturns"
+      },
+      {
+        "label": "Publisher",
+        "value": "Skyturns"
+      },
+      {
+        "label": "Platforms",
+        "value": "Windows, macOS"
+      },
+      {
+        "label": "Release",
+        "value": "4 Dec 2026 (Early Access)"
+      },
+      {
+        "label": "Genre",
+        "value": "Indie, Simulation"
+      },
+      {
+        "label": "Price",
+        "value": "19,59€"
+      },
+      {
+        "label": "Multiplayer",
+        "value": "Up to four players"
+      },
+      {
+        "label": "Vehicles",
+        "value": "Nine vehicles in the Early Access build"
+      },
+      {
+        "label": "Maps",
+        "value": "Flower Hill demo map and Valley"
+      },
+      {
+        "label": "Map editor",
+        "value": "Yes, covered in Early Access footage"
+      },
+      {
+        "label": "Peripherals",
+        "value": "Gamepads, joysticks and wheels supported"
+      }
+    ],
+    "how_to_play": [
+      "Configure your controls before you start digging.",
+      "Start with the bulldozer/dozer, then bring in other machines in stages as the job changes.",
+      "Use the dozer’s auto-leveling system for slopes and curves; set stakes when you need accurate ramps or roads.",
+      "Dig, plow and stack material anywhere on the map; use the hitch and attachment system to swap tools.",
+      "Complete missions and harvest resources to earn money, then buy better machines, conveyors and a compactor.",
+      "Use chains for towing, get out on foot to climb terrain or machines, drill rocks to hook them, and crush trees and brush.",
+      "In multiplayer, build a dirt bike track and race with friends, or tackle hauling and recovery jobs together."
+    ],
+    "controls": [],
+    "tips": [
+      "Configure controls before digging.",
+      "Start with the bulldozer.",
+      "Use the auto-leveling system on the bulldozer.",
+      "Activate Float mode for finishing work.",
+      "Use stakes to create accurate ramps and roads.",
+      "Respect real dirt physics.",
+      "Combine machines in stages.",
+      "Take advantage of the real hitch and attachment system.",
+      "Pay attention to moisture and water.",
+      "Don’t rush to finish missions."
+    ],
+    "faq": [
+      {
+        "q": "Is Dirt Town in Early Access?",
+        "a": "Yes. Steam lists it as Early Access, and day-one coverage on 4 Dec 2026 describes the Early Access build."
+      },
+      {
+        "q": "How much does Dirt Town cost?",
+        "a": "Steam lists Dirt Town at 19,59€."
+      },
+      {
+        "q": "What platforms is Dirt Town on?",
+        "a": "Windows and macOS."
+      },
+      {
+        "q": "Does Dirt Town have multiplayer?",
+        "a": "Yes, multiplayer supports up to four players."
+      },
+      {
+        "q": "Who develops Dirt Town?",
+        "a": "Skyturns develops and publishes it."
+      },
+      {
+        "q": "Can you build and race on a dirt bike track?",
+        "a": "Yes. The Steam page says you can build a race track for the dirt bike and race it with friends."
+      },
+      {
+        "q": "Does Dirt Town have a map editor?",
+        "a": "Early Access coverage mentions a map editor; the game also includes the Flower Hill demo map and the larger Valley map."
+      },
+      {
+        "q": "What vehicles are in the Early Access build?",
+        "a": "Day-one coverage says the Early Access build has nine vehicles with attachments."
+      },
+      {
+        "q": "Does Dirt Town support wheels and joysticks?",
+        "a": "Steam says it supports most peripherals from gamepads to joysticks and wheels."
+      }
+    ]
+  }
+}

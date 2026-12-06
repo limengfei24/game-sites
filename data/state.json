@@ -27875,7 +27875,7 @@
       "age_measured": true
     },
     "dirt town steam": {
-      "status": "candidate",
+      "status": "live",
       "first_seen": "2026-12-06T01:42:03+00:00",
       "game_name": "Dirt Town",
       "slug": "dirt-town",
@@ -27885,7 +27885,17 @@
       "sources": [
         "rising:steam"
       ],
-      "news": []
+      "news": [],
+      "age_days": 2,
+      "age_measured": true,
+      "competitors": {
+        "pages": 0,
+        "dedicated": 1,
+        "oldest_days": null
+      },
+      "built_at": "2026-12-06T13:35:33+00:00",
+      "url": "https://dirt-town.many.pw/",
+      "live_at": "2026-12-06T13:35:33+00:00"
     },
     "classroom 6": {
       "status": "rejected",
@@ -27910,6 +27920,565 @@
       "sources": [
         "rising:io games"
       ]
+    },
+    "everton vs fulham": {
+      "status": "rejected",
+      "first_seen": "2026-12-06T13:29:13+00:00",
+      "game_name": "",
+      "slug": "everton-vs-fulham",
+      "confidence": 0.99,
+      "reason": "Premier League match",
+      "traffic": "500+",
+      "sources": [
+        "daily:US",
+        "daily:GB"
+      ]
+    },
+    "newcastle vs sunderland": {
+      "status": "rejected",
+      "first_seen": "2026-12-06T13:29:13+00:00",
+      "game_name": "",
+      "slug": "newcastle-vs-sunderland",
+      "confidence": 0.99,
+      "reason": "Premier League match",
+      "traffic": "500+",
+      "sources": [
+        "daily:US",
+        "daily:AU"
+      ]
+    },
+    "oprah winfrey": {
+      "status": "rejected",
+      "first_seen": "2026-12-06T13:29:13+00:00",
+      "game_name": "",
+      "slug": "oprah-winfrey",
+      "confidence": 0.99,
+      "reason": "Celebrity news",
+      "traffic": "200+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "ajax vs utrecht": {
+      "status": "rejected",
+      "first_seen": "2026-12-06T13:29:13+00:00",
+      "game_name": "",
+      "slug": "ajax-vs-utrecht",
+      "confidence": 0.99,
+      "reason": "Eredivisie match",
+      "traffic": "200+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "marshals": {
+      "status": "rejected",
+      "first_seen": "2026-12-06T13:29:13+00:00",
+      "game_name": "",
+      "slug": "marshals",
+      "confidence": 0.98,
+      "reason": "TV show",
+      "traffic": "200+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "is devonta smith playing this week": {
+      "status": "rejected",
+      "first_seen": "2026-12-06T13:29:13+00:00",
+      "game_name": "",
+      "slug": "is-devonta-smith-playing-this-week",
+      "confidence": 0.99,
+      "reason": "NFL player injury",
+      "traffic": "100+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "vandalism": {
+      "status": "rejected",
+      "first_seen": "2026-12-06T13:29:13+00:00",
+      "game_name": "",
+      "slug": "vandalism",
+      "confidence": 0.98,
+      "reason": "Generic news phrase",
+      "traffic": "100+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "kara swisher": {
+      "status": "rejected",
+      "first_seen": "2026-12-06T13:29:13+00:00",
+      "game_name": "",
+      "slug": "kara-swisher",
+      "confidence": 0.99,
+      "reason": "Journalist/celebrity",
+      "traffic": "100+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "bucs game today": {
+      "status": "rejected",
+      "first_seen": "2026-12-06T13:29:13+00:00",
+      "game_name": "",
+      "slug": "bucs-game-today",
+      "confidence": 0.98,
+      "reason": "NFL match search",
+      "traffic": "100+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "osasuna vs elche": {
+      "status": "rejected",
+      "first_seen": "2026-12-06T13:29:13+00:00",
+      "game_name": "",
+      "slug": "osasuna-vs-elche",
+      "confidence": 0.99,
+      "reason": "La Liga match",
+      "traffic": "200+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "euro paper ajp ltd administration": {
+      "status": "rejected",
+      "first_seen": "2026-12-06T13:29:13+00:00",
+      "game_name": "",
+      "slug": "euro-paper-ajp-ltd-administration",
+      "confidence": 0.99,
+      "reason": "Business news",
+      "traffic": "500+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "beşiktaş vs samsunspor": {
+      "status": "rejected",
+      "first_seen": "2026-12-06T13:29:13+00:00",
+      "game_name": "",
+      "slug": "besiktas-vs-samsunspor",
+      "confidence": 0.99,
+      "reason": "Süper Lig match",
+      "traffic": "200+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "arvid lindblad": {
+      "status": "rejected",
+      "first_seen": "2026-12-06T13:29:13+00:00",
+      "game_name": "",
+      "slug": "arvid-lindblad",
+      "confidence": 0.99,
+      "reason": "F1 driver",
+      "traffic": "200+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "pne": {
+      "status": "rejected",
+      "first_seen": "2026-12-06T13:29:13+00:00",
+      "game_name": "",
+      "slug": "pne",
+      "confidence": 0.97,
+      "reason": "Preston North End football",
+      "traffic": "200+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "orlando bloom": {
+      "status": "rejected",
+      "first_seen": "2026-12-06T13:29:13+00:00",
+      "game_name": "",
+      "slug": "orlando-bloom",
+      "confidence": 0.99,
+      "reason": "Celebrity news",
+      "traffic": "500+",
+      "sources": [
+        "daily:GB",
+        "daily:AU"
+      ]
+    },
+    "anthony joshua 2024 heavyweight loss dubois": {
+      "status": "rejected",
+      "first_seen": "2026-12-06T13:29:13+00:00",
+      "game_name": "",
+      "slug": "anthony-joshua-2024-heavyweight-loss-dubois",
+      "confidence": 0.99,
+      "reason": "Boxing news",
+      "traffic": "200+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "death notice": {
+      "status": "rejected",
+      "first_seen": "2026-12-06T13:29:13+00:00",
+      "game_name": "",
+      "slug": "death-notice",
+      "confidence": 0.99,
+      "reason": "Generic obituary phrase",
+      "traffic": "200+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "f1": {
+      "status": "rejected",
+      "first_seen": "2026-12-06T13:29:13+00:00",
+      "game_name": "",
+      "slug": "f1",
+      "confidence": 0.99,
+      "reason": "Formula 1 racing",
+      "traffic": "2000+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "san antonio": {
+      "status": "rejected",
+      "first_seen": "2026-12-06T13:29:13+00:00",
+      "game_name": "",
+      "slug": "san-antonio",
+      "confidence": 0.95,
+      "reason": "Marathon/city news",
+      "traffic": "100+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "contravention": {
+      "status": "rejected",
+      "first_seen": "2026-12-06T13:29:13+00:00",
+      "game_name": "",
+      "slug": "contravention",
+      "confidence": 0.98,
+      "reason": "Generic traffic fine news",
+      "traffic": "100+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "carte d'invalidité": {
+      "status": "rejected",
+      "first_seen": "2026-12-06T13:29:13+00:00",
+      "game_name": "",
+      "slug": "carte-d-invalidite",
+      "confidence": 0.99,
+      "reason": "Disability card news",
+      "traffic": "200+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "valencia marathon results": {
+      "status": "rejected",
+      "first_seen": "2026-12-06T13:29:13+00:00",
+      "game_name": "",
+      "slug": "valencia-marathon-results",
+      "confidence": 0.99,
+      "reason": "Marathon results",
+      "traffic": "500+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "ukraine": {
+      "status": "rejected",
+      "first_seen": "2026-12-06T13:29:13+00:00",
+      "game_name": "",
+      "slug": "ukraine",
+      "confidence": 0.99,
+      "reason": "Geopolitical news",
+      "traffic": "2000+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "hugo giroux": {
+      "status": "rejected",
+      "first_seen": "2026-12-06T13:29:13+00:00",
+      "game_name": "",
+      "slug": "hugo-giroux",
+      "confidence": 0.98,
+      "reason": "Celebrity/personal news",
+      "traffic": "200+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "kayo sports": {
+      "status": "rejected",
+      "first_seen": "2026-12-06T13:29:13+00:00",
+      "game_name": "",
+      "slug": "kayo-sports",
+      "confidence": 0.98,
+      "reason": "Sports streaming service",
+      "traffic": "100+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "burnley vs preston": {
+      "status": "rejected",
+      "first_seen": "2026-12-06T13:29:13+00:00",
+      "game_name": "",
+      "slug": "burnley-vs-preston",
+      "confidence": 0.99,
+      "reason": "Championship match",
+      "traffic": "100+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "kerala blasters vs churchill brothers": {
+      "status": "rejected",
+      "first_seen": "2026-12-06T13:29:13+00:00",
+      "game_name": "",
+      "slug": "kerala-blasters-vs-churchill-brothers",
+      "confidence": 0.99,
+      "reason": "Indian Super League match",
+      "traffic": "100+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "round the clock us trading": {
+      "status": "rejected",
+      "first_seen": "2026-12-06T13:29:13+00:00",
+      "game_name": "",
+      "slug": "round-the-clock-us-trading",
+      "confidence": 0.99,
+      "reason": "Financial trading news",
+      "traffic": "200+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "f2 standings": {
+      "status": "rejected",
+      "first_seen": "2026-12-06T13:29:13+00:00",
+      "game_name": "",
+      "slug": "f2-standings",
+      "confidence": 0.98,
+      "reason": "Formula 2 standings",
+      "traffic": "100+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "chaz mostert": {
+      "status": "rejected",
+      "first_seen": "2026-12-06T13:29:13+00:00",
+      "game_name": "",
+      "slug": "chaz-mostert",
+      "confidence": 0.99,
+      "reason": "Motorsport driver",
+      "traffic": "1000+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "dune": {
+      "status": "rejected",
+      "first_seen": "2026-12-06T13:29:13+00:00",
+      "game_name": "",
+      "slug": "dune",
+      "confidence": 0.98,
+      "reason": "Movie/franchise news",
+      "traffic": "500+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "gamestop game informer vault auction": {
+      "status": "rejected",
+      "first_seen": "2026-12-06T13:29:13+00:00",
+      "game_name": "",
+      "slug": "gamestop-game-informer-vault-auction",
+      "confidence": 0.95,
+      "reason": "Retail/auction news, not a game",
+      "traffic": "+3500%",
+      "sources": [
+        "rising:game"
+      ]
+    },
+    "drift boss game": {
+      "status": "candidate",
+      "first_seen": "2026-12-06T13:29:13+00:00",
+      "game_name": "Drift Boss",
+      "slug": "drift-boss",
+      "confidence": 0.85,
+      "reason": "Specific web game",
+      "traffic": "+110%",
+      "sources": [
+        "rising:game"
+      ],
+      "news": []
+    },
+    "epic games server status": {
+      "status": "rejected",
+      "first_seen": "2026-12-06T13:29:13+00:00",
+      "game_name": "",
+      "slug": "epic-games-server-status",
+      "confidence": 0.98,
+      "reason": "Platform status, not a game",
+      "traffic": "+750%",
+      "sources": [
+        "rising:games"
+      ]
+    },
+    "new cyberpunk game 2027 launch": {
+      "status": "rejected",
+      "first_seen": "2026-12-06T13:29:13+00:00",
+      "game_name": "",
+      "slug": "new-cyberpunk-game-2027-launch",
+      "confidence": 0.95,
+      "reason": "Rumor/AAA franchise news",
+      "traffic": "+12050%",
+      "sources": [
+        "rising:new game"
+      ]
+    },
+    "rocksteady new batman game 2028": {
+      "status": "rejected",
+      "first_seen": "2026-12-06T13:29:13+00:00",
+      "game_name": "",
+      "slug": "rocksteady-new-batman-game-2028",
+      "confidence": 0.95,
+      "reason": "Rumor/AAA franchise news",
+      "traffic": "+8950%",
+      "sources": [
+        "rising:new game"
+      ]
+    },
+    "dressmaker new game plus": {
+      "status": "abandoned",
+      "first_seen": "2026-12-06T13:29:13+00:00",
+      "game_name": "Dressmaker",
+      "slug": "dressmaker",
+      "confidence": 0.6,
+      "reason": "已经火了 75 天，超过 30 天",
+      "traffic": "+1900%",
+      "sources": [
+        "rising:new game"
+      ],
+      "news": [],
+      "age_days": 75,
+      "age_measured": true
+    },
+    "divinity new game": {
+      "status": "rejected",
+      "first_seen": "2026-12-06T13:29:13+00:00",
+      "game_name": "",
+      "slug": "divinity-new-game",
+      "confidence": 0.8,
+      "reason": "Generic/upcoming franchise search",
+      "traffic": "+350%",
+      "sources": [
+        "rising:new game"
+      ]
+    },
+    "new wow game": {
+      "status": "rejected",
+      "first_seen": "2026-12-06T13:29:13+00:00",
+      "game_name": "",
+      "slug": "new-wow-game",
+      "confidence": 0.9,
+      "reason": "Evergreen/Blizzard franchise search",
+      "traffic": "+60%",
+      "sources": [
+        "rising:new game"
+      ]
+    },
+    "codes for snipe for animals roblox": {
+      "status": "abandoned",
+      "first_seen": "2026-12-06T13:29:13+00:00",
+      "game_name": "Snipe for Animals",
+      "slug": "snipe-for-animals",
+      "confidence": 0.82,
+      "reason": "已经火了 76 天，超过 30 天",
+      "traffic": "+1000%",
+      "sources": [
+        "rising:roblox"
+      ],
+      "news": [],
+      "age_days": 76,
+      "age_measured": true
+    },
+    "link start roblox codes": {
+      "status": "abandoned",
+      "first_seen": "2026-12-06T13:29:13+00:00",
+      "game_name": "Link Start",
+      "slug": "link-start",
+      "confidence": 0.82,
+      "reason": "已经火了 91 天，超过 30 天",
+      "traffic": "+1000%",
+      "sources": [
+        "rising:roblox"
+      ],
+      "news": [],
+      "age_days": 91,
+      "age_measured": true
+    },
+    "voxel gun codes roblox": {
+      "status": "abandoned",
+      "first_seen": "2026-12-06T13:29:13+00:00",
+      "game_name": "Voxel Gun",
+      "slug": "voxel-gun",
+      "confidence": 0.82,
+      "reason": "已经火了 85 天，超过 30 天",
+      "traffic": "+800%",
+      "sources": [
+        "rising:roblox"
+      ],
+      "news": [],
+      "age_days": 85,
+      "age_measured": true
+    },
+    "steam & drops": {
+      "status": "rejected",
+      "first_seen": "2026-12-06T13:29:13+00:00",
+      "game_name": "",
+      "slug": "steam-drops",
+      "confidence": 0.9,
+      "reason": "Generic Steam/drops phrase, not a specific game",
+      "traffic": "+27000%",
+      "sources": [
+        "rising:steam"
+      ]
+    },
+    "new free games on steam": {
+      "status": "rejected",
+      "first_seen": "2026-12-06T13:29:13+00:00",
+      "game_name": "",
+      "slug": "new-free-games-on-steam",
+      "confidence": 0.95,
+      "reason": "Generic phrase, not a specific game",
+      "traffic": "+110%",
+      "sources": [
+        "rising:steam"
+      ]
+    },
+    "duckmath": {
+      "status": "abandoned",
+      "first_seen": "2026-12-06T13:29:13+00:00",
+      "game_name": "DuckMath",
+      "slug": "duckmath",
+      "confidence": 0.6,
+      "reason": "已经火了 89 天，超过 30 天",
+      "traffic": "+22350%",
+      "sources": [
+        "rising:io games"
+      ],
+      "news": [],
+      "age_days": 89,
+      "age_measured": true
     }
   },
   "domains": {
