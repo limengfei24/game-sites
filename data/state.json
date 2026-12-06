@@ -28310,17 +28310,19 @@
       ]
     },
     "drift boss game": {
-      "status": "candidate",
+      "status": "abandoned",
       "first_seen": "2026-12-06T13:29:13+00:00",
       "game_name": "Drift Boss",
       "slug": "drift-boss",
       "confidence": 0.85,
-      "reason": "Specific web game",
+      "reason": "已经火了 89 天，超过 30 天",
       "traffic": "+110%",
       "sources": [
         "rising:game"
       ],
-      "news": []
+      "news": [],
+      "age_days": 89,
+      "age_measured": true
     },
     "epic games server status": {
       "status": "rejected",
@@ -28480,6 +28482,575 @@
       "news": [],
       "age_days": 89,
       "age_measured": true
+    },
+    "arnold schwarzenegger": {
+      "status": "rejected",
+      "first_seen": "2026-12-06T22:48:17+00:00",
+      "game_name": "",
+      "slug": "arnold-schwarzenegger",
+      "confidence": 0.98,
+      "reason": "Celebrity/entertainment news, not a game.",
+      "traffic": "5000+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "penguins": {
+      "status": "rejected",
+      "first_seen": "2026-12-06T22:48:17+00:00",
+      "game_name": "",
+      "slug": "penguins",
+      "confidence": 0.97,
+      "reason": "NHL team/sports news.",
+      "traffic": "1000+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "china": {
+      "status": "rejected",
+      "first_seen": "2026-12-06T22:48:17+00:00",
+      "game_name": "",
+      "slug": "china",
+      "confidence": 0.99,
+      "reason": "Generic geopolitical news term.",
+      "traffic": "1000+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "courtland sutton": {
+      "status": "rejected",
+      "first_seen": "2026-12-06T22:48:17+00:00",
+      "game_name": "",
+      "slug": "courtland-sutton",
+      "confidence": 0.98,
+      "reason": "NFL athlete, not a game.",
+      "traffic": "500+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "mack hollins": {
+      "status": "rejected",
+      "first_seen": "2026-12-06T22:48:17+00:00",
+      "game_name": "",
+      "slug": "mack-hollins",
+      "confidence": 0.98,
+      "reason": "NFL athlete, not a game.",
+      "traffic": "500+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "is there a tornado near me": {
+      "status": "rejected",
+      "first_seen": "2026-12-06T22:48:17+00:00",
+      "game_name": "",
+      "slug": "is-there-a-tornado-near-me",
+      "confidence": 0.99,
+      "reason": "Weather query, not a game.",
+      "traffic": "500+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "jalen carter": {
+      "status": "rejected",
+      "first_seen": "2026-12-06T22:48:17+00:00",
+      "game_name": "",
+      "slug": "jalen-carter",
+      "confidence": 0.98,
+      "reason": "NFL athlete, not a game.",
+      "traffic": "2000+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "pat bryant": {
+      "status": "rejected",
+      "first_seen": "2026-12-06T22:48:17+00:00",
+      "game_name": "",
+      "slug": "pat-bryant",
+      "confidence": 0.98,
+      "reason": "NFL athlete, not a game.",
+      "traffic": "1000+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "the motley fool": {
+      "status": "rejected",
+      "first_seen": "2026-12-06T22:48:17+00:00",
+      "game_name": "",
+      "slug": "the-motley-fool",
+      "confidence": 0.99,
+      "reason": "Finance/investing brand, not a game.",
+      "traffic": "500+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "gta 6 release impact on steam": {
+      "status": "rejected",
+      "first_seen": "2026-12-06T22:48:17+00:00",
+      "game_name": "",
+      "slug": "gta-6-release-impact-on-steam",
+      "confidence": 0.95,
+      "reason": "AAA GTA news/industry analysis, not a small game term.",
+      "traffic": "500+",
+      "sources": [
+        "daily:US",
+        "rising:steam"
+      ]
+    },
+    "conor coady": {
+      "status": "rejected",
+      "first_seen": "2026-12-06T22:48:17+00:00",
+      "game_name": "",
+      "slug": "conor-coady",
+      "confidence": 0.98,
+      "reason": "Footballer, not a game.",
+      "traffic": "200+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "i'm a celeb": {
+      "status": "rejected",
+      "first_seen": "2026-12-06T22:48:17+00:00",
+      "game_name": "",
+      "slug": "i-m-a-celeb",
+      "confidence": 0.99,
+      "reason": "TV reality show, not a game.",
+      "traffic": "2000+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "drake maye": {
+      "status": "rejected",
+      "first_seen": "2026-12-06T22:48:17+00:00",
+      "game_name": "",
+      "slug": "drake-maye",
+      "confidence": 0.98,
+      "reason": "NFL athlete, not a game.",
+      "traffic": "100+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "sonni pacheco": {
+      "status": "rejected",
+      "first_seen": "2026-12-06T22:48:17+00:00",
+      "game_name": "",
+      "slug": "sonni-pacheco",
+      "confidence": 0.98,
+      "reason": "Celebrity/TV personality, not a game.",
+      "traffic": "100+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "atlético madrid vs real betis standings": {
+      "status": "rejected",
+      "first_seen": "2026-12-06T22:48:17+00:00",
+      "game_name": "",
+      "slug": "atletico-madrid-vs-real-betis-standings",
+      "confidence": 0.99,
+      "reason": "Football match/standings, not a game.",
+      "traffic": "5000+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "de zerbi touchline celebration apology": {
+      "status": "rejected",
+      "first_seen": "2026-12-06T22:48:17+00:00",
+      "game_name": "",
+      "slug": "de-zerbi-touchline-celebration-apology",
+      "confidence": 0.99,
+      "reason": "Football manager news, not a game.",
+      "traffic": "2000+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "antony": {
+      "status": "rejected",
+      "first_seen": "2026-12-06T22:48:17+00:00",
+      "game_name": "",
+      "slug": "antony",
+      "confidence": 0.9,
+      "reason": "Ambiguous, but news context points to footballer/celebrity.",
+      "traffic": "200+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "panettone": {
+      "status": "rejected",
+      "first_seen": "2026-12-06T22:48:17+00:00",
+      "game_name": "",
+      "slug": "panettone",
+      "confidence": 0.99,
+      "reason": "Food/holiday query, not a game.",
+      "traffic": "100+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "charles leclerc lewis hamilton abu dhabi": {
+      "status": "rejected",
+      "first_seen": "2026-12-06T22:48:17+00:00",
+      "game_name": "",
+      "slug": "charles-leclerc-lewis-hamilton-abu-dhabi",
+      "confidence": 0.99,
+      "reason": "Formula 1 sports news, not a game.",
+      "traffic": "100+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "sénateurs d'ottawa": {
+      "status": "rejected",
+      "first_seen": "2026-12-06T22:48:17+00:00",
+      "game_name": "",
+      "slug": "senateurs-d-ottawa",
+      "confidence": 0.98,
+      "reason": "NHL team/sports news.",
+      "traffic": "200+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "magic vs cavaliers": {
+      "status": "rejected",
+      "first_seen": "2026-12-06T22:48:17+00:00",
+      "game_name": "",
+      "slug": "magic-vs-cavaliers",
+      "confidence": 0.98,
+      "reason": "NBA matchup, not a game.",
+      "traffic": "200+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "kevin godley": {
+      "status": "rejected",
+      "first_seen": "2026-12-06T22:48:17+00:00",
+      "game_name": "",
+      "slug": "kevin-godley",
+      "confidence": 0.98,
+      "reason": "Musician/obituary news, not a game.",
+      "traffic": "100+",
+      "sources": [
+        "daily:CA",
+        "daily:AU"
+      ]
+    },
+    "julia roberts": {
+      "status": "rejected",
+      "first_seen": "2026-12-06T22:48:17+00:00",
+      "game_name": "",
+      "slug": "julia-roberts",
+      "confidence": 0.99,
+      "reason": "Celebrity/movie news, not a game.",
+      "traffic": "100+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "sergey brin": {
+      "status": "rejected",
+      "first_seen": "2026-12-06T22:48:17+00:00",
+      "game_name": "",
+      "slug": "sergey-brin",
+      "confidence": 0.99,
+      "reason": "Tech/business figure, not a game.",
+      "traffic": "100+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "oil kings": {
+      "status": "rejected",
+      "first_seen": "2026-12-06T22:48:17+00:00",
+      "game_name": "",
+      "slug": "oil-kings",
+      "confidence": 0.95,
+      "reason": "Hockey team/sports news.",
+      "traffic": "100+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "space weapon": {
+      "status": "rejected",
+      "first_seen": "2026-12-06T22:48:17+00:00",
+      "game_name": "",
+      "slug": "space-weapon",
+      "confidence": 0.99,
+      "reason": "Defense/space news, not a game.",
+      "traffic": "200+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "jonathan david": {
+      "status": "rejected",
+      "first_seen": "2026-12-06T22:48:17+00:00",
+      "game_name": "",
+      "slug": "jonathan-david",
+      "confidence": 0.98,
+      "reason": "Footballer, not a game.",
+      "traffic": "100+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "australia cold front temperature drop": {
+      "status": "rejected",
+      "first_seen": "2026-12-06T22:48:17+00:00",
+      "game_name": "",
+      "slug": "australia-cold-front-temperature-drop",
+      "confidence": 0.99,
+      "reason": "Weather query, not a game.",
+      "traffic": "100+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "knicks vs wizards": {
+      "status": "rejected",
+      "first_seen": "2026-12-06T22:48:17+00:00",
+      "game_name": "",
+      "slug": "knicks-vs-wizards",
+      "confidence": 0.98,
+      "reason": "NBA matchup, not a game.",
+      "traffic": "200+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "brisbane news": {
+      "status": "rejected",
+      "first_seen": "2026-12-06T22:48:17+00:00",
+      "game_name": "",
+      "slug": "brisbane-news",
+      "confidence": 0.99,
+      "reason": "Local news, not a game.",
+      "traffic": "100+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "silo": {
+      "status": "rejected",
+      "first_seen": "2026-12-06T22:48:17+00:00",
+      "game_name": "",
+      "slug": "silo",
+      "confidence": 0.95,
+      "reason": "TV/streaming show, not a game.",
+      "traffic": "100+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "2026 australian open golf prize money": {
+      "status": "rejected",
+      "first_seen": "2026-12-06T22:48:17+00:00",
+      "game_name": "",
+      "slug": "2026-australian-open-golf-prize-money",
+      "confidence": 0.99,
+      "reason": "Golf sports query, not a game.",
+      "traffic": "10000+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "scarlett johansson": {
+      "status": "rejected",
+      "first_seen": "2026-12-06T22:48:17+00:00",
+      "game_name": "",
+      "slug": "scarlett-johansson",
+      "confidence": 0.99,
+      "reason": "Celebrity/movie news, not a game.",
+      "traffic": "200+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "recreational vehicle": {
+      "status": "rejected",
+      "first_seen": "2026-12-06T22:48:17+00:00",
+      "game_name": "",
+      "slug": "recreational-vehicle",
+      "confidence": 0.99,
+      "reason": "RV industry news, not a game.",
+      "traffic": "200+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "vikings vs panthers": {
+      "status": "rejected",
+      "first_seen": "2026-12-06T22:48:17+00:00",
+      "game_name": "",
+      "slug": "vikings-vs-panthers",
+      "confidence": 0.98,
+      "reason": "NFL matchup, not a game.",
+      "traffic": "500+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "49ers standings": {
+      "status": "rejected",
+      "first_seen": "2026-12-06T22:48:17+00:00",
+      "game_name": "",
+      "slug": "49ers-standings",
+      "confidence": 0.98,
+      "reason": "NFL standings, not a game.",
+      "traffic": "200+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "steam free games december 5": {
+      "status": "rejected",
+      "first_seen": "2026-12-06T22:48:17+00:00",
+      "game_name": "",
+      "slug": "steam-free-games-december-5",
+      "confidence": 0.95,
+      "reason": "Generic 'free games' query, not one specific game.",
+      "traffic": "+3750%",
+      "sources": [
+        "rising:games",
+        "rising:steam"
+      ]
+    },
+    "new ironman game": {
+      "status": "rejected",
+      "first_seen": "2026-12-06T22:48:17+00:00",
+      "game_name": "",
+      "slug": "new-ironman-game",
+      "confidence": 0.9,
+      "reason": "Generic upcoming AAA/rumor query, not a specific viral small game.",
+      "traffic": "+6700%",
+      "sources": [
+        "rising:new game"
+      ]
+    },
+    "is fortnite infinite a new game": {
+      "status": "rejected",
+      "first_seen": "2026-12-06T22:48:17+00:00",
+      "game_name": "",
+      "slug": "is-fortnite-infinite-a-new-game",
+      "confidence": 0.93,
+      "reason": "Fortnite is a huge franchise; term is rumor/question, not a specific new game.",
+      "traffic": "+1850%",
+      "sources": [
+        "rising:new game"
+      ]
+    },
+    "new zelda game 2027": {
+      "status": "rejected",
+      "first_seen": "2026-12-06T22:48:17+00:00",
+      "game_name": "",
+      "slug": "new-zelda-game-2027",
+      "confidence": 0.97,
+      "reason": "Zelda is a huge evergreen franchise; reject per AAA rule.",
+      "traffic": "+1150%",
+      "sources": [
+        "rising:new game"
+      ]
+    },
+    "fortnite new game": {
+      "status": "rejected",
+      "first_seen": "2026-12-06T22:48:17+00:00",
+      "game_name": "",
+      "slug": "fortnite-new-game",
+      "confidence": 0.95,
+      "reason": "Huge AAA evergreen franchise; big media own those searches",
+      "traffic": "+300%",
+      "sources": [
+        "rising:new game"
+      ]
+    },
+    "codes for track and field dreams roblox": {
+      "status": "live",
+      "first_seen": "2026-12-06T22:48:17+00:00",
+      "game_name": "Track and Field Dreams",
+      "slug": "track-and-field-dreams",
+      "confidence": 0.85,
+      "reason": "Specific Roblox game with codes searches, small/viral title",
+      "traffic": "+2600%",
+      "sources": [
+        "rising:roblox"
+      ],
+      "news": [],
+      "age_days": 7,
+      "age_measured": true,
+      "competitors": {
+        "pages": 3,
+        "dedicated": 1,
+        "oldest_days": 3
+      },
+      "built_at": "2026-12-06T22:54:54+00:00",
+      "url": "https://track-and-field-dreams.many.pw/",
+      "live_at": "2026-12-06T22:55:13+00:00"
+    },
+    "now.gg roblox": {
+      "status": "rejected",
+      "first_seen": "2026-12-06T22:48:17+00:00",
+      "game_name": "",
+      "slug": "now-gg-roblox",
+      "confidence": 0.9,
+      "reason": "Generic cloud-gaming platform plus evergreen Roblox, not a new game",
+      "traffic": "+60%",
+      "sources": [
+        "rising:roblox"
+      ]
+    },
+    "monomoon steam review puzzle platformer": {
+      "status": "abandoned",
+      "first_seen": "2026-12-06T22:48:17+00:00",
+      "game_name": "Monomoon",
+      "slug": "monomoon",
+      "confidence": 0.8,
+      "reason": "已经火了 65 天，超过 30 天",
+      "traffic": "+4700%",
+      "sources": [
+        "rising:steam"
+      ],
+      "news": [],
+      "age_days": 65,
+      "age_measured": true
+    },
+    "steam free games": {
+      "status": "rejected",
+      "first_seen": "2026-12-06T22:48:17+00:00",
+      "game_name": "",
+      "slug": "steam-free-games",
+      "confidence": 0.95,
+      "reason": "Generic phrase, not a single game",
+      "traffic": "+70%",
+      "sources": [
+        "rising:steam"
+      ]
+    },
+    "classroom events": {
+      "status": "rejected",
+      "first_seen": "2026-12-06T22:48:17+00:00",
+      "game_name": "",
+      "slug": "classroom-events",
+      "confidence": 0.7,
+      "reason": "Ambiguous generic phrase, unsure it is a game",
+      "traffic": "+70%",
+      "sources": [
+        "rising:unblocked games"
+      ]
     }
   },
   "domains": {
