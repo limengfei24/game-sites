@@ -27473,6 +27473,443 @@
       "sources": [
         "daily:AU"
       ]
+    },
+    "charlie becker": {
+      "status": "rejected",
+      "first_seen": "2026-12-06T01:42:03+00:00",
+      "game_name": "",
+      "slug": "charlie-becker",
+      "confidence": 0.98,
+      "reason": "College football player, not a game",
+      "traffic": "2000+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "josh mccown": {
+      "status": "rejected",
+      "first_seen": "2026-12-06T01:42:03+00:00",
+      "game_name": "",
+      "slug": "josh-mccown",
+      "confidence": 0.98,
+      "reason": "Sports/NFL-related name, not a game",
+      "traffic": "500+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "payton pritchard": {
+      "status": "rejected",
+      "first_seen": "2026-12-06T01:42:03+00:00",
+      "game_name": "",
+      "slug": "payton-pritchard",
+      "confidence": 0.99,
+      "reason": "NBA player, not a game",
+      "traffic": "500+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "ucla football roster": {
+      "status": "rejected",
+      "first_seen": "2026-12-06T01:42:03+00:00",
+      "game_name": "",
+      "slug": "ucla-football-roster",
+      "confidence": 0.99,
+      "reason": "Sports roster query, not a game",
+      "traffic": "200+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "top 5 news": {
+      "status": "rejected",
+      "first_seen": "2026-12-06T01:42:03+00:00",
+      "game_name": "",
+      "slug": "top-5-news",
+      "confidence": 0.99,
+      "reason": "Generic news phrase",
+      "traffic": "200+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "daniss jenkins": {
+      "status": "rejected",
+      "first_seen": "2026-12-06T01:42:03+00:00",
+      "game_name": "",
+      "slug": "daniss-jenkins",
+      "confidence": 0.99,
+      "reason": "NBA player, not a game",
+      "traffic": "1000+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "ucla football coach": {
+      "status": "rejected",
+      "first_seen": "2026-12-06T01:42:03+00:00",
+      "game_name": "",
+      "slug": "ucla-football-coach",
+      "confidence": 0.99,
+      "reason": "Sports coaching query, not a game",
+      "traffic": "500+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "jack harrison": {
+      "status": "rejected",
+      "first_seen": "2026-12-06T01:42:03+00:00",
+      "game_name": "",
+      "slug": "jack-harrison",
+      "confidence": 0.98,
+      "reason": "Sports-related name, not a game",
+      "traffic": "200+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "college football georgia standings": {
+      "status": "rejected",
+      "first_seen": "2026-12-06T01:42:03+00:00",
+      "game_name": "",
+      "slug": "college-football-georgia-standings",
+      "confidence": 0.99,
+      "reason": "College football standings, not a game",
+      "traffic": "50000+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "purdue vs iowa state": {
+      "status": "rejected",
+      "first_seen": "2026-12-06T01:42:03+00:00",
+      "game_name": "",
+      "slug": "purdue-vs-iowa-state",
+      "confidence": 0.99,
+      "reason": "College basketball matchup, not a game",
+      "traffic": "2000+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "leonardo dicaprio": {
+      "status": "rejected",
+      "first_seen": "2026-12-06T01:42:03+00:00",
+      "game_name": "",
+      "slug": "leonardo-dicaprio",
+      "confidence": 0.99,
+      "reason": "Celebrity, not a game",
+      "traffic": "100+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "new england vs columbus": {
+      "status": "rejected",
+      "first_seen": "2026-12-06T01:42:03+00:00",
+      "game_name": "",
+      "slug": "new-england-vs-columbus",
+      "confidence": 0.99,
+      "reason": "MLS match, not a game",
+      "traffic": "100+",
+      "sources": [
+        "daily:GB",
+        "daily:AU"
+      ]
+    },
+    "jennifer aniston": {
+      "status": "rejected",
+      "first_seen": "2026-12-06T01:42:03+00:00",
+      "game_name": "",
+      "slug": "jennifer-aniston",
+      "confidence": 0.99,
+      "reason": "Celebrity, not a game",
+      "traffic": "100+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "tim sweeney": {
+      "status": "rejected",
+      "first_seen": "2026-12-06T01:42:03+00:00",
+      "game_name": "",
+      "slug": "tim-sweeney",
+      "confidence": 0.98,
+      "reason": "Epic Games CEO news, not a game",
+      "traffic": "500+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "harrison ford": {
+      "status": "rejected",
+      "first_seen": "2026-12-06T01:42:03+00:00",
+      "game_name": "",
+      "slug": "harrison-ford",
+      "confidence": 0.99,
+      "reason": "Celebrity, not a game",
+      "traffic": "100+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "firefighter": {
+      "status": "rejected",
+      "first_seen": "2026-12-06T01:42:03+00:00",
+      "game_name": "",
+      "slug": "firefighter",
+      "confidence": 0.99,
+      "reason": "Generic/news term, not a game",
+      "traffic": "100+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "jonny lee miller": {
+      "status": "rejected",
+      "first_seen": "2026-12-06T01:42:03+00:00",
+      "game_name": "",
+      "slug": "jonny-lee-miller",
+      "confidence": 0.99,
+      "reason": "Celebrity, not a game",
+      "traffic": "100+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "pistons vs celtics": {
+      "status": "rejected",
+      "first_seen": "2026-12-06T01:42:03+00:00",
+      "game_name": "",
+      "slug": "pistons-vs-celtics",
+      "confidence": 0.99,
+      "reason": "NBA matchup, not a game",
+      "traffic": "500+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "nico daws": {
+      "status": "rejected",
+      "first_seen": "2026-12-06T01:42:03+00:00",
+      "game_name": "",
+      "slug": "nico-daws",
+      "confidence": 0.98,
+      "reason": "Hockey player, not a game",
+      "traffic": "200+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "cameron diaz": {
+      "status": "rejected",
+      "first_seen": "2026-12-06T01:42:03+00:00",
+      "game_name": "",
+      "slug": "cameron-diaz",
+      "confidence": 0.99,
+      "reason": "Celebrity, not a game",
+      "traffic": "500+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "shakira": {
+      "status": "rejected",
+      "first_seen": "2026-12-06T01:42:03+00:00",
+      "game_name": "",
+      "slug": "shakira",
+      "confidence": 0.98,
+      "reason": "Celebrity; Fortnite mention is incidental",
+      "traffic": "100+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "veronique": {
+      "status": "rejected",
+      "first_seen": "2026-12-06T01:42:03+00:00",
+      "game_name": "",
+      "slug": "veronique",
+      "confidence": 0.97,
+      "reason": "Fashion/generic term, not a game",
+      "traffic": "100+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "ucla vs indiana": {
+      "status": "rejected",
+      "first_seen": "2026-12-06T01:42:03+00:00",
+      "game_name": "",
+      "slug": "ucla-vs-indiana",
+      "confidence": 0.99,
+      "reason": "College football matchup, not a game",
+      "traffic": "200+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "hilary duff": {
+      "status": "rejected",
+      "first_seen": "2026-12-06T01:42:03+00:00",
+      "game_name": "",
+      "slug": "hilary-duff",
+      "confidence": 0.99,
+      "reason": "Celebrity, not a game",
+      "traffic": "100+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "liam martin": {
+      "status": "rejected",
+      "first_seen": "2026-12-06T01:42:03+00:00",
+      "game_name": "",
+      "slug": "liam-martin",
+      "confidence": 0.98,
+      "reason": "NRL player, not a game",
+      "traffic": "200+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "gunner stockton": {
+      "status": "rejected",
+      "first_seen": "2026-12-06T01:42:03+00:00",
+      "game_name": "",
+      "slug": "gunner-stockton",
+      "confidence": 0.98,
+      "reason": "College football player, not a game",
+      "traffic": "100+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "housing": {
+      "status": "rejected",
+      "first_seen": "2026-12-06T01:42:03+00:00",
+      "game_name": "",
+      "slug": "housing",
+      "confidence": 0.99,
+      "reason": "Generic news topic, not a game",
+      "traffic": "1000+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "jim chalmers": {
+      "status": "rejected",
+      "first_seen": "2026-12-06T01:42:03+00:00",
+      "game_name": "",
+      "slug": "jim-chalmers",
+      "confidence": 0.99,
+      "reason": "Politician, not a game",
+      "traffic": "200+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "australian open leaderboard": {
+      "status": "rejected",
+      "first_seen": "2026-12-06T01:42:03+00:00",
+      "game_name": "",
+      "slug": "australian-open-leaderboard",
+      "confidence": 0.99,
+      "reason": "Golf leaderboard, not a game",
+      "traffic": "2000+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "benji marshall": {
+      "status": "rejected",
+      "first_seen": "2026-12-06T01:42:03+00:00",
+      "game_name": "",
+      "slug": "benji-marshall",
+      "confidence": 0.98,
+      "reason": "Sports figure, not a game",
+      "traffic": "500+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "grant hackett": {
+      "status": "rejected",
+      "first_seen": "2026-12-06T01:42:03+00:00",
+      "game_name": "",
+      "slug": "grant-hackett",
+      "confidence": 0.98,
+      "reason": "Swimmer/sports figure, not a game",
+      "traffic": "500+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "태진아": {
+      "status": "rejected",
+      "first_seen": "2026-12-06T01:42:03+00:00",
+      "game_name": "",
+      "slug": "",
+      "confidence": 0.99,
+      "reason": "Korean singer, not a game",
+      "traffic": "100+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "snake google": {
+      "status": "abandoned",
+      "first_seen": "2026-12-06T01:42:03+00:00",
+      "game_name": "Google Snake",
+      "slug": "google-snake",
+      "confidence": 0.62,
+      "reason": "已经火了 89 天，超过 30 天",
+      "traffic": "+190%",
+      "sources": [
+        "rising:game"
+      ],
+      "news": [],
+      "age_days": 89,
+      "age_measured": true
+    },
+    "dirt town steam": {
+      "status": "candidate",
+      "first_seen": "2026-12-06T01:42:03+00:00",
+      "game_name": "Dirt Town",
+      "slug": "dirt-town",
+      "confidence": 0.72,
+      "reason": "Specific Steam game search",
+      "traffic": "+250%",
+      "sources": [
+        "rising:steam"
+      ],
+      "news": []
+    },
+    "classroom 6": {
+      "status": "rejected",
+      "first_seen": "2026-12-06T01:42:03+00:00",
+      "game_name": "Classroom 6",
+      "slug": "classroom-6",
+      "confidence": 0.58,
+      "reason": "Likely specific Roblox/indie game title",
+      "traffic": "+50%",
+      "sources": [
+        "rising:unblocked games"
+      ]
+    },
+    "unblocked": {
+      "status": "rejected",
+      "first_seen": "2026-12-06T01:42:03+00:00",
+      "game_name": "",
+      "slug": "unblocked",
+      "confidence": 0.96,
+      "reason": "Generic unblocked-games phrase",
+      "traffic": "+80%",
+      "sources": [
+        "rising:io games"
+      ]
     }
   },
   "domains": {
