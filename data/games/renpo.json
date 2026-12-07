@@ -1,0 +1,116 @@
+{
+  "slug": "renpo",
+  "game_name": "Renpo",
+  "keyword": "renpo codes roblox",
+  "created_at": "2026-12-07T21:55:08+00:00",
+  "links": [],
+  "image": null,
+  "videos": [
+    {
+      "id": "TXv7rAqsjiE",
+      "title": "RENPO Combo Madness",
+      "channel": "MoGamerJoker"
+    },
+    {
+      "id": "sZ4YZ-NrYos",
+      "title": "Renpo, rogue solo final boss",
+      "channel": "SenritsuFlower"
+    },
+    {
+      "id": "LwsvkWYorKQ",
+      "title": "WARLOCK GAMEPLAY IN RENPO",
+      "channel": "Yorick"
+    }
+  ],
+  "news": [],
+  "page": {
+    "title": "Renpo: Roblox Roguelike Deckbuilder Guide",
+    "meta_description": "Renpo is a Roblox turn-based deckbuilding roguelike RPG. Learn combat, MBG, Tix/Bux, classes, cards, controls, and tips.",
+    "tagline": "Build a deck, climb the map, and outplay turn-based battles in Renpo.",
+    "overview": [
+      "Renpo (RENPŌ) is a classic retro-style roguelike RPG deckbuilder on Roblox. Runs mix map traversal, node selection, and turn-based card combat, with a structure that players compare to Slay the Spire.",
+      "Each run pushes you through floors of unknown events, merchants, treasure, rest stops, enemies, elites, and bosses. You build and transform your deck, use potions, manage defense, and apply status effects to survive. Boss wins show detailed run stats, score, Tix and Bux earnings, and unlock higher difficulty levels.",
+      "Classes include Rogue and Warlock. According to a gameplay video description, Warlock can be bought in the class section for 100 Bux. Combat revolves around MBG energy, DEF, card keywords like Pierce, Exhaust, and Transform, and debuffs such as Vulnerable, Jolt, Weak, Burn, and Thievery."
+    ],
+    "facts": [
+      {
+        "label": "Platform",
+        "value": "Roblox"
+      },
+      {
+        "label": "Genre",
+        "value": "Turn-based deckbuilding roguelike RPG / card-battler"
+      },
+      {
+        "label": "Style",
+        "value": "Retro-style, Slay the Spire-inspired"
+      },
+      {
+        "label": "Currencies",
+        "value": "Tix and Bux"
+      },
+      {
+        "label": "Classes",
+        "value": "Rogue; Warlock purchasable in the class section for 100 Bux"
+      },
+      {
+        "label": "Boss example",
+        "value": "TH3 SYSTEM"
+      }
+    ],
+    "how_to_play": [
+      "Start a run and choose or access a class. Rogue is shown in gameplay; Warlock can be bought in the class section for 100 Bux.",
+      "Navigate the map and pick nodes: unknown events, merchants, treasure, rest stops, enemies, elites, and bosses.",
+      "In combat, draw a hand and spend MBG energy to play cards. DEF absorbs incoming damage before HP is lost.",
+      "Check enemy intent above their heads—attack, defend, debuff, or revive—then end your turn with E when ready.",
+      "Build around card keywords and status effects: Pierce hits front-to-back, Exhaust removes cards for the combat, Transform changes cards, and Vulnerable increases attack damage taken.",
+      "Use potions and rest nodes, then defeat the boss to see run results, earnings, and difficulty unlocks."
+    ],
+    "controls": [
+      {
+        "input": "E",
+        "action": "End turn"
+      }
+    ],
+    "tips": [
+      "Use DEF cards before HP is threatened; defense absorbs damage first.",
+      "Apply Vulnerable to make attack cards hit 50% harder, then follow up with multi-hit or bonus-damage cards like First Blood and Sneak Attack.",
+      "Stack Jolt with lightning cards and Burn with Fire Breath Potion to pressure enemies over time.",
+      "Use Electrify and Transform effects to create Spark and keep cheap card plays flowing.",
+      "Watch Exhaust cards—once exhausted, they are removed until the end of combat.",
+      "Check for Thievery enemies; attacks can steal Tix up to regular, elite, or boss caps.",
+      "Robofunk Potion gives +5 ATK for the turn, but you lose that ATK at turn end.",
+      "At rest nodes, decide whether healing or upgrading a card helps your deck more."
+    ],
+    "faq": [
+      {
+        "q": "What is Renpo?",
+        "a": "Renpo (RENPŌ) is a classic retro-style roguelike RPG deckbuilder on Roblox with turn-based card combat and map-based runs."
+      },
+      {
+        "q": "Is Renpo like Slay the Spire?",
+        "a": "Yes, Renpo is described as Slay the Spire-inspired and built around deckbuilding and turn-based card battles."
+      },
+      {
+        "q": "How do you unlock Warlock in Renpo?",
+        "a": "Go to the class section and buy Warlock with 100 Bux, according to a Renpo gameplay video description."
+      },
+      {
+        "q": "Are there Renpo codes?",
+        "a": "The provided sources do not list any Renpo codes. No code was presented in the video descriptions used for this page."
+      },
+      {
+        "q": "What are Tix and Bux in Renpo?",
+        "a": "They are currencies shown in the top status bar. Tix can be stolen by enemies with Thievery, and Bux are used for class purchases such as Warlock."
+      },
+      {
+        "q": "What is MBG in Renpo?",
+        "a": "MBG is the energy resource spent to play cards during combat."
+      },
+      {
+        "q": "Does Renpo have a release date?",
+        "a": "The provided sources do not list a release date for Renpo."
+      }
+    ]
+  }
+}

@@ -29618,6 +29618,546 @@
       "sources": [
         "rising:io games"
       ]
+    },
+    "miley cyrus maxx morando wedding": {
+      "status": "rejected",
+      "first_seen": "2026-12-07T21:52:04+00:00",
+      "game_name": "",
+      "slug": "miley-cyrus-maxx-morando-wedding",
+      "confidence": 0.99,
+      "reason": "Celebrity wedding news, not a game.",
+      "traffic": "500+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "irs federal scholarship tax credit 2027": {
+      "status": "rejected",
+      "first_seen": "2026-12-07T21:52:04+00:00",
+      "game_name": "",
+      "slug": "irs-federal-scholarship-tax-credit-2027",
+      "confidence": 0.99,
+      "reason": "Tax policy/news, not a game.",
+      "traffic": "500+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "troy aikman espn contract dispute": {
+      "status": "rejected",
+      "first_seen": "2026-12-07T21:52:04+00:00",
+      "game_name": "",
+      "slug": "troy-aikman-espn-contract-dispute",
+      "confidence": 0.99,
+      "reason": "Sports media personality news, not a game.",
+      "traffic": "200+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "reddit age verification": {
+      "status": "rejected",
+      "first_seen": "2026-12-07T21:52:04+00:00",
+      "game_name": "",
+      "slug": "reddit-age-verification",
+      "confidence": 0.99,
+      "reason": "Platform policy news, not a game.",
+      "traffic": "200+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "payroll": {
+      "status": "rejected",
+      "first_seen": "2026-12-07T21:52:04+00:00",
+      "game_name": "",
+      "slug": "payroll",
+      "confidence": 0.99,
+      "reason": "Generic finance/employment term.",
+      "traffic": "200+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "will smith": {
+      "status": "rejected",
+      "first_seen": "2026-12-07T21:52:04+00:00",
+      "game_name": "",
+      "slug": "will-smith",
+      "confidence": 0.99,
+      "reason": "Celebrity news, not a game.",
+      "traffic": "500+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "farm bill snap funding delay": {
+      "status": "rejected",
+      "first_seen": "2026-12-07T21:52:04+00:00",
+      "game_name": "",
+      "slug": "farm-bill-snap-funding-delay",
+      "confidence": 0.99,
+      "reason": "Legislation/news, not a game.",
+      "traffic": "1000+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "c n n news": {
+      "status": "rejected",
+      "first_seen": "2026-12-07T21:52:04+00:00",
+      "game_name": "",
+      "slug": "c-n-n-news",
+      "confidence": 0.99,
+      "reason": "News outlet query, not a game.",
+      "traffic": "20000+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "dow chemical": {
+      "status": "rejected",
+      "first_seen": "2026-12-07T21:52:04+00:00",
+      "game_name": "",
+      "slug": "dow-chemical",
+      "confidence": 0.99,
+      "reason": "Company/environmental news, not a game.",
+      "traffic": "2000+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "austin mack": {
+      "status": "rejected",
+      "first_seen": "2026-12-07T21:52:04+00:00",
+      "game_name": "",
+      "slug": "austin-mack",
+      "confidence": 0.99,
+      "reason": "College football player news, not a game.",
+      "traffic": "2000+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "el nino": {
+      "status": "rejected",
+      "first_seen": "2026-12-07T21:52:04+00:00",
+      "game_name": "",
+      "slug": "el-nino",
+      "confidence": 0.99,
+      "reason": "Weather/climate term, not a game.",
+      "traffic": "200+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "natalie portman": {
+      "status": "rejected",
+      "first_seen": "2026-12-07T21:52:04+00:00",
+      "game_name": "",
+      "slug": "natalie-portman",
+      "confidence": 0.99,
+      "reason": "Celebrity/movie news, not a game.",
+      "traffic": "200+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "meteo di domani": {
+      "status": "rejected",
+      "first_seen": "2026-12-07T21:52:04+00:00",
+      "game_name": "",
+      "slug": "meteo-di-domani",
+      "confidence": 0.99,
+      "reason": "Weather forecast phrase, not a game.",
+      "traffic": "100+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "chloe burrows": {
+      "status": "rejected",
+      "first_seen": "2026-12-07T21:52:04+00:00",
+      "game_name": "",
+      "slug": "chloe-burrows",
+      "confidence": 0.99,
+      "reason": "Reality TV personality, not a game.",
+      "traffic": "20000+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "cosmopolitan": {
+      "status": "rejected",
+      "first_seen": "2026-12-07T21:52:04+00:00",
+      "game_name": "",
+      "slug": "cosmopolitan",
+      "confidence": 0.99,
+      "reason": "Magazine/celebrity news, not a game.",
+      "traffic": "500+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "chloe im a celeb": {
+      "status": "rejected",
+      "first_seen": "2026-12-07T21:52:04+00:00",
+      "game_name": "",
+      "slug": "chloe-im-a-celeb",
+      "confidence": 0.99,
+      "reason": "Reality TV personality query, not a game.",
+      "traffic": "500+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "coleen rooney i'm a celeb": {
+      "status": "rejected",
+      "first_seen": "2026-12-07T21:52:04+00:00",
+      "game_name": "",
+      "slug": "coleen-rooney-i-m-a-celeb",
+      "confidence": 0.99,
+      "reason": "Reality TV celebrity query, not a game.",
+      "traffic": "10000+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "christine selling sunset": {
+      "status": "rejected",
+      "first_seen": "2026-12-07T21:52:04+00:00",
+      "game_name": "",
+      "slug": "christine-selling-sunset",
+      "confidence": 0.99,
+      "reason": "Reality TV personality, not a game.",
+      "traffic": "200+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "amol rajan": {
+      "status": "rejected",
+      "first_seen": "2026-12-07T21:52:04+00:00",
+      "game_name": "",
+      "slug": "amol-rajan",
+      "confidence": 0.99,
+      "reason": "Broadcaster/journalist, not a game.",
+      "traffic": "200+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "cindy crawford": {
+      "status": "rejected",
+      "first_seen": "2026-12-07T21:52:04+00:00",
+      "game_name": "",
+      "slug": "cindy-crawford",
+      "confidence": 0.99,
+      "reason": "Celebrity news, not a game.",
+      "traffic": "100+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "renata fast injury": {
+      "status": "rejected",
+      "first_seen": "2026-12-07T21:52:04+00:00",
+      "game_name": "",
+      "slug": "renata-fast-injury",
+      "confidence": 0.99,
+      "reason": "Hockey player injury news, not a game.",
+      "traffic": "2000+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "donald trump": {
+      "status": "rejected",
+      "first_seen": "2026-12-07T21:52:04+00:00",
+      "game_name": "",
+      "slug": "donald-trump",
+      "confidence": 0.99,
+      "reason": "Political figure news, not a game.",
+      "traffic": "2000+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "tax": {
+      "status": "rejected",
+      "first_seen": "2026-12-07T21:52:04+00:00",
+      "game_name": "",
+      "slug": "tax",
+      "confidence": 0.99,
+      "reason": "Generic finance term.",
+      "traffic": "500+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "briarhill avenue": {
+      "status": "rejected",
+      "first_seen": "2026-12-07T21:52:04+00:00",
+      "game_name": "",
+      "slug": "briarhill-avenue",
+      "confidence": 0.99,
+      "reason": "Local news/location, not a game.",
+      "traffic": "500+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "hibernian vs rangers": {
+      "status": "rejected",
+      "first_seen": "2026-12-07T21:52:04+00:00",
+      "game_name": "",
+      "slug": "hibernian-vs-rangers",
+      "confidence": 0.99,
+      "reason": "Sports match, not a game.",
+      "traffic": "100+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "spiderman trailer": {
+      "status": "rejected",
+      "first_seen": "2026-12-07T21:52:04+00:00",
+      "game_name": "",
+      "slug": "spiderman-trailer",
+      "confidence": 0.99,
+      "reason": "Movie trailer, not a game.",
+      "traffic": "200+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "jessica lancini": {
+      "status": "rejected",
+      "first_seen": "2026-12-07T21:52:04+00:00",
+      "game_name": "",
+      "slug": "jessica-lancini",
+      "confidence": 0.99,
+      "reason": "Crime news/person, not a game.",
+      "traffic": "200+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "nasa nancy grace roman telescope": {
+      "status": "rejected",
+      "first_seen": "2026-12-07T21:52:04+00:00",
+      "game_name": "",
+      "slug": "nasa-nancy-grace-roman-telescope",
+      "confidence": 0.99,
+      "reason": "Space telescope news, not a game.",
+      "traffic": "2000+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "dylan holloway": {
+      "status": "rejected",
+      "first_seen": "2026-12-07T21:52:04+00:00",
+      "game_name": "",
+      "slug": "dylan-holloway",
+      "confidence": 0.99,
+      "reason": "Hockey player news, not a game.",
+      "traffic": "100+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "sevilla vs málaga": {
+      "status": "rejected",
+      "first_seen": "2026-12-07T21:52:04+00:00",
+      "game_name": "",
+      "slug": "sevilla-vs-malaga",
+      "confidence": 0.99,
+      "reason": "Sports match, not a game.",
+      "traffic": "100+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "naza": {
+      "status": "rejected",
+      "first_seen": "2026-12-07T21:52:04+00:00",
+      "game_name": "",
+      "slug": "naza",
+      "confidence": 0.98,
+      "reason": "Documentary/film, not a game.",
+      "traffic": "100+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "kevin warsh monetary policy impact": {
+      "status": "rejected",
+      "first_seen": "2026-12-07T21:52:04+00:00",
+      "game_name": "",
+      "slug": "kevin-warsh-monetary-policy-impact",
+      "confidence": 0.99,
+      "reason": "Economic policy news, not a game.",
+      "traffic": "200+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "letterboxd": {
+      "status": "rejected",
+      "first_seen": "2026-12-07T21:52:04+00:00",
+      "game_name": "",
+      "slug": "letterboxd",
+      "confidence": 0.99,
+      "reason": "Movie social platform, not a game.",
+      "traffic": "100+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "the debut": {
+      "status": "rejected",
+      "first_seen": "2026-12-07T21:52:04+00:00",
+      "game_name": "",
+      "slug": "the-debut",
+      "confidence": 0.98,
+      "reason": "Film/entertainment title, not a game.",
+      "traffic": "100+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "chloe azzopardi esperance racing fall": {
+      "status": "rejected",
+      "first_seen": "2026-12-07T21:52:04+00:00",
+      "game_name": "",
+      "slug": "chloe-azzopardi-esperance-racing-fall",
+      "confidence": 0.99,
+      "reason": "Jockey injury news, not a game.",
+      "traffic": "100+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "wsl": {
+      "status": "rejected",
+      "first_seen": "2026-12-07T21:52:04+00:00",
+      "game_name": "",
+      "slug": "wsl",
+      "confidence": 0.98,
+      "reason": "Surf league/sports query, not a game.",
+      "traffic": "100+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "microsoft exchange zero day": {
+      "status": "rejected",
+      "first_seen": "2026-12-07T21:52:04+00:00",
+      "game_name": "",
+      "slug": "microsoft-exchange-zero-day",
+      "confidence": 0.99,
+      "reason": "Cybersecurity news, not a game.",
+      "traffic": "200+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "fiorentina vs cagliari": {
+      "status": "rejected",
+      "first_seen": "2026-12-07T21:52:04+00:00",
+      "game_name": "",
+      "slug": "fiorentina-vs-cagliari",
+      "confidence": 0.99,
+      "reason": "Sports match, not a game.",
+      "traffic": "100+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "reserve bank of australia": {
+      "status": "rejected",
+      "first_seen": "2026-12-07T21:52:04+00:00",
+      "game_name": "",
+      "slug": "reserve-bank-of-australia",
+      "confidence": 0.99,
+      "reason": "Central bank news, not a game.",
+      "traffic": "1000+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "civilization video game style map us": {
+      "status": "rejected",
+      "first_seen": "2026-12-07T21:52:04+00:00",
+      "game_name": "",
+      "slug": "civilization-video-game-style-map-us",
+      "confidence": 0.85,
+      "reason": "Generic description/query, not a specific newly viral game.",
+      "traffic": "+10650%",
+      "sources": [
+        "rising:game"
+      ]
+    },
+    "snake": {
+      "status": "rejected",
+      "first_seen": "2026-12-07T21:52:04+00:00",
+      "game_name": "",
+      "slug": "snake",
+      "confidence": 0.95,
+      "reason": "Generic term, not a specific new or viral game",
+      "traffic": "+130%",
+      "sources": [
+        "rising:game"
+      ]
+    },
+    "steam free games december 7": {
+      "status": "rejected",
+      "first_seen": "2026-12-07T21:52:04+00:00",
+      "game_name": "",
+      "slug": "steam-free-games-december-7",
+      "confidence": 0.96,
+      "reason": "Generic free-games list query, not one specific game",
+      "traffic": "+3950%",
+      "sources": [
+        "rising:games",
+        "rising:steam"
+      ]
+    },
+    "iron man game new": {
+      "status": "rejected",
+      "first_seen": "2026-12-07T21:52:04+00:00",
+      "game_name": "",
+      "slug": "iron-man-game-new",
+      "confidence": 0.88,
+      "reason": "Huge franchise/news query, not a small specific new game",
+      "traffic": "+13550%",
+      "sources": [
+        "rising:new game"
+      ]
+    },
+    "renpo codes roblox": {
+      "status": "live",
+      "first_seen": "2026-12-07T21:52:04+00:00",
+      "game_name": "Renpo",
+      "slug": "renpo",
+      "confidence": 0.78,
+      "reason": "Codes search for a specific Roblox game",
+      "traffic": "+400%",
+      "sources": [
+        "rising:roblox"
+      ],
+      "news": [],
+      "age_days": 8,
+      "age_measured": true,
+      "competitors": {
+        "pages": 4,
+        "dedicated": 0,
+        "oldest_days": 5
+      },
+      "built_at": "2026-12-07T21:55:08+00:00",
+      "url": "https://renpo.many.pw/",
+      "live_at": "2026-12-07T21:55:08+00:00"
     }
   },
   "domains": {
