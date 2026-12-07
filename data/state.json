@@ -29052,6 +29052,570 @@
       "sources": [
         "rising:unblocked games"
       ]
+    },
+    "balun": {
+      "status": "rejected",
+      "first_seen": "2026-12-07T08:05:51+00:00",
+      "game_name": "",
+      "slug": "balun",
+      "confidence": 0.97,
+      "reason": "Sneaker brand/celebrity news, not a game.",
+      "traffic": "200+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "jo bachay hain sang samait lo": {
+      "status": "rejected",
+      "first_seen": "2026-12-07T08:05:51+00:00",
+      "game_name": "",
+      "slug": "jo-bachay-hain-sang-samait-lo",
+      "confidence": 0.97,
+      "reason": "Netflix drama title, not a game.",
+      "traffic": "100+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "snl skit jensen huang": {
+      "status": "rejected",
+      "first_seen": "2026-12-07T08:05:51+00:00",
+      "game_name": "",
+      "slug": "snl-skit-jensen-huang",
+      "confidence": 0.98,
+      "reason": "TV comedy sketch, not a game.",
+      "traffic": "10000+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "sam altman": {
+      "status": "rejected",
+      "first_seen": "2026-12-07T08:05:51+00:00",
+      "game_name": "",
+      "slug": "sam-altman",
+      "confidence": 0.99,
+      "reason": "Person/news, not a game.",
+      "traffic": "100+",
+      "sources": [
+        "daily:US",
+        "daily:AU"
+      ]
+    },
+    "nvidia stock market": {
+      "status": "rejected",
+      "first_seen": "2026-12-07T08:05:51+00:00",
+      "game_name": "",
+      "slug": "nvidia-stock-market",
+      "confidence": 0.99,
+      "reason": "Finance/stock query, not a game.",
+      "traffic": "500+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "final fantasy vii 2027 midgar return": {
+      "status": "rejected",
+      "first_seen": "2026-12-07T08:05:51+00:00",
+      "game_name": "",
+      "slug": "final-fantasy-vii-2027-midgar-return",
+      "confidence": 0.9,
+      "reason": "Big franchise/news item, not a small new game.",
+      "traffic": "200+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "gta 6 chapter 4 mission list": {
+      "status": "rejected",
+      "first_seen": "2026-12-07T08:05:51+00:00",
+      "game_name": "",
+      "slug": "gta-6-chapter-4-mission-list",
+      "confidence": 0.95,
+      "reason": "Huge AAA franchise; reject per guidelines.",
+      "traffic": "100+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "lennox lewis": {
+      "status": "rejected",
+      "first_seen": "2026-12-07T08:05:51+00:00",
+      "game_name": "",
+      "slug": "lennox-lewis",
+      "confidence": 0.99,
+      "reason": "Athlete/celebrity, not a game.",
+      "traffic": "1000+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "anthony joshua": {
+      "status": "rejected",
+      "first_seen": "2026-12-07T08:05:51+00:00",
+      "game_name": "",
+      "slug": "anthony-joshua",
+      "confidence": 0.99,
+      "reason": "Athlete/boxing news, not a game.",
+      "traffic": "1000+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "manchester united fan bus protest": {
+      "status": "rejected",
+      "first_seen": "2026-12-07T08:05:51+00:00",
+      "game_name": "",
+      "slug": "manchester-united-fan-bus-protest",
+      "confidence": 0.99,
+      "reason": "Football/sports news, not a game.",
+      "traffic": "2000+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "missile": {
+      "status": "rejected",
+      "first_seen": "2026-12-07T08:05:51+00:00",
+      "game_name": "",
+      "slug": "missile",
+      "confidence": 0.98,
+      "reason": "Generic/news term, not a game.",
+      "traffic": "200+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "volodymyr zelensky uk visit warnings": {
+      "status": "rejected",
+      "first_seen": "2026-12-07T08:05:51+00:00",
+      "game_name": "",
+      "slug": "volodymyr-zelensky-uk-visit-warnings",
+      "confidence": 0.99,
+      "reason": "Political/news query, not a game.",
+      "traffic": "10000+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "elizabeth hurley": {
+      "status": "rejected",
+      "first_seen": "2026-12-07T08:05:51+00:00",
+      "game_name": "",
+      "slug": "elizabeth-hurley",
+      "confidence": 0.99,
+      "reason": "Celebrity, not a game.",
+      "traffic": "100+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "roman reigns": {
+      "status": "rejected",
+      "first_seen": "2026-12-07T08:05:51+00:00",
+      "game_name": "",
+      "slug": "roman-reigns",
+      "confidence": 0.98,
+      "reason": "Wrestling personality, not a game.",
+      "traffic": "100+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "netflix pride and prejudice tourism boom": {
+      "status": "rejected",
+      "first_seen": "2026-12-07T08:05:51+00:00",
+      "game_name": "",
+      "slug": "netflix-pride-and-prejudice-tourism-boom",
+      "confidence": 0.98,
+      "reason": "TV/tourism news, not a game.",
+      "traffic": "1000+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "kentonline": {
+      "status": "rejected",
+      "first_seen": "2026-12-07T08:05:51+00:00",
+      "game_name": "",
+      "slug": "kentonline",
+      "confidence": 0.98,
+      "reason": "News website/query, not a game.",
+      "traffic": "100+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "narooma": {
+      "status": "rejected",
+      "first_seen": "2026-12-07T08:05:51+00:00",
+      "game_name": "",
+      "slug": "narooma",
+      "confidence": 0.98,
+      "reason": "Place/shark-attack news, not a game.",
+      "traffic": "200+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "sony playstation portal": {
+      "status": "rejected",
+      "first_seen": "2026-12-07T08:05:51+00:00",
+      "game_name": "",
+      "slug": "sony-playstation-portal",
+      "confidence": 0.9,
+      "reason": "Gaming hardware, not a specific game.",
+      "traffic": "2000+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "jen affleck": {
+      "status": "rejected",
+      "first_seen": "2026-12-07T08:05:51+00:00",
+      "game_name": "",
+      "slug": "jen-affleck",
+      "confidence": 0.99,
+      "reason": "Celebrity/TV personality, not a game.",
+      "traffic": "500+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "iger": {
+      "status": "rejected",
+      "first_seen": "2026-12-07T08:05:51+00:00",
+      "game_name": "",
+      "slug": "iger",
+      "confidence": 0.98,
+      "reason": "Bob Iger/business news, not a game.",
+      "traffic": "1000+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "safe": {
+      "status": "rejected",
+      "first_seen": "2026-12-07T08:05:51+00:00",
+      "game_name": "",
+      "slug": "safe",
+      "confidence": 0.97,
+      "reason": "Generic/crypto term, not a game.",
+      "traffic": "200+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "ivan demidov montreal canadiens": {
+      "status": "rejected",
+      "first_seen": "2026-12-07T08:05:51+00:00",
+      "game_name": "",
+      "slug": "ivan-demidov-montreal-canadiens",
+      "confidence": 0.99,
+      "reason": "NHL athlete/sports news, not a game.",
+      "traffic": "5000+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "brook lopez": {
+      "status": "rejected",
+      "first_seen": "2026-12-07T08:05:51+00:00",
+      "game_name": "",
+      "slug": "brook-lopez",
+      "confidence": 0.99,
+      "reason": "NBA athlete, not a game.",
+      "traffic": "200+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "harry potter final trailer": {
+      "status": "rejected",
+      "first_seen": "2026-12-07T08:05:51+00:00",
+      "game_name": "",
+      "slug": "harry-potter-final-trailer",
+      "confidence": 0.98,
+      "reason": "TV/movie trailer, not a game.",
+      "traffic": "1000+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "jaylen warren": {
+      "status": "rejected",
+      "first_seen": "2026-12-07T08:05:51+00:00",
+      "game_name": "",
+      "slug": "jaylen-warren",
+      "confidence": 0.99,
+      "reason": "NFL athlete, not a game.",
+      "traffic": "100+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "max hurleman": {
+      "status": "rejected",
+      "first_seen": "2026-12-07T08:05:51+00:00",
+      "game_name": "",
+      "slug": "max-hurleman",
+      "confidence": 0.99,
+      "reason": "NFL athlete, not a game.",
+      "traffic": "200+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "alexis joseph": {
+      "status": "rejected",
+      "first_seen": "2026-12-07T08:05:51+00:00",
+      "game_name": "",
+      "slug": "alexis-joseph",
+      "confidence": 0.98,
+      "reason": "Hockey prospect/athlete, not a game.",
+      "traffic": "100+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "harry grant nrl transfer news": {
+      "status": "rejected",
+      "first_seen": "2026-12-07T08:05:51+00:00",
+      "game_name": "",
+      "slug": "harry-grant-nrl-transfer-news",
+      "confidence": 0.99,
+      "reason": "Rugby league transfer news, not a game.",
+      "traffic": "200+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "canterbury-bankstown bulldogs": {
+      "status": "rejected",
+      "first_seen": "2026-12-07T08:05:51+00:00",
+      "game_name": "",
+      "slug": "canterbury-bankstown-bulldogs",
+      "confidence": 0.99,
+      "reason": "Sports team, not a game.",
+      "traffic": "100+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "derryn hinch": {
+      "status": "rejected",
+      "first_seen": "2026-12-07T08:05:51+00:00",
+      "game_name": "",
+      "slug": "derryn-hinch",
+      "confidence": 0.99,
+      "reason": "Person/news, not a game.",
+      "traffic": "100+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "jase burgoyne": {
+      "status": "rejected",
+      "first_seen": "2026-12-07T08:05:51+00:00",
+      "game_name": "",
+      "slug": "jase-burgoyne",
+      "confidence": 0.99,
+      "reason": "AFL athlete, not a game.",
+      "traffic": "200+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "alan jones": {
+      "status": "rejected",
+      "first_seen": "2026-12-07T08:05:51+00:00",
+      "game_name": "",
+      "slug": "alan-jones",
+      "confidence": 0.99,
+      "reason": "Person/court news, not a game.",
+      "traffic": "500+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "hawkesbury heights": {
+      "status": "rejected",
+      "first_seen": "2026-12-07T08:05:51+00:00",
+      "game_name": "",
+      "slug": "hawkesbury-heights",
+      "confidence": 0.98,
+      "reason": "Place/rescue news, not a game.",
+      "traffic": "200+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "ruby rose": {
+      "status": "rejected",
+      "first_seen": "2026-12-07T08:05:51+00:00",
+      "game_name": "",
+      "slug": "ruby-rose",
+      "confidence": 0.99,
+      "reason": "Celebrity, not a game.",
+      "traffic": "100+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "christian porter": {
+      "status": "rejected",
+      "first_seen": "2026-12-07T08:05:51+00:00",
+      "game_name": "",
+      "slug": "christian-porter",
+      "confidence": 0.99,
+      "reason": "Person/legal news, not a game.",
+      "traffic": "200+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "xbox game pass upcoming games december": {
+      "status": "rejected",
+      "first_seen": "2026-12-07T08:05:51+00:00",
+      "game_name": "",
+      "slug": "xbox-game-pass-upcoming-games-december",
+      "confidence": 0.95,
+      "reason": "Generic subscription catalog query, not one specific game.",
+      "traffic": "+2750%",
+      "sources": [
+        "rising:game",
+        "rising:games"
+      ]
+    },
+    "blooket join game": {
+      "status": "rejected",
+      "first_seen": "2026-12-07T08:05:51+00:00",
+      "game_name": "",
+      "slug": "blooket-join-game",
+      "confidence": 0.92,
+      "reason": "Generic platform join query, not a specific new game.",
+      "traffic": "+110%",
+      "sources": [
+        "rising:game"
+      ]
+    },
+    "no gravity games": {
+      "status": "rejected",
+      "first_seen": "2026-12-07T08:05:51+00:00",
+      "game_name": "",
+      "slug": "no-gravity-games",
+      "confidence": 0.85,
+      "reason": "Generic/publisher phrase, not a specific game.",
+      "traffic": "+5250%",
+      "sources": [
+        "rising:games"
+      ]
+    },
+    "epic games": {
+      "status": "rejected",
+      "first_seen": "2026-12-07T08:05:51+00:00",
+      "game_name": "",
+      "slug": "epic-games",
+      "confidence": 0.97,
+      "reason": "Company/store query, not a specific game.",
+      "traffic": "+40%",
+      "sources": [
+        "rising:games"
+      ]
+    },
+    "build an ai codes roblox": {
+      "status": "live",
+      "first_seen": "2026-12-07T08:05:51+00:00",
+      "game_name": "Build an AI",
+      "slug": "build-an-ai",
+      "confidence": 0.72,
+      "reason": "Specific Roblox game codes query, likely small viral Roblox experience.",
+      "traffic": "+11850%",
+      "sources": [
+        "rising:roblox"
+      ],
+      "news": [],
+      "age_days": 2,
+      "age_measured": true,
+      "competitors": {
+        "pages": 2,
+        "dedicated": 0,
+        "oldest_days": 0
+      },
+      "built_at": "2026-12-07T08:08:09+00:00",
+      "url": "https://build-an-ai.many.pw/",
+      "live_at": "2026-12-07T08:09:24+00:00"
+    },
+    "golf for animals roblox codes": {
+      "status": "live",
+      "first_seen": "2026-12-07T08:05:51+00:00",
+      "game_name": "Golf for Animals",
+      "slug": "golf-for-animals",
+      "confidence": 0.86,
+      "reason": "Codes searches for a specific Roblox golf game, small indie UGC title ripe for code-list content",
+      "traffic": "+650%",
+      "sources": [
+        "rising:roblox"
+      ],
+      "news": [],
+      "age_days": 8,
+      "age_measured": true,
+      "competitors": {
+        "pages": 2,
+        "dedicated": 1,
+        "oldest_days": 5
+      },
+      "built_at": "2026-12-07T08:09:24+00:00",
+      "url": "https://golf-for-animals.many.pw/",
+      "live_at": "2026-12-07T08:09:24+00:00"
+    },
+    "dawn of war 4 steam deck": {
+      "status": "rejected",
+      "first_seen": "2026-12-07T08:05:51+00:00",
+      "game_name": "",
+      "slug": "dawn-of-war-4-steam-deck",
+      "confidence": 0.62,
+      "reason": "Hardware compatibility query around a large franchise announcement, not a small game search",
+      "traffic": "+400%",
+      "sources": [
+        "rising:steam"
+      ]
+    },
+    "professor layton and the new world of steam physical copy": {
+      "status": "rejected",
+      "first_seen": "2026-12-07T08:05:51+00:00",
+      "game_name": "Professor Layton and the New World of Steam",
+      "slug": "professor-layton-new-world-of-steam",
+      "confidence": 0.55,
+      "reason": "Specific upcoming titled game; query is about physical edition availability, niche franchise with modest competition",
+      "traffic": "+200%",
+      "sources": [
+        "rising:steam"
+      ]
+    },
+    "free steam games": {
+      "status": "rejected",
+      "first_seen": "2026-12-07T08:05:51+00:00",
+      "game_name": "",
+      "slug": "free-steam-games",
+      "confidence": 0.95,
+      "reason": "Generic phrase, no specific game",
+      "traffic": "+90%",
+      "sources": [
+        "rising:steam"
+      ]
+    },
+    "veck io": {
+      "status": "rejected",
+      "first_seen": "2026-12-07T08:05:51+00:00",
+      "game_name": "",
+      "slug": "veck-io",
+      "confidence": 0.3,
+      "reason": "Unverified .io title, cannot confirm it is a specific game",
+      "traffic": "+80%",
+      "sources": [
+        "rising:io games"
+      ]
     }
   },
   "domains": {
