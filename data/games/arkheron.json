@@ -1,0 +1,139 @@
+{
+  "slug": "arkheron",
+  "game_name": "Arkheron",
+  "keyword": "arkheron xbox game pass closure",
+  "created_at": "2026-12-08T23:35:03+00:00",
+  "links": [
+    {
+      "label": "Steam store",
+      "url": "https://store.steampowered.com/app/3333850/"
+    }
+  ],
+  "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3333850/30aa0db1b4ee4eb19c72add82f8453f17053d309/header.jpg?t=1796697311",
+  "videos": [
+    {
+      "id": "E0UuyCQjuNA",
+      "title": "FPS Gamers Try Arkheron For the First Time",
+      "channel": "shroud"
+    },
+    {
+      "id": "P9qIQY1ellA",
+      "title": "Arkheron - Gameplay Overview",
+      "channel": "Arkheron"
+    },
+    {
+      "id": "ujv-hPMbpC4",
+      "title": "Everything You Need To Know About Arkheron",
+      "channel": "Arkheron"
+    }
+  ],
+  "news": [],
+  "page": {
+    "title": "Arkheron: Xbox Status, Platforms, and Shutdown Claims",
+    "meta_description": "Arkheron is a free-to-play team-based PvP tower climber from Bonfire Studios. Platforms, release date, gameplay, and shutdown claims explained.",
+    "tagline": "A team-based PvP climb where your Relics, not a pre-picked hero, define the fight.",
+    "overview": [
+      "Arkheron is a fast-paced, team-based PvP game from Bonfire Studios. Teams of three climb a mysterious Tower, fight monsters, loot powerful Relics, and battle rival teams for control of Beacons. Steam lists it as a free-to-play Early Access game for Windows with a Nov. 27, 2026 release date, while official Arkheron video descriptions link Xbox and PlayStation store pages and describe a PC-and-console launch.",
+      "The item system is the core hook: you do not pick a hero before the match. You build one from Relics. Each build uses a Crown, an Amulet, and two Weapons, and every Relic grants abilities. Two Relics from the same Eternal set give a set bonus; four let you transform into that Eternal for a fifth ability, but the transformation is permanent for the match. The main modes are Ascension, a tower-climbing team battle royale, and Spires, a 3v3 arena mode.",
+      "The search phrase “Xbox Game Pass closure” is not supported by the provided sources. A Dec. 8, 2026 YouTube video title claims Arkheron was “SHUT DOWN” 35 days after launch, but no official Arkheron video or store page in this source set confirms that claim, and the timing conflicts with the Nov. 27, 2026 release date. Sources also disagree on Ascension match size—one says 15 teams of three, another says 10 teams of three—so this page treats those details as unconfirmed where they conflict."
+    ],
+    "facts": [
+      {
+        "label": "Developer",
+        "value": "Bonfire Studios"
+      },
+      {
+        "label": "Publisher",
+        "value": "Bonfire Studios"
+      },
+      {
+        "label": "Platforms",
+        "value": "Windows PC via Steam; Xbox and PlayStation store pages are linked by official Arkheron videos"
+      },
+      {
+        "label": "Release",
+        "value": "Nov. 27, 2026 (Steam; official launch notes)"
+      },
+      {
+        "label": "Genre",
+        "value": "Action, Free To Play, Early Access; team-based PvP"
+      },
+      {
+        "label": "Price",
+        "value": "Free to play (Steam)"
+      },
+      {
+        "label": "Modes",
+        "value": "Ascension (tower battle royale) and Spires (3v3 arena)"
+      },
+      {
+        "label": "Perspective",
+        "value": "Isometric free-aim combat"
+      },
+      {
+        "label": "Cross-platform",
+        "value": "Cross-platform play and cross-progression according to official “Everything You Need To Know About Arkheron” notes"
+      },
+      {
+        "label": "Xbox Game Pass",
+        "value": "No Game Pass availability confirmed in the provided sources"
+      }
+    ],
+    "how_to_play": [
+      "Choose Ascension for the tower-climbing team battle royale or Spires for 3v3 arena fights.",
+      "In Ascension, start as an unequipped Echo. Loot chests, complete quests, kill monsters, and take gear from defeated players.",
+      "Build around four Relic slots: one Crown, one Amulet, and two Weapons. Each Relic grants abilities that shape your playstyle.",
+      "Equip two Relics from the same Eternal set for a set bonus. Equip all four to transform into that Eternal and gain a fifth ability, but you cannot change back that match.",
+      "Fight rival teams and claim Beacons. Hold a Beacon uncontested for 30 seconds to ascend; surviving teammates revive fallen allies when the team ascends.",
+      "Use Shrines to buy revives, and spend Fragments on relics and upgrades. In Spires, Fragments are the in-round currency for buying relics and upgrades.",
+      "Keep climbing floor by floor until the final two teams fight at the summit. The last team standing wins."
+    ],
+    "controls": [],
+    "tips": [
+      "Use cover and line of sight. Isometric free-aim combat rewards positioning before the shot.",
+      "Listen for footsteps, spell casts, and combat audio. Enemies can sit just outside your view.",
+      "Mix two-piece set bonuses early instead of forcing a four-piece transformation before you are ready.",
+      "Coordinate Relic synergies with your team. Combining abilities is more reliable than treating every fight as a solo duel.",
+      "In Ascension, keep at least one teammate alive. Revive and comeback mechanics depend on someone surviving.",
+      "Check Shrines for specific gear or revives when drops are not giving you the Relic you need."
+    ],
+    "faq": [
+      {
+        "q": "Is Arkheron on Xbox Game Pass?",
+        "a": "The provided sources do not mention Xbox Game Pass. They link an official Xbox store page for Arkheron, but no Game Pass availability is confirmed here."
+      },
+      {
+        "q": "Is there an Arkheron Xbox Game Pass closure?",
+        "a": "No Xbox Game Pass closure is confirmed by the provided sources. The only closure-related item is a YouTube video title claiming a shutdown; it gives no Game Pass detail."
+      },
+      {
+        "q": "Is Arkheron shutting down?",
+        "a": "One Dec. 8, 2026 YouTube video title claims a shutdown was announced 35 days after launch. No official Arkheron video or store page in the provided set confirms that claim, and the 35-day figure conflicts with the Nov. 27, 2026 release date. Treat the shutdown claim as unconfirmed by these sources."
+      },
+      {
+        "q": "When does Arkheron release?",
+        "a": "Steam lists Nov. 27, 2026. The official “Everything You Need To Know About Arkheron” notes also list Nov. 27."
+      },
+      {
+        "q": "Is Arkheron free-to-play?",
+        "a": "Yes. Steam lists it as Free To Play, and official launch notes describe a free-to-play launch weekend."
+      },
+      {
+        "q": "What platforms is Arkheron on?",
+        "a": "Steam lists Windows. Official Arkheron video descriptions link Xbox and PlayStation store pages, and notes mention PS5 and cross-platform play."
+      },
+      {
+        "q": "Does Arkheron have cross-progression?",
+        "a": "The “Everything You Need To Know About Arkheron” notes say it has cross-platform play and cross-progression."
+      },
+      {
+        "q": "What are the Arkheron game modes?",
+        "a": "Ascension is a tower-climbing team battle royale, and Spires is a 3v3 arena mode."
+      },
+      {
+        "q": "How many players are on a team in Arkheron?",
+        "a": "Teams are three players. The provided sources disagree on Ascension team count—one says 15 teams of three, another says 10 teams of three—so exact match size is not consistent here."
+      }
+    ]
+  }
+}

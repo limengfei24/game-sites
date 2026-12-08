@@ -30777,6 +30777,516 @@
       "sources": [
         "rising:io games"
       ]
+    },
+    "rangers vs hurricanes": {
+      "status": "rejected",
+      "first_seen": "2026-12-08T23:32:56+00:00",
+      "game_name": "",
+      "slug": "rangers-vs-hurricanes",
+      "confidence": 0.99,
+      "reason": "NHL sports matchup, not a game",
+      "traffic": "2000+",
+      "sources": [
+        "daily:US",
+        "daily:CA"
+      ]
+    },
+    "golden knights vs canadiens": {
+      "status": "rejected",
+      "first_seen": "2026-12-08T23:32:56+00:00",
+      "game_name": "",
+      "slug": "golden-knights-vs-canadiens",
+      "confidence": 0.99,
+      "reason": "NHL sports matchup, not a game",
+      "traffic": "500+",
+      "sources": [
+        "daily:US",
+        "daily:CA"
+      ]
+    },
+    "flyers vs jets": {
+      "status": "rejected",
+      "first_seen": "2026-12-08T23:32:56+00:00",
+      "game_name": "",
+      "slug": "flyers-vs-jets",
+      "confidence": 0.99,
+      "reason": "NHL sports matchup, not a game",
+      "traffic": "1000+",
+      "sources": [
+        "daily:US",
+        "daily:CA"
+      ]
+    },
+    "ducks vs senators": {
+      "status": "rejected",
+      "first_seen": "2026-12-08T23:32:56+00:00",
+      "game_name": "",
+      "slug": "ducks-vs-senators",
+      "confidence": 0.99,
+      "reason": "NHL sports matchup, not a game",
+      "traffic": "200+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "bear hunting": {
+      "status": "rejected",
+      "first_seen": "2026-12-08T23:32:56+00:00",
+      "game_name": "",
+      "slug": "bear-hunting",
+      "confidence": 0.95,
+      "reason": "News about poaching investigation, not a game",
+      "traffic": "200+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "bruins vs panthers": {
+      "status": "rejected",
+      "first_seen": "2026-12-08T23:32:56+00:00",
+      "game_name": "",
+      "slug": "bruins-vs-panthers",
+      "confidence": 0.99,
+      "reason": "NHL sports matchup, not a game",
+      "traffic": "2000+",
+      "sources": [
+        "daily:US",
+        "daily:CA"
+      ]
+    },
+    "tell me about kate middleton's new haircut and surprise hospital visit in london": {
+      "status": "rejected",
+      "first_seen": "2026-12-08T23:32:56+00:00",
+      "game_name": "",
+      "slug": "tell-me-about-kate-middleton-s-new-haircut-and-surprise-hospita",
+      "confidence": 0.99,
+      "reason": "Celebrity/royal news, not a game",
+      "traffic": "5000+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "pakistan vs west indies": {
+      "status": "rejected",
+      "first_seen": "2026-12-08T23:32:56+00:00",
+      "game_name": "",
+      "slug": "pakistan-vs-west-indies",
+      "confidence": 0.99,
+      "reason": "Cricket sports matchup, not a game",
+      "traffic": "1000+",
+      "sources": [
+        "daily:US",
+        "daily:GB",
+        "daily:AU"
+      ]
+    },
+    "umbc basketball": {
+      "status": "rejected",
+      "first_seen": "2026-12-08T23:32:56+00:00",
+      "game_name": "",
+      "slug": "umbc-basketball",
+      "confidence": 0.99,
+      "reason": "College basketball, not a game",
+      "traffic": "500+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "gregor townsend": {
+      "status": "rejected",
+      "first_seen": "2026-12-08T23:32:56+00:00",
+      "game_name": "",
+      "slug": "gregor-townsend",
+      "confidence": 0.99,
+      "reason": "Rugby coach/person, not a game",
+      "traffic": "200+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "mark kelly": {
+      "status": "rejected",
+      "first_seen": "2026-12-08T23:32:56+00:00",
+      "game_name": "",
+      "slug": "mark-kelly",
+      "confidence": 0.99,
+      "reason": "US senator/person, not a game",
+      "traffic": "200+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "carrie hope fletcher stage door comments": {
+      "status": "rejected",
+      "first_seen": "2026-12-08T23:32:56+00:00",
+      "game_name": "",
+      "slug": "carrie-hope-fletcher-stage-door-comments",
+      "confidence": 0.98,
+      "reason": "Theatre/celebrity discussion, not a game",
+      "traffic": "100+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "malin akerman": {
+      "status": "rejected",
+      "first_seen": "2026-12-08T23:32:56+00:00",
+      "game_name": "",
+      "slug": "malin-akerman",
+      "confidence": 0.99,
+      "reason": "Celebrity, not a game",
+      "traffic": "200+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "ed o'neill": {
+      "status": "rejected",
+      "first_seen": "2026-12-08T23:32:56+00:00",
+      "game_name": "",
+      "slug": "ed-o-neill",
+      "confidence": 0.99,
+      "reason": "Celebrity, not a game",
+      "traffic": "100+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "como 1907": {
+      "status": "rejected",
+      "first_seen": "2026-12-08T23:32:56+00:00",
+      "game_name": "",
+      "slug": "como-1907",
+      "confidence": 0.99,
+      "reason": "Football club/sports, not a game",
+      "traffic": "200+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "national lottery euromillions results": {
+      "status": "rejected",
+      "first_seen": "2026-12-08T23:32:56+00:00",
+      "game_name": "",
+      "slug": "national-lottery-euromillions-results",
+      "confidence": 0.99,
+      "reason": "Lottery results, not a game",
+      "traffic": "5000+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "cloudflare": {
+      "status": "rejected",
+      "first_seen": "2026-12-08T23:32:56+00:00",
+      "game_name": "",
+      "slug": "cloudflare",
+      "confidence": 0.99,
+      "reason": "Tech company news, not a game",
+      "traffic": "200+",
+      "sources": [
+        "daily:GB",
+        "daily:AU"
+      ]
+    },
+    "star wars: starfighter": {
+      "status": "rejected",
+      "first_seen": "2026-12-08T23:32:56+00:00",
+      "game_name": "",
+      "slug": "star-wars-starfighter",
+      "confidence": 0.95,
+      "reason": "Movie/Star Wars trailer news, not a new game",
+      "traffic": "100+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "celtics vs hawks": {
+      "status": "rejected",
+      "first_seen": "2026-12-08T23:32:56+00:00",
+      "game_name": "",
+      "slug": "celtics-vs-hawks",
+      "confidence": 0.99,
+      "reason": "NBA sports matchup, not a game",
+      "traffic": "5000+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "céline dion": {
+      "status": "rejected",
+      "first_seen": "2026-12-08T23:32:56+00:00",
+      "game_name": "",
+      "slug": "celine-dion",
+      "confidence": 0.99,
+      "reason": "Celebrity/singer, not a game",
+      "traffic": "200+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "alan jackson final concert": {
+      "status": "rejected",
+      "first_seen": "2026-12-08T23:32:56+00:00",
+      "game_name": "",
+      "slug": "alan-jackson-final-concert",
+      "confidence": 0.99,
+      "reason": "Concert/celebrity news, not a game",
+      "traffic": "100+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "hawks vs celtics": {
+      "status": "rejected",
+      "first_seen": "2026-12-08T23:32:56+00:00",
+      "game_name": "",
+      "slug": "hawks-vs-celtics",
+      "confidence": 0.99,
+      "reason": "NBA sports matchup, not a game",
+      "traffic": "200+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "bomber": {
+      "status": "rejected",
+      "first_seen": "2026-12-08T23:32:56+00:00",
+      "game_name": "",
+      "slug": "bomber",
+      "confidence": 0.9,
+      "reason": "Military aircraft news, not a game",
+      "traffic": "100+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "manni perez": {
+      "status": "rejected",
+      "first_seen": "2026-12-08T23:32:56+00:00",
+      "game_name": "",
+      "slug": "manni-perez",
+      "confidence": 0.98,
+      "reason": "Actor/celebrity news, not a game",
+      "traffic": "200+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "pride and prejudice new ending change": {
+      "status": "rejected",
+      "first_seen": "2026-12-08T23:32:56+00:00",
+      "game_name": "",
+      "slug": "pride-and-prejudice-new-ending-change",
+      "confidence": 0.98,
+      "reason": "Book/TV/film adaptation news, not a game",
+      "traffic": "100+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "horse racing": {
+      "status": "rejected",
+      "first_seen": "2026-12-08T23:32:56+00:00",
+      "game_name": "",
+      "slug": "horse-racing",
+      "confidence": 0.99,
+      "reason": "Generic sport/racing news, not a game",
+      "traffic": "200+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "cameron munster south sydney rabbitohs 2028": {
+      "status": "rejected",
+      "first_seen": "2026-12-08T23:32:56+00:00",
+      "game_name": "",
+      "slug": "cameron-munster-south-sydney-rabbitohs-2028",
+      "confidence": 0.99,
+      "reason": "Rugby athlete/transfer news, not a game",
+      "traffic": "100+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "aek athens f.c. vs galatasaray standings": {
+      "status": "rejected",
+      "first_seen": "2026-12-08T23:32:56+00:00",
+      "game_name": "",
+      "slug": "aek-athens-f-c-vs-galatasaray-standings",
+      "confidence": 0.99,
+      "reason": "Football sports matchup/standings, not a game",
+      "traffic": "1000+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "uefa champions league table": {
+      "status": "rejected",
+      "first_seen": "2026-12-08T23:32:56+00:00",
+      "game_name": "",
+      "slug": "uefa-champions-league-table",
+      "confidence": 0.99,
+      "reason": "Football league table, not a game",
+      "traffic": "100+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "arkheron xbox game pass closure": {
+      "status": "live",
+      "first_seen": "2026-12-08T23:32:56+00:00",
+      "game_name": "Arkheron",
+      "slug": "arkheron",
+      "confidence": 0.62,
+      "reason": "Specific game title in Game Pass closure query",
+      "traffic": "+9850%",
+      "sources": [
+        "rising:game"
+      ],
+      "news": [],
+      "age_days": 10,
+      "age_measured": true,
+      "competitors": {
+        "pages": 3,
+        "dedicated": 0,
+        "oldest_days": 0
+      },
+      "built_at": "2026-12-08T23:35:03+00:00",
+      "url": "https://arkheron.many.pw/",
+      "live_at": "2026-12-08T23:36:19+00:00"
+    },
+    "dirt town game": {
+      "status": "duplicate",
+      "first_seen": "2026-12-08T23:32:56+00:00",
+      "game_name": "Dirt Town",
+      "slug": "dirt-town",
+      "confidence": 0.68,
+      "reason": "Specific game title query",
+      "traffic": "+250%",
+      "sources": [
+        "rising:game"
+      ],
+      "news": []
+    },
+    "math games": {
+      "status": "rejected",
+      "first_seen": "2026-12-08T23:32:56+00:00",
+      "game_name": "",
+      "slug": "math-games",
+      "confidence": 0.99,
+      "reason": "Generic phrase, not one specific game",
+      "traffic": "+110%",
+      "sources": [
+        "rising:games"
+      ]
+    },
+    "new xbox game pass additions": {
+      "status": "rejected",
+      "first_seen": "2026-12-08T23:32:56+00:00",
+      "game_name": "",
+      "slug": "new-xbox-game-pass-additions",
+      "confidence": 0.99,
+      "reason": "Platform news/list, not one specific game",
+      "traffic": "+6650%",
+      "sources": [
+        "rising:new game"
+      ]
+    },
+    "mihoyo new game": {
+      "status": "rejected",
+      "first_seen": "2026-12-08T23:32:56+00:00",
+      "game_name": "",
+      "slug": "mihoyo-new-game",
+      "confidence": 0.95,
+      "reason": "Company-level rumor, no specific named game",
+      "traffic": "+190%",
+      "sources": [
+        "rising:new game"
+      ]
+    },
+    "new arkham game": {
+      "status": "rejected",
+      "first_seen": "2026-12-08T23:32:56+00:00",
+      "game_name": "",
+      "slug": "new-arkham-game",
+      "confidence": 0.95,
+      "reason": "Generic AAA franchise rumor, not a specific new title",
+      "traffic": "+130%",
+      "sources": [
+        "rising:new game"
+      ]
+    },
+    "shoot for animals roblox codes": {
+      "status": "live",
+      "first_seen": "2026-12-08T23:32:56+00:00",
+      "game_name": "Shoot for Animals",
+      "slug": "shoot-for-animals",
+      "confidence": 0.85,
+      "reason": "Specific Roblox game codes query",
+      "traffic": "+700%",
+      "sources": [
+        "rising:roblox"
+      ],
+      "news": [],
+      "age_days": 13,
+      "age_measured": true,
+      "competitors": {
+        "pages": 4,
+        "dedicated": 0,
+        "oldest_days": 10
+      },
+      "built_at": "2026-12-08T23:36:19+00:00",
+      "url": "https://shoot-for-animals.many.pw/",
+      "live_at": "2026-12-08T23:36:19+00:00"
+    },
+    "steam year in review 2026": {
+      "status": "rejected",
+      "first_seen": "2026-12-08T23:32:56+00:00",
+      "game_name": "",
+      "slug": "steam-year-in-review-2026",
+      "confidence": 0.99,
+      "reason": "Platform feature, not a game",
+      "traffic": "+2550%",
+      "sources": [
+        "rising:steam"
+      ]
+    },
+    "marathon steam charts": {
+      "status": "rejected",
+      "first_seen": "2026-12-08T23:32:56+00:00",
+      "game_name": "",
+      "slug": "marathon-steam-charts",
+      "confidence": 0.82,
+      "reason": "AAA game player-count query, not small/new viral target",
+      "traffic": "+130%",
+      "sources": [
+        "rising:steam"
+      ]
+    },
+    "io games unblocked symbaloo": {
+      "status": "rejected",
+      "first_seen": "2026-12-08T23:32:56+00:00",
+      "game_name": "",
+      "slug": "io-games-unblocked-symbaloo",
+      "confidence": 0.99,
+      "reason": "Generic unblocked-games portal phrase",
+      "traffic": "+48450%",
+      "sources": [
+        "rising:io games"
+      ]
+    },
+    "snake io": {
+      "status": "rejected",
+      "first_seen": "2026-12-08T23:32:56+00:00",
+      "game_name": "",
+      "slug": "snake-io",
+      "confidence": 0.9,
+      "reason": "Evergreen generic web game, no new release",
+      "traffic": "+40%",
+      "sources": [
+        "rising:io games"
+      ]
     }
   },
   "domains": {
