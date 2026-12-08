@@ -30159,6 +30159,624 @@
       "url": "https://renpo.many.pw/",
       "live_at": "2026-12-07T21:55:08+00:00",
       "indexnow_at": "2026-12-07T21:55:29+00:00"
+    },
+    "gta 6 update": {
+      "status": "rejected",
+      "first_seen": "2026-12-08T10:56:32+00:00",
+      "game_name": "",
+      "slug": "gta-6-update",
+      "confidence": 0.96,
+      "reason": "Huge AAA GTA franchise news; not a small new game and media dominates coverage.",
+      "traffic": "200+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "embezzle": {
+      "status": "rejected",
+      "first_seen": "2026-12-08T10:56:32+00:00",
+      "game_name": "",
+      "slug": "embezzle",
+      "confidence": 0.99,
+      "reason": "Crime/news term, not a game.",
+      "traffic": "100+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "mass lottery": {
+      "status": "rejected",
+      "first_seen": "2026-12-08T10:56:32+00:00",
+      "game_name": "",
+      "slug": "mass-lottery",
+      "confidence": 0.99,
+      "reason": "Lottery results, not a game.",
+      "traffic": "100+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "nvidia stock 2030 price prediction": {
+      "status": "rejected",
+      "first_seen": "2026-12-08T10:56:32+00:00",
+      "game_name": "",
+      "slug": "nvidia-stock-2030-price-prediction",
+      "confidence": 0.99,
+      "reason": "Finance/stock prediction, not a game.",
+      "traffic": "100+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "tuten": {
+      "status": "rejected",
+      "first_seen": "2026-12-08T10:56:32+00:00",
+      "game_name": "",
+      "slug": "tuten",
+      "confidence": 0.95,
+      "reason": "Likely athlete/news term, not a game.",
+      "traffic": "2000+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "cohr stock": {
+      "status": "rejected",
+      "first_seen": "2026-12-08T10:56:32+00:00",
+      "game_name": "",
+      "slug": "cohr-stock",
+      "confidence": 0.99,
+      "reason": "Stock ticker, not a game.",
+      "traffic": "100+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "illinois lottery": {
+      "status": "rejected",
+      "first_seen": "2026-12-08T10:56:32+00:00",
+      "game_name": "",
+      "slug": "illinois-lottery",
+      "confidence": 0.99,
+      "reason": "Lottery results, not a game.",
+      "traffic": "100+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "government shutdown 2026": {
+      "status": "rejected",
+      "first_seen": "2026-12-08T10:56:32+00:00",
+      "game_name": "",
+      "slug": "government-shutdown-2026",
+      "confidence": 0.99,
+      "reason": "Political/news topic, not a game.",
+      "traffic": "1000+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "terremoto": {
+      "status": "rejected",
+      "first_seen": "2026-12-08T10:56:32+00:00",
+      "game_name": "",
+      "slug": "terremoto",
+      "confidence": 0.99,
+      "reason": "Earthquake news, not a game.",
+      "traffic": "2000+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "angel beats": {
+      "status": "rejected",
+      "first_seen": "2026-12-08T10:56:32+00:00",
+      "game_name": "",
+      "slug": "angel-beats",
+      "confidence": 0.97,
+      "reason": "Anime/writer news, not a newly released game.",
+      "traffic": "100+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "stuart maynard": {
+      "status": "rejected",
+      "first_seen": "2026-12-08T10:56:32+00:00",
+      "game_name": "",
+      "slug": "stuart-maynard",
+      "confidence": 0.98,
+      "reason": "Football manager/person, not a game.",
+      "traffic": "200+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "prince harry royal family reconciliation": {
+      "status": "rejected",
+      "first_seen": "2026-12-08T10:56:32+00:00",
+      "game_name": "",
+      "slug": "prince-harry-royal-family-reconciliation",
+      "confidence": 0.99,
+      "reason": "Celebrity/royal news, not a game.",
+      "traffic": "200+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "fred vasseur": {
+      "status": "rejected",
+      "first_seen": "2026-12-08T10:56:32+00:00",
+      "game_name": "",
+      "slug": "fred-vasseur",
+      "confidence": 0.99,
+      "reason": "Formula 1 person, not a game.",
+      "traffic": "500+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "airlive.net": {
+      "status": "rejected",
+      "first_seen": "2026-12-08T10:56:32+00:00",
+      "game_name": "",
+      "slug": "airlive-net",
+      "confidence": 0.99,
+      "reason": "Flight/emergency news site, not a game.",
+      "traffic": "200+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "lords": {
+      "status": "rejected",
+      "first_seen": "2026-12-08T10:56:32+00:00",
+      "game_name": "",
+      "slug": "lords",
+      "confidence": 0.97,
+      "reason": "Cricket/Lord's news, not a game.",
+      "traffic": "200+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "afd": {
+      "status": "rejected",
+      "first_seen": "2026-12-08T10:56:32+00:00",
+      "game_name": "",
+      "slug": "afd",
+      "confidence": 0.99,
+      "reason": "German political party, not a game.",
+      "traffic": "100+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "ok": {
+      "status": "rejected",
+      "first_seen": "2026-12-08T10:56:32+00:00",
+      "game_name": "",
+      "slug": "ok",
+      "confidence": 0.9,
+      "reason": "Generic term; news is about an existing game, not a searchable new game title.",
+      "traffic": "100+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "great britain electricity supply shortfall": {
+      "status": "rejected",
+      "first_seen": "2026-12-08T10:56:32+00:00",
+      "game_name": "",
+      "slug": "great-britain-electricity-supply-shortfall",
+      "confidence": 0.99,
+      "reason": "Energy news, not a game.",
+      "traffic": "20000+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "gta vi pc": {
+      "status": "rejected",
+      "first_seen": "2026-12-08T10:56:32+00:00",
+      "game_name": "",
+      "slug": "gta-vi-pc",
+      "confidence": 0.97,
+      "reason": "Huge AAA GTA VI news; reject per big-franchise rule.",
+      "traffic": "1000+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "celine dion presale": {
+      "status": "rejected",
+      "first_seen": "2026-12-08T10:56:32+00:00",
+      "game_name": "",
+      "slug": "celine-dion-presale",
+      "confidence": 0.99,
+      "reason": "Concert presale, not a game.",
+      "traffic": "200+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "school closures": {
+      "status": "rejected",
+      "first_seen": "2026-12-08T10:56:32+00:00",
+      "game_name": "",
+      "slug": "school-closures",
+      "confidence": 0.99,
+      "reason": "Local news topic, not a game.",
+      "traffic": "100+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "environment canada": {
+      "status": "rejected",
+      "first_seen": "2026-12-08T10:56:32+00:00",
+      "game_name": "",
+      "slug": "environment-canada",
+      "confidence": 0.99,
+      "reason": "Weather service, not a game.",
+      "traffic": "500+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "age verification": {
+      "status": "rejected",
+      "first_seen": "2026-12-08T10:56:32+00:00",
+      "game_name": "",
+      "slug": "age-verification",
+      "confidence": 0.99,
+      "reason": "Policy/tech topic, not a game.",
+      "traffic": "200+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "forces armées": {
+      "status": "rejected",
+      "first_seen": "2026-12-08T10:56:32+00:00",
+      "game_name": "",
+      "slug": "forces-armees",
+      "confidence": 0.99,
+      "reason": "Military news, not a game.",
+      "traffic": "200+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "날씨": {
+      "status": "rejected",
+      "first_seen": "2026-12-08T10:56:32+00:00",
+      "game_name": "",
+      "slug": "",
+      "confidence": 0.99,
+      "reason": "Weather, not a game.",
+      "traffic": "100+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "hailee steinfeld": {
+      "status": "rejected",
+      "first_seen": "2026-12-08T10:56:32+00:00",
+      "game_name": "",
+      "slug": "hailee-steinfeld",
+      "confidence": 0.99,
+      "reason": "Celebrity, not a game.",
+      "traffic": "100+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "snapchat": {
+      "status": "rejected",
+      "first_seen": "2026-12-08T10:56:32+00:00",
+      "game_name": "",
+      "slug": "snapchat",
+      "confidence": 0.99,
+      "reason": "Social media app/news, not a game.",
+      "traffic": "100+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "alarm": {
+      "status": "rejected",
+      "first_seen": "2026-12-08T10:56:32+00:00",
+      "game_name": "",
+      "slug": "alarm",
+      "confidence": 0.98,
+      "reason": "Generic/product term, not a game.",
+      "traffic": "100+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "seahawks standings": {
+      "status": "rejected",
+      "first_seen": "2026-12-08T10:56:32+00:00",
+      "game_name": "",
+      "slug": "seahawks-standings",
+      "confidence": 0.99,
+      "reason": "Sports standings, not a game.",
+      "traffic": "1000+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "light years noosa": {
+      "status": "rejected",
+      "first_seen": "2026-12-08T10:56:32+00:00",
+      "game_name": "",
+      "slug": "light-years-noosa",
+      "confidence": 0.99,
+      "reason": "Restaurant group news, not a game.",
+      "traffic": "200+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "christine quinn ex husband": {
+      "status": "rejected",
+      "first_seen": "2026-12-08T10:56:32+00:00",
+      "game_name": "",
+      "slug": "christine-quinn-ex-husband",
+      "confidence": 0.99,
+      "reason": "Celebrity news, not a game.",
+      "traffic": "100+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "class action": {
+      "status": "rejected",
+      "first_seen": "2026-12-08T10:56:32+00:00",
+      "game_name": "",
+      "slug": "class-action",
+      "confidence": 0.98,
+      "reason": "Legal/news term, not a game.",
+      "traffic": "200+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "only murders in the building season 6": {
+      "status": "rejected",
+      "first_seen": "2026-12-08T10:56:32+00:00",
+      "game_name": "",
+      "slug": "only-murders-in-the-building-season-6",
+      "confidence": 0.99,
+      "reason": "TV series, not a game.",
+      "traffic": "200+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "haveibeenpwned": {
+      "status": "rejected",
+      "first_seen": "2026-12-08T10:56:32+00:00",
+      "game_name": "",
+      "slug": "haveibeenpwned",
+      "confidence": 0.99,
+      "reason": "Security breach notification service, not a game.",
+      "traffic": "200+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "australia post": {
+      "status": "rejected",
+      "first_seen": "2026-12-08T10:56:32+00:00",
+      "game_name": "",
+      "slug": "australia-post",
+      "confidence": 0.99,
+      "reason": "Postal service/security news, not a game.",
+      "traffic": "10000+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "lifestyle campers": {
+      "status": "rejected",
+      "first_seen": "2026-12-08T10:56:32+00:00",
+      "game_name": "",
+      "slug": "lifestyle-campers",
+      "confidence": 0.99,
+      "reason": "Caravan company news, not a game.",
+      "traffic": "100+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "australian cricket": {
+      "status": "rejected",
+      "first_seen": "2026-12-08T10:56:32+00:00",
+      "game_name": "",
+      "slug": "australian-cricket",
+      "confidence": 0.99,
+      "reason": "Sports news, not a game.",
+      "traffic": "200+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "jacky liang": {
+      "status": "rejected",
+      "first_seen": "2026-12-08T10:56:32+00:00",
+      "game_name": "",
+      "slug": "jacky-liang",
+      "confidence": 0.99,
+      "reason": "Crime news/person, not a game.",
+      "traffic": "200+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "syria": {
+      "status": "rejected",
+      "first_seen": "2026-12-08T10:56:32+00:00",
+      "game_name": "",
+      "slug": "syria",
+      "confidence": 0.99,
+      "reason": "Geopolitical news, not a game.",
+      "traffic": "200+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "ea iron man game ai disclosure": {
+      "status": "rejected",
+      "first_seen": "2026-12-08T10:56:32+00:00",
+      "game_name": "",
+      "slug": "ea-iron-man-game-ai-disclosure",
+      "confidence": 0.96,
+      "reason": "News about a big AAA game disclosure, not a newly released/viral game.",
+      "traffic": "+3550%",
+      "sources": [
+        "rising:game"
+      ]
+    },
+    "lyncconf game": {
+      "status": "rejected",
+      "first_seen": "2026-12-08T10:56:32+00:00",
+      "game_name": "",
+      "slug": "lyncconf-game",
+      "confidence": 0.25,
+      "reason": "Unclear whether this refers to a specific new game.",
+      "traffic": "+200%",
+      "sources": [
+        "rising:game"
+      ]
+    },
+    "metroidvania games": {
+      "status": "rejected",
+      "first_seen": "2026-12-08T10:56:32+00:00",
+      "game_name": "",
+      "slug": "metroidvania-games",
+      "confidence": 0.05,
+      "reason": "Generic genre phrase, not one specific game.",
+      "traffic": "+110%",
+      "sources": [
+        "rising:games"
+      ]
+    },
+    "hunger games krillion": {
+      "status": "rejected",
+      "first_seen": "2026-12-08T10:56:32+00:00",
+      "game_name": "",
+      "slug": "hunger-games-krillion",
+      "confidence": 0.2,
+      "reason": "Unclear if a specific game; tied to Hunger Games franchise.",
+      "traffic": "+100%",
+      "sources": [
+        "rising:games"
+      ]
+    },
+    "new aot game": {
+      "status": "rejected",
+      "first_seen": "2026-12-08T10:56:32+00:00",
+      "game_name": "",
+      "slug": "new-aot-game",
+      "confidence": 0.1,
+      "reason": "Generic news query for a big franchise, not one specific title.",
+      "traffic": "+180%",
+      "sources": [
+        "rising:new game"
+      ]
+    },
+    "new batman arkham game": {
+      "status": "rejected",
+      "first_seen": "2026-12-08T10:56:32+00:00",
+      "game_name": "",
+      "slug": "new-batman-arkham-game",
+      "confidence": 0.05,
+      "reason": "Big AAA franchise news query, not a small specific game.",
+      "traffic": "+180%",
+      "sources": [
+        "rising:new game"
+      ]
+    },
+    "roblox snipe for animals codes": {
+      "status": "abandoned",
+      "first_seen": "2026-12-08T10:56:32+00:00",
+      "game_name": "Snipe for Animals",
+      "slug": "snipe-for-animals",
+      "confidence": 0.95,
+      "reason": "已经火了 76 天，超过 30 天",
+      "traffic": "+400%",
+      "sources": [
+        "rising:roblox"
+      ],
+      "news": [],
+      "age_days": 76,
+      "age_measured": true
+    },
+    "league of legends roblox": {
+      "status": "rejected",
+      "first_seen": "2026-12-08T10:56:32+00:00",
+      "game_name": "",
+      "slug": "league-of-legends-roblox",
+      "confidence": 0.2,
+      "reason": "Big franchise/Roblox combo, not a clear specific new game.",
+      "traffic": "+180%",
+      "sources": [
+        "rising:roblox"
+      ]
+    },
+    "blooket join": {
+      "status": "rejected",
+      "first_seen": "2026-12-08T10:56:32+00:00",
+      "game_name": "",
+      "slug": "blooket-join",
+      "confidence": 0.1,
+      "reason": "Evergreen platform join query, not a specific new/viral game.",
+      "traffic": "+60%",
+      "sources": [
+        "rising:unblocked games"
+      ]
+    },
+    "ovo game": {
+      "status": "abandoned",
+      "first_seen": "2026-12-08T10:56:32+00:00",
+      "game_name": "OvO",
+      "slug": "ovo",
+      "confidence": 0.7,
+      "reason": "已经火了 91 天，超过 30 天",
+      "traffic": "+40%",
+      "sources": [
+        "rising:unblocked games"
+      ],
+      "news": [],
+      "age_days": 91,
+      "age_measured": true
+    },
+    "agar io": {
+      "status": "rejected",
+      "first_seen": "2026-12-08T10:56:32+00:00",
+      "game_name": "",
+      "slug": "agar-io",
+      "confidence": 0.1,
+      "reason": "Big evergreen web game with no new release.",
+      "traffic": "+90%",
+      "sources": [
+        "rising:io games"
+      ]
+    },
+    "snake game io": {
+      "status": "rejected",
+      "first_seen": "2026-12-08T10:56:32+00:00",
+      "game_name": "",
+      "slug": "snake-game-io",
+      "confidence": 0.05,
+      "reason": "Generic phrase for a genre of browser games.",
+      "traffic": "+50%",
+      "sources": [
+        "rising:io games"
+      ]
     }
   },
   "domains": {
