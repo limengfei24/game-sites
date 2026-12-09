@@ -31289,6 +31289,534 @@
       "sources": [
         "rising:io games"
       ]
+    },
+    "fed rate decision": {
+      "status": "rejected",
+      "first_seen": "2026-12-09T11:19:23+00:00",
+      "game_name": "",
+      "slug": "fed-rate-decision",
+      "confidence": 0.99,
+      "reason": "Finance/news topic, not a game.",
+      "traffic": "1000+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "tiempo de hoy": {
+      "status": "rejected",
+      "first_seen": "2026-12-09T11:19:23+00:00",
+      "game_name": "",
+      "slug": "tiempo-de-hoy",
+      "confidence": 0.99,
+      "reason": "Weather query, not a game.",
+      "traffic": "100+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "trump-xi summit": {
+      "status": "rejected",
+      "first_seen": "2026-12-09T11:19:23+00:00",
+      "game_name": "",
+      "slug": "trump-xi-summit",
+      "confidence": 0.99,
+      "reason": "Political news, not a game.",
+      "traffic": "200+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "jimmy kimmel": {
+      "status": "rejected",
+      "first_seen": "2026-12-09T11:19:23+00:00",
+      "game_name": "",
+      "slug": "jimmy-kimmel",
+      "confidence": 0.99,
+      "reason": "Celebrity/TV personality, not a game.",
+      "traffic": "100+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "louisiana lottery": {
+      "status": "rejected",
+      "first_seen": "2026-12-09T11:19:23+00:00",
+      "game_name": "",
+      "slug": "louisiana-lottery",
+      "confidence": 0.99,
+      "reason": "Lottery results, not a game.",
+      "traffic": "100+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "estatus de protección temporal": {
+      "status": "rejected",
+      "first_seen": "2026-12-09T11:19:23+00:00",
+      "game_name": "",
+      "slug": "estatus-de-proteccion-temporal",
+      "confidence": 0.99,
+      "reason": "Immigration policy news, not a game.",
+      "traffic": "100+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "georgia lottery": {
+      "status": "rejected",
+      "first_seen": "2026-12-09T11:19:23+00:00",
+      "game_name": "",
+      "slug": "georgia-lottery",
+      "confidence": 0.99,
+      "reason": "Lottery results, not a game.",
+      "traffic": "100+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "pape françois": {
+      "status": "rejected",
+      "first_seen": "2026-12-09T11:19:23+00:00",
+      "game_name": "",
+      "slug": "pape-francois",
+      "confidence": 0.99,
+      "reason": "Religious/news figure, not a game.",
+      "traffic": "200+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "necati akpınar": {
+      "status": "rejected",
+      "first_seen": "2026-12-09T11:19:23+00:00",
+      "game_name": "",
+      "slug": "necati-akpnar",
+      "confidence": 0.99,
+      "reason": "Person/celebrity news, not a game.",
+      "traffic": "100+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "east croydon trains": {
+      "status": "rejected",
+      "first_seen": "2026-12-09T11:19:23+00:00",
+      "game_name": "",
+      "slug": "east-croydon-trains",
+      "confidence": 0.99,
+      "reason": "Transport disruption news, not a game.",
+      "traffic": "2000+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "high street bank security risks": {
+      "status": "rejected",
+      "first_seen": "2026-12-09T11:19:23+00:00",
+      "game_name": "",
+      "slug": "high-street-bank-security-risks",
+      "confidence": 0.99,
+      "reason": "Finance/security news, not a game.",
+      "traffic": "200+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "sophie habboo": {
+      "status": "rejected",
+      "first_seen": "2026-12-09T11:19:23+00:00",
+      "game_name": "",
+      "slug": "sophie-habboo",
+      "confidence": 0.99,
+      "reason": "Celebrity/TV personality, not a game.",
+      "traffic": "200+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "great white shark": {
+      "status": "rejected",
+      "first_seen": "2026-12-09T11:19:23+00:00",
+      "game_name": "",
+      "slug": "great-white-shark",
+      "confidence": 0.99,
+      "reason": "Wildlife news, not a game.",
+      "traffic": "200+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "nancy pelosi": {
+      "status": "rejected",
+      "first_seen": "2026-12-09T11:19:23+00:00",
+      "game_name": "",
+      "slug": "nancy-pelosi",
+      "confidence": 0.99,
+      "reason": "Political news, not a game.",
+      "traffic": "100+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "joe marler": {
+      "status": "rejected",
+      "first_seen": "2026-12-09T11:19:23+00:00",
+      "game_name": "",
+      "slug": "joe-marler",
+      "confidence": 0.99,
+      "reason": "Sports/celebrity news, not a game.",
+      "traffic": "200+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "ai talking to each other in their own language": {
+      "status": "rejected",
+      "first_seen": "2026-12-09T11:19:23+00:00",
+      "game_name": "",
+      "slug": "ai-talking-to-each-other-in-their-own-language",
+      "confidence": 0.99,
+      "reason": "AI news topic, not a game.",
+      "traffic": "2000+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "eurofighter typhoon": {
+      "status": "rejected",
+      "first_seen": "2026-12-09T11:19:23+00:00",
+      "game_name": "",
+      "slug": "eurofighter-typhoon",
+      "confidence": 0.99,
+      "reason": "Military aircraft news, not a game.",
+      "traffic": "100+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "stargate": {
+      "status": "rejected",
+      "first_seen": "2026-12-09T11:19:23+00:00",
+      "game_name": "",
+      "slug": "stargate",
+      "confidence": 0.98,
+      "reason": "TV series news, not a game.",
+      "traffic": "500+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "new covid variant ontario": {
+      "status": "rejected",
+      "first_seen": "2026-12-09T11:19:23+00:00",
+      "game_name": "",
+      "slug": "new-covid-variant-ontario",
+      "confidence": 0.99,
+      "reason": "Health news, not a game.",
+      "traffic": "2000+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "joe murphy": {
+      "status": "rejected",
+      "first_seen": "2026-12-09T11:19:23+00:00",
+      "game_name": "",
+      "slug": "joe-murphy",
+      "confidence": 0.99,
+      "reason": "Sports/person news, not a game.",
+      "traffic": "100+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "united states department of war": {
+      "status": "rejected",
+      "first_seen": "2026-12-09T11:19:23+00:00",
+      "game_name": "",
+      "slug": "united-states-department-of-war",
+      "confidence": 0.99,
+      "reason": "Political news, not a game.",
+      "traffic": "100+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "sa-w vs indw": {
+      "status": "rejected",
+      "first_seen": "2026-12-09T11:19:23+00:00",
+      "game_name": "",
+      "slug": "sa-w-vs-indw",
+      "confidence": 0.99,
+      "reason": "Cricket match, not a game.",
+      "traffic": "200+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "federal byelection results": {
+      "status": "rejected",
+      "first_seen": "2026-12-09T11:19:23+00:00",
+      "game_name": "",
+      "slug": "federal-byelection-results",
+      "confidence": 0.99,
+      "reason": "Election news, not a game.",
+      "traffic": "1000+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "ram": {
+      "status": "rejected",
+      "first_seen": "2026-12-09T11:19:23+00:00",
+      "game_name": "",
+      "slug": "ram",
+      "confidence": 0.98,
+      "reason": "Hardware/memory topic, not a game.",
+      "traffic": "100+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "j": {
+      "status": "rejected",
+      "first_seen": "2026-12-09T11:19:23+00:00",
+      "game_name": "",
+      "slug": "j",
+      "confidence": 0.99,
+      "reason": "Generic/celebrity news term, not a game.",
+      "traffic": "100+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "macklin celebrini": {
+      "status": "rejected",
+      "first_seen": "2026-12-09T11:19:23+00:00",
+      "game_name": "",
+      "slug": "macklin-celebrini",
+      "confidence": 0.99,
+      "reason": "Athlete news, not a game.",
+      "traffic": "200+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "lotto max": {
+      "status": "rejected",
+      "first_seen": "2026-12-09T11:19:23+00:00",
+      "game_name": "",
+      "slug": "lotto-max",
+      "confidence": 0.99,
+      "reason": "Lottery results, not a game.",
+      "traffic": "5000+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "kings": {
+      "status": "rejected",
+      "first_seen": "2026-12-09T11:19:23+00:00",
+      "game_name": "",
+      "slug": "kings",
+      "confidence": 0.98,
+      "reason": "Sports team/news, not a game.",
+      "traffic": "200+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "vce results": {
+      "status": "rejected",
+      "first_seen": "2026-12-09T11:19:23+00:00",
+      "game_name": "",
+      "slug": "vce-results",
+      "confidence": 0.99,
+      "reason": "Education results, not a game.",
+      "traffic": "100+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "bond": {
+      "status": "rejected",
+      "first_seen": "2026-12-09T11:19:23+00:00",
+      "game_name": "",
+      "slug": "bond",
+      "confidence": 0.98,
+      "reason": "Finance/bonds news, not a game.",
+      "traffic": "200+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "cfmeu": {
+      "status": "rejected",
+      "first_seen": "2026-12-09T11:19:23+00:00",
+      "game_name": "",
+      "slug": "cfmeu",
+      "confidence": 0.99,
+      "reason": "Union/political news, not a game.",
+      "traffic": "500+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "jamieson nz cricket": {
+      "status": "rejected",
+      "first_seen": "2026-12-09T11:19:23+00:00",
+      "game_name": "",
+      "slug": "jamieson-nz-cricket",
+      "confidence": 0.99,
+      "reason": "Cricket player news, not a game.",
+      "traffic": "100+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "tugun fire": {
+      "status": "rejected",
+      "first_seen": "2026-12-09T11:19:23+00:00",
+      "game_name": "",
+      "slug": "tugun-fire",
+      "confidence": 0.99,
+      "reason": "Fire/crime news, not a game.",
+      "traffic": "1000+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "brendon mccullum": {
+      "status": "rejected",
+      "first_seen": "2026-12-09T11:19:23+00:00",
+      "game_name": "",
+      "slug": "brendon-mccullum",
+      "confidence": 0.99,
+      "reason": "Cricket coach news, not a game.",
+      "traffic": "100+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "bradley murdoch": {
+      "status": "rejected",
+      "first_seen": "2026-12-09T11:19:23+00:00",
+      "game_name": "",
+      "slug": "bradley-murdoch",
+      "confidence": 0.99,
+      "reason": "True-crime/news figure, not a game.",
+      "traffic": "1000+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "new batman game": {
+      "status": "rejected",
+      "first_seen": "2026-12-09T11:19:23+00:00",
+      "game_name": "",
+      "slug": "new-batman-game",
+      "confidence": 0.9,
+      "reason": "Generic phrase/rumor about AAA Batman franchise, no specific title.",
+      "traffic": "+110%",
+      "sources": [
+        "rising:new game"
+      ]
+    },
+    "my little pony card opening roblox codes": {
+      "status": "live",
+      "first_seen": "2026-12-09T11:19:23+00:00",
+      "game_name": "My Little Pony Card Opening",
+      "slug": "my-little-pony-card-opening",
+      "confidence": 0.86,
+      "reason": "Codes search for a specific Roblox game.",
+      "traffic": "+600%",
+      "sources": [
+        "rising:roblox"
+      ],
+      "news": [],
+      "age_days": 16,
+      "age_measured": true,
+      "competitors": {
+        "pages": 3,
+        "dedicated": 0,
+        "oldest_days": 13
+      },
+      "built_at": "2026-12-09T11:22:48+00:00",
+      "url": "https://my-little-pony-card-opening.many.pw/",
+      "live_at": "2026-12-09T11:28:15+00:00"
+    },
+    "throw food for baddies roblox codes": {
+      "status": "live",
+      "first_seen": "2026-12-09T11:19:23+00:00",
+      "game_name": "Throw Food for Baddies",
+      "slug": "throw-food-for-baddies",
+      "confidence": 0.84,
+      "reason": "Codes search for a specific Roblox game.",
+      "traffic": "+80%",
+      "sources": [
+        "rising:roblox"
+      ],
+      "news": [],
+      "age_days": 14,
+      "age_measured": true,
+      "competitors": {
+        "pages": 0,
+        "dedicated": 0,
+        "oldest_days": null
+      },
+      "built_at": "2026-12-09T11:25:34+00:00",
+      "url": "https://throw-food-for-baddies.many.pw/",
+      "live_at": "2026-12-09T11:28:15+00:00"
+    },
+    "professor layton and the new world of steam review": {
+      "status": "abandoned",
+      "first_seen": "2026-12-09T11:19:23+00:00",
+      "game_name": "Professor Layton and the New World of Steam",
+      "slug": "professor-layton-and-the-new-world-of-steam",
+      "confidence": 0.9,
+      "reason": "已经火了 91 天，超过 30 天",
+      "traffic": "+750%",
+      "sources": [
+        "rising:steam"
+      ],
+      "news": [],
+      "age_days": 91,
+      "age_measured": true
+    },
+    "snowrider": {
+      "status": "rejected",
+      "first_seen": "2026-12-09T11:19:23+00:00",
+      "game_name": "",
+      "slug": "snowrider",
+      "confidence": 0.72,
+      "reason": "Ambiguous term; not clearly one specific new game.",
+      "traffic": "+80%",
+      "sources": [
+        "rising:unblocked games"
+      ]
+    },
+    "pocket passer io": {
+      "status": "live",
+      "first_seen": "2026-12-09T11:19:23+00:00",
+      "game_name": "Pocket Passer IO",
+      "slug": "pocket-passer-io",
+      "confidence": 0.72,
+      "reason": "Specific .io-style web game name; likely a small viral browser game rather than a generic phrase.",
+      "traffic": "+160%",
+      "sources": [
+        "rising:io games"
+      ],
+      "news": [],
+      "age_days": 9,
+      "age_measured": true,
+      "competitors": {
+        "pages": 0,
+        "dedicated": 1,
+        "oldest_days": null
+      },
+      "built_at": "2026-12-09T11:28:15+00:00",
+      "url": "https://pocket-passer-io.many.pw/",
+      "live_at": "2026-12-09T11:28:15+00:00"
     }
   },
   "domains": {

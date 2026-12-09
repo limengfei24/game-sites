@@ -1,0 +1,99 @@
+{
+  "slug": "pocket-passer-io",
+  "game_name": "Pocket Passer IO",
+  "keyword": "pocket passer io",
+  "created_at": "2026-12-09T11:28:15+00:00",
+  "links": [],
+  "image": null,
+  "videos": [
+    {
+      "id": "66Y2EUtvH-8",
+      "title": "Rank 1 Pocket DESTROYS Deadlock Pros...",
+      "channel": "Eido"
+    },
+    {
+      "id": "sqOwkSrxI5Q",
+      "title": "I think I've got Brady beat on this one. #nfl #football #madden23 #collegefootball",
+      "channel": "CriticalHP"
+    },
+    {
+      "id": "3DvQ7Ur2KcI",
+      "title": "The Best College Football 27 Passing Settings!",
+      "channel": "Kurt Benkert"
+    }
+  ],
+  "news": [],
+  "page": {
+    "title": "Pocket Passer IO: Daily NFL QB Read Puzzle",
+    "meta_description": "Play Pocket Passer IO, a daily NFL quarterback read puzzle. Pick where to throw, compare with the real QB, and see the best read by expected points.",
+    "tagline": "Think you can out-read a real NFL quarterback on a new play every day?",
+    "overview": [
+      "Pocket Passer IO is a daily American football puzzle where you make the quarterback read. Each play is built from a real NFL historical scenario, and you get the pre-snap diagram plus a behind-the-quarterback view before scanning the field left, middle, and right.",
+      "When the decision phase pauses, the game switches to an overhead tactical view showing receiver routes, defender movement, and coverage drops. It asks, \"Where would you put this ball?\" You pick your read, then see where the real NFL quarterback threw and what happened.",
+      "After the reveal, Pocket Passer IO highlights the \"BEST READ\" based on Expected Points Added (EPA), so you can compare your choice with the highest-value throw. A new play is available every day, and you can play at pocketpasser.io on mobile or desktop."
+    ],
+    "facts": [
+      {
+        "label": "Platforms",
+        "value": "Mobile and desktop (playable at pocketpasser.io)"
+      },
+      {
+        "label": "Genre",
+        "value": "American football quarterback read simulation puzzle"
+      },
+      {
+        "label": "Website",
+        "value": "pocketpasser.io"
+      },
+      {
+        "label": "Daily format",
+        "value": "A new play every day"
+      },
+      {
+        "label": "Scoring",
+        "value": "Expected Points Added (EPA)"
+      },
+      {
+        "label": "Data",
+        "value": "Real NFL plays and tracking data"
+      }
+    ],
+    "how_to_play": [
+      "Open pocketpasser.io on mobile or desktop.",
+      "Start the daily play and study the pre-snap diagram.",
+      "Use the behind-the-quarterback view to scan left, middle, and right.",
+      "When the overhead view appears, read the routes, defender movement, and coverage drops.",
+      "Choose where you would put the ball.",
+      "Review where the real NFL quarterback threw, the outcome, and the best read by EPA."
+    ],
+    "controls": [],
+    "tips": [
+      "Wait for the overhead view before committing; it exposes routes and coverage drops you may miss in real time.",
+      "Don't copy the real quarterback by default—the game can show a different best read by expected points.",
+      "Use EPA feedback to learn which throws added the most value, not just which ones were completed.",
+      "Play daily to see new real NFL scenarios."
+    ],
+    "faq": [
+      {
+        "q": "What is Pocket Passer IO?",
+        "a": "Pocket Passer IO is a daily American football quarterback read puzzle. You evaluate a real NFL play, choose where you would throw, and compare your read with the real quarterback and the best read by EPA."
+      },
+      {
+        "q": "Where can I play Pocket Passer IO?",
+        "a": "You can play at pocketpasser.io on mobile or desktop."
+      },
+      {
+        "q": "Is there a new play every day?",
+        "a": "Yes. The game offers a new play every day."
+      },
+      {
+        "q": "How does scoring work?",
+        "a": "After your choice, the game reveals the real quarterback's throw and the best read based on Expected Points Added (EPA), showing how much more expected points the best option was worth."
+      },
+      {
+        "q": "Does Pocket Passer IO use real NFL scenarios?",
+        "a": "Yes. It uses real NFL historical plays and tracking data. The source example is 2019 Week 17, Patriots vs. Dolphins, 2nd & 10."
+      }
+    ]
+  }
+}
