@@ -32497,6 +32497,558 @@
       "news": [],
       "age_days": 91,
       "age_measured": true
+    },
+    "bournemouth vs viktoria plzeň": {
+      "status": "rejected",
+      "first_seen": "2026-12-10T19:41:24+00:00",
+      "game_name": "",
+      "slug": "bournemouth-vs-viktoria-plzen",
+      "confidence": 0.99,
+      "reason": "Football match, not a video game.",
+      "traffic": "500+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "leverkusen vs beşiktaş": {
+      "status": "rejected",
+      "first_seen": "2026-12-10T19:41:24+00:00",
+      "game_name": "",
+      "slug": "leverkusen-vs-besiktas",
+      "confidence": 0.99,
+      "reason": "Football match, not a video game.",
+      "traffic": "200+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "milan vs sunderland": {
+      "status": "rejected",
+      "first_seen": "2026-12-10T19:41:24+00:00",
+      "game_name": "",
+      "slug": "milan-vs-sunderland",
+      "confidence": 0.99,
+      "reason": "Football match, not a video game.",
+      "traffic": "2000+",
+      "sources": [
+        "daily:US",
+        "daily:CA"
+      ]
+    },
+    "brighton vs monaco": {
+      "status": "rejected",
+      "first_seen": "2026-12-10T19:41:24+00:00",
+      "game_name": "",
+      "slug": "brighton-vs-monaco",
+      "confidence": 0.99,
+      "reason": "Football match, not a video game.",
+      "traffic": "1000+",
+      "sources": [
+        "daily:US",
+        "daily:CA"
+      ]
+    },
+    "kroger walmart aldi cereal recall": {
+      "status": "rejected",
+      "first_seen": "2026-12-10T19:41:24+00:00",
+      "game_name": "",
+      "slug": "kroger-walmart-aldi-cereal-recall",
+      "confidence": 0.99,
+      "reason": "Recall news, not a game.",
+      "traffic": "1000+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "real sociedad vs torreense": {
+      "status": "rejected",
+      "first_seen": "2026-12-10T19:41:24+00:00",
+      "game_name": "",
+      "slug": "real-sociedad-vs-torreense",
+      "confidence": 0.99,
+      "reason": "Football match, not a video game.",
+      "traffic": "2000+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "multa": {
+      "status": "rejected",
+      "first_seen": "2026-12-10T19:41:24+00:00",
+      "game_name": "",
+      "slug": "multa",
+      "confidence": 0.95,
+      "reason": "Generic term/news, not a game.",
+      "traffic": "500+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "protect college sports act": {
+      "status": "rejected",
+      "first_seen": "2026-12-10T19:41:24+00:00",
+      "game_name": "",
+      "slug": "protect-college-sports-act",
+      "confidence": 0.99,
+      "reason": "Sports legislation news, not a game.",
+      "traffic": "500+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "spacex stock outlook 2027": {
+      "status": "rejected",
+      "first_seen": "2026-12-10T19:41:24+00:00",
+      "game_name": "",
+      "slug": "spacex-stock-outlook-2027",
+      "confidence": 0.99,
+      "reason": "Stock outlook, not a game.",
+      "traffic": "200+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "ufc fight rigging indictment": {
+      "status": "rejected",
+      "first_seen": "2026-12-10T19:41:24+00:00",
+      "game_name": "",
+      "slug": "ufc-fight-rigging-indictment",
+      "confidence": 0.99,
+      "reason": "UFC legal news, not a game.",
+      "traffic": "1000+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "benfica vs ofi": {
+      "status": "rejected",
+      "first_seen": "2026-12-10T19:41:24+00:00",
+      "game_name": "",
+      "slug": "benfica-vs-ofi",
+      "confidence": 0.99,
+      "reason": "Football match, not a video game.",
+      "traffic": "200+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "sergio perez retiring after cadillac": {
+      "status": "rejected",
+      "first_seen": "2026-12-10T19:41:24+00:00",
+      "game_name": "",
+      "slug": "sergio-perez-retiring-after-cadillac",
+      "confidence": 0.99,
+      "reason": "F1 retirement news, not a game.",
+      "traffic": "200+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "sports personality of the year 2026": {
+      "status": "rejected",
+      "first_seen": "2026-12-10T19:41:24+00:00",
+      "game_name": "",
+      "slug": "sports-personality-of-the-year-2026",
+      "confidence": 0.99,
+      "reason": "Sports award, not a game.",
+      "traffic": "500+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "scott clifton dillon quartermaine 2027": {
+      "status": "rejected",
+      "first_seen": "2026-12-10T19:41:24+00:00",
+      "game_name": "",
+      "slug": "scott-clifton-dillon-quartermaine-2027",
+      "confidence": 0.99,
+      "reason": "Soap actor news, not a game.",
+      "traffic": "200+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "juventus fc": {
+      "status": "rejected",
+      "first_seen": "2026-12-10T19:41:24+00:00",
+      "game_name": "",
+      "slug": "juventus-fc",
+      "confidence": 0.99,
+      "reason": "Football club, not a video game.",
+      "traffic": "500+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "i'm a celeb coming out show": {
+      "status": "rejected",
+      "first_seen": "2026-12-10T19:41:24+00:00",
+      "game_name": "",
+      "slug": "i-m-a-celeb-coming-out-show",
+      "confidence": 0.99,
+      "reason": "TV show, not a game.",
+      "traffic": "200+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "iman vellani": {
+      "status": "rejected",
+      "first_seen": "2026-12-10T19:41:24+00:00",
+      "game_name": "",
+      "slug": "iman-vellani",
+      "confidence": 0.99,
+      "reason": "Actress/MCU news, not a game.",
+      "traffic": "100+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "gukesh vs sindarov": {
+      "status": "rejected",
+      "first_seen": "2026-12-10T19:41:24+00:00",
+      "game_name": "",
+      "slug": "gukesh-vs-sindarov",
+      "confidence": 0.99,
+      "reason": "Chess match, not a video game.",
+      "traffic": "100+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "leicester city vs sheffield wednesday": {
+      "status": "rejected",
+      "first_seen": "2026-12-10T19:41:24+00:00",
+      "game_name": "",
+      "slug": "leicester-city-vs-sheffield-wednesday",
+      "confidence": 0.99,
+      "reason": "Football match, not a video game.",
+      "traffic": "2000+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "nigella lawson": {
+      "status": "rejected",
+      "first_seen": "2026-12-10T19:41:24+00:00",
+      "game_name": "",
+      "slug": "nigella-lawson",
+      "confidence": 0.99,
+      "reason": "Celebrity chef/TV news, not a game.",
+      "traffic": "2000+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "world chess championship": {
+      "status": "rejected",
+      "first_seen": "2026-12-10T19:41:24+00:00",
+      "game_name": "",
+      "slug": "world-chess-championship",
+      "confidence": 0.99,
+      "reason": "Chess event, not a video game.",
+      "traffic": "200+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "coalhurst": {
+      "status": "rejected",
+      "first_seen": "2026-12-10T19:41:24+00:00",
+      "game_name": "",
+      "slug": "coalhurst",
+      "confidence": 0.99,
+      "reason": "Place/news incident, not a game.",
+      "traffic": "100+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "servus": {
+      "status": "rejected",
+      "first_seen": "2026-12-10T19:41:24+00:00",
+      "game_name": "",
+      "slug": "servus",
+      "confidence": 0.95,
+      "reason": "TV channel/show, not a game.",
+      "traffic": "100+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "theft": {
+      "status": "rejected",
+      "first_seen": "2026-12-10T19:41:24+00:00",
+      "game_name": "",
+      "slug": "theft",
+      "confidence": 0.95,
+      "reason": "Generic crime term, not a game.",
+      "traffic": "100+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "trabzonspor": {
+      "status": "rejected",
+      "first_seen": "2026-12-10T19:41:24+00:00",
+      "game_name": "",
+      "slug": "trabzonspor",
+      "confidence": 0.99,
+      "reason": "Football club, not a video game.",
+      "traffic": "100+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "europa conference league": {
+      "status": "rejected",
+      "first_seen": "2026-12-10T19:41:24+00:00",
+      "game_name": "",
+      "slug": "europa-conference-league",
+      "confidence": 0.99,
+      "reason": "Football competition, not a game.",
+      "traffic": "100+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "ghazl el mahalla vs al ahly": {
+      "status": "rejected",
+      "first_seen": "2026-12-10T19:41:24+00:00",
+      "game_name": "",
+      "slug": "ghazl-el-mahalla-vs-al-ahly",
+      "confidence": 0.99,
+      "reason": "Football match, not a video game.",
+      "traffic": "100+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "bushfire sydney": {
+      "status": "rejected",
+      "first_seen": "2026-12-10T19:41:24+00:00",
+      "game_name": "",
+      "slug": "bushfire-sydney",
+      "confidence": 0.99,
+      "reason": "Bushfire news, not a game.",
+      "traffic": "500+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "trabzonspor vs jablonec": {
+      "status": "rejected",
+      "first_seen": "2026-12-10T19:41:24+00:00",
+      "game_name": "",
+      "slug": "trabzonspor-vs-jablonec",
+      "confidence": 0.99,
+      "reason": "Football match, not a video game.",
+      "traffic": "100+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "dario amodei": {
+      "status": "rejected",
+      "first_seen": "2026-12-10T19:41:24+00:00",
+      "game_name": "",
+      "slug": "dario-amodei",
+      "confidence": 0.99,
+      "reason": "CEO/news figure, not a game.",
+      "traffic": "100+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "wsl surf": {
+      "status": "rejected",
+      "first_seen": "2026-12-10T19:41:24+00:00",
+      "game_name": "",
+      "slug": "wsl-surf",
+      "confidence": 0.99,
+      "reason": "Surfing event, not a game.",
+      "traffic": "200+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "omonoia vs celtic": {
+      "status": "rejected",
+      "first_seen": "2026-12-10T19:41:24+00:00",
+      "game_name": "",
+      "slug": "omonoia-vs-celtic",
+      "confidence": 0.99,
+      "reason": "Football match, not a video game.",
+      "traffic": "200+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "zoe kravitz": {
+      "status": "rejected",
+      "first_seen": "2026-12-10T19:41:24+00:00",
+      "game_name": "",
+      "slug": "zoe-kravitz",
+      "confidence": 0.99,
+      "reason": "Celebrity news, not a game.",
+      "traffic": "200+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "news headlines": {
+      "status": "rejected",
+      "first_seen": "2026-12-10T19:41:24+00:00",
+      "game_name": "",
+      "slug": "news-headlines",
+      "confidence": 0.95,
+      "reason": "Generic news term, not a game.",
+      "traffic": "1000+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "h. beer-sheva vs juventus": {
+      "status": "rejected",
+      "first_seen": "2026-12-10T19:41:24+00:00",
+      "game_name": "",
+      "slug": "h-beer-sheva-vs-juventus",
+      "confidence": 0.99,
+      "reason": "Football match, not a video game.",
+      "traffic": "500+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "jagiellonia białystok vs palace": {
+      "status": "rejected",
+      "first_seen": "2026-12-10T19:41:24+00:00",
+      "game_name": "",
+      "slug": "jagiellonia-biaystok-vs-palace",
+      "confidence": 0.99,
+      "reason": "Football match, not a video game.",
+      "traffic": "500+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "europa league": {
+      "status": "rejected",
+      "first_seen": "2026-12-10T19:41:24+00:00",
+      "game_name": "",
+      "slug": "europa-league",
+      "confidence": 0.99,
+      "reason": "Football competition, not a game.",
+      "traffic": "1000+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "lairs board game": {
+      "status": "rejected",
+      "first_seen": "2026-12-10T19:41:24+00:00",
+      "game_name": "",
+      "slug": "lairs-board-game",
+      "confidence": 0.8,
+      "reason": "Board game term, not a video/web/mobile game.",
+      "traffic": "+70%",
+      "sources": [
+        "rising:game"
+      ]
+    },
+    "snipe for animals roblox": {
+      "status": "abandoned",
+      "first_seen": "2026-12-10T19:41:24+00:00",
+      "game_name": "Snipe for Animals",
+      "slug": "snipe-for-animals",
+      "confidence": 0.72,
+      "reason": "已经火了 76 天，超过 30 天",
+      "traffic": "+350%",
+      "sources": [
+        "rising:roblox"
+      ],
+      "news": [],
+      "age_days": 76,
+      "age_measured": true
+    },
+    "roblox anime pixel legends codes": {
+      "status": "abandoned",
+      "first_seen": "2026-12-10T19:41:24+00:00",
+      "game_name": "Anime Pixel Legends",
+      "slug": "anime-pixel-legends",
+      "confidence": 0.82,
+      "reason": "谷歌前 10 已有 7 篇同游戏的攻略/资讯",
+      "traffic": "+120%",
+      "sources": [
+        "rising:roblox"
+      ],
+      "news": [],
+      "age_days": 11,
+      "age_measured": true,
+      "competitors": {
+        "pages": 7,
+        "dedicated": 0,
+        "oldest_days": 3
+      }
+    },
+    "anime pixel legends codes": {
+      "status": "abandoned",
+      "first_seen": "2026-12-10T19:41:24+00:00",
+      "game_name": "Anime Pixel Legends",
+      "slug": "anime-pixel-legends",
+      "confidence": 0.95,
+      "reason": "谷歌前 10 已有 7 篇同游戏的攻略/资讯",
+      "traffic": "+100%",
+      "sources": [
+        "rising:roblox"
+      ],
+      "news": [],
+      "age_days": 11,
+      "age_measured": true,
+      "competitors": {
+        "pages": 7,
+        "dedicated": 0,
+        "oldest_days": 3
+      }
+    },
+    "getaway crew roblox codes": {
+      "status": "abandoned",
+      "first_seen": "2026-12-10T19:41:24+00:00",
+      "game_name": "Getaway Crew",
+      "slug": "getaway-crew",
+      "confidence": 0.93,
+      "reason": "已经火了 50 天，超过 30 天",
+      "traffic": "+40%",
+      "sources": [
+        "rising:roblox"
+      ],
+      "news": [],
+      "age_days": 50,
+      "age_measured": true
+    },
+    "steam christmas sale 2026": {
+      "status": "rejected",
+      "first_seen": "2026-12-10T19:41:24+00:00",
+      "game_name": "",
+      "slug": "steam-christmas-sale-2026",
+      "confidence": 0.02,
+      "reason": "Generic store sale event, not a specific game.",
+      "traffic": "+200%",
+      "sources": [
+        "rising:steam"
+      ]
+    },
+    "classroom resources": {
+      "status": "rejected",
+      "first_seen": "2026-12-10T19:41:24+00:00",
+      "game_name": "",
+      "slug": "classroom-resources",
+      "confidence": 0.01,
+      "reason": "Generic education phrase, not a game.",
+      "traffic": "+50%",
+      "sources": [
+        "rising:unblocked games"
+      ]
     }
   },
   "domains": {
