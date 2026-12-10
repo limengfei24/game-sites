@@ -31820,6 +31820,681 @@
       "url": "https://pocket-passer-io.many.pw/",
       "live_at": "2026-12-09T11:28:15+00:00",
       "indexnow_at": "2026-12-09T11:28:43+00:00"
+    },
+    "incarnate word basketball": {
+      "status": "rejected",
+      "first_seen": "2026-12-10T02:59:50+00:00",
+      "game_name": "",
+      "slug": "incarnate-word-basketball",
+      "confidence": 0.99,
+      "reason": "College basketball team/match, not a video game.",
+      "traffic": "500+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "jason robertson": {
+      "status": "rejected",
+      "first_seen": "2026-12-10T02:59:50+00:00",
+      "game_name": "",
+      "slug": "jason-robertson",
+      "confidence": 0.99,
+      "reason": "NHL athlete, not a game.",
+      "traffic": "200+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "laura bozzo": {
+      "status": "rejected",
+      "first_seen": "2026-12-10T02:59:50+00:00",
+      "game_name": "",
+      "slug": "laura-bozzo",
+      "confidence": 0.99,
+      "reason": "Celebrity/person news, not a game.",
+      "traffic": "2000+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "microsoft security vulnerability": {
+      "status": "rejected",
+      "first_seen": "2026-12-10T02:59:50+00:00",
+      "game_name": "",
+      "slug": "microsoft-security-vulnerability",
+      "confidence": 0.99,
+      "reason": "Cybersecurity news, not a game.",
+      "traffic": "5000+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "buzz williams": {
+      "status": "rejected",
+      "first_seen": "2026-12-10T02:59:50+00:00",
+      "game_name": "",
+      "slug": "buzz-williams",
+      "confidence": 0.99,
+      "reason": "College basketball coach, not a game.",
+      "traffic": "500+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "nep vs uae": {
+      "status": "rejected",
+      "first_seen": "2026-12-10T02:59:50+00:00",
+      "game_name": "",
+      "slug": "nep-vs-uae",
+      "confidence": 0.99,
+      "reason": "Cricket match, not a video game.",
+      "traffic": "500+",
+      "sources": [
+        "daily:US",
+        "daily:CA",
+        "daily:AU"
+      ]
+    },
+    "connor hellebuyck": {
+      "status": "rejected",
+      "first_seen": "2026-12-10T02:59:50+00:00",
+      "game_name": "",
+      "slug": "connor-hellebuyck",
+      "confidence": 0.99,
+      "reason": "NHL athlete, not a game.",
+      "traffic": "500+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "taylor swift pregnancy announcement": {
+      "status": "rejected",
+      "first_seen": "2026-12-10T02:59:50+00:00",
+      "game_name": "",
+      "slug": "taylor-swift-pregnancy-announcement",
+      "confidence": 0.99,
+      "reason": "Celebrity news, not a game.",
+      "traffic": "500+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "cardi b": {
+      "status": "rejected",
+      "first_seen": "2026-12-10T02:59:50+00:00",
+      "game_name": "",
+      "slug": "cardi-b",
+      "confidence": 0.99,
+      "reason": "Celebrity, not a game.",
+      "traffic": "500+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "me'arah o'neal": {
+      "status": "rejected",
+      "first_seen": "2026-12-10T02:59:50+00:00",
+      "game_name": "",
+      "slug": "me-arah-o-neal",
+      "confidence": 0.99,
+      "reason": "College basketball athlete, not a game.",
+      "traffic": "200+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "gold price today": {
+      "status": "rejected",
+      "first_seen": "2026-12-10T02:59:50+00:00",
+      "game_name": "",
+      "slug": "gold-price-today",
+      "confidence": 0.99,
+      "reason": "Financial/commodity price, not a game.",
+      "traffic": "100+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "polacy": {
+      "status": "rejected",
+      "first_seen": "2026-12-10T02:59:50+00:00",
+      "game_name": "",
+      "slug": "polacy",
+      "confidence": 0.99,
+      "reason": "Generic term about Polish people, not a game.",
+      "traffic": "100+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "brooklyn": {
+      "status": "rejected",
+      "first_seen": "2026-12-10T02:59:50+00:00",
+      "game_name": "",
+      "slug": "brooklyn",
+      "confidence": 0.99,
+      "reason": "Place/news term, not a game.",
+      "traffic": "200+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "anya taylor-joy": {
+      "status": "rejected",
+      "first_seen": "2026-12-10T02:59:50+00:00",
+      "game_name": "",
+      "slug": "anya-taylor-joy",
+      "confidence": 0.99,
+      "reason": "Celebrity, not a game.",
+      "traffic": "200+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "x men": {
+      "status": "rejected",
+      "first_seen": "2026-12-10T02:59:50+00:00",
+      "game_name": "",
+      "slug": "x-men",
+      "confidence": 0.99,
+      "reason": "Comic/movie franchise news, not a specific new game.",
+      "traffic": "100+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "ida brooke": {
+      "status": "rejected",
+      "first_seen": "2026-12-10T02:59:50+00:00",
+      "game_name": "",
+      "slug": "ida-brooke",
+      "confidence": 0.99,
+      "reason": "Celebrity/person, not a game.",
+      "traffic": "100+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "parkinson": {
+      "status": "rejected",
+      "first_seen": "2026-12-10T02:59:50+00:00",
+      "game_name": "",
+      "slug": "parkinson",
+      "confidence": 0.99,
+      "reason": "Medical topic, not a game.",
+      "traffic": "200+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "d4vd": {
+      "status": "rejected",
+      "first_seen": "2026-12-10T02:59:50+00:00",
+      "game_name": "",
+      "slug": "d4vd",
+      "confidence": 0.99,
+      "reason": "Musician/celebrity news, not a game.",
+      "traffic": "200+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "law roach": {
+      "status": "rejected",
+      "first_seen": "2026-12-10T02:59:50+00:00",
+      "game_name": "",
+      "slug": "law-roach",
+      "confidence": 0.99,
+      "reason": "Celebrity stylist, not a game.",
+      "traffic": "200+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "ryan garcia": {
+      "status": "rejected",
+      "first_seen": "2026-12-10T02:59:50+00:00",
+      "game_name": "",
+      "slug": "ryan-garcia",
+      "confidence": 0.99,
+      "reason": "Boxer/athlete, not a game.",
+      "traffic": "200+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "mikko rantanen": {
+      "status": "rejected",
+      "first_seen": "2026-12-10T02:59:50+00:00",
+      "game_name": "",
+      "slug": "mikko-rantanen",
+      "confidence": 0.99,
+      "reason": "NHL athlete, not a game.",
+      "traffic": "100+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "sergei bobrovsky": {
+      "status": "rejected",
+      "first_seen": "2026-12-10T02:59:50+00:00",
+      "game_name": "",
+      "slug": "sergei-bobrovsky",
+      "confidence": 0.99,
+      "reason": "NHL athlete, not a game.",
+      "traffic": "100+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "liga betplay": {
+      "status": "rejected",
+      "first_seen": "2026-12-10T02:59:50+00:00",
+      "game_name": "",
+      "slug": "liga-betplay",
+      "confidence": 0.99,
+      "reason": "Football league, not a video game.",
+      "traffic": "200+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "matthew broderick": {
+      "status": "rejected",
+      "first_seen": "2026-12-10T02:59:50+00:00",
+      "game_name": "",
+      "slug": "matthew-broderick",
+      "confidence": 0.99,
+      "reason": "Celebrity, not a game.",
+      "traffic": "100+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "rocket de laval": {
+      "status": "rejected",
+      "first_seen": "2026-12-10T02:59:50+00:00",
+      "game_name": "",
+      "slug": "rocket-de-laval",
+      "confidence": 0.99,
+      "reason": "Hockey team, not a game.",
+      "traffic": "100+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "nikki hilton": {
+      "status": "rejected",
+      "first_seen": "2026-12-10T02:59:50+00:00",
+      "game_name": "",
+      "slug": "nikki-hilton",
+      "confidence": 0.99,
+      "reason": "Celebrity, not a game.",
+      "traffic": "200+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "trump administration": {
+      "status": "rejected",
+      "first_seen": "2026-12-10T02:59:50+00:00",
+      "game_name": "",
+      "slug": "trump-administration",
+      "confidence": 0.99,
+      "reason": "Politics/news, not a game.",
+      "traffic": "2000+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "bob saget": {
+      "status": "rejected",
+      "first_seen": "2026-12-10T02:59:50+00:00",
+      "game_name": "",
+      "slug": "bob-saget",
+      "confidence": 0.99,
+      "reason": "Late celebrity, not a game.",
+      "traffic": "100+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "betmgm": {
+      "status": "rejected",
+      "first_seen": "2026-12-10T02:59:50+00:00",
+      "game_name": "",
+      "slug": "betmgm",
+      "confidence": 0.99,
+      "reason": "Sportsbook/betting brand, not a game.",
+      "traffic": "100+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "cricket live": {
+      "status": "rejected",
+      "first_seen": "2026-12-10T02:59:50+00:00",
+      "game_name": "",
+      "slug": "cricket-live",
+      "confidence": 0.99,
+      "reason": "Live sports, not a video game.",
+      "traffic": "5000+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "foxtel": {
+      "status": "rejected",
+      "first_seen": "2026-12-10T02:59:50+00:00",
+      "game_name": "",
+      "slug": "foxtel",
+      "confidence": 0.99,
+      "reason": "TV/streaming company, not a game.",
+      "traffic": "200+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "kayo": {
+      "status": "rejected",
+      "first_seen": "2026-12-10T02:59:50+00:00",
+      "game_name": "",
+      "slug": "kayo",
+      "confidence": 0.99,
+      "reason": "Sports streaming service, not a game.",
+      "traffic": "1000+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "nepal vs uae": {
+      "status": "rejected",
+      "first_seen": "2026-12-10T02:59:50+00:00",
+      "game_name": "",
+      "slug": "nepal-vs-uae",
+      "confidence": 0.99,
+      "reason": "Cricket match, not a video game.",
+      "traffic": "200+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "7": {
+      "status": "rejected",
+      "first_seen": "2026-12-10T02:59:50+00:00",
+      "game_name": "",
+      "slug": "7",
+      "confidence": 0.95,
+      "reason": "Ambiguous sports score/number, not a game.",
+      "traffic": "100+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "channel 7": {
+      "status": "rejected",
+      "first_seen": "2026-12-10T02:59:50+00:00",
+      "game_name": "",
+      "slug": "channel-7",
+      "confidence": 0.99,
+      "reason": "TV channel, not a game.",
+      "traffic": "200+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "jermall charlo tim tszyu confrontation": {
+      "status": "rejected",
+      "first_seen": "2026-12-10T02:59:50+00:00",
+      "game_name": "",
+      "slug": "jermall-charlo-tim-tszyu-confrontation",
+      "confidence": 0.99,
+      "reason": "Boxing athletes/news, not a game.",
+      "traffic": "200+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "grand theft auto online": {
+      "status": "rejected",
+      "first_seen": "2026-12-10T02:59:50+00:00",
+      "game_name": "",
+      "slug": "grand-theft-auto-online",
+      "confidence": 0.95,
+      "reason": "Huge AAA evergreen franchise news; reject per big-franchise rule.",
+      "traffic": "100+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "cane corso": {
+      "status": "rejected",
+      "first_seen": "2026-12-10T02:59:50+00:00",
+      "game_name": "",
+      "slug": "cane-corso",
+      "confidence": 0.99,
+      "reason": "Dog breed/news, not a game.",
+      "traffic": "100+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "euchre card game": {
+      "status": "rejected",
+      "first_seen": "2026-12-10T02:59:50+00:00",
+      "game_name": "",
+      "slug": "euchre-card-game",
+      "confidence": 0.95,
+      "reason": "Generic card-game phrase, not a specific new/viral release.",
+      "traffic": "+200%",
+      "sources": [
+        "rising:game"
+      ]
+    },
+    "euchre game": {
+      "status": "rejected",
+      "first_seen": "2026-12-10T02:59:50+00:00",
+      "game_name": "",
+      "slug": "euchre-game",
+      "confidence": 0.95,
+      "reason": "Generic card-game phrase, not a specific new/viral release.",
+      "traffic": "+150%",
+      "sources": [
+        "rising:game"
+      ]
+    },
+    "card game names": {
+      "status": "rejected",
+      "first_seen": "2026-12-10T02:59:50+00:00",
+      "game_name": "",
+      "slug": "card-game-names",
+      "confidence": 0.9,
+      "reason": "Generic phrase about card game names, not a specific game",
+      "traffic": "+130%",
+      "sources": [
+        "rising:game"
+      ]
+    },
+    "spit card game": {
+      "status": "rejected",
+      "first_seen": "2026-12-10T02:59:50+00:00",
+      "game_name": "",
+      "slug": "spit-card-game",
+      "confidence": 0.75,
+      "reason": "Evergreen traditional card game, not a new release",
+      "traffic": "+80%",
+      "sources": [
+        "rising:game"
+      ]
+    },
+    "card games list": {
+      "status": "rejected",
+      "first_seen": "2026-12-10T02:59:50+00:00",
+      "game_name": "",
+      "slug": "card-games-list",
+      "confidence": 0.92,
+      "reason": "Generic list phrase, not a specific game",
+      "traffic": "+200%",
+      "sources": [
+        "rising:games"
+      ]
+    },
+    "3x3 mini games": {
+      "status": "rejected",
+      "first_seen": "2026-12-10T02:59:50+00:00",
+      "game_name": "",
+      "slug": "3x3-mini-games",
+      "confidence": 0.85,
+      "reason": "Generic mini-game phrase, no specific title",
+      "traffic": "+70%",
+      "sources": [
+        "rising:games"
+      ]
+    },
+    "times tables games": {
+      "status": "rejected",
+      "first_seen": "2026-12-10T02:59:50+00:00",
+      "game_name": "",
+      "slug": "times-tables-games",
+      "confidence": 0.9,
+      "reason": "Generic educational phrase, not a specific game",
+      "traffic": "+50%",
+      "sources": [
+        "rising:games"
+      ]
+    },
+    "chess games": {
+      "status": "rejected",
+      "first_seen": "2026-12-10T02:59:50+00:00",
+      "game_name": "",
+      "slug": "chess-games",
+      "confidence": 0.92,
+      "reason": "Evergreen generic game type",
+      "traffic": "+40%",
+      "sources": [
+        "rising:games"
+      ]
+    },
+    "telekinetic codes roblox": {
+      "status": "live",
+      "first_seen": "2026-12-10T02:59:50+00:00",
+      "game_name": "Telekinetic (Roblox)",
+      "slug": "telekinetic",
+      "confidence": 0.7,
+      "reason": "Codes searches for a specific viral Roblox game",
+      "traffic": "+1450%",
+      "sources": [
+        "rising:roblox"
+      ],
+      "news": [],
+      "age_days": 5,
+      "age_measured": true,
+      "competitors": {
+        "pages": 0,
+        "dedicated": 0,
+        "oldest_days": null
+      },
+      "built_at": "2026-12-10T03:00:57+00:00",
+      "url": "https://telekinetic.many.pw/",
+      "live_at": "2026-12-10T03:02:53+00:00"
+    },
+    "roblox league of legends": {
+      "status": "rejected",
+      "first_seen": "2026-12-10T02:59:50+00:00",
+      "game_name": "",
+      "slug": "roblox-league-of-legends",
+      "confidence": 0.4,
+      "reason": "Ambiguous crossover term tied to a huge franchise, unsure it's a specific new game",
+      "traffic": "+600%",
+      "sources": [
+        "rising:roblox"
+      ]
+    },
+    "shadow legends roblox codes": {
+      "status": "live",
+      "first_seen": "2026-12-10T02:59:50+00:00",
+      "game_name": "Shadow Legends (Roblox)",
+      "slug": "shadow-legends",
+      "confidence": 0.7,
+      "reason": "Codes searches for a specific Roblox game",
+      "traffic": "+150%",
+      "sources": [
+        "rising:roblox"
+      ],
+      "news": [],
+      "age_days": 9,
+      "age_measured": true,
+      "competitors": {
+        "pages": 2,
+        "dedicated": 0,
+        "oldest_days": 1
+      },
+      "built_at": "2026-12-10T03:02:44+00:00",
+      "url": "https://shadow-legends.many.pw/",
+      "live_at": "2026-12-10T03:02:53+00:00"
+    },
+    "runs out of steam crossword clue": {
+      "status": "rejected",
+      "first_seen": "2026-12-10T02:59:50+00:00",
+      "game_name": "",
+      "slug": "runs-out-of-steam-crossword-clue",
+      "confidence": 0.95,
+      "reason": "Crossword clue search, not a game",
+      "traffic": "+1900%",
+      "sources": [
+        "rising:steam"
+      ]
+    },
+    "warframe steam charts": {
+      "status": "rejected",
+      "first_seen": "2026-12-10T02:59:50+00:00",
+      "game_name": "",
+      "slug": "warframe-steam-charts",
+      "confidence": 0.85,
+      "reason": "Evergreen big franchise stat lookup, not a new release",
+      "traffic": "+250%",
+      "sources": [
+        "rising:steam"
+      ]
+    },
+    "professor layton": {
+      "status": "rejected",
+      "first_seen": "2026-12-10T02:59:50+00:00",
+      "game_name": "",
+      "slug": "professor-layton",
+      "confidence": 0.7,
+      "reason": "Established franchise, news owned by big media",
+      "traffic": "+250%",
+      "sources": [
+        "rising:steam"
+      ]
+    },
+    "youtube kids": {
+      "status": "rejected",
+      "first_seen": "2026-12-10T02:59:50+00:00",
+      "game_name": "",
+      "slug": "youtube-kids",
+      "confidence": 0.95,
+      "reason": "Not a game",
+      "traffic": "+19900%",
+      "sources": [
+        "rising:io games"
+      ]
+    },
+    "football bros io": {
+      "status": "abandoned",
+      "first_seen": "2026-12-10T02:59:50+00:00",
+      "game_name": "Football Bros",
+      "slug": "football-bros",
+      "confidence": 0.85,
+      "reason": "已经火了 91 天，超过 30 天",
+      "traffic": "+110%",
+      "sources": [
+        "rising:io games"
+      ],
+      "news": [],
+      "age_days": 91,
+      "age_measured": true
     }
   },
   "domains": {
