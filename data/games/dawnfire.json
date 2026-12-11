@@ -1,0 +1,128 @@
+{
+  "slug": "dawnfire",
+  "game_name": "Dawnfire",
+  "keyword": "dawnfire game",
+  "created_at": "2026-12-11T10:16:37+00:00",
+  "links": [
+    {
+      "label": "Steam store",
+      "url": "https://store.steampowered.com/app/5322830/"
+    }
+  ],
+  "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5322830/b86b831cd29d545ec7fb4c593b5f2ce8a0792de4/header.jpg?t=1796960583",
+  "videos": [
+    {
+      "id": "AyXkIBqgcNc",
+      "title": "Dawnfire - Official Announcement Trailer | The Game Awards 2026",
+      "channel": "IGN"
+    },
+    {
+      "id": "pGsR6Q6R9QY",
+      "title": "Your Next Co-Op Action RPG? | Dawnfire Extended Gameplay",
+      "channel": "GameXplain"
+    },
+    {
+      "id": "60so6Lkj_z4",
+      "title": "AD | DAWNFIRE Gameplay Reveal – Is This the Next BIG Fantasy RPG?",
+      "channel": "Furo"
+    }
+  ],
+  "news": [],
+  "page": {
+    "title": "Dawnfire: Co-Op Fantasy Action RPG",
+    "meta_description": "Dawnfire is a solo or co-op fantasy action RPG from ProbablyMonsters and Team Games From Beyond. Fight the Grim in Kalon; targeted for 2027.",
+    "tagline": "Awaken as the last Runeguard and push back the Grim in a colorful fantasy world built for solo or three-player co-op.",
+    "overview": [
+      "Dawnfire is a fantasy action-adventure RPG set in Kalon, a vibrant twin world threatened by a dark force called the Grim. You wake from stone as the last of the Runeguard, awakened to defend Dawnfire’s light and save your home.",
+      "The game supports solo play or co-op for up to three players. With friends, you can combine runic abilities and fight as a team; alone, Ember Sprite is at your side to guide you. You can customize your Runeguard’s face, hair, build, and style, then grow into your playstyle with weapons and runic abilities.",
+      "Combat uses sword, bow, ax, and magic. You’ll loot stronger armor and weapons, equip a variety of runic abilities, and fight the Grim’s monsters. Exploration takes you through sunlit ruins, glowing nightscapes, forests, tropical coasts, floating islands, and dungeons with puzzles and ancient mechanisms.",
+      "Dawnfire was announced at The Game Awards 2026. It is targeted for 2027 on PC via Steam and the Epic Games Store, PlayStation 5, Xbox Series X|S, and Nintendo Switch 2. The Steam page currently lists the release as “Coming soon.”"
+    ],
+    "facts": [
+      {
+        "label": "Developer",
+        "value": "Team Games From Beyond, ProbablyMonsters"
+      },
+      {
+        "label": "Publisher",
+        "value": "ProbablyMonsters"
+      },
+      {
+        "label": "Platforms",
+        "value": "PC (Steam, Epic Games Store), PlayStation 5, Xbox Series X|S, Nintendo Switch 2"
+      },
+      {
+        "label": "Release",
+        "value": "Targeted for 2027; Steam lists “Coming soon”"
+      },
+      {
+        "label": "Genre",
+        "value": "Action, Adventure, RPG"
+      },
+      {
+        "label": "Price",
+        "value": "No price listed on Steam; marked as not free"
+      },
+      {
+        "label": "Rating",
+        "value": "ESRB Everyone (E)"
+      },
+      {
+        "label": "Players",
+        "value": "Solo or up to three players (you plus up to two friends)"
+      },
+      {
+        "label": "Setting",
+        "value": "Kalon"
+      }
+    ],
+    "how_to_play": [
+      "Create your Runeguard, then customize face, hair, build, and style.",
+      "Choose weapons and runic abilities that fit your playstyle; the Runeguard can use sword, bow, ax, and magic.",
+      "Fight in real-time third-person combat using melee attacks, ranged magic, area bursts, spinning elemental attacks, and protective spells.",
+      "Play solo with Ember Sprite or team up with up to two friends and combine runic abilities.",
+      "Explore Kalon’s forests, coasts, ruins, and floating islands; use magical energy wings to glide across wide gaps.",
+      "Solve ancient mechanisms and activate artifact pedestals to open planar portals to other dimensions.",
+      "Loot stronger armor and weapons, equip runic abilities, and uncover ancient treasures and secrets."
+    ],
+    "controls": [],
+    "tips": [
+      "Team up with up to two friends when you want to combine runic abilities and take on the Grim’s strongest monsters.",
+      "Play solo if you prefer; Ember Sprite is there to guide you.",
+      "Keep multiple weapon types in mind—sword, bow, ax, and magic are all part of the Runeguard’s kit.",
+      "Loot and equip stronger armor and weapons as you explore.",
+      "Use the magical wings to glide across gaps and reach floating islands.",
+      "Look for ancient mechanisms and artifact pedestals; activating them can open portals to new areas."
+    ],
+    "faq": [
+      {
+        "q": "When is Dawnfire coming out?",
+        "a": "Dawnfire is targeted for 2027. The Steam page currently lists the release date as “Coming soon.”"
+      },
+      {
+        "q": "What platforms is Dawnfire on?",
+        "a": "Dawnfire is coming to PC via Steam and the Epic Games Store, PlayStation 5, Xbox Series X|S, and Nintendo Switch 2."
+      },
+      {
+        "q": "Can you play Dawnfire solo or in co-op?",
+        "a": "Yes. Dawnfire supports solo play with Ember Sprite, or co-op with up to two friends in a three-player team."
+      },
+      {
+        "q": "Who develops and publishes Dawnfire?",
+        "a": "The Steam page lists Team Games From Beyond and ProbablyMonsters as developers, with ProbablyMonsters as publisher."
+      },
+      {
+        "q": "How much does Dawnfire cost?",
+        "a": "No price is listed on the Steam page, and the game is marked as not free. No price has been announced in the provided sources."
+      },
+      {
+        "q": "What is Dawnfire’s rating?",
+        "a": "The announcement trailer notes an ESRB Everyone (E) rating."
+      },
+      {
+        "q": "What genre is Dawnfire?",
+        "a": "Steam lists Dawnfire as an Action, Adventure, and RPG game."
+      }
+    ]
+  }
+}
