@@ -33829,7 +33829,7 @@
       "indexnow_at": "2026-12-11T10:19:48+00:00"
     },
     "bioshock momento mori": {
-      "status": "candidate",
+      "status": "duplicate",
       "first_seen": "2026-12-11T10:15:35+00:00",
       "game_name": "BioShock: Memento Mori",
       "slug": "bioshock-memento-mori",
@@ -33842,7 +33842,7 @@
       "news": []
     },
     "dead rising reckoning": {
-      "status": "candidate",
+      "status": "duplicate",
       "first_seen": "2026-12-11T10:15:35+00:00",
       "game_name": "Dead Rising: Wreckoning",
       "slug": "dead-rising-wreckoning",
@@ -33951,20 +33951,27 @@
       ]
     },
     "grow wings roblox codes": {
-      "status": "candidate",
+      "status": "abandoned",
       "first_seen": "2026-12-11T10:15:35+00:00",
       "game_name": "Grow Wings",
       "slug": "grow-wings",
       "confidence": 0.86,
-      "reason": "Specific Roblox game codes query.",
+      "reason": "谷歌前 10 已有 5 篇同游戏的攻略/资讯",
       "traffic": "+11200%",
       "sources": [
         "rising:roblox"
       ],
-      "news": []
+      "news": [],
+      "age_days": 8,
+      "age_measured": true,
+      "competitors": {
+        "pages": 5,
+        "dedicated": 2,
+        "oldest_days": 3
+      }
     },
     "snipe an animal roblox codes": {
-      "status": "candidate",
+      "status": "live",
       "first_seen": "2026-12-11T10:15:35+00:00",
       "game_name": "Snipe an Animal",
       "slug": "snipe-an-animal",
@@ -33974,10 +33981,20 @@
       "sources": [
         "rising:roblox"
       ],
-      "news": []
+      "news": [],
+      "age_days": 7,
+      "age_measured": true,
+      "competitors": {
+        "pages": 0,
+        "dedicated": 0,
+        "oldest_days": null
+      },
+      "built_at": "2026-12-12T05:55:40+00:00",
+      "url": "https://snipe-an-animal.many.pw/",
+      "live_at": "2026-12-12T05:57:23+00:00"
     },
     "knights of the old republic remake steam": {
-      "status": "candidate",
+      "status": "live",
       "first_seen": "2026-12-11T10:15:35+00:00",
       "game_name": "Star Wars: Knights of the Old Republic Remake",
       "slug": "kotor-remake",
@@ -33987,7 +34004,17 @@
       "sources": [
         "rising:steam"
       ],
-      "news": []
+      "news": [],
+      "age_days": 2,
+      "age_measured": true,
+      "competitors": {
+        "pages": 1,
+        "dedicated": 0,
+        "oldest_days": null
+      },
+      "built_at": "2026-12-12T05:57:23+00:00",
+      "url": "https://kotor-remake.many.pw/",
+      "live_at": "2026-12-12T05:57:23+00:00"
     },
     "simpsons hit and run remake steam": {
       "status": "candidate",
@@ -34160,6 +34187,633 @@
       "confidence": 0.9,
       "reason": "Big evergreen franchise; no new release specified.",
       "traffic": "+50%",
+      "sources": [
+        "rising:io games"
+      ]
+    },
+    "tulsa king season 4": {
+      "status": "rejected",
+      "first_seen": "2026-12-12T05:53:15+00:00",
+      "game_name": "",
+      "slug": "tulsa-king-season-4",
+      "confidence": 0.98,
+      "reason": "TV series, not a game",
+      "traffic": "2000+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "you deserve each other": {
+      "status": "rejected",
+      "first_seen": "2026-12-12T05:53:15+00:00",
+      "game_name": "",
+      "slug": "you-deserve-each-other",
+      "confidence": 0.98,
+      "reason": "Book/movie adaptation, not a game",
+      "traffic": "200+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "guardians of the galaxy": {
+      "status": "rejected",
+      "first_seen": "2026-12-12T05:53:15+00:00",
+      "game_name": "",
+      "slug": "guardians-of-the-galaxy",
+      "confidence": 0.98,
+      "reason": "Marvel movie/comic franchise, not a specific new game",
+      "traffic": "200+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "timothee chalamet": {
+      "status": "rejected",
+      "first_seen": "2026-12-12T05:53:15+00:00",
+      "game_name": "",
+      "slug": "timothee-chalamet",
+      "confidence": 0.99,
+      "reason": "Celebrity",
+      "traffic": "1000+",
+      "sources": [
+        "daily:US",
+        "daily:CA"
+      ]
+    },
+    "serbia": {
+      "status": "rejected",
+      "first_seen": "2026-12-12T05:53:15+00:00",
+      "game_name": "",
+      "slug": "serbia",
+      "confidence": 0.99,
+      "reason": "Country/news topic",
+      "traffic": "200+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "arrest": {
+      "status": "rejected",
+      "first_seen": "2026-12-12T05:53:15+00:00",
+      "game_name": "",
+      "slug": "arrest",
+      "confidence": 0.99,
+      "reason": "Generic news term",
+      "traffic": "2000+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "temporary protected status": {
+      "status": "rejected",
+      "first_seen": "2026-12-12T05:53:15+00:00",
+      "game_name": "",
+      "slug": "temporary-protected-status",
+      "confidence": 0.99,
+      "reason": "Legal/news topic",
+      "traffic": "200+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "howe oklahoma police resign": {
+      "status": "rejected",
+      "first_seen": "2026-12-12T05:53:15+00:00",
+      "game_name": "",
+      "slug": "howe-oklahoma-police-resign",
+      "confidence": 0.99,
+      "reason": "News event",
+      "traffic": "200+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "serra high school football": {
+      "status": "rejected",
+      "first_seen": "2026-12-12T05:53:15+00:00",
+      "game_name": "",
+      "slug": "serra-high-school-football",
+      "confidence": 0.99,
+      "reason": "High school sports",
+      "traffic": "200+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "la granja vip": {
+      "status": "rejected",
+      "first_seen": "2026-12-12T05:53:15+00:00",
+      "game_name": "",
+      "slug": "la-granja-vip",
+      "confidence": 0.98,
+      "reason": "Reality TV show",
+      "traffic": "200+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "maps": {
+      "status": "rejected",
+      "first_seen": "2026-12-12T05:53:15+00:00",
+      "game_name": "",
+      "slug": "maps",
+      "confidence": 0.99,
+      "reason": "Generic/news term",
+      "traffic": "200+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "nep vs jer": {
+      "status": "rejected",
+      "first_seen": "2026-12-12T05:53:15+00:00",
+      "game_name": "",
+      "slug": "nep-vs-jer",
+      "confidence": 0.99,
+      "reason": "Cricket match",
+      "traffic": "200+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "murat gassiev": {
+      "status": "rejected",
+      "first_seen": "2026-12-12T05:53:15+00:00",
+      "game_name": "",
+      "slug": "murat-gassiev",
+      "confidence": 0.99,
+      "reason": "Athlete",
+      "traffic": "200+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "ufc tonight": {
+      "status": "rejected",
+      "first_seen": "2026-12-12T05:53:15+00:00",
+      "game_name": "",
+      "slug": "ufc-tonight",
+      "confidence": 0.99,
+      "reason": "Sports event",
+      "traffic": "200+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "baylor scheierman": {
+      "status": "rejected",
+      "first_seen": "2026-12-12T05:53:15+00:00",
+      "game_name": "",
+      "slug": "baylor-scheierman",
+      "confidence": 0.99,
+      "reason": "Athlete",
+      "traffic": "100+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "crawford": {
+      "status": "rejected",
+      "first_seen": "2026-12-12T05:53:15+00:00",
+      "game_name": "",
+      "slug": "crawford",
+      "confidence": 0.97,
+      "reason": "Celebrity/athlete name, ambiguous non-game",
+      "traffic": "100+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "sky sports": {
+      "status": "rejected",
+      "first_seen": "2026-12-12T05:53:15+00:00",
+      "game_name": "",
+      "slug": "sky-sports",
+      "confidence": 0.99,
+      "reason": "Sports network",
+      "traffic": "1000+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "laila zaidi": {
+      "status": "rejected",
+      "first_seen": "2026-12-12T05:53:15+00:00",
+      "game_name": "",
+      "slug": "laila-zaidi",
+      "confidence": 0.99,
+      "reason": "Celebrity",
+      "traffic": "200+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "michael misa": {
+      "status": "rejected",
+      "first_seen": "2026-12-12T05:53:15+00:00",
+      "game_name": "",
+      "slug": "michael-misa",
+      "confidence": 0.99,
+      "reason": "Hockey player",
+      "traffic": "200+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "jackie liang": {
+      "status": "rejected",
+      "first_seen": "2026-12-12T05:53:15+00:00",
+      "game_name": "",
+      "slug": "jackie-liang",
+      "confidence": 0.98,
+      "reason": "News/crime topic",
+      "traffic": "100+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "погода завтра": {
+      "status": "rejected",
+      "first_seen": "2026-12-12T05:53:15+00:00",
+      "game_name": "",
+      "slug": "",
+      "confidence": 0.99,
+      "reason": "Weather search",
+      "traffic": "100+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "will smith hockey": {
+      "status": "rejected",
+      "first_seen": "2026-12-12T05:53:15+00:00",
+      "game_name": "",
+      "slug": "will-smith-hockey",
+      "confidence": 0.99,
+      "reason": "Hockey player/news",
+      "traffic": "100+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "emily blunt": {
+      "status": "rejected",
+      "first_seen": "2026-12-12T05:53:15+00:00",
+      "game_name": "",
+      "slug": "emily-blunt",
+      "confidence": 0.99,
+      "reason": "Celebrity",
+      "traffic": "100+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "ryanair": {
+      "status": "rejected",
+      "first_seen": "2026-12-12T05:53:15+00:00",
+      "game_name": "",
+      "slug": "ryanair",
+      "confidence": 0.99,
+      "reason": "Airline/news",
+      "traffic": "100+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "central coast mariners vs brisbane roar": {
+      "status": "rejected",
+      "first_seen": "2026-12-12T05:53:15+00:00",
+      "game_name": "",
+      "slug": "central-coast-mariners-vs-brisbane-roar",
+      "confidence": 0.99,
+      "reason": "Football match",
+      "traffic": "500+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "cate blanchett": {
+      "status": "rejected",
+      "first_seen": "2026-12-12T05:53:15+00:00",
+      "game_name": "",
+      "slug": "cate-blanchett",
+      "confidence": 0.99,
+      "reason": "Celebrity",
+      "traffic": "100+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "dave rennie": {
+      "status": "rejected",
+      "first_seen": "2026-12-12T05:53:15+00:00",
+      "game_name": "",
+      "slug": "dave-rennie",
+      "confidence": 0.99,
+      "reason": "Sports coach",
+      "traffic": "100+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "marta dusseldorp": {
+      "status": "rejected",
+      "first_seen": "2026-12-12T05:53:15+00:00",
+      "game_name": "",
+      "slug": "marta-dusseldorp",
+      "confidence": 0.99,
+      "reason": "Actress",
+      "traffic": "200+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "charles oliveira": {
+      "status": "rejected",
+      "first_seen": "2026-12-12T05:53:15+00:00",
+      "game_name": "",
+      "slug": "charles-oliveira",
+      "confidence": 0.99,
+      "reason": "MMA athlete",
+      "traffic": "100+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "cricket scores australia today": {
+      "status": "rejected",
+      "first_seen": "2026-12-12T05:53:15+00:00",
+      "game_name": "",
+      "slug": "cricket-scores-australia-today",
+      "confidence": 0.99,
+      "reason": "Cricket scores",
+      "traffic": "200+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "queen mary passport leak news": {
+      "status": "rejected",
+      "first_seen": "2026-12-12T05:53:15+00:00",
+      "game_name": "",
+      "slug": "queen-mary-passport-leak-news",
+      "confidence": 0.99,
+      "reason": "News event",
+      "traffic": "1000+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "isa guha": {
+      "status": "rejected",
+      "first_seen": "2026-12-12T05:53:15+00:00",
+      "game_name": "",
+      "slug": "isa-guha",
+      "confidence": 0.99,
+      "reason": "Sports broadcaster",
+      "traffic": "500+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "mitchell starc": {
+      "status": "rejected",
+      "first_seen": "2026-12-12T05:53:15+00:00",
+      "game_name": "",
+      "slug": "mitchell-starc",
+      "confidence": 0.99,
+      "reason": "Cricketer",
+      "traffic": "200+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "games announced at game awards 2026": {
+      "status": "rejected",
+      "first_seen": "2026-12-12T05:53:15+00:00",
+      "game_name": "",
+      "slug": "games-announced-at-game-awards-2026",
+      "confidence": 0.98,
+      "reason": "Generic event/announcement phrase",
+      "traffic": "+4250%",
+      "sources": [
+        "rising:game",
+        "rising:new game"
+      ]
+    },
+    "the witcher game": {
+      "status": "rejected",
+      "first_seen": "2026-12-12T05:53:15+00:00",
+      "game_name": "",
+      "slug": "the-witcher-game",
+      "confidence": 0.95,
+      "reason": "Big evergreen franchise, no specific new title in term",
+      "traffic": "+250%",
+      "sources": [
+        "rising:game"
+      ]
+    },
+    "steam free games december 11": {
+      "status": "rejected",
+      "first_seen": "2026-12-12T05:53:15+00:00",
+      "game_name": "",
+      "slug": "steam-free-games-december-11",
+      "confidence": 0.98,
+      "reason": "Generic free-games phrase",
+      "traffic": "+95500%",
+      "sources": [
+        "rising:games",
+        "rising:steam"
+      ]
+    },
+    "card games with a deck of cards": {
+      "status": "rejected",
+      "first_seen": "2026-12-12T05:53:15+00:00",
+      "game_name": "",
+      "slug": "card-games-with-a-deck-of-cards",
+      "confidence": 0.98,
+      "reason": "Generic card-game phrase",
+      "traffic": "+80%",
+      "sources": [
+        "rising:games"
+      ]
+    },
+    "bioshock creator new game": {
+      "status": "rejected",
+      "first_seen": "2026-12-12T05:53:15+00:00",
+      "game_name": "",
+      "slug": "bioshock-creator-new-game",
+      "confidence": 0.8,
+      "reason": "Descriptive phrase, not a specific official game title",
+      "traffic": "+14700%",
+      "sources": [
+        "rising:new game"
+      ]
+    },
+    "armored core 7": {
+      "status": "live",
+      "first_seen": "2026-12-12T05:53:15+00:00",
+      "game_name": "Armored Core 7",
+      "slug": "armored-core-7",
+      "confidence": 0.72,
+      "reason": "Specific new franchise entry search spike; not top-tier evergreen",
+      "traffic": "+10100%",
+      "sources": [
+        "rising:new game"
+      ],
+      "news": [],
+      "age_days": 1,
+      "age_measured": true,
+      "competitors": {
+        "pages": 1,
+        "dedicated": 0,
+        "oldest_days": null
+      },
+      "built_at": "2026-12-12T05:54:26+00:00",
+      "url": "https://armored-core-7.many.pw/",
+      "live_at": "2026-12-12T05:57:23+00:00"
+    },
+    "game awards 2026 announcements": {
+      "status": "rejected",
+      "first_seen": "2026-12-12T05:53:15+00:00",
+      "game_name": "",
+      "slug": "game-awards-2026-announcements",
+      "confidence": 0.98,
+      "reason": "Generic awards announcement phrase",
+      "traffic": "+4400%",
+      "sources": [
+        "rising:new game"
+      ]
+    },
+    "new bioshock game release date": {
+      "status": "rejected",
+      "first_seen": "2026-12-12T05:53:15+00:00",
+      "game_name": "",
+      "slug": "new-bioshock-game-release-date",
+      "confidence": 0.95,
+      "reason": "News query about a AAA franchise; no specific released game.",
+      "traffic": "+2950%",
+      "sources": [
+        "rising:new game"
+      ]
+    },
+    "armored core prisoners vigil": {
+      "status": "rejected",
+      "first_seen": "2026-12-12T05:53:15+00:00",
+      "game_name": "",
+      "slug": "armored-core-prisoners-vigil",
+      "confidence": 0.75,
+      "reason": "Unverified franchise rumor/unspecific title; not a confirmed game release.",
+      "traffic": "+2700%",
+      "sources": [
+        "rising:new game"
+      ]
+    },
+    "new dead rising game": {
+      "status": "rejected",
+      "first_seen": "2026-12-12T05:53:15+00:00",
+      "game_name": "",
+      "slug": "new-dead-rising-game",
+      "confidence": 0.95,
+      "reason": "Big franchise news query; no specific new game title.",
+      "traffic": "+1950%",
+      "sources": [
+        "rising:new game"
+      ]
+    },
+    "spyro new game": {
+      "status": "rejected",
+      "first_seen": "2026-12-12T05:53:15+00:00",
+      "game_name": "",
+      "slug": "spyro-new-game",
+      "confidence": 0.95,
+      "reason": "Big franchise news query; no specific released game.",
+      "traffic": "+450%",
+      "sources": [
+        "rising:new game"
+      ]
+    },
+    "codes for link start roblox": {
+      "status": "abandoned",
+      "first_seen": "2026-12-12T05:53:15+00:00",
+      "game_name": "Link Start",
+      "slug": "link-start",
+      "confidence": 0.9,
+      "reason": "已经火了 91 天，超过 30 天",
+      "traffic": "+300%",
+      "sources": [
+        "rising:roblox"
+      ],
+      "news": [],
+      "age_days": 91,
+      "age_measured": true
+    },
+    "bioshock memento mori steam": {
+      "status": "duplicate",
+      "first_seen": "2026-12-12T05:53:15+00:00",
+      "game_name": "BioShock: Memento Mori",
+      "slug": "bioshock-memento-mori",
+      "confidence": 0.6,
+      "reason": "Specific BioShock fan/game title searched with Steam.",
+      "traffic": "+4850%",
+      "sources": [
+        "rising:steam"
+      ],
+      "news": []
+    },
+    "poe2 steam charts": {
+      "status": "abandoned",
+      "first_seen": "2026-12-12T05:53:15+00:00",
+      "game_name": "Path of Exile 2",
+      "slug": "path-of-exile-2",
+      "confidence": 0.85,
+      "reason": "已经火了 88 天，超过 30 天",
+      "traffic": "+1100%",
+      "sources": [
+        "rising:steam"
+      ],
+      "news": [],
+      "age_days": 88,
+      "age_measured": true
+    },
+    "poe2 steam": {
+      "status": "abandoned",
+      "first_seen": "2026-12-12T05:53:15+00:00",
+      "game_name": "Path of Exile 2",
+      "slug": "path-of-exile-2",
+      "confidence": 0.85,
+      "reason": "已经火了 88 天，超过 30 天",
+      "traffic": "+650%",
+      "sources": [
+        "rising:steam"
+      ],
+      "news": [],
+      "age_days": 88,
+      "age_measured": true
+    },
+    "steam big walk": {
+      "status": "abandoned",
+      "first_seen": "2026-12-12T05:53:15+00:00",
+      "game_name": "Big Walk",
+      "slug": "big-walk",
+      "confidence": 0.9,
+      "reason": "已经火了 92 天，超过 30 天",
+      "traffic": "+400%",
+      "sources": [
+        "rising:steam"
+      ],
+      "news": [],
+      "age_days": 92,
+      "age_measured": true
+    },
+    "cookie clicker": {
+      "status": "rejected",
+      "first_seen": "2026-12-12T05:53:15+00:00",
+      "game_name": "",
+      "slug": "cookie-clicker",
+      "confidence": 0.9,
+      "reason": "Evergreen web game with no new release/update driving the spike.",
+      "traffic": "+60%",
       "sources": [
         "rising:io games"
       ]
