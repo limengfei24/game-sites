@@ -34104,33 +34104,37 @@
       "indexnow_at": "2026-12-13T00:10:30+00:00"
     },
     "ace attorney next chapter steam": {
-      "status": "candidate",
+      "status": "abandoned",
       "first_seen": "2026-12-11T10:15:35+00:00",
       "game_name": "Ace Attorney: Next Chapter",
       "slug": "ace-attorney-next-chapter",
       "confidence": 0.85,
-      "reason": "Specific announced game title.",
+      "reason": "已经火了 46 天，超过 30 天",
       "traffic": "+3200%",
       "sources": [
         "rising:steam"
       ],
-      "news": []
+      "news": [],
+      "age_days": 46,
+      "age_measured": true
     },
     "professor layton and the new world of steam reviews": {
-      "status": "candidate",
+      "status": "abandoned",
       "first_seen": "2026-12-11T10:15:35+00:00",
       "game_name": "Professor Layton and the New World of Steam",
       "slug": "professor-layton-new-world-of-steam",
       "confidence": 0.9,
-      "reason": "Specific game reviews query.",
+      "reason": "已经火了 63 天，超过 30 天",
       "traffic": "+3050%",
       "sources": [
         "rising:steam"
       ],
-      "news": []
+      "news": [],
+      "age_days": 63,
+      "age_measured": true
     },
     "dead rising wreckoning steam": {
-      "status": "candidate",
+      "status": "duplicate",
       "first_seen": "2026-12-11T10:15:35+00:00",
       "game_name": "Dead Rising: Wreckoning",
       "slug": "dead-rising-wreckoning",
@@ -35250,6 +35254,658 @@
       "traffic": "100+",
       "sources": [
         "daily:AU"
+      ]
+    },
+    "brighton vs everton": {
+      "status": "rejected",
+      "first_seen": "2026-12-13T13:27:18+00:00",
+      "game_name": "",
+      "slug": "brighton-vs-everton",
+      "confidence": 0.99,
+      "reason": "Premier League match, not a game release",
+      "traffic": "200+",
+      "sources": [
+        "daily:US",
+        "daily:GB"
+      ]
+    },
+    "sunderland vs nottm forest": {
+      "status": "rejected",
+      "first_seen": "2026-12-13T13:27:18+00:00",
+      "game_name": "",
+      "slug": "sunderland-vs-nottm-forest",
+      "confidence": 0.99,
+      "reason": "Premier League match, not a game release",
+      "traffic": "200+",
+      "sources": [
+        "daily:US",
+        "daily:GB"
+      ]
+    },
+    "bodybuilding": {
+      "status": "rejected",
+      "first_seen": "2026-12-13T13:27:18+00:00",
+      "game_name": "",
+      "slug": "bodybuilding",
+      "confidence": 0.99,
+      "reason": "Generic fitness/news topic",
+      "traffic": "100+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "shakir": {
+      "status": "rejected",
+      "first_seen": "2026-12-13T13:27:18+00:00",
+      "game_name": "",
+      "slug": "shakir",
+      "confidence": 0.95,
+      "reason": "NFL player-related news, not a game",
+      "traffic": "100+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "nick saban": {
+      "status": "rejected",
+      "first_seen": "2026-12-13T13:27:18+00:00",
+      "game_name": "",
+      "slug": "nick-saban",
+      "confidence": 0.99,
+      "reason": "College football personality, not a game",
+      "traffic": "100+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "atlético madrid – valence": {
+      "status": "rejected",
+      "first_seen": "2026-12-13T13:27:18+00:00",
+      "game_name": "",
+      "slug": "atletico-madrid-valence",
+      "confidence": 0.99,
+      "reason": "LaLiga match, not a game release",
+      "traffic": "200+",
+      "sources": [
+        "daily:US",
+        "daily:CA"
+      ]
+    },
+    "sione vaki": {
+      "status": "rejected",
+      "first_seen": "2026-12-13T13:27:18+00:00",
+      "game_name": "",
+      "slug": "sione-vaki",
+      "confidence": 0.98,
+      "reason": "NFL player, not a game",
+      "traffic": "500+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "arlene silver": {
+      "status": "rejected",
+      "first_seen": "2026-12-13T13:27:18+00:00",
+      "game_name": "",
+      "slug": "arlene-silver",
+      "confidence": 0.99,
+      "reason": "Celebrity-related news, not a game",
+      "traffic": "200+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "crystal palace vs man city": {
+      "status": "rejected",
+      "first_seen": "2026-12-13T13:27:18+00:00",
+      "game_name": "",
+      "slug": "crystal-palace-vs-man-city",
+      "confidence": 0.99,
+      "reason": "Football match, not a game release",
+      "traffic": "200+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "bmw dallas marathon": {
+      "status": "rejected",
+      "first_seen": "2026-12-13T13:27:18+00:00",
+      "game_name": "",
+      "slug": "bmw-dallas-marathon",
+      "confidence": 0.99,
+      "reason": "Marathon event, not a game",
+      "traffic": "200+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "lincoln city vs norwich city": {
+      "status": "rejected",
+      "first_seen": "2026-12-13T13:27:18+00:00",
+      "game_name": "",
+      "slug": "lincoln-city-vs-norwich-city",
+      "confidence": 0.99,
+      "reason": "Football match, not a game release",
+      "traffic": "500+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "jamie newton": {
+      "status": "rejected",
+      "first_seen": "2026-12-13T13:27:18+00:00",
+      "game_name": "",
+      "slug": "jamie-newton",
+      "confidence": 0.98,
+      "reason": "Celebrity death news, not a game",
+      "traffic": "100+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "bbc licence fee non-payment decriminalisation": {
+      "status": "rejected",
+      "first_seen": "2026-12-13T13:27:18+00:00",
+      "game_name": "",
+      "slug": "bbc-licence-fee-non-payment-decriminalisation",
+      "confidence": 0.99,
+      "reason": "Policy/news topic, not a game",
+      "traffic": "200+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "macao": {
+      "status": "rejected",
+      "first_seen": "2026-12-13T13:27:18+00:00",
+      "game_name": "",
+      "slug": "macao",
+      "confidence": 0.99,
+      "reason": "Place/payment news, not a game",
+      "traffic": "200+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "cheetahs vs dragons": {
+      "status": "rejected",
+      "first_seen": "2026-12-13T13:27:18+00:00",
+      "game_name": "",
+      "slug": "cheetahs-vs-dragons",
+      "confidence": 0.97,
+      "reason": "Rugby match, not a game release",
+      "traffic": "200+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "crystal palace man united kickoff": {
+      "status": "rejected",
+      "first_seen": "2026-12-13T13:27:18+00:00",
+      "game_name": "",
+      "slug": "crystal-palace-man-united-kickoff",
+      "confidence": 0.99,
+      "reason": "Football match info, not a game",
+      "traffic": "200+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "putin goals for nato": {
+      "status": "rejected",
+      "first_seen": "2026-12-13T13:27:18+00:00",
+      "game_name": "",
+      "slug": "putin-goals-for-nato",
+      "confidence": 0.99,
+      "reason": "Geopolitical news, not a game",
+      "traffic": "1000+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "klitschko on joshua beating fury": {
+      "status": "rejected",
+      "first_seen": "2026-12-13T13:27:18+00:00",
+      "game_name": "",
+      "slug": "klitschko-on-joshua-beating-fury",
+      "confidence": 0.99,
+      "reason": "Boxing commentary, not a game",
+      "traffic": "200+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "lee majors": {
+      "status": "rejected",
+      "first_seen": "2026-12-13T13:27:18+00:00",
+      "game_name": "",
+      "slug": "lee-majors",
+      "confidence": 0.99,
+      "reason": "Actor obituary news, not a game",
+      "traffic": "500+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "canada revenue agency": {
+      "status": "rejected",
+      "first_seen": "2026-12-13T13:27:18+00:00",
+      "game_name": "",
+      "slug": "canada-revenue-agency",
+      "confidence": 0.99,
+      "reason": "Government agency news, not a game",
+      "traffic": "100+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "atlético vs valencia": {
+      "status": "rejected",
+      "first_seen": "2026-12-13T13:27:18+00:00",
+      "game_name": "",
+      "slug": "atletico-vs-valencia",
+      "confidence": 0.99,
+      "reason": "LaLiga match, not a game release",
+      "traffic": "500+",
+      "sources": [
+        "daily:CA",
+        "daily:AU"
+      ]
+    },
+    "snow": {
+      "status": "rejected",
+      "first_seen": "2026-12-13T13:27:18+00:00",
+      "game_name": "",
+      "slug": "snow",
+      "confidence": 0.99,
+      "reason": "Weather topic, not a game",
+      "traffic": "2000+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "porter strike": {
+      "status": "rejected",
+      "first_seen": "2026-12-13T13:27:18+00:00",
+      "game_name": "",
+      "slug": "porter-strike",
+      "confidence": 0.99,
+      "reason": "Airline labor news, not a game",
+      "traffic": "500+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "arsenal vs bournemouth": {
+      "status": "rejected",
+      "first_seen": "2026-12-13T13:27:18+00:00",
+      "game_name": "",
+      "slug": "arsenal-vs-bournemouth",
+      "confidence": 0.99,
+      "reason": "Premier League match, not a game release",
+      "traffic": "500+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "nathan lyon test squad omission": {
+      "status": "rejected",
+      "first_seen": "2026-12-13T13:27:18+00:00",
+      "game_name": "",
+      "slug": "nathan-lyon-test-squad-omission",
+      "confidence": 0.99,
+      "reason": "Cricket selection news, not a game",
+      "traffic": "5000+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "openai": {
+      "status": "rejected",
+      "first_seen": "2026-12-13T13:27:18+00:00",
+      "game_name": "",
+      "slug": "openai",
+      "confidence": 0.99,
+      "reason": "AI company news, not a game",
+      "traffic": "100+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "ishan kishan": {
+      "status": "rejected",
+      "first_seen": "2026-12-13T13:27:18+00:00",
+      "game_name": "",
+      "slug": "ishan-kishan",
+      "confidence": 0.98,
+      "reason": "Cricket player, not a game",
+      "traffic": "200+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "thunderbolts": {
+      "status": "rejected",
+      "first_seen": "2026-12-13T13:27:18+00:00",
+      "game_name": "",
+      "slug": "thunderbolts",
+      "confidence": 0.9,
+      "reason": "Marvel movie/comics topic, not a game release",
+      "traffic": "100+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "driving": {
+      "status": "rejected",
+      "first_seen": "2026-12-13T13:27:18+00:00",
+      "game_name": "",
+      "slug": "driving",
+      "confidence": 0.99,
+      "reason": "Generic topic, not a specific game",
+      "traffic": "10000+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "lazio vs roma": {
+      "status": "rejected",
+      "first_seen": "2026-12-13T13:27:18+00:00",
+      "game_name": "",
+      "slug": "lazio-vs-roma",
+      "confidence": 0.99,
+      "reason": "Serie A derby, not a game release",
+      "traffic": "1000+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "austin bautista": {
+      "status": "rejected",
+      "first_seen": "2026-12-13T13:27:18+00:00",
+      "game_name": "",
+      "slug": "austin-bautista",
+      "confidence": 0.98,
+      "reason": "Golfer athlete, not a game",
+      "traffic": "200+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "block puzzle torture game": {
+      "status": "abandoned",
+      "first_seen": "2026-12-13T13:27:18+00:00",
+      "game_name": "Block Puzzle Torture Game",
+      "slug": "block-puzzle-torture-game",
+      "confidence": 0.72,
+      "reason": "谷歌前 10 已有 5 个专门站",
+      "traffic": "+4600%",
+      "sources": [
+        "rising:game"
+      ],
+      "news": [],
+      "age_days": 1,
+      "age_measured": true,
+      "competitors": {
+        "pages": 1,
+        "dedicated": 5,
+        "oldest_days": 0
+      }
+    },
+    "january 2027 xbox game pass": {
+      "status": "rejected",
+      "first_seen": "2026-12-13T13:27:18+00:00",
+      "game_name": "",
+      "slug": "january-2027-xbox-game-pass",
+      "confidence": 0.95,
+      "reason": "Generic subscription lineup query, not a specific game",
+      "traffic": "+3500%",
+      "sources": [
+        "rising:game"
+      ]
+    },
+    "free nintendo switch game 2010s": {
+      "status": "rejected",
+      "first_seen": "2026-12-13T13:27:18+00:00",
+      "game_name": "",
+      "slug": "free-nintendo-switch-game-2010s",
+      "confidence": 0.98,
+      "reason": "Generic search phrase, not a specific game",
+      "traffic": "+2750%",
+      "sources": [
+        "rising:game"
+      ]
+    },
+    "army navy game": {
+      "status": "rejected",
+      "first_seen": "2026-12-13T13:27:18+00:00",
+      "game_name": "",
+      "slug": "army-navy-game",
+      "confidence": 0.99,
+      "reason": "College football rivalry game, not a video game",
+      "traffic": "+1150%",
+      "sources": [
+        "rising:game"
+      ]
+    },
+    "acclaimed n64 games unplayable now": {
+      "status": "rejected",
+      "first_seen": "2026-12-13T13:27:18+00:00",
+      "game_name": "",
+      "slug": "acclaimed-n64-games-unplayable-now",
+      "confidence": 0.97,
+      "reason": "Generic article/list phrase, not a specific game",
+      "traffic": "+1950%",
+      "sources": [
+        "rising:games"
+      ]
+    },
+    "armored core new game": {
+      "status": "rejected",
+      "first_seen": "2026-12-13T13:27:18+00:00",
+      "game_name": "",
+      "slug": "armored-core-new-game",
+      "confidence": 0.9,
+      "reason": "Generic franchise query, no specific new title",
+      "traffic": "+3800%",
+      "sources": [
+        "rising:new game"
+      ]
+    },
+    "new witcher game": {
+      "status": "rejected",
+      "first_seen": "2026-12-13T13:27:18+00:00",
+      "game_name": "",
+      "slug": "new-witcher-game",
+      "confidence": 0.95,
+      "reason": "Big franchise generic query, no specific title",
+      "traffic": "+200%",
+      "sources": [
+        "rising:new game"
+      ]
+    },
+    "new resident evil game": {
+      "status": "rejected",
+      "first_seen": "2026-12-13T13:27:18+00:00",
+      "game_name": "",
+      "slug": "new-resident-evil-game",
+      "confidence": 0.95,
+      "reason": "Big franchise generic query, no specific title",
+      "traffic": "+130%",
+      "sources": [
+        "rising:new game"
+      ]
+    },
+    "new sonic game": {
+      "status": "rejected",
+      "first_seen": "2026-12-13T13:27:18+00:00",
+      "game_name": "",
+      "slug": "new-sonic-game",
+      "confidence": 0.95,
+      "reason": "Big franchise generic query, no specific title",
+      "traffic": "+100%",
+      "sources": [
+        "rising:new game"
+      ]
+    },
+    "xqc roblox game": {
+      "status": "rejected",
+      "first_seen": "2026-12-13T13:27:18+00:00",
+      "game_name": "",
+      "slug": "xqc-roblox-game",
+      "confidence": 0.8,
+      "reason": "Refers to streamer xQc, not a specific new game title",
+      "traffic": "+6250%",
+      "sources": [
+        "rising:roblox"
+      ]
+    },
+    "voxel element arena codes roblox": {
+      "status": "abandoned",
+      "first_seen": "2026-12-13T13:27:18+00:00",
+      "game_name": "Voxel Element Arena",
+      "slug": "voxel-element-arena",
+      "confidence": 0.95,
+      "reason": "已经火了 67 天，超过 30 天",
+      "traffic": "+3900%",
+      "sources": [
+        "rising:roblox"
+      ],
+      "news": [],
+      "age_days": 67,
+      "age_measured": true
+    },
+    "supernations codes roblox": {
+      "status": "abandoned",
+      "first_seen": "2026-12-13T13:27:18+00:00",
+      "game_name": "Supernations",
+      "slug": "supernations",
+      "confidence": 0.9,
+      "reason": "已经火了 63 天，超过 30 天",
+      "traffic": "+1400%",
+      "sources": [
+        "rising:roblox"
+      ],
+      "news": [],
+      "age_days": 63,
+      "age_measured": true
+    },
+    "mlp card opening roblox codes": {
+      "status": "live",
+      "first_seen": "2026-12-13T13:27:18+00:00",
+      "game_name": "MLP Card Opening",
+      "slug": "mlp-card-opening",
+      "confidence": 0.9,
+      "reason": "Specific Roblox game codes search",
+      "traffic": "+1200%",
+      "sources": [
+        "rising:roblox"
+      ],
+      "news": [],
+      "age_days": 14,
+      "age_measured": true,
+      "competitors": {
+        "pages": 0,
+        "dedicated": 0,
+        "oldest_days": null
+      },
+      "built_at": "2026-12-13T13:28:20+00:00",
+      "url": "https://mlp-card-opening.many.pw/",
+      "live_at": "2026-12-13T13:28:55+00:00"
+    },
+    "operation z day roblox codes": {
+      "status": "abandoned",
+      "first_seen": "2026-12-13T13:27:18+00:00",
+      "game_name": "Operation Z Day",
+      "slug": "operation-z-day",
+      "confidence": 0.9,
+      "reason": "谷歌前 10 已有 6 篇同游戏的攻略/资讯",
+      "traffic": "+800%",
+      "sources": [
+        "rising:roblox"
+      ],
+      "news": [],
+      "age_days": 12,
+      "age_measured": true,
+      "competitors": {
+        "pages": 6,
+        "dedicated": 0,
+        "oldest_days": 3
+      }
+    },
+    "steam charts poe2": {
+      "status": "rejected",
+      "first_seen": "2026-12-13T13:27:18+00:00",
+      "game_name": "",
+      "slug": "steam-charts-poe2",
+      "confidence": 0.85,
+      "reason": "Steam charts query for Path of Exile 2, not a new game term",
+      "traffic": "+1300%",
+      "sources": [
+        "rising:steam"
+      ]
+    },
+    "professor layton and the new world of steam metacritic": {
+      "status": "abandoned",
+      "first_seen": "2026-12-13T13:27:18+00:00",
+      "game_name": "Professor Layton and the New World of Steam",
+      "slug": "professor-layton-new-world-of-steam",
+      "confidence": 0.65,
+      "reason": "已经火了 63 天，超过 30 天",
+      "traffic": "+1250%",
+      "sources": [
+        "rising:steam"
+      ],
+      "news": [],
+      "age_days": 63,
+      "age_measured": true
+    },
+    "free games steam": {
+      "status": "rejected",
+      "first_seen": "2026-12-13T13:27:18+00:00",
+      "game_name": "",
+      "slug": "free-games-steam",
+      "confidence": 0.95,
+      "reason": "Generic phrase, not a specific game",
+      "traffic": "+950%",
+      "sources": [
+        "rising:steam"
+      ]
+    },
+    "bioshock steam": {
+      "status": "rejected",
+      "first_seen": "2026-12-13T13:27:18+00:00",
+      "game_name": "",
+      "slug": "bioshock-steam",
+      "confidence": 0.9,
+      "reason": "Evergreen franchise term with no new specific release",
+      "traffic": "+900%",
+      "sources": [
+        "rising:steam"
+      ]
+    },
+    "steam games": {
+      "status": "rejected",
+      "first_seen": "2026-12-13T13:27:18+00:00",
+      "game_name": "",
+      "slug": "steam-games",
+      "confidence": 0.95,
+      "reason": "Generic phrase, not a specific game",
+      "traffic": "+180%",
+      "sources": [
+        "rising:steam"
+      ]
+    },
+    "steam replay 2026": {
+      "status": "rejected",
+      "first_seen": "2026-12-13T13:27:18+00:00",
+      "game_name": "",
+      "slug": "steam-replay-2026",
+      "confidence": 0.95,
+      "reason": "Steam feature/year-in-review, not a game",
+      "traffic": "+90%",
+      "sources": [
+        "rising:steam"
       ]
     }
   },
