@@ -34019,7 +34019,7 @@
       "indexnow_at": "2026-12-12T05:57:47+00:00"
     },
     "simpsons hit and run remake steam": {
-      "status": "candidate",
+      "status": "live",
       "first_seen": "2026-12-11T10:15:35+00:00",
       "game_name": "The Simpsons: Hit & Run Remake",
       "slug": "simpsons-hit-and-run-remake",
@@ -34029,10 +34029,20 @@
       "sources": [
         "rising:steam"
       ],
-      "news": []
+      "news": [],
+      "age_days": 2,
+      "age_measured": true,
+      "competitors": {
+        "pages": 1,
+        "dedicated": 0,
+        "oldest_days": 2
+      },
+      "built_at": "2026-12-13T00:08:53+00:00",
+      "url": "https://simpsons-hit-and-run-remake.many.pw/",
+      "live_at": "2026-12-13T00:10:04+00:00"
     },
     "injustice 3 steam": {
-      "status": "candidate",
+      "status": "live",
       "first_seen": "2026-12-11T10:15:35+00:00",
       "game_name": "Injustice 3",
       "slug": "injustice-3",
@@ -34042,10 +34052,20 @@
       "sources": [
         "rising:steam"
       ],
-      "news": []
+      "news": [],
+      "age_days": 22,
+      "age_measured": true,
+      "competitors": {
+        "pages": 1,
+        "dedicated": 0,
+        "oldest_days": 0
+      },
+      "built_at": "2026-12-13T00:09:28+00:00",
+      "url": "https://injustice-3.many.pw/",
+      "live_at": "2026-12-13T00:10:04+00:00"
     },
     "star wars knights of the old republic remake steam": {
-      "status": "candidate",
+      "status": "duplicate",
       "first_seen": "2026-12-11T10:15:35+00:00",
       "game_name": "Star Wars: Knights of the Old Republic Remake",
       "slug": "kotor-remake",
@@ -34058,7 +34078,7 @@
       "news": []
     },
     "lost order steam": {
-      "status": "candidate",
+      "status": "live",
       "first_seen": "2026-12-11T10:15:35+00:00",
       "game_name": "Lost Order",
       "slug": "lost-order",
@@ -34068,7 +34088,17 @@
       "sources": [
         "rising:steam"
       ],
-      "news": []
+      "news": [],
+      "age_days": 2,
+      "age_measured": true,
+      "competitors": {
+        "pages": 3,
+        "dedicated": 0,
+        "oldest_days": 2
+      },
+      "built_at": "2026-12-13T00:10:04+00:00",
+      "url": "https://lost-order.many.pw/",
+      "live_at": "2026-12-13T00:10:04+00:00"
     },
     "ace attorney next chapter steam": {
       "status": "candidate",
@@ -34819,6 +34849,404 @@
       "traffic": "+60%",
       "sources": [
         "rising:io games"
+      ]
+    },
+    "marquette basketball": {
+      "status": "rejected",
+      "first_seen": "2026-12-13T00:07:36+00:00",
+      "game_name": "",
+      "slug": "marquette-basketball",
+      "confidence": 0.98,
+      "reason": "College basketball team/search, not a game",
+      "traffic": "500+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "miss france 2027": {
+      "status": "rejected",
+      "first_seen": "2026-12-13T00:07:36+00:00",
+      "game_name": "",
+      "slug": "miss-france-2027",
+      "confidence": 0.98,
+      "reason": "Beauty pageant TV event",
+      "traffic": "200+",
+      "sources": [
+        "daily:US",
+        "daily:AU"
+      ]
+    },
+    "hung cao": {
+      "status": "rejected",
+      "first_seen": "2026-12-13T00:07:36+00:00",
+      "game_name": "",
+      "slug": "hung-cao",
+      "confidence": 0.97,
+      "reason": "Political/news figure",
+      "traffic": "200+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "olivia babcock": {
+      "status": "rejected",
+      "first_seen": "2026-12-13T00:07:36+00:00",
+      "game_name": "",
+      "slug": "olivia-babcock",
+      "confidence": 0.95,
+      "reason": "College volleyball player news",
+      "traffic": "1000+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "serena williams": {
+      "status": "rejected",
+      "first_seen": "2026-12-13T00:07:36+00:00",
+      "game_name": "",
+      "slug": "serena-williams",
+      "confidence": 0.99,
+      "reason": "Celebrity lawsuit news",
+      "traffic": "200+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "depaul basketball": {
+      "status": "rejected",
+      "first_seen": "2026-12-13T00:07:36+00:00",
+      "game_name": "",
+      "slug": "depaul-basketball",
+      "confidence": 0.98,
+      "reason": "College basketball",
+      "traffic": "200+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "bad day cameron diaz": {
+      "status": "rejected",
+      "first_seen": "2026-12-13T00:07:36+00:00",
+      "game_name": "",
+      "slug": "bad-day-cameron-diaz",
+      "confidence": 0.98,
+      "reason": "Netflix movie",
+      "traffic": "200+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "indiana state sycamores men's basketball vs oregon ducks men's basketball": {
+      "status": "rejected",
+      "first_seen": "2026-12-13T00:07:36+00:00",
+      "game_name": "",
+      "slug": "indiana-state-sycamores-men-s-basketball-vs-oregon-ducks-men-s",
+      "confidence": 0.99,
+      "reason": "Sports match",
+      "traffic": "200+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "london news": {
+      "status": "rejected",
+      "first_seen": "2026-12-13T00:07:36+00:00",
+      "game_name": "",
+      "slug": "london-news",
+      "confidence": 0.99,
+      "reason": "Generic local news",
+      "traffic": "100+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "honey bbc drama": {
+      "status": "rejected",
+      "first_seen": "2026-12-13T00:07:36+00:00",
+      "game_name": "",
+      "slug": "honey-bbc-drama",
+      "confidence": 0.98,
+      "reason": "BBC TV drama",
+      "traffic": "500+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "king green": {
+      "status": "rejected",
+      "first_seen": "2026-12-13T00:07:36+00:00",
+      "game_name": "",
+      "slug": "king-green",
+      "confidence": 0.95,
+      "reason": "UFC fighter",
+      "traffic": "200+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "cody haddon": {
+      "status": "rejected",
+      "first_seen": "2026-12-13T00:07:36+00:00",
+      "game_name": "",
+      "slug": "cody-haddon",
+      "confidence": 0.96,
+      "reason": "UFC fighter",
+      "traffic": "100+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "quentin pasley": {
+      "status": "rejected",
+      "first_seen": "2026-12-13T00:07:36+00:00",
+      "game_name": "",
+      "slug": "quentin-pasley",
+      "confidence": 0.96,
+      "reason": "UFC fighter",
+      "traffic": "200+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "ethyn ewing": {
+      "status": "rejected",
+      "first_seen": "2026-12-13T00:07:36+00:00",
+      "game_name": "",
+      "slug": "ethyn-ewing",
+      "confidence": 0.96,
+      "reason": "UFC fighter",
+      "traffic": "200+",
+      "sources": [
+        "daily:GB",
+        "daily:AU"
+      ]
+    },
+    "damian pinas": {
+      "status": "rejected",
+      "first_seen": "2026-12-13T00:07:36+00:00",
+      "game_name": "",
+      "slug": "damian-pinas",
+      "confidence": 0.96,
+      "reason": "UFC fighter",
+      "traffic": "100+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "army vs navy": {
+      "status": "rejected",
+      "first_seen": "2026-12-13T00:07:36+00:00",
+      "game_name": "",
+      "slug": "army-vs-navy",
+      "confidence": 0.99,
+      "reason": "American football game",
+      "traffic": "100+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "azealia banks": {
+      "status": "rejected",
+      "first_seen": "2026-12-13T00:07:36+00:00",
+      "game_name": "",
+      "slug": "azealia-banks",
+      "confidence": 0.98,
+      "reason": "Musician celebrity news",
+      "traffic": "100+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "magic vs 76ers": {
+      "status": "rejected",
+      "first_seen": "2026-12-13T00:07:36+00:00",
+      "game_name": "",
+      "slug": "magic-vs-76ers",
+      "confidence": 0.99,
+      "reason": "NBA match",
+      "traffic": "200+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "ducks vs sabres": {
+      "status": "rejected",
+      "first_seen": "2026-12-13T00:07:36+00:00",
+      "game_name": "",
+      "slug": "ducks-vs-sabres",
+      "confidence": 0.99,
+      "reason": "NHL match",
+      "traffic": "200+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "raptors rapture": {
+      "status": "rejected",
+      "first_seen": "2026-12-13T00:07:36+00:00",
+      "game_name": "",
+      "slug": "raptors-rapture",
+      "confidence": 0.9,
+      "reason": "NBA Raptors team news",
+      "traffic": "100+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "panthers vs red wings": {
+      "status": "rejected",
+      "first_seen": "2026-12-13T00:07:36+00:00",
+      "game_name": "",
+      "slug": "panthers-vs-red-wings",
+      "confidence": 0.99,
+      "reason": "NHL match",
+      "traffic": "200+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "mammoth vs blackhawks": {
+      "status": "rejected",
+      "first_seen": "2026-12-13T00:07:36+00:00",
+      "game_name": "",
+      "slug": "mammoth-vs-blackhawks",
+      "confidence": 0.99,
+      "reason": "NHL match",
+      "traffic": "200+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "tf1": {
+      "status": "rejected",
+      "first_seen": "2026-12-13T00:07:36+00:00",
+      "game_name": "",
+      "slug": "tf1",
+      "confidence": 0.98,
+      "reason": "French TV channel",
+      "traffic": "100+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "hornets vs wizards": {
+      "status": "rejected",
+      "first_seen": "2026-12-13T00:07:36+00:00",
+      "game_name": "",
+      "slug": "hornets-vs-wizards",
+      "confidence": 0.99,
+      "reason": "NBA match",
+      "traffic": "500+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "chauffage": {
+      "status": "rejected",
+      "first_seen": "2026-12-13T00:07:36+00:00",
+      "game_name": "",
+      "slug": "chauffage",
+      "confidence": 0.97,
+      "reason": "French word for heating, news topic",
+      "traffic": "200+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "76ers vs magic": {
+      "status": "rejected",
+      "first_seen": "2026-12-13T00:07:36+00:00",
+      "game_name": "",
+      "slug": "76ers-vs-magic",
+      "confidence": 0.99,
+      "reason": "NBA match",
+      "traffic": "200+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "the chase mark labbett": {
+      "status": "rejected",
+      "first_seen": "2026-12-13T00:07:36+00:00",
+      "game_name": "",
+      "slug": "the-chase-mark-labbett",
+      "confidence": 0.97,
+      "reason": "TV quiz show personality news",
+      "traffic": "500+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "wizards vs hornets": {
+      "status": "rejected",
+      "first_seen": "2026-12-13T00:07:36+00:00",
+      "game_name": "",
+      "slug": "wizards-vs-hornets",
+      "confidence": 0.99,
+      "reason": "NBA match",
+      "traffic": "200+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "australia cyber attack": {
+      "status": "rejected",
+      "first_seen": "2026-12-13T00:07:36+00:00",
+      "game_name": "",
+      "slug": "australia-cyber-attack",
+      "confidence": 0.97,
+      "reason": "News topic",
+      "traffic": "200+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "kyler phillips": {
+      "status": "rejected",
+      "first_seen": "2026-12-13T00:07:36+00:00",
+      "game_name": "",
+      "slug": "kyler-phillips",
+      "confidence": 0.96,
+      "reason": "UFC fighter",
+      "traffic": "100+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "charles johnson": {
+      "status": "rejected",
+      "first_seen": "2026-12-13T00:07:36+00:00",
+      "game_name": "",
+      "slug": "charles-johnson",
+      "confidence": 0.95,
+      "reason": "UFC fighter",
+      "traffic": "100+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "jared gordon": {
+      "status": "rejected",
+      "first_seen": "2026-12-13T00:07:36+00:00",
+      "game_name": "",
+      "slug": "jared-gordon",
+      "confidence": 0.96,
+      "reason": "UFC fighter",
+      "traffic": "100+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "joanna wietrzyk": {
+      "status": "rejected",
+      "first_seen": "2026-12-13T00:07:36+00:00",
+      "game_name": "",
+      "slug": "joanna-wietrzyk",
+      "confidence": 0.95,
+      "reason": "Hyrox athlete news",
+      "traffic": "100+",
+      "sources": [
+        "daily:AU"
       ]
     }
   },
