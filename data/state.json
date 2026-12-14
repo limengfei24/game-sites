@@ -35908,6 +35908,539 @@
       "sources": [
         "rising:steam"
       ]
+    },
+    "kick": {
+      "status": "rejected",
+      "first_seen": "2026-12-14T06:27:14+00:00",
+      "game_name": "",
+      "slug": "kick",
+      "confidence": 0.95,
+      "reason": "Rocket League esports event, not a new game",
+      "traffic": "1000+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "internet outage": {
+      "status": "rejected",
+      "first_seen": "2026-12-14T06:27:14+00:00",
+      "game_name": "",
+      "slug": "internet-outage",
+      "confidence": 0.98,
+      "reason": "Tech connectivity news",
+      "traffic": "200+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "new orleans pelicans vs sacramento kings": {
+      "status": "rejected",
+      "first_seen": "2026-12-14T06:27:14+00:00",
+      "game_name": "",
+      "slug": "new-orleans-pelicans-vs-sacramento-kings",
+      "confidence": 0.99,
+      "reason": "NBA match",
+      "traffic": "10000+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "trump news": {
+      "status": "rejected",
+      "first_seen": "2026-12-14T06:27:14+00:00",
+      "game_name": "",
+      "slug": "trump-news",
+      "confidence": 0.99,
+      "reason": "Politics news",
+      "traffic": "5000+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "instagram crash": {
+      "status": "rejected",
+      "first_seen": "2026-12-14T06:27:14+00:00",
+      "game_name": "",
+      "slug": "instagram-crash",
+      "confidence": 0.99,
+      "reason": "Social media outage",
+      "traffic": "500+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "willer ditta": {
+      "status": "rejected",
+      "first_seen": "2026-12-14T06:27:14+00:00",
+      "game_name": "",
+      "slug": "willer-ditta",
+      "confidence": 0.98,
+      "reason": "Football athlete",
+      "traffic": "1000+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "jordan carrillo": {
+      "status": "rejected",
+      "first_seen": "2026-12-14T06:27:14+00:00",
+      "game_name": "",
+      "slug": "jordan-carrillo",
+      "confidence": 0.98,
+      "reason": "Football athlete",
+      "traffic": "200+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "bills nfl standings": {
+      "status": "rejected",
+      "first_seen": "2026-12-14T06:27:14+00:00",
+      "game_name": "",
+      "slug": "bills-nfl-standings",
+      "confidence": 0.99,
+      "reason": "NFL standings",
+      "traffic": "200000+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "pochettino january transfer demand ratcliffe": {
+      "status": "rejected",
+      "first_seen": "2026-12-14T06:27:14+00:00",
+      "game_name": "",
+      "slug": "pochettino-january-transfer-demand-ratcliffe",
+      "confidence": 0.99,
+      "reason": "Football management news",
+      "traffic": "2000+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "uk news": {
+      "status": "rejected",
+      "first_seen": "2026-12-14T06:27:14+00:00",
+      "game_name": "",
+      "slug": "uk-news",
+      "confidence": 0.99,
+      "reason": "Generic news",
+      "traffic": "100+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "canada vs nepal": {
+      "status": "rejected",
+      "first_seen": "2026-12-14T06:27:14+00:00",
+      "game_name": "",
+      "slug": "canada-vs-nepal",
+      "confidence": 0.98,
+      "reason": "Cricket match",
+      "traffic": "100+",
+      "sources": [
+        "daily:GB",
+        "daily:CA"
+      ]
+    },
+    "is instagram down": {
+      "status": "rejected",
+      "first_seen": "2026-12-14T06:27:14+00:00",
+      "game_name": "",
+      "slug": "is-instagram-down",
+      "confidence": 0.99,
+      "reason": "Service outage query",
+      "traffic": "20000+",
+      "sources": [
+        "daily:GB",
+        "daily:CA"
+      ]
+    },
+    "birmingham weather": {
+      "status": "rejected",
+      "first_seen": "2026-12-14T06:27:14+00:00",
+      "game_name": "",
+      "slug": "birmingham-weather",
+      "confidence": 0.99,
+      "reason": "Weather query",
+      "traffic": "200+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "kings vs pelicans": {
+      "status": "rejected",
+      "first_seen": "2026-12-14T06:27:14+00:00",
+      "game_name": "",
+      "slug": "kings-vs-pelicans",
+      "confidence": 0.99,
+      "reason": "NBA match",
+      "traffic": "100+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "manchester traffic": {
+      "status": "rejected",
+      "first_seen": "2026-12-14T06:27:14+00:00",
+      "game_name": "",
+      "slug": "manchester-traffic",
+      "confidence": 0.99,
+      "reason": "Traffic news",
+      "traffic": "100+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "birmingham news": {
+      "status": "rejected",
+      "first_seen": "2026-12-14T06:27:14+00:00",
+      "game_name": "",
+      "slug": "birmingham-news",
+      "confidence": 0.99,
+      "reason": "Local news",
+      "traffic": "200+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "london airport": {
+      "status": "rejected",
+      "first_seen": "2026-12-14T06:27:14+00:00",
+      "game_name": "",
+      "slug": "london-airport",
+      "confidence": 0.97,
+      "reason": "Travel/airport info",
+      "traffic": "200+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "green bay packers standings": {
+      "status": "rejected",
+      "first_seen": "2026-12-14T06:27:14+00:00",
+      "game_name": "",
+      "slug": "green-bay-packers-standings",
+      "confidence": 0.99,
+      "reason": "NFL standings",
+      "traffic": "10000+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "hello": {
+      "status": "rejected",
+      "first_seen": "2026-12-14T06:27:14+00:00",
+      "game_name": "",
+      "slug": "hello",
+      "confidence": 0.95,
+      "reason": "Generic term, celeb news intent",
+      "traffic": "200+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "étienne boulay": {
+      "status": "rejected",
+      "first_seen": "2026-12-14T06:27:14+00:00",
+      "game_name": "",
+      "slug": "etienne-boulay",
+      "confidence": 0.9,
+      "reason": "Person query, not game",
+      "traffic": "200+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "flair airlines": {
+      "status": "rejected",
+      "first_seen": "2026-12-14T06:27:14+00:00",
+      "game_name": "",
+      "slug": "flair-airlines",
+      "confidence": 0.99,
+      "reason": "Airline news",
+      "traffic": "500+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "flood warning toronto": {
+      "status": "rejected",
+      "first_seen": "2026-12-14T06:27:14+00:00",
+      "game_name": "",
+      "slug": "flood-warning-toronto",
+      "confidence": 0.99,
+      "reason": "Weather warning",
+      "traffic": "10000+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "moscou": {
+      "status": "rejected",
+      "first_seen": "2026-12-14T06:27:14+00:00",
+      "game_name": "",
+      "slug": "moscou",
+      "confidence": 0.95,
+      "reason": "Geopolitics news",
+      "traffic": "100+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "gilded age": {
+      "status": "rejected",
+      "first_seen": "2026-12-14T06:27:14+00:00",
+      "game_name": "",
+      "slug": "gilded-age",
+      "confidence": 0.98,
+      "reason": "TV series",
+      "traffic": "100+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "whatsapp hacked": {
+      "status": "rejected",
+      "first_seen": "2026-12-14T06:27:14+00:00",
+      "game_name": "",
+      "slug": "whatsapp-hacked",
+      "confidence": 0.98,
+      "reason": "Security/tech issue",
+      "traffic": "100+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "hail": {
+      "status": "rejected",
+      "first_seen": "2026-12-14T06:27:14+00:00",
+      "game_name": "",
+      "slug": "hail",
+      "confidence": 0.98,
+      "reason": "Weather",
+      "traffic": "200+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "china earthquake": {
+      "status": "rejected",
+      "first_seen": "2026-12-14T06:27:14+00:00",
+      "game_name": "",
+      "slug": "china-earthquake",
+      "confidence": 0.99,
+      "reason": "News disaster",
+      "traffic": "100+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "weather sydney": {
+      "status": "rejected",
+      "first_seen": "2026-12-14T06:27:14+00:00",
+      "game_name": "",
+      "slug": "weather-sydney",
+      "confidence": 0.99,
+      "reason": "Weather query",
+      "traffic": "2000+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "tick bite meat allergy australia": {
+      "status": "rejected",
+      "first_seen": "2026-12-14T06:27:14+00:00",
+      "game_name": "",
+      "slug": "tick-bite-meat-allergy-australia",
+      "confidence": 0.99,
+      "reason": "Health news",
+      "traffic": "500+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "michael crosby cfmeu royal commission": {
+      "status": "rejected",
+      "first_seen": "2026-12-14T06:27:14+00:00",
+      "game_name": "",
+      "slug": "michael-crosby-cfmeu-royal-commission",
+      "confidence": 0.99,
+      "reason": "News/legal inquiry",
+      "traffic": "500+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "max holmes": {
+      "status": "rejected",
+      "first_seen": "2026-12-14T06:27:14+00:00",
+      "game_name": "",
+      "slug": "max-holmes",
+      "confidence": 0.98,
+      "reason": "Athlete",
+      "traffic": "200+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "fremantle football club": {
+      "status": "rejected",
+      "first_seen": "2026-12-14T06:27:14+00:00",
+      "game_name": "",
+      "slug": "fremantle-football-club",
+      "confidence": 0.99,
+      "reason": "Sports club",
+      "traffic": "200+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "buffalo bills standings": {
+      "status": "rejected",
+      "first_seen": "2026-12-14T06:27:14+00:00",
+      "game_name": "",
+      "slug": "buffalo-bills-standings",
+      "confidence": 0.99,
+      "reason": "NFL standings",
+      "traffic": "200+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "playstation free single player game": {
+      "status": "rejected",
+      "first_seen": "2026-12-14T06:27:14+00:00",
+      "game_name": "",
+      "slug": "playstation-free-single-player-game",
+      "confidence": 0.95,
+      "reason": "Generic phrase, not one title",
+      "traffic": "+2900%",
+      "sources": [
+        "rising:game"
+      ]
+    },
+    "crossfire game": {
+      "status": "rejected",
+      "first_seen": "2026-12-14T06:27:14+00:00",
+      "game_name": "",
+      "slug": "crossfire-game",
+      "confidence": 0.8,
+      "reason": "Ambiguous/existing big FPS, not specific new release",
+      "traffic": "+180%",
+      "sources": [
+        "rising:game"
+      ]
+    },
+    "bioshock new game": {
+      "status": "rejected",
+      "first_seen": "2026-12-14T06:27:14+00:00",
+      "game_name": "",
+      "slug": "bioshock-new-game",
+      "confidence": 0.95,
+      "reason": "AAA franchise rumor/news",
+      "traffic": "+4000%",
+      "sources": [
+        "rising:new game"
+      ]
+    },
+    "new armored core": {
+      "status": "rejected",
+      "first_seen": "2026-12-14T06:27:14+00:00",
+      "game_name": "",
+      "slug": "new-armored-core",
+      "confidence": 0.95,
+      "reason": "AAA franchise rumor/news",
+      "traffic": "+3150%",
+      "sources": [
+        "rising:new game"
+      ]
+    },
+    "injustice 3": {
+      "status": "rejected",
+      "first_seen": "2026-12-14T06:27:14+00:00",
+      "game_name": "",
+      "slug": "injustice-3",
+      "confidence": 0.95,
+      "reason": "AAA franchise rumor/news",
+      "traffic": "+2800%",
+      "sources": [
+        "rising:new game"
+      ]
+    },
+    "resident evil new game": {
+      "status": "rejected",
+      "first_seen": "2026-12-14T06:27:14+00:00",
+      "game_name": "",
+      "slug": "resident-evil-new-game",
+      "confidence": 0.95,
+      "reason": "Huge AAA franchise news",
+      "traffic": "+130%",
+      "sources": [
+        "rising:new game"
+      ]
+    },
+    "supernations roblox codes": {
+      "status": "abandoned",
+      "first_seen": "2026-12-14T06:27:14+00:00",
+      "game_name": "SuperNations",
+      "slug": "supernations",
+      "confidence": 0.85,
+      "reason": "已经火了 63 天，超过 30 天",
+      "traffic": "+4200%",
+      "sources": [
+        "rising:roblox"
+      ],
+      "news": [],
+      "age_days": 63,
+      "age_measured": true
+    },
+    "build an ai roblox codes": {
+      "status": "duplicate",
+      "first_seen": "2026-12-14T06:27:14+00:00",
+      "game_name": "Build An AI",
+      "slug": "build-an-ai",
+      "confidence": 0.82,
+      "reason": "Codes searches for a specific Roblox game (Build An AI), a small title players search by name",
+      "traffic": "+190%",
+      "sources": [
+        "rising:roblox"
+      ],
+      "news": []
+    },
+    "rush highway racing roblox codes": {
+      "status": "live",
+      "first_seen": "2026-12-14T06:27:14+00:00",
+      "game_name": "Rush Highway Racing",
+      "slug": "rush-highway-racing",
+      "confidence": 0.72,
+      "reason": "Codes lookup for a specific Roblox racing title; niche enough to rank",
+      "traffic": "+120%",
+      "sources": [
+        "rising:roblox"
+      ],
+      "news": [],
+      "age_days": 9,
+      "age_measured": true,
+      "competitors": {
+        "pages": 0,
+        "dedicated": 0,
+        "oldest_days": null
+      },
+      "built_at": "2026-12-14T06:32:34+00:00",
+      "url": "https://rush-highway-racing.many.pw/",
+      "live_at": "2026-12-14T06:32:34+00:00"
+    },
+    "blox io": {
+      "status": "rejected",
+      "first_seen": "2026-12-14T06:27:14+00:00",
+      "game_name": "",
+      "slug": "blox-io",
+      "confidence": 0.3,
+      "reason": "Ambiguous generic 'blox .io' phrasing, many unrelated games share it; cannot pin to one release",
+      "traffic": "+50%",
+      "sources": [
+        "rising:io games"
+      ]
     }
   },
   "domains": {
