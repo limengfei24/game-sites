@@ -36442,6 +36442,451 @@
       "sources": [
         "rising:io games"
       ]
+    },
+    "austin reaves": {
+      "status": "rejected",
+      "first_seen": "2026-12-15T05:04:20+00:00",
+      "game_name": "",
+      "slug": "austin-reaves",
+      "confidence": 0.98,
+      "reason": "NBA player news",
+      "traffic": "500+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "bronny james": {
+      "status": "rejected",
+      "first_seen": "2026-12-15T05:04:20+00:00",
+      "game_name": "",
+      "slug": "bronny-james",
+      "confidence": 0.98,
+      "reason": "NBA player news",
+      "traffic": "200+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "beast games": {
+      "status": "rejected",
+      "first_seen": "2026-12-15T05:04:20+00:00",
+      "game_name": "",
+      "slug": "beast-games",
+      "confidence": 0.9,
+      "reason": "MrBeast reality TV show, not a video game",
+      "traffic": "200+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "week 15 fantasy rankings": {
+      "status": "rejected",
+      "first_seen": "2026-12-15T05:04:20+00:00",
+      "game_name": "",
+      "slug": "week-15-fantasy-rankings",
+      "confidence": 0.97,
+      "reason": "Fantasy football rankings",
+      "traffic": "200+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "steelers nfl standings": {
+      "status": "rejected",
+      "first_seen": "2026-12-15T05:04:20+00:00",
+      "game_name": "",
+      "slug": "steelers-nfl-standings",
+      "confidence": 0.99,
+      "reason": "NFL standings",
+      "traffic": "20000+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "copa del rey": {
+      "status": "rejected",
+      "first_seen": "2026-12-15T05:04:20+00:00",
+      "game_name": "",
+      "slug": "copa-del-rey",
+      "confidence": 0.99,
+      "reason": "Football competition",
+      "traffic": "500+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "nfl week 15": {
+      "status": "rejected",
+      "first_seen": "2026-12-15T05:04:20+00:00",
+      "game_name": "",
+      "slug": "nfl-week-15",
+      "confidence": 0.99,
+      "reason": "NFL schedule",
+      "traffic": "200+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "afc playoff standings": {
+      "status": "rejected",
+      "first_seen": "2026-12-15T05:04:20+00:00",
+      "game_name": "",
+      "slug": "afc-playoff-standings",
+      "confidence": 0.99,
+      "reason": "NFL standings",
+      "traffic": "200+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "collin gillespie": {
+      "status": "rejected",
+      "first_seen": "2026-12-15T05:04:20+00:00",
+      "game_name": "",
+      "slug": "collin-gillespie",
+      "confidence": 0.98,
+      "reason": "NBA player injury news",
+      "traffic": "200+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "trump": {
+      "status": "rejected",
+      "first_seen": "2026-12-15T05:04:20+00:00",
+      "game_name": "",
+      "slug": "trump",
+      "confidence": 0.99,
+      "reason": "Politics news",
+      "traffic": "500+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "lakers vs pelicans": {
+      "status": "rejected",
+      "first_seen": "2026-12-15T05:04:20+00:00",
+      "game_name": "",
+      "slug": "lakers-vs-pelicans",
+      "confidence": 0.99,
+      "reason": "NBA match",
+      "traffic": "200+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "ps5": {
+      "status": "rejected",
+      "first_seen": "2026-12-15T05:04:20+00:00",
+      "game_name": "",
+      "slug": "ps5",
+      "confidence": 0.9,
+      "reason": "Console hardware stock news, not a specific game",
+      "traffic": "200+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "rockets vs knicks": {
+      "status": "rejected",
+      "first_seen": "2026-12-15T05:04:20+00:00",
+      "game_name": "",
+      "slug": "rockets-vs-knicks",
+      "confidence": 0.99,
+      "reason": "NBA match",
+      "traffic": "200+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "bulls vs heat": {
+      "status": "rejected",
+      "first_seen": "2026-12-15T05:04:20+00:00",
+      "game_name": "",
+      "slug": "bulls-vs-heat",
+      "confidence": 0.99,
+      "reason": "NBA match",
+      "traffic": "200+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "uk military": {
+      "status": "rejected",
+      "first_seen": "2026-12-15T05:04:20+00:00",
+      "game_name": "",
+      "slug": "uk-military",
+      "confidence": 0.99,
+      "reason": "Defense news",
+      "traffic": "500+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "jaguars vs steelers": {
+      "status": "rejected",
+      "first_seen": "2026-12-15T05:04:20+00:00",
+      "game_name": "",
+      "slug": "jaguars-vs-steelers",
+      "confidence": 0.99,
+      "reason": "NFL match",
+      "traffic": "1000+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "celtics vs wizards": {
+      "status": "rejected",
+      "first_seen": "2026-12-15T05:04:20+00:00",
+      "game_name": "",
+      "slug": "celtics-vs-wizards",
+      "confidence": 0.99,
+      "reason": "NBA match",
+      "traffic": "200+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "susan boyle red carpet": {
+      "status": "rejected",
+      "first_seen": "2026-12-15T05:04:20+00:00",
+      "game_name": "",
+      "slug": "susan-boyle-red-carpet",
+      "confidence": 0.99,
+      "reason": "Celebrity news",
+      "traffic": "200+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "victoria weather": {
+      "status": "rejected",
+      "first_seen": "2026-12-15T05:04:20+00:00",
+      "game_name": "",
+      "slug": "victoria-weather",
+      "confidence": 0.99,
+      "reason": "Weather",
+      "traffic": "100+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "lakers": {
+      "status": "rejected",
+      "first_seen": "2026-12-15T05:04:20+00:00",
+      "game_name": "",
+      "slug": "lakers",
+      "confidence": 0.99,
+      "reason": "NBA team news",
+      "traffic": "200+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "brittany murphy": {
+      "status": "rejected",
+      "first_seen": "2026-12-15T05:04:20+00:00",
+      "game_name": "",
+      "slug": "brittany-murphy",
+      "confidence": 0.99,
+      "reason": "Celebrity news",
+      "traffic": "100+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "luke schenn": {
+      "status": "rejected",
+      "first_seen": "2026-12-15T05:04:20+00:00",
+      "game_name": "",
+      "slug": "luke-schenn",
+      "confidence": 0.98,
+      "reason": "NHL player",
+      "traffic": "200+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "dmitry simashev": {
+      "status": "rejected",
+      "first_seen": "2026-12-15T05:04:20+00:00",
+      "game_name": "",
+      "slug": "dmitry-simashev",
+      "confidence": 0.98,
+      "reason": "NHL player",
+      "traffic": "100+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "vancouver canucks": {
+      "status": "rejected",
+      "first_seen": "2026-12-15T05:04:20+00:00",
+      "game_name": "",
+      "slug": "vancouver-canucks",
+      "confidence": 0.99,
+      "reason": "NHL team news",
+      "traffic": "500+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "doomsday release date": {
+      "status": "rejected",
+      "first_seen": "2026-12-15T05:04:20+00:00",
+      "game_name": "",
+      "slug": "doomsday-release-date",
+      "confidence": 0.95,
+      "reason": "Avengers movie release, not a game",
+      "traffic": "200+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "radar sydney": {
+      "status": "rejected",
+      "first_seen": "2026-12-15T05:04:20+00:00",
+      "game_name": "",
+      "slug": "radar-sydney",
+      "confidence": 0.99,
+      "reason": "Weather radar",
+      "traffic": "200+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "australian dollar": {
+      "status": "rejected",
+      "first_seen": "2026-12-15T05:04:20+00:00",
+      "game_name": "",
+      "slug": "australian-dollar",
+      "confidence": 0.99,
+      "reason": "Finance news",
+      "traffic": "200+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "lebanon": {
+      "status": "rejected",
+      "first_seen": "2026-12-15T05:04:20+00:00",
+      "game_name": "",
+      "slug": "lebanon",
+      "confidence": 0.98,
+      "reason": "Geopolitics news",
+      "traffic": "100+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "josh giddey": {
+      "status": "rejected",
+      "first_seen": "2026-12-15T05:04:20+00:00",
+      "game_name": "",
+      "slug": "josh-giddey",
+      "confidence": 0.98,
+      "reason": "NBA player",
+      "traffic": "100+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "severe weather": {
+      "status": "rejected",
+      "first_seen": "2026-12-15T05:04:20+00:00",
+      "game_name": "",
+      "slug": "severe-weather",
+      "confidence": 0.99,
+      "reason": "Weather",
+      "traffic": "2000+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "the new zealand herald": {
+      "status": "rejected",
+      "first_seen": "2026-12-15T05:04:20+00:00",
+      "game_name": "",
+      "slug": "the-new-zealand-herald",
+      "confidence": 0.99,
+      "reason": "News outlet",
+      "traffic": "200+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "fairy meadow demonstration school": {
+      "status": "rejected",
+      "first_seen": "2026-12-15T05:04:20+00:00",
+      "game_name": "",
+      "slug": "fairy-meadow-demonstration-school",
+      "confidence": 0.98,
+      "reason": "Local news incident",
+      "traffic": "200+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "ingham earnings hit woolworths hack": {
+      "status": "rejected",
+      "first_seen": "2026-12-15T05:04:20+00:00",
+      "game_name": "",
+      "slug": "ingham-earnings-hit-woolworths-hack",
+      "confidence": 0.98,
+      "reason": "Business/cyber news",
+      "traffic": "200+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "new point system australia": {
+      "status": "rejected",
+      "first_seen": "2026-12-15T05:04:20+00:00",
+      "game_name": "",
+      "slug": "new-point-system-australia",
+      "confidence": 0.98,
+      "reason": "Migration policy news",
+      "traffic": "100+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "steam free games december": {
+      "status": "rejected",
+      "first_seen": "2026-12-15T05:04:20+00:00",
+      "game_name": "",
+      "slug": "steam-free-games-december",
+      "confidence": 0.85,
+      "reason": "Generic phrase, no specific game named",
+      "traffic": "+1900%",
+      "sources": [
+        "rising:games",
+        "rising:steam"
+      ]
+    },
+    "steam 48 hour free game": {
+      "status": "rejected",
+      "first_seen": "2026-12-15T05:04:20+00:00",
+      "game_name": "",
+      "slug": "steam-48-hour-free-game",
+      "confidence": 0.85,
+      "reason": "Generic phrase, no specific game named",
+      "traffic": "+2400%",
+      "sources": [
+        "rising:steam"
+      ]
+    },
+    "free steam rpgs december 21": {
+      "status": "rejected",
+      "first_seen": "2026-12-15T05:04:20+00:00",
+      "game_name": "",
+      "slug": "free-steam-rpgs-december-21",
+      "confidence": 0.85,
+      "reason": "Generic phrase, no specific game named",
+      "traffic": "+1900%",
+      "sources": [
+        "rising:steam"
+      ]
     }
   },
   "domains": {
