@@ -37911,6 +37911,528 @@
       "sources": [
         "rising:steam"
       ]
+    },
+    "general hospital": {
+      "status": "rejected",
+      "first_seen": "2026-12-16T23:04:02+00:00",
+      "game_name": "",
+      "slug": "general-hospital",
+      "confidence": 0.95,
+      "reason": "TV soap opera, not a game",
+      "traffic": "200+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "spurs injury report": {
+      "status": "rejected",
+      "first_seen": "2026-12-16T23:04:02+00:00",
+      "game_name": "",
+      "slug": "spurs-injury-report",
+      "confidence": 0.98,
+      "reason": "NBA injury report",
+      "traffic": "200+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "national park": {
+      "status": "rejected",
+      "first_seen": "2026-12-16T23:04:02+00:00",
+      "game_name": "",
+      "slug": "national-park",
+      "confidence": 0.95,
+      "reason": "National Park Service news",
+      "traffic": "200+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "bowl games today": {
+      "status": "rejected",
+      "first_seen": "2026-12-16T23:04:02+00:00",
+      "game_name": "",
+      "slug": "bowl-games-today",
+      "confidence": 0.98,
+      "reason": "College football bowl games",
+      "traffic": "200+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "optum golf channel games": {
+      "status": "rejected",
+      "first_seen": "2026-12-16T23:04:02+00:00",
+      "game_name": "",
+      "slug": "optum-golf-channel-games",
+      "confidence": 0.95,
+      "reason": "Golf exhibition event, not a video game",
+      "traffic": "200+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "adamari lópez": {
+      "status": "rejected",
+      "first_seen": "2026-12-16T23:04:02+00:00",
+      "game_name": "",
+      "slug": "adamari-lopez",
+      "confidence": 0.99,
+      "reason": "Celebrity news",
+      "traffic": "200+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "robert downey jr warning chalamet": {
+      "status": "rejected",
+      "first_seen": "2026-12-16T23:04:02+00:00",
+      "game_name": "",
+      "slug": "robert-downey-jr-warning-chalamet",
+      "confidence": 0.99,
+      "reason": "Celebrity/movie news",
+      "traffic": "200+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "troy aikman joe buck deal": {
+      "status": "rejected",
+      "first_seen": "2026-12-16T23:04:02+00:00",
+      "game_name": "",
+      "slug": "troy-aikman-joe-buck-deal",
+      "confidence": 0.98,
+      "reason": "Sports broadcasting news",
+      "traffic": "200+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "nasdaq composite": {
+      "status": "rejected",
+      "first_seen": "2026-12-16T23:04:02+00:00",
+      "game_name": "",
+      "slug": "nasdaq-composite",
+      "confidence": 0.99,
+      "reason": "Stock market index",
+      "traffic": "1000+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "charlie sheen new comedy series": {
+      "status": "rejected",
+      "first_seen": "2026-12-16T23:04:02+00:00",
+      "game_name": "",
+      "slug": "charlie-sheen-new-comedy-series",
+      "confidence": 0.99,
+      "reason": "TV series news",
+      "traffic": "200+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "national lottery lotto results": {
+      "status": "rejected",
+      "first_seen": "2026-12-16T23:04:02+00:00",
+      "game_name": "",
+      "slug": "national-lottery-lotto-results",
+      "confidence": 0.99,
+      "reason": "Lottery results",
+      "traffic": "500+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "shiloh jolie": {
+      "status": "rejected",
+      "first_seen": "2026-12-16T23:04:02+00:00",
+      "game_name": "",
+      "slug": "shiloh-jolie",
+      "confidence": 0.99,
+      "reason": "Celebrity news",
+      "traffic": "100+",
+      "sources": [
+        "daily:GB",
+        "daily:AU"
+      ]
+    },
+    "scott mctominay": {
+      "status": "rejected",
+      "first_seen": "2026-12-16T23:04:02+00:00",
+      "game_name": "",
+      "slug": "scott-mctominay",
+      "confidence": 0.99,
+      "reason": "Football player",
+      "traffic": "200+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "meenzer bub": {
+      "status": "rejected",
+      "first_seen": "2026-12-16T23:04:02+00:00",
+      "game_name": "",
+      "slug": "meenzer-bub",
+      "confidence": 0.95,
+      "reason": "Darts player/event",
+      "traffic": "200+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "battleworld": {
+      "status": "rejected",
+      "first_seen": "2026-12-16T23:04:02+00:00",
+      "game_name": "",
+      "slug": "battleworld",
+      "confidence": 0.98,
+      "reason": "Marvel comics/movie concept",
+      "traffic": "100+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "loki": {
+      "status": "rejected",
+      "first_seen": "2026-12-16T23:04:02+00:00",
+      "game_name": "",
+      "slug": "loki",
+      "confidence": 0.98,
+      "reason": "Marvel character",
+      "traffic": "200+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "hugo ekitike": {
+      "status": "rejected",
+      "first_seen": "2026-12-16T23:04:02+00:00",
+      "game_name": "",
+      "slug": "hugo-ekitike",
+      "confidence": 0.99,
+      "reason": "Football player",
+      "traffic": "100+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "bookish christmas special": {
+      "status": "rejected",
+      "first_seen": "2026-12-16T23:04:02+00:00",
+      "game_name": "",
+      "slug": "bookish-christmas-special",
+      "confidence": 0.97,
+      "reason": "TV Christmas special",
+      "traffic": "100+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "accident super c buckingham": {
+      "status": "rejected",
+      "first_seen": "2026-12-16T23:04:02+00:00",
+      "game_name": "",
+      "slug": "accident-super-c-buckingham",
+      "confidence": 0.99,
+      "reason": "Local news accident",
+      "traffic": "500+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "justice": {
+      "status": "rejected",
+      "first_seen": "2026-12-16T23:04:02+00:00",
+      "game_name": "",
+      "slug": "justice",
+      "confidence": 0.97,
+      "reason": "News about Justice Department",
+      "traffic": "100+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "weston mckennie": {
+      "status": "rejected",
+      "first_seen": "2026-12-16T23:04:02+00:00",
+      "game_name": "",
+      "slug": "weston-mckennie",
+      "confidence": 0.99,
+      "reason": "Football player",
+      "traffic": "100+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "lotto max jackpot": {
+      "status": "rejected",
+      "first_seen": "2026-12-16T23:04:02+00:00",
+      "game_name": "",
+      "slug": "lotto-max-jackpot",
+      "confidence": 0.99,
+      "reason": "Lottery",
+      "traffic": "1000+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "michael fassbender": {
+      "status": "rejected",
+      "first_seen": "2026-12-16T23:04:02+00:00",
+      "game_name": "",
+      "slug": "michael-fassbender",
+      "confidence": 0.99,
+      "reason": "Actor",
+      "traffic": "100+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "napoli fc": {
+      "status": "rejected",
+      "first_seen": "2026-12-16T23:04:02+00:00",
+      "game_name": "",
+      "slug": "napoli-fc",
+      "confidence": 0.99,
+      "reason": "Football club",
+      "traffic": "100+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "is wemby playing tonight": {
+      "status": "rejected",
+      "first_seen": "2026-12-16T23:04:02+00:00",
+      "game_name": "",
+      "slug": "is-wemby-playing-tonight",
+      "confidence": 0.99,
+      "reason": "NBA player status",
+      "traffic": "200+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "coupe du roi": {
+      "status": "rejected",
+      "first_seen": "2026-12-16T23:04:02+00:00",
+      "game_name": "",
+      "slug": "coupe-du-roi",
+      "confidence": 0.99,
+      "reason": "Football cup competition",
+      "traffic": "100+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "rayo majadahonda vs osasuna": {
+      "status": "rejected",
+      "first_seen": "2026-12-16T23:04:02+00:00",
+      "game_name": "",
+      "slug": "rayo-majadahonda-vs-osasuna",
+      "confidence": 0.99,
+      "reason": "Football match",
+      "traffic": "200+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "debt-to-gdp ratio": {
+      "status": "rejected",
+      "first_seen": "2026-12-16T23:04:02+00:00",
+      "game_name": "",
+      "slug": "debt-to-gdp-ratio",
+      "confidence": 0.99,
+      "reason": "Economic indicator",
+      "traffic": "100+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "anthrax": {
+      "status": "rejected",
+      "first_seen": "2026-12-16T23:04:02+00:00",
+      "game_name": "",
+      "slug": "anthrax",
+      "confidence": 0.98,
+      "reason": "Disease outbreak news",
+      "traffic": "100+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "olivia kim quinn": {
+      "status": "rejected",
+      "first_seen": "2026-12-16T23:04:02+00:00",
+      "game_name": "",
+      "slug": "olivia-kim-quinn",
+      "confidence": 0.99,
+      "reason": "News story",
+      "traffic": "100+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "liv golf": {
+      "status": "rejected",
+      "first_seen": "2026-12-16T23:04:02+00:00",
+      "game_name": "",
+      "slug": "liv-golf",
+      "confidence": 0.99,
+      "reason": "Golf league",
+      "traffic": "200+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "marc marquez test rider decision": {
+      "status": "rejected",
+      "first_seen": "2026-12-16T23:04:02+00:00",
+      "game_name": "",
+      "slug": "marc-marquez-test-rider-decision",
+      "confidence": 0.99,
+      "reason": "MotoGP news",
+      "traffic": "200+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "sporting vs atletico cp": {
+      "status": "rejected",
+      "first_seen": "2026-12-16T23:04:02+00:00",
+      "game_name": "",
+      "slug": "sporting-vs-atletico-cp",
+      "confidence": 0.99,
+      "reason": "Football match",
+      "traffic": "500+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "oh leuven vs chelsea": {
+      "status": "rejected",
+      "first_seen": "2026-12-16T23:04:02+00:00",
+      "game_name": "",
+      "slug": "oh-leuven-vs-chelsea",
+      "confidence": 0.99,
+      "reason": "Football match",
+      "traffic": "200+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "magnet chess game": {
+      "status": "rejected",
+      "first_seen": "2026-12-16T23:04:02+00:00",
+      "game_name": "",
+      "slug": "magnet-chess-game",
+      "confidence": 0.6,
+      "reason": "Unclear if specific game; generic/unsure",
+      "traffic": "+50%",
+      "sources": [
+        "rising:game"
+      ]
+    },
+    "mario games": {
+      "status": "rejected",
+      "first_seen": "2026-12-16T23:04:02+00:00",
+      "game_name": "",
+      "slug": "mario-games",
+      "confidence": 0.95,
+      "reason": "Evergreen franchise/generic",
+      "traffic": "+50%",
+      "sources": [
+        "rising:games"
+      ]
+    },
+    "new ace attorney game": {
+      "status": "rejected",
+      "first_seen": "2026-12-16T23:04:02+00:00",
+      "game_name": "",
+      "slug": "new-ace-attorney-game",
+      "confidence": 0.8,
+      "reason": "Franchise query, not a specific new title",
+      "traffic": "+5150%",
+      "sources": [
+        "rising:new game"
+      ]
+    },
+    "shoot an animal roblox codes": {
+      "status": "live",
+      "first_seen": "2026-12-16T23:04:02+00:00",
+      "game_name": "Shoot An Animal",
+      "slug": "shoot-an-animal",
+      "confidence": 0.85,
+      "reason": "Roblox game codes search",
+      "traffic": "+100%",
+      "sources": [
+        "rising:roblox"
+      ],
+      "news": [],
+      "age_days": 12,
+      "age_measured": true,
+      "competitors": {
+        "pages": 0,
+        "dedicated": 0,
+        "oldest_days": null
+      },
+      "built_at": "2026-12-16T23:08:10+00:00",
+      "url": "https://shoot-an-animal.many.pw/",
+      "live_at": "2026-12-16T23:08:23+00:00"
+    },
+    "free steam games december 16": {
+      "status": "rejected",
+      "first_seen": "2026-12-16T23:04:02+00:00",
+      "game_name": "",
+      "slug": "free-steam-games-december-16",
+      "confidence": 0.95,
+      "reason": "Generic free games phrase",
+      "traffic": "+4200%",
+      "sources": [
+        "rising:steam"
+      ]
+    },
+    "steam holiday sale": {
+      "status": "rejected",
+      "first_seen": "2026-12-16T23:04:02+00:00",
+      "game_name": "",
+      "slug": "steam-holiday-sale",
+      "confidence": 0.98,
+      "reason": "Steam store sale event",
+      "traffic": "+80%",
+      "sources": [
+        "rising:steam"
+      ]
+    },
+    "escape road": {
+      "status": "abandoned",
+      "first_seen": "2026-12-16T23:04:02+00:00",
+      "game_name": "Escape Road",
+      "slug": "escape-road",
+      "confidence": 0.8,
+      "reason": "已经火了 91 天，超过 30 天",
+      "traffic": "+90%",
+      "sources": [
+        "rising:io games"
+      ],
+      "news": [],
+      "age_days": 91,
+      "age_measured": true
+    },
+    "fnf": {
+      "status": "abandoned",
+      "first_seen": "2026-12-16T23:04:02+00:00",
+      "game_name": "Friday Night Funkin'",
+      "slug": "friday-night-funkin",
+      "confidence": 0.65,
+      "reason": "已经火了 91 天，超过 30 天",
+      "traffic": "+80%",
+      "sources": [
+        "rising:io games"
+      ],
+      "news": [],
+      "age_days": 91,
+      "age_measured": true
     }
   },
   "domains": {
