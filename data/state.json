@@ -36887,6 +36887,501 @@
       "sources": [
         "rising:steam"
       ]
+    },
+    "tom hiddleston": {
+      "status": "rejected",
+      "first_seen": "2026-12-16T03:44:06+00:00",
+      "game_name": "",
+      "slug": "tom-hiddleston",
+      "confidence": 0.97,
+      "reason": "Actor, MCU news",
+      "traffic": "200+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "mlb news": {
+      "status": "rejected",
+      "first_seen": "2026-12-16T03:44:06+00:00",
+      "game_name": "",
+      "slug": "mlb-news",
+      "confidence": 0.98,
+      "reason": "Baseball league news",
+      "traffic": "500+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "jensen huang nvidia": {
+      "status": "rejected",
+      "first_seen": "2026-12-16T03:44:06+00:00",
+      "game_name": "",
+      "slug": "jensen-huang-nvidia",
+      "confidence": 0.99,
+      "reason": "CEO/business news",
+      "traffic": "2000+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "guantanamo bay military exercises cuba": {
+      "status": "rejected",
+      "first_seen": "2026-12-16T03:44:06+00:00",
+      "game_name": "",
+      "slug": "guantanamo-bay-military-exercises-cuba",
+      "confidence": 0.98,
+      "reason": "Military/politics news",
+      "traffic": "500+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "damon jones": {
+      "status": "rejected",
+      "first_seen": "2026-12-16T03:44:06+00:00",
+      "game_name": "",
+      "slug": "damon-jones",
+      "confidence": 0.96,
+      "reason": "Sports figure legal news",
+      "traffic": "200+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "david beckham": {
+      "status": "rejected",
+      "first_seen": "2026-12-16T03:44:06+00:00",
+      "game_name": "",
+      "slug": "david-beckham",
+      "confidence": 0.98,
+      "reason": "Celebrity/football takeover news",
+      "traffic": "200+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "sean tucker": {
+      "status": "rejected",
+      "first_seen": "2026-12-16T03:44:06+00:00",
+      "game_name": "",
+      "slug": "sean-tucker",
+      "confidence": 0.97,
+      "reason": "NFL player",
+      "traffic": "1000+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "ford bronco": {
+      "status": "rejected",
+      "first_seen": "2026-12-16T03:44:06+00:00",
+      "game_name": "",
+      "slug": "ford-bronco",
+      "confidence": 0.95,
+      "reason": "Vehicle / college football nickname",
+      "traffic": "500+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "infinity vision": {
+      "status": "rejected",
+      "first_seen": "2026-12-16T03:44:06+00:00",
+      "game_name": "",
+      "slug": "infinity-vision",
+      "confidence": 0.9,
+      "reason": "MCU movie rumor",
+      "traffic": "200+",
+      "sources": [
+        "daily:GB",
+        "daily:CA"
+      ]
+    },
+    "narnia": {
+      "status": "rejected",
+      "first_seen": "2026-12-16T03:44:06+00:00",
+      "game_name": "",
+      "slug": "narnia",
+      "confidence": 0.96,
+      "reason": "Film franchise/trailer",
+      "traffic": "200+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "perijove covid symptoms": {
+      "status": "rejected",
+      "first_seen": "2026-12-16T03:44:06+00:00",
+      "game_name": "",
+      "slug": "perijove-covid-symptoms",
+      "confidence": 0.99,
+      "reason": "COVID variant health news",
+      "traffic": "500+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "ipl auction 2027": {
+      "status": "rejected",
+      "first_seen": "2026-12-16T03:44:06+00:00",
+      "game_name": "",
+      "slug": "ipl-auction-2027",
+      "confidence": 0.98,
+      "reason": "Cricket auction",
+      "traffic": "100+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "ai anthropic": {
+      "status": "rejected",
+      "first_seen": "2026-12-16T03:44:06+00:00",
+      "game_name": "",
+      "slug": "ai-anthropic",
+      "confidence": 0.98,
+      "reason": "AI company news",
+      "traffic": "200+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "cavaliers vs spurs": {
+      "status": "rejected",
+      "first_seen": "2026-12-16T03:44:06+00:00",
+      "game_name": "",
+      "slug": "cavaliers-vs-spurs",
+      "confidence": 0.99,
+      "reason": "NBA matchup",
+      "traffic": "500+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "thunderball results euromillions": {
+      "status": "rejected",
+      "first_seen": "2026-12-16T03:44:06+00:00",
+      "game_name": "",
+      "slug": "thunderball-results-euromillions",
+      "confidence": 0.99,
+      "reason": "Lottery results",
+      "traffic": "1000+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "esquire": {
+      "status": "rejected",
+      "first_seen": "2026-12-16T03:44:06+00:00",
+      "game_name": "",
+      "slug": "esquire",
+      "confidence": 0.97,
+      "reason": "Magazine brand",
+      "traffic": "1000+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "denzel washington": {
+      "status": "rejected",
+      "first_seen": "2026-12-16T03:44:06+00:00",
+      "game_name": "",
+      "slug": "denzel-washington",
+      "confidence": 0.97,
+      "reason": "Actor / Netflix film",
+      "traffic": "100+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "avengers secret wars": {
+      "status": "rejected",
+      "first_seen": "2026-12-16T03:44:06+00:00",
+      "game_name": "",
+      "slug": "avengers-secret-wars",
+      "confidence": 0.97,
+      "reason": "MCU film",
+      "traffic": "200+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "nvidia jensen huang": {
+      "status": "rejected",
+      "first_seen": "2026-12-16T03:44:06+00:00",
+      "game_name": "",
+      "slug": "nvidia-jensen-huang",
+      "confidence": 0.99,
+      "reason": "CEO/business news",
+      "traffic": "200+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "tobias harris": {
+      "status": "rejected",
+      "first_seen": "2026-12-16T03:44:06+00:00",
+      "game_name": "",
+      "slug": "tobias-harris",
+      "confidence": 0.96,
+      "reason": "NBA player",
+      "traffic": "100+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "nuggets vs trail blazers": {
+      "status": "rejected",
+      "first_seen": "2026-12-16T03:44:06+00:00",
+      "game_name": "",
+      "slug": "nuggets-vs-trail-blazers",
+      "confidence": 0.99,
+      "reason": "NBA matchup",
+      "traffic": "200+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "michal postava": {
+      "status": "rejected",
+      "first_seen": "2026-12-16T03:44:06+00:00",
+      "game_name": "",
+      "slug": "michal-postava",
+      "confidence": 0.96,
+      "reason": "NHL goalie",
+      "traffic": "200+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "panow": {
+      "status": "rejected",
+      "first_seen": "2026-12-16T03:44:06+00:00",
+      "game_name": "",
+      "slug": "panow",
+      "confidence": 0.8,
+      "reason": "Unclear, appears sports/PWHL related",
+      "traffic": "100+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "nick foligno": {
+      "status": "rejected",
+      "first_seen": "2026-12-16T03:44:06+00:00",
+      "game_name": "",
+      "slug": "nick-foligno",
+      "confidence": 0.96,
+      "reason": "NHL player",
+      "traffic": "100+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "utah mammoth": {
+      "status": "rejected",
+      "first_seen": "2026-12-16T03:44:06+00:00",
+      "game_name": "",
+      "slug": "utah-mammoth",
+      "confidence": 0.96,
+      "reason": "NHL team",
+      "traffic": "200+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "melbourne storm": {
+      "status": "rejected",
+      "first_seen": "2026-12-16T03:44:06+00:00",
+      "game_name": "",
+      "slug": "melbourne-storm",
+      "confidence": 0.97,
+      "reason": "NRL club news",
+      "traffic": "500+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "kourtney kardashian": {
+      "status": "rejected",
+      "first_seen": "2026-12-16T03:44:06+00:00",
+      "game_name": "",
+      "slug": "kourtney-kardashian",
+      "confidence": 0.99,
+      "reason": "Celebrity/business news",
+      "traffic": "200+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "trail blazers vs nuggets": {
+      "status": "rejected",
+      "first_seen": "2026-12-16T03:44:06+00:00",
+      "game_name": "",
+      "slug": "trail-blazers-vs-nuggets",
+      "confidence": 0.99,
+      "reason": "NBA matchup",
+      "traffic": "200+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "paula duncan": {
+      "status": "rejected",
+      "first_seen": "2026-12-16T03:44:06+00:00",
+      "game_name": "",
+      "slug": "paula-duncan",
+      "confidence": 0.95,
+      "reason": "Personality/entertainer",
+      "traffic": "200+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "nvidia": {
+      "status": "rejected",
+      "first_seen": "2026-12-16T03:44:06+00:00",
+      "game_name": "",
+      "slug": "nvidia",
+      "confidence": 0.99,
+      "reason": "Company news",
+      "traffic": "500+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "cleveland cavaliers vs san antonio spurs match player stats": {
+      "status": "rejected",
+      "first_seen": "2026-12-16T03:44:06+00:00",
+      "game_name": "",
+      "slug": "cleveland-cavaliers-vs-san-antonio-spurs-match-player-stats",
+      "confidence": 0.99,
+      "reason": "NBA box score",
+      "traffic": "100+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "new zealand": {
+      "status": "rejected",
+      "first_seen": "2026-12-16T03:44:06+00:00",
+      "game_name": "",
+      "slug": "new-zealand",
+      "confidence": 0.98,
+      "reason": "Country news",
+      "traffic": "500+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "aviation": {
+      "status": "rejected",
+      "first_seen": "2026-12-16T03:44:06+00:00",
+      "game_name": "",
+      "slug": "aviation",
+      "confidence": 0.98,
+      "reason": "Policy/safety news",
+      "traffic": "200+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "nbl mid-season roster move": {
+      "status": "rejected",
+      "first_seen": "2026-12-16T03:44:06+00:00",
+      "game_name": "",
+      "slug": "nbl-mid-season-roster-move",
+      "confidence": 0.97,
+      "reason": "Basketball roster news",
+      "traffic": "100+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "for glory roblox codes": {
+      "status": "abandoned",
+      "first_seen": "2026-12-16T03:44:06+00:00",
+      "game_name": "For Glory",
+      "slug": "for-glory-roblox",
+      "confidence": 0.8,
+      "reason": "已经火了 68 天，超过 30 天",
+      "traffic": "+750%",
+      "sources": [
+        "rising:roblox"
+      ],
+      "news": [],
+      "age_days": 68,
+      "age_measured": true
+    },
+    "roblox operation z day codes": {
+      "status": "abandoned",
+      "first_seen": "2026-12-16T03:44:06+00:00",
+      "game_name": "Operation Z Day",
+      "slug": "operation-z-day-roblox",
+      "confidence": 0.6,
+      "reason": "谷歌前 10 已有 5 篇同游戏的攻略/资讯",
+      "traffic": "+700%",
+      "sources": [
+        "rising:roblox"
+      ],
+      "news": [],
+      "age_days": 24,
+      "age_measured": true,
+      "competitors": {
+        "pages": 5,
+        "dedicated": 0,
+        "oldest_days": 7
+      }
+    },
+    "roblox hair ids": {
+      "status": "rejected",
+      "first_seen": "2026-12-16T03:44:06+00:00",
+      "game_name": "",
+      "slug": "roblox-hair-ids",
+      "confidence": 0.9,
+      "reason": "Generic Roblox avatar item query, not a game",
+      "traffic": "+60%",
+      "sources": [
+        "rising:roblox"
+      ]
+    },
+    "steam free single player giveaway": {
+      "status": "rejected",
+      "first_seen": "2026-12-16T03:44:06+00:00",
+      "game_name": "",
+      "slug": "steam-free-single-player-giveaway",
+      "confidence": 0.88,
+      "reason": "Generic giveaway phrase, no specific title",
+      "traffic": "+14050%",
+      "sources": [
+        "rising:steam"
+      ]
+    },
+    "new fallout game steam release": {
+      "status": "rejected",
+      "first_seen": "2026-12-16T03:44:06+00:00",
+      "game_name": "",
+      "slug": "new-fallout-game-steam-release",
+      "confidence": 0.92,
+      "reason": "Huge AAA franchise, generic query",
+      "traffic": "+1650%",
+      "sources": [
+        "rising:steam"
+      ]
+    },
+    "basketball bros io": {
+      "status": "abandoned",
+      "first_seen": "2026-12-16T03:44:06+00:00",
+      "game_name": "Basketball Bros",
+      "slug": "basketball-bros",
+      "confidence": 0.85,
+      "reason": "已经火了 91 天，超过 30 天",
+      "traffic": "+37800%",
+      "sources": [
+        "rising:io games"
+      ],
+      "news": [],
+      "age_days": 91,
+      "age_measured": true
     }
   },
   "domains": {
