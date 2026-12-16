@@ -37382,6 +37382,535 @@
       "news": [],
       "age_days": 91,
       "age_measured": true
+    },
+    "mu stock": {
+      "status": "rejected",
+      "first_seen": "2026-12-16T15:23:45+00:00",
+      "game_name": "",
+      "slug": "mu-stock",
+      "confidence": 0.98,
+      "reason": "Stock ticker/news",
+      "traffic": "2000+",
+      "sources": [
+        "daily:US",
+        "daily:CA"
+      ]
+    },
+    "chris jansing": {
+      "status": "rejected",
+      "first_seen": "2026-12-16T15:23:45+00:00",
+      "game_name": "",
+      "slug": "chris-jansing",
+      "confidence": 0.99,
+      "reason": "TV journalist",
+      "traffic": "200+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "e jean carroll": {
+      "status": "rejected",
+      "first_seen": "2026-12-16T15:23:45+00:00",
+      "game_name": "",
+      "slug": "e-jean-carroll",
+      "confidence": 0.99,
+      "reason": "Legal news figure",
+      "traffic": "1000+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "brightspeed": {
+      "status": "rejected",
+      "first_seen": "2026-12-16T15:23:45+00:00",
+      "game_name": "",
+      "slug": "brightspeed",
+      "confidence": 0.99,
+      "reason": "Telecom company bankruptcy news",
+      "traffic": "200+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "aapl stock": {
+      "status": "rejected",
+      "first_seen": "2026-12-16T15:23:45+00:00",
+      "game_name": "",
+      "slug": "aapl-stock",
+      "confidence": 0.99,
+      "reason": "Stock ticker",
+      "traffic": "500+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "dog survives mountain leads parade": {
+      "status": "rejected",
+      "first_seen": "2026-12-16T15:23:45+00:00",
+      "game_name": "",
+      "slug": "dog-survives-mountain-leads-parade",
+      "confidence": 0.99,
+      "reason": "Animal news story",
+      "traffic": "200+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "the lincoln lawyer season 5": {
+      "status": "rejected",
+      "first_seen": "2026-12-16T15:23:45+00:00",
+      "game_name": "",
+      "slug": "the-lincoln-lawyer-season-5",
+      "confidence": 0.99,
+      "reason": "TV series",
+      "traffic": "500+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "american airlines elite status requirements": {
+      "status": "rejected",
+      "first_seen": "2026-12-16T15:23:45+00:00",
+      "game_name": "",
+      "slug": "american-airlines-elite-status-requirements",
+      "confidence": 0.99,
+      "reason": "Airline loyalty program news",
+      "traffic": "1000+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "ndaa bill": {
+      "status": "rejected",
+      "first_seen": "2026-12-16T15:23:45+00:00",
+      "game_name": "",
+      "slug": "ndaa-bill",
+      "confidence": 0.99,
+      "reason": "Legislation news",
+      "traffic": "10000+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "unh stock": {
+      "status": "rejected",
+      "first_seen": "2026-12-16T15:23:45+00:00",
+      "game_name": "",
+      "slug": "unh-stock",
+      "confidence": 0.99,
+      "reason": "Stock ticker",
+      "traffic": "2000+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "uk coastguard chief steps down": {
+      "status": "rejected",
+      "first_seen": "2026-12-16T15:23:45+00:00",
+      "game_name": "",
+      "slug": "uk-coastguard-chief-steps-down",
+      "confidence": 0.99,
+      "reason": "Political/news",
+      "traffic": "200+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "michelle keegan netflix thriller first look": {
+      "status": "rejected",
+      "first_seen": "2026-12-16T15:23:45+00:00",
+      "game_name": "",
+      "slug": "michelle-keegan-netflix-thriller-first-look",
+      "confidence": 0.99,
+      "reason": "TV/entertainment news",
+      "traffic": "200+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "leroy sané": {
+      "status": "rejected",
+      "first_seen": "2026-12-16T15:23:45+00:00",
+      "game_name": "",
+      "slug": "leroy-sane",
+      "confidence": 0.99,
+      "reason": "Football player",
+      "traffic": "200+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "ethan klein": {
+      "status": "rejected",
+      "first_seen": "2026-12-16T15:23:45+00:00",
+      "game_name": "",
+      "slug": "ethan-klein",
+      "confidence": 0.99,
+      "reason": "Podcaster/celebrity news",
+      "traffic": "2000+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "train disruption between havant portsmouth": {
+      "status": "rejected",
+      "first_seen": "2026-12-16T15:23:45+00:00",
+      "game_name": "",
+      "slug": "train-disruption-between-havant-portsmouth",
+      "confidence": 0.99,
+      "reason": "Rail news",
+      "traffic": "200+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "liverpool transfer news": {
+      "status": "rejected",
+      "first_seen": "2026-12-16T15:23:45+00:00",
+      "game_name": "",
+      "slug": "liverpool-transfer-news",
+      "confidence": 0.99,
+      "reason": "Football transfers",
+      "traffic": "200+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "pamela smart": {
+      "status": "rejected",
+      "first_seen": "2026-12-16T15:23:45+00:00",
+      "game_name": "",
+      "slug": "pamela-smart",
+      "confidence": 0.99,
+      "reason": "True crime figure",
+      "traffic": "100+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "2027 visa surcharge isle man": {
+      "status": "rejected",
+      "first_seen": "2026-12-16T15:23:45+00:00",
+      "game_name": "",
+      "slug": "2027-visa-surcharge-isle-man",
+      "confidence": 0.99,
+      "reason": "Immigration policy news",
+      "traffic": "100+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "psg vs mamelodi sundowns": {
+      "status": "rejected",
+      "first_seen": "2026-12-16T15:23:45+00:00",
+      "game_name": "",
+      "slug": "psg-vs-mamelodi-sundowns",
+      "confidence": 0.99,
+      "reason": "Football match",
+      "traffic": "500+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "bbc": {
+      "status": "rejected",
+      "first_seen": "2026-12-16T15:23:45+00:00",
+      "game_name": "",
+      "slug": "bbc",
+      "confidence": 0.99,
+      "reason": "Broadcaster/news",
+      "traffic": "200+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "cupertino": {
+      "status": "rejected",
+      "first_seen": "2026-12-16T15:23:45+00:00",
+      "game_name": "",
+      "slug": "cupertino",
+      "confidence": 0.99,
+      "reason": "City/local news",
+      "traffic": "100+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "ministre anne nguyen": {
+      "status": "rejected",
+      "first_seen": "2026-12-16T15:23:45+00:00",
+      "game_name": "",
+      "slug": "ministre-anne-nguyen",
+      "confidence": 0.99,
+      "reason": "French politician news",
+      "traffic": "100+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "pathum nissanka": {
+      "status": "rejected",
+      "first_seen": "2026-12-16T15:23:45+00:00",
+      "game_name": "",
+      "slug": "pathum-nissanka",
+      "confidence": 0.99,
+      "reason": "Cricket player",
+      "traffic": "100+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "littératie en ia pour tous": {
+      "status": "rejected",
+      "first_seen": "2026-12-16T15:23:45+00:00",
+      "game_name": "",
+      "slug": "litteratie-en-ia-pour-tous",
+      "confidence": 0.99,
+      "reason": "AI education program news",
+      "traffic": "200+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "buggy": {
+      "status": "rejected",
+      "first_seen": "2026-12-16T15:23:45+00:00",
+      "game_name": "",
+      "slug": "buggy",
+      "confidence": 0.95,
+      "reason": "News about horse-and-buggy crash, ambiguous",
+      "traffic": "200+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "richard gleeson": {
+      "status": "rejected",
+      "first_seen": "2026-12-16T15:23:45+00:00",
+      "game_name": "",
+      "slug": "richard-gleeson",
+      "confidence": 0.99,
+      "reason": "Sports coach/celebrity",
+      "traffic": "1000+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "when does secret wars come out": {
+      "status": "rejected",
+      "first_seen": "2026-12-16T15:23:45+00:00",
+      "game_name": "",
+      "slug": "when-does-secret-wars-come-out",
+      "confidence": 0.99,
+      "reason": "Marvel movie",
+      "traffic": "1000+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "tommy robinson": {
+      "status": "rejected",
+      "first_seen": "2026-12-16T15:23:45+00:00",
+      "game_name": "",
+      "slug": "tommy-robinson",
+      "confidence": 0.99,
+      "reason": "Activist/news",
+      "traffic": "100+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "secret wars movie": {
+      "status": "rejected",
+      "first_seen": "2026-12-16T15:23:45+00:00",
+      "game_name": "",
+      "slug": "secret-wars-movie",
+      "confidence": 0.99,
+      "reason": "Marvel movie",
+      "traffic": "200+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "christmas day weather forecast": {
+      "status": "rejected",
+      "first_seen": "2026-12-16T15:23:45+00:00",
+      "game_name": "",
+      "slug": "christmas-day-weather-forecast",
+      "confidence": 0.99,
+      "reason": "Weather",
+      "traffic": "10000+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "doomsday cast": {
+      "status": "rejected",
+      "first_seen": "2026-12-16T15:23:45+00:00",
+      "game_name": "",
+      "slug": "doomsday-cast",
+      "confidence": 0.99,
+      "reason": "Marvel movie cast",
+      "traffic": "200+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "big bash league": {
+      "status": "rejected",
+      "first_seen": "2026-12-16T15:23:45+00:00",
+      "game_name": "",
+      "slug": "big-bash-league",
+      "confidence": 0.99,
+      "reason": "Cricket league",
+      "traffic": "500+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "britney spears": {
+      "status": "rejected",
+      "first_seen": "2026-12-16T15:23:45+00:00",
+      "game_name": "",
+      "slug": "britney-spears",
+      "confidence": 0.99,
+      "reason": "Celebrity",
+      "traffic": "100+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "nbl": {
+      "status": "rejected",
+      "first_seen": "2026-12-16T15:23:45+00:00",
+      "game_name": "",
+      "slug": "nbl",
+      "confidence": 0.99,
+      "reason": "Basketball league",
+      "traffic": "2000+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "color matching game": {
+      "status": "rejected",
+      "first_seen": "2026-12-16T15:23:45+00:00",
+      "game_name": "",
+      "slug": "color-matching-game",
+      "confidence": 0.9,
+      "reason": "Generic phrase, not one specific game",
+      "traffic": "+130%",
+      "sources": [
+        "rising:game"
+      ]
+    },
+    "saran wrap ball game": {
+      "status": "rejected",
+      "first_seen": "2026-12-16T15:23:45+00:00",
+      "game_name": "",
+      "slug": "saran-wrap-ball-game",
+      "confidence": 0.9,
+      "reason": "Party activity, not a specific video game",
+      "traffic": "+80%",
+      "sources": [
+        "rising:game"
+      ]
+    },
+    "tech play games": {
+      "status": "rejected",
+      "first_seen": "2026-12-16T15:23:45+00:00",
+      "game_name": "",
+      "slug": "tech-play-games",
+      "confidence": 0.85,
+      "reason": "Generic phrase",
+      "traffic": "+180%",
+      "sources": [
+        "rising:games"
+      ]
+    },
+    "mario games list": {
+      "status": "rejected",
+      "first_seen": "2026-12-16T15:23:45+00:00",
+      "game_name": "",
+      "slug": "mario-games-list",
+      "confidence": 0.95,
+      "reason": "Evergreen franchise/generic list",
+      "traffic": "+140%",
+      "sources": [
+        "rising:games"
+      ]
+    },
+    "timestables.com games": {
+      "status": "rejected",
+      "first_seen": "2026-12-16T15:23:45+00:00",
+      "game_name": "",
+      "slug": "timestables-com-games",
+      "confidence": 0.85,
+      "reason": "Generic math website games, not a new specific title",
+      "traffic": "+70%",
+      "sources": [
+        "rising:games"
+      ]
+    },
+    "new spyro game 2027": {
+      "status": "rejected",
+      "first_seen": "2026-12-16T15:23:45+00:00",
+      "game_name": "",
+      "slug": "new-spyro-game-2027",
+      "confidence": 0.7,
+      "reason": "Rumor/speculation about an unconfirmed franchise title",
+      "traffic": "+21550%",
+      "sources": [
+        "rising:new game"
+      ]
+    },
+    "new game changers mtg": {
+      "status": "rejected",
+      "first_seen": "2026-12-16T15:23:45+00:00",
+      "game_name": "",
+      "slug": "new-game-changers-mtg",
+      "confidence": 0.9,
+      "reason": "MTG = Magic: The Gathering card bracket/classification system, not a video game",
+      "traffic": "+1850%",
+      "sources": [
+        "rising:new game"
+      ]
+    },
+    "new simpsons game": {
+      "status": "rejected",
+      "first_seen": "2026-12-16T15:23:45+00:00",
+      "game_name": "",
+      "slug": "new-simpsons-game",
+      "confidence": 0.65,
+      "reason": "Vague, unconfirmed rumor around a huge TV IP; no specific released title to rank for",
+      "traffic": "+1450%",
+      "sources": [
+        "rising:new game"
+      ]
+    },
+    "forge gui roblox": {
+      "status": "rejected",
+      "first_seen": "2026-12-16T15:23:45+00:00",
+      "game_name": "",
+      "slug": "forge-gui-roblox",
+      "confidence": 0.8,
+      "reason": "Refers to a Roblox script/GUI tool, not a game",
+      "traffic": "+40%",
+      "sources": [
+        "rising:roblox"
+      ]
+    },
+    "free games on steam right now": {
+      "status": "rejected",
+      "first_seen": "2026-12-16T15:23:45+00:00",
+      "game_name": "",
+      "slug": "free-games-on-steam-right-now",
+      "confidence": 0.95,
+      "reason": "Generic phrase, not a specific game",
+      "traffic": "+170%",
+      "sources": [
+        "rising:steam"
+      ]
     }
   },
   "domains": {
