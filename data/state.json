@@ -38434,6 +38434,409 @@
       "news": [],
       "age_days": 91,
       "age_measured": true
+    },
+    "t mobile outage": {
+      "status": "rejected",
+      "first_seen": "2026-12-17T05:50:25+00:00",
+      "game_name": "",
+      "slug": "t-mobile-outage",
+      "confidence": 0.0,
+      "reason": "Telecom outage news, not a game",
+      "traffic": "200+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "full moon december 2026": {
+      "status": "rejected",
+      "first_seen": "2026-12-17T05:50:25+00:00",
+      "game_name": "",
+      "slug": "full-moon-december-2026",
+      "confidence": 0.0,
+      "reason": "Astronomy/weather topic, not a game",
+      "traffic": "200+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "cnn": {
+      "status": "rejected",
+      "first_seen": "2026-12-17T05:50:25+00:00",
+      "game_name": "",
+      "slug": "cnn",
+      "confidence": 0.0,
+      "reason": "News outlet, not a game",
+      "traffic": "2000+",
+      "sources": [
+        "daily:US",
+        "daily:GB"
+      ]
+    },
+    "denver broncos news": {
+      "status": "rejected",
+      "first_seen": "2026-12-17T05:50:25+00:00",
+      "game_name": "",
+      "slug": "denver-broncos-news",
+      "confidence": 0.0,
+      "reason": "Sports team news, not a game",
+      "traffic": "200+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "wordle hint dec 16": {
+      "status": "rejected",
+      "first_seen": "2026-12-17T05:50:25+00:00",
+      "game_name": "",
+      "slug": "wordle-hint-dec-16",
+      "confidence": 0.0,
+      "reason": "Hint for evergreen Wordle puzzle, not a new game",
+      "traffic": "200+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "vanessa kirby": {
+      "status": "rejected",
+      "first_seen": "2026-12-17T05:50:25+00:00",
+      "game_name": "",
+      "slug": "vanessa-kirby",
+      "confidence": 0.0,
+      "reason": "Celebrity, not a game",
+      "traffic": "1000+",
+      "sources": [
+        "daily:US",
+        "daily:CA"
+      ]
+    },
+    "jason momoa": {
+      "status": "rejected",
+      "first_seen": "2026-12-17T05:50:25+00:00",
+      "game_name": "",
+      "slug": "jason-momoa",
+      "confidence": 0.0,
+      "reason": "Celebrity, not a game",
+      "traffic": "1000+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "walker kessler": {
+      "status": "rejected",
+      "first_seen": "2026-12-17T05:50:25+00:00",
+      "game_name": "",
+      "slug": "walker-kessler",
+      "confidence": 0.0,
+      "reason": "Athlete, not a game",
+      "traffic": "500+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "politico": {
+      "status": "rejected",
+      "first_seen": "2026-12-17T05:50:25+00:00",
+      "game_name": "",
+      "slug": "politico",
+      "confidence": 0.0,
+      "reason": "News outlet, not a game",
+      "traffic": "200+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "regal theaters": {
+      "status": "rejected",
+      "first_seen": "2026-12-17T05:50:25+00:00",
+      "game_name": "",
+      "slug": "regal-theaters",
+      "confidence": 0.0,
+      "reason": "Movie theater chain, not a game",
+      "traffic": "200+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "claude ai": {
+      "status": "rejected",
+      "first_seen": "2026-12-17T05:50:25+00:00",
+      "game_name": "",
+      "slug": "claude-ai",
+      "confidence": 0.0,
+      "reason": "AI product/topic, not a game",
+      "traffic": "100+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "bulls vs jazz": {
+      "status": "rejected",
+      "first_seen": "2026-12-17T05:50:25+00:00",
+      "game_name": "",
+      "slug": "bulls-vs-jazz",
+      "confidence": 0.0,
+      "reason": "NBA matchup, not a video game",
+      "traffic": "100+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "grizzlies vs heat": {
+      "status": "rejected",
+      "first_seen": "2026-12-17T05:50:25+00:00",
+      "game_name": "",
+      "slug": "grizzlies-vs-heat",
+      "confidence": 0.0,
+      "reason": "NBA matchup, not a video game",
+      "traffic": "100+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "timberwolves vs lakers": {
+      "status": "rejected",
+      "first_seen": "2026-12-17T05:50:25+00:00",
+      "game_name": "",
+      "slug": "timberwolves-vs-lakers",
+      "confidence": 0.0,
+      "reason": "NBA matchup, not a video game",
+      "traffic": "1000+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "pelicans vs knicks": {
+      "status": "rejected",
+      "first_seen": "2026-12-17T05:50:25+00:00",
+      "game_name": "",
+      "slug": "pelicans-vs-knicks",
+      "confidence": 0.0,
+      "reason": "NBA matchup, not a video game",
+      "traffic": "200+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "sara duterte impeachment update": {
+      "status": "rejected",
+      "first_seen": "2026-12-17T05:50:25+00:00",
+      "game_name": "",
+      "slug": "sara-duterte-impeachment-update",
+      "confidence": 0.0,
+      "reason": "Political news, not a game",
+      "traffic": "200+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "trump veto": {
+      "status": "rejected",
+      "first_seen": "2026-12-17T05:50:25+00:00",
+      "game_name": "",
+      "slug": "trump-veto",
+      "confidence": 0.0,
+      "reason": "Political news, not a game",
+      "traffic": "1000+",
+      "sources": [
+        "daily:CA",
+        "daily:AU"
+      ]
+    },
+    "kirill kudryavtsev": {
+      "status": "rejected",
+      "first_seen": "2026-12-17T05:50:25+00:00",
+      "game_name": "",
+      "slug": "kirill-kudryavtsev",
+      "confidence": 0.0,
+      "reason": "Hockey player, not a game",
+      "traffic": "100+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "survivor 52": {
+      "status": "rejected",
+      "first_seen": "2026-12-17T05:50:25+00:00",
+      "game_name": "",
+      "slug": "survivor-52",
+      "confidence": 0.0,
+      "reason": "TV show, not a game",
+      "traffic": "200+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "nba trades": {
+      "status": "rejected",
+      "first_seen": "2026-12-17T05:50:25+00:00",
+      "game_name": "",
+      "slug": "nba-trades",
+      "confidence": 0.0,
+      "reason": "Sports news, not a game",
+      "traffic": "200+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "lakers vs timberwolves match player stats": {
+      "status": "rejected",
+      "first_seen": "2026-12-17T05:50:25+00:00",
+      "game_name": "",
+      "slug": "lakers-vs-timberwolves-match-player-stats",
+      "confidence": 0.0,
+      "reason": "Sports stats query, not a game",
+      "traffic": "500+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "san jose sharks": {
+      "status": "rejected",
+      "first_seen": "2026-12-17T05:50:25+00:00",
+      "game_name": "",
+      "slug": "san-jose-sharks",
+      "confidence": 0.0,
+      "reason": "NHL team, not a game",
+      "traffic": "1000+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "south australia parking fine changes": {
+      "status": "rejected",
+      "first_seen": "2026-12-17T05:50:25+00:00",
+      "game_name": "",
+      "slug": "south-australia-parking-fine-changes",
+      "confidence": 0.0,
+      "reason": "Local news, not a game",
+      "traffic": "2000+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "nrl news dragons": {
+      "status": "rejected",
+      "first_seen": "2026-12-17T05:50:25+00:00",
+      "game_name": "",
+      "slug": "nrl-news-dragons",
+      "confidence": 0.0,
+      "reason": "Sports news, not a game",
+      "traffic": "200+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "yotpo breach australian retailers": {
+      "status": "rejected",
+      "first_seen": "2026-12-17T05:50:25+00:00",
+      "game_name": "",
+      "slug": "yotpo-breach-australian-retailers",
+      "confidence": 0.0,
+      "reason": "Cybersecurity news, not a game",
+      "traffic": "1000+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "stolen woolworths records phishing cost": {
+      "status": "rejected",
+      "first_seen": "2026-12-17T05:50:25+00:00",
+      "game_name": "",
+      "slug": "stolen-woolworths-records-phishing-cost",
+      "confidence": 0.0,
+      "reason": "Cybersecurity news, not a game",
+      "traffic": "1000+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "guenther steiner": {
+      "status": "rejected",
+      "first_seen": "2026-12-17T05:50:25+00:00",
+      "game_name": "",
+      "slug": "guenther-steiner",
+      "confidence": 0.0,
+      "reason": "Motorsport figure, not a game",
+      "traffic": "200+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "pathfinder roleplaying game": {
+      "status": "rejected",
+      "first_seen": "2026-12-17T05:50:25+00:00",
+      "game_name": "",
+      "slug": "pathfinder-roleplaying-game",
+      "confidence": 0.0,
+      "reason": "Tabletop RPG franchise, not a new video game release",
+      "traffic": "+950%",
+      "sources": [
+        "rising:game"
+      ]
+    },
+    "bioshock new game plus": {
+      "status": "rejected",
+      "first_seen": "2026-12-17T05:50:25+00:00",
+      "game_name": "",
+      "slug": "bioshock-new-game-plus",
+      "confidence": 0.0,
+      "reason": "Big franchise/evergreen mode query, not a new release",
+      "traffic": "+1250%",
+      "sources": [
+        "rising:new game"
+      ]
+    },
+    "supes codes roblox": {
+      "status": "abandoned",
+      "first_seen": "2026-12-17T05:50:25+00:00",
+      "game_name": "Supes",
+      "slug": "supes",
+      "confidence": 0.82,
+      "reason": "竞争页面已经上线 77 天",
+      "traffic": "+13300%",
+      "sources": [
+        "rising:roblox"
+      ],
+      "news": [],
+      "age_days": 3,
+      "age_measured": true,
+      "competitors": {
+        "pages": 4,
+        "dedicated": 0,
+        "oldest_days": 77
+      }
+    },
+    "ascendia online codes": {
+      "status": "abandoned",
+      "first_seen": "2026-12-17T05:50:25+00:00",
+      "game_name": "Ascendia Online",
+      "slug": "ascendia-online",
+      "confidence": 0.8,
+      "reason": "谷歌前 10 已有 6 篇同游戏的攻略/资讯",
+      "traffic": "+200%",
+      "sources": [
+        "rising:roblox"
+      ],
+      "news": [],
+      "age_days": 5,
+      "age_measured": true,
+      "competitors": {
+        "pages": 6,
+        "dedicated": 0,
+        "oldest_days": 3
+      }
+    },
+    "unblemished nyt": {
+      "status": "rejected",
+      "first_seen": "2026-12-17T05:50:25+00:00",
+      "game_name": "",
+      "slug": "unblemished-nyt",
+      "confidence": 0.0,
+      "reason": "NYT crossword clue search, not a new game",
+      "traffic": "+7800%",
+      "sources": [
+        "rising:unblocked games"
+      ]
     }
   },
   "domains": {
