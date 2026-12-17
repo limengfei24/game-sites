@@ -38837,6 +38837,451 @@
       "sources": [
         "rising:unblocked games"
       ]
+    },
+    "nvidia stock price today": {
+      "status": "rejected",
+      "first_seen": "2026-12-17T15:04:59+00:00",
+      "game_name": "",
+      "slug": "nvidia-stock-price-today",
+      "confidence": 0.99,
+      "reason": "Stock price query, finance not gaming",
+      "traffic": "200+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "jack reed": {
+      "status": "rejected",
+      "first_seen": "2026-12-17T15:04:59+00:00",
+      "game_name": "",
+      "slug": "jack-reed",
+      "confidence": 0.99,
+      "reason": "US senator, politics",
+      "traffic": "200+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "al-riyadh vs al-ittihad": {
+      "status": "rejected",
+      "first_seen": "2026-12-17T15:04:59+00:00",
+      "game_name": "",
+      "slug": "al-riyadh-vs-al-ittihad",
+      "confidence": 0.99,
+      "reason": "Soccer match fixture",
+      "traffic": "500+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "disney": {
+      "status": "rejected",
+      "first_seen": "2026-12-17T15:04:59+00:00",
+      "game_name": "",
+      "slug": "disney",
+      "confidence": 0.98,
+      "reason": "Entertainment company / movie news",
+      "traffic": "10000+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "troy aikman joe buck feud": {
+      "status": "rejected",
+      "first_seen": "2026-12-17T15:04:59+00:00",
+      "game_name": "",
+      "slug": "troy-aikman-joe-buck-feud",
+      "confidence": 0.99,
+      "reason": "Sports broadcasters personalities",
+      "traffic": "1000+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "hauss hejny": {
+      "status": "rejected",
+      "first_seen": "2026-12-17T15:04:59+00:00",
+      "game_name": "",
+      "slug": "hauss-hejny",
+      "confidence": 0.99,
+      "reason": "College football player transfer",
+      "traffic": "200+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "stratospheric warming forecast january 2027": {
+      "status": "rejected",
+      "first_seen": "2026-12-17T15:04:59+00:00",
+      "game_name": "",
+      "slug": "stratospheric-warming-forecast-january-2027",
+      "confidence": 0.99,
+      "reason": "Weather/climate forecast",
+      "traffic": "1000+",
+      "sources": [
+        "daily:US",
+        "daily:CA"
+      ]
+    },
+    "tim scott senator": {
+      "status": "rejected",
+      "first_seen": "2026-12-17T15:04:59+00:00",
+      "game_name": "",
+      "slug": "tim-scott-senator",
+      "confidence": 0.99,
+      "reason": "US senator, politics",
+      "traffic": "200+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "jessika ponchet": {
+      "status": "rejected",
+      "first_seen": "2026-12-17T15:04:59+00:00",
+      "game_name": "",
+      "slug": "jessika-ponchet",
+      "confidence": 0.98,
+      "reason": "Tennis player",
+      "traffic": "1000+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "cbc kids": {
+      "status": "rejected",
+      "first_seen": "2026-12-17T15:04:59+00:00",
+      "game_name": "",
+      "slug": "cbc-kids",
+      "confidence": 0.97,
+      "reason": "Kids TV/broadcaster content, generic",
+      "traffic": "200+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "rangers news": {
+      "status": "rejected",
+      "first_seen": "2026-12-17T15:04:59+00:00",
+      "game_name": "",
+      "slug": "rangers-news",
+      "confidence": 0.99,
+      "reason": "Football club news",
+      "traffic": "100+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "howard lutnick": {
+      "status": "rejected",
+      "first_seen": "2026-12-17T15:04:59+00:00",
+      "game_name": "",
+      "slug": "howard-lutnick",
+      "confidence": 0.99,
+      "reason": "US Commerce Secretary, politics",
+      "traffic": "200+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "stray kids skz-replay 2026 pt.2": {
+      "status": "rejected",
+      "first_seen": "2026-12-17T15:04:59+00:00",
+      "game_name": "",
+      "slug": "stray-kids-skz-replay-2026-pt-2",
+      "confidence": 0.98,
+      "reason": "K-pop album release",
+      "traffic": "100+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "php": {
+      "status": "rejected",
+      "first_seen": "2026-12-17T15:04:59+00:00",
+      "game_name": "",
+      "slug": "php",
+      "confidence": 0.98,
+      "reason": "Programming language security news",
+      "traffic": "200+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "dermot gallagher": {
+      "status": "rejected",
+      "first_seen": "2026-12-17T15:04:59+00:00",
+      "game_name": "",
+      "slug": "dermot-gallagher",
+      "confidence": 0.98,
+      "reason": "Football referee/pundit news",
+      "traffic": "500+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "humphries interrupts van barneveld interview": {
+      "status": "rejected",
+      "first_seen": "2026-12-17T15:04:59+00:00",
+      "game_name": "",
+      "slug": "humphries-interrupts-van-barneveld-interview",
+      "confidence": 0.98,
+      "reason": "Darts personalities",
+      "traffic": "100+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "coronation street marco lying summer": {
+      "status": "rejected",
+      "first_seen": "2026-12-17T15:04:59+00:00",
+      "game_name": "",
+      "slug": "coronation-street-marco-lying-summer",
+      "confidence": 0.99,
+      "reason": "TV soap storyline",
+      "traffic": "100+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "harvey goldsmith": {
+      "status": "rejected",
+      "first_seen": "2026-12-17T15:04:59+00:00",
+      "game_name": "",
+      "slug": "harvey-goldsmith",
+      "confidence": 0.99,
+      "reason": "Music promoter obituary",
+      "traffic": "1000+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "christmas flu warning": {
+      "status": "rejected",
+      "first_seen": "2026-12-17T15:04:59+00:00",
+      "game_name": "",
+      "slug": "christmas-flu-warning",
+      "confidence": 0.99,
+      "reason": "Health news",
+      "traffic": "500+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "mark nicholas": {
+      "status": "rejected",
+      "first_seen": "2026-12-17T15:04:59+00:00",
+      "game_name": "",
+      "slug": "mark-nicholas",
+      "confidence": 0.99,
+      "reason": "Sports commentator controversy",
+      "traffic": "500+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "windsor weather": {
+      "status": "rejected",
+      "first_seen": "2026-12-17T15:04:59+00:00",
+      "game_name": "",
+      "slug": "windsor-weather",
+      "confidence": 0.99,
+      "reason": "Weather query",
+      "traffic": "100+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "이서진": {
+      "status": "rejected",
+      "first_seen": "2026-12-17T15:04:59+00:00",
+      "game_name": "",
+      "slug": "",
+      "confidence": 0.95,
+      "reason": "Korean celebrity name",
+      "traffic": "100+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "lily collins": {
+      "status": "rejected",
+      "first_seen": "2026-12-17T15:04:59+00:00",
+      "game_name": "",
+      "slug": "lily-collins",
+      "confidence": 0.99,
+      "reason": "Actress",
+      "traffic": "200+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "jason kelce": {
+      "status": "rejected",
+      "first_seen": "2026-12-17T15:04:59+00:00",
+      "game_name": "",
+      "slug": "jason-kelce",
+      "confidence": 0.99,
+      "reason": "Athlete/celebrity",
+      "traffic": "100+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "settlement": {
+      "status": "rejected",
+      "first_seen": "2026-12-17T15:04:59+00:00",
+      "game_name": "",
+      "slug": "settlement",
+      "confidence": 0.97,
+      "reason": "Google legal settlement news, generic",
+      "traffic": "500+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "warship": {
+      "status": "rejected",
+      "first_seen": "2026-12-17T15:04:59+00:00",
+      "game_name": "",
+      "slug": "warship",
+      "confidence": 0.97,
+      "reason": "Naval vessel news",
+      "traffic": "200+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "lutnick": {
+      "status": "rejected",
+      "first_seen": "2026-12-17T15:04:59+00:00",
+      "game_name": "",
+      "slug": "lutnick",
+      "confidence": 0.99,
+      "reason": "US official, politics",
+      "traffic": "1000+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "moderna stock": {
+      "status": "rejected",
+      "first_seen": "2026-12-17T15:04:59+00:00",
+      "game_name": "",
+      "slug": "moderna-stock",
+      "confidence": 0.99,
+      "reason": "Biotech stock",
+      "traffic": "500+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "avengers doomsday post credit scene": {
+      "status": "rejected",
+      "first_seen": "2026-12-17T15:04:59+00:00",
+      "game_name": "",
+      "slug": "avengers-doomsday-post-credit-scene",
+      "confidence": 0.99,
+      "reason": "Movie detail",
+      "traffic": "100+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "secret wars cast": {
+      "status": "rejected",
+      "first_seen": "2026-12-17T15:04:59+00:00",
+      "game_name": "",
+      "slug": "secret-wars-cast",
+      "confidence": 0.99,
+      "reason": "Movie casting news",
+      "traffic": "200+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "climbing": {
+      "status": "rejected",
+      "first_seen": "2026-12-17T15:04:59+00:00",
+      "game_name": "",
+      "slug": "climbing",
+      "confidence": 0.95,
+      "reason": "Generic activity / news incident",
+      "traffic": "500+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "荣梓杉": {
+      "status": "rejected",
+      "first_seen": "2026-12-17T15:04:59+00:00",
+      "game_name": "",
+      "slug": "",
+      "confidence": 0.95,
+      "reason": "Chinese actor scandal news",
+      "traffic": "100+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "vice president sara duterte impeachment": {
+      "status": "rejected",
+      "first_seen": "2026-12-17T15:04:59+00:00",
+      "game_name": "",
+      "slug": "vice-president-sara-duterte-impeachment",
+      "confidence": 0.99,
+      "reason": "Philippine politics",
+      "traffic": "2000+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "harry potter tv series": {
+      "status": "rejected",
+      "first_seen": "2026-12-17T15:04:59+00:00",
+      "game_name": "",
+      "slug": "harry-potter-tv-series",
+      "confidence": 0.99,
+      "reason": "TV series, not a game",
+      "traffic": "100+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "foton tunland v9 ancap": {
+      "status": "rejected",
+      "first_seen": "2026-12-17T15:04:59+00:00",
+      "game_name": "",
+      "slug": "foton-tunland-v9-ancap",
+      "confidence": 0.99,
+      "reason": "Car safety rating",
+      "traffic": "200+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "playstation ps2 game censorship": {
+      "status": "rejected",
+      "first_seen": "2026-12-17T15:04:59+00:00",
+      "game_name": "",
+      "slug": "playstation-ps2-game-censorship",
+      "confidence": 0.9,
+      "reason": "Platform/retro game censorship news topic, not one specific new game",
+      "traffic": "+1700%",
+      "sources": [
+        "rising:game"
+      ]
+    },
+    "winter sale steam 2026": {
+      "status": "rejected",
+      "first_seen": "2026-12-17T15:04:59+00:00",
+      "game_name": "",
+      "slug": "winter-sale-steam-2026",
+      "confidence": 0.95,
+      "reason": "Store sale event, generic platform promo",
+      "traffic": "+80%",
+      "sources": [
+        "rising:steam"
+      ]
     }
   },
   "domains": {
