@@ -39282,6 +39282,438 @@
       "sources": [
         "rising:steam"
       ]
+    },
+    "benfica vs tondela": {
+      "status": "rejected",
+      "first_seen": "2026-12-17T20:34:30+00:00",
+      "game_name": "",
+      "slug": "benfica-vs-tondela",
+      "confidence": 0.97,
+      "reason": "Football match",
+      "traffic": "500+",
+      "sources": [
+        "daily:US",
+        "daily:GB"
+      ]
+    },
+    "anthropic conjectures": {
+      "status": "rejected",
+      "first_seen": "2026-12-17T20:34:30+00:00",
+      "game_name": "",
+      "slug": "anthropic-conjectures",
+      "confidence": 0.97,
+      "reason": "AI research release, not a game",
+      "traffic": "1000+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "ajax": {
+      "status": "rejected",
+      "first_seen": "2026-12-17T20:34:30+00:00",
+      "game_name": "",
+      "slug": "ajax",
+      "confidence": 0.95,
+      "reason": "Football club news",
+      "traffic": "500+",
+      "sources": [
+        "daily:US",
+        "daily:GB"
+      ]
+    },
+    "meghan harry skip king charles": {
+      "status": "rejected",
+      "first_seen": "2026-12-17T20:34:30+00:00",
+      "game_name": "",
+      "slug": "meghan-harry-skip-king-charles",
+      "confidence": 0.98,
+      "reason": "Royal family news",
+      "traffic": "500+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "fort lauderdale airport": {
+      "status": "rejected",
+      "first_seen": "2026-12-17T20:34:30+00:00",
+      "game_name": "",
+      "slug": "fort-lauderdale-airport",
+      "confidence": 0.98,
+      "reason": "Weather/flight news",
+      "traffic": "200+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "fraudulent security clearances scheme charges": {
+      "status": "rejected",
+      "first_seen": "2026-12-17T20:34:30+00:00",
+      "game_name": "",
+      "slug": "fraudulent-security-clearances-scheme-charges",
+      "confidence": 0.98,
+      "reason": "DOJ crime news",
+      "traffic": "1000+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "jordan porter": {
+      "status": "rejected",
+      "first_seen": "2026-12-17T20:34:30+00:00",
+      "game_name": "",
+      "slug": "jordan-porter",
+      "confidence": 0.97,
+      "reason": "Criminal trial news",
+      "traffic": "500+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "vox machina fifth season preview": {
+      "status": "rejected",
+      "first_seen": "2026-12-17T20:34:30+00:00",
+      "game_name": "",
+      "slug": "vox-machina-fifth-season-preview",
+      "confidence": 0.97,
+      "reason": "TV series preview",
+      "traffic": "500+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "khloé kardashian": {
+      "status": "rejected",
+      "first_seen": "2026-12-17T20:34:30+00:00",
+      "game_name": "",
+      "slug": "khloe-kardashian",
+      "confidence": 0.98,
+      "reason": "Celebrity news",
+      "traffic": "1000+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "atalanta vs mjällby": {
+      "status": "rejected",
+      "first_seen": "2026-12-17T20:34:30+00:00",
+      "game_name": "",
+      "slug": "atalanta-vs-mjallby",
+      "confidence": 0.97,
+      "reason": "Football match",
+      "traffic": "1000+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "james tarkowski": {
+      "status": "rejected",
+      "first_seen": "2026-12-17T20:34:30+00:00",
+      "game_name": "",
+      "slug": "james-tarkowski",
+      "confidence": 0.97,
+      "reason": "Footballer",
+      "traffic": "200+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "tarkowski": {
+      "status": "rejected",
+      "first_seen": "2026-12-17T20:34:30+00:00",
+      "game_name": "",
+      "slug": "tarkowski",
+      "confidence": 0.95,
+      "reason": "Footballer/punditry news",
+      "traffic": "200+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "brooks darts": {
+      "status": "rejected",
+      "first_seen": "2026-12-17T20:34:30+00:00",
+      "game_name": "",
+      "slug": "brooks-darts",
+      "confidence": 0.95,
+      "reason": "Darts presenter news",
+      "traffic": "500+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "efc": {
+      "status": "rejected",
+      "first_seen": "2026-12-17T20:34:30+00:00",
+      "game_name": "",
+      "slug": "efc",
+      "confidence": 0.94,
+      "reason": "Everton FC abbreviation",
+      "traffic": "200+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "emily maitlis": {
+      "status": "rejected",
+      "first_seen": "2026-12-17T20:34:30+00:00",
+      "game_name": "",
+      "slug": "emily-maitlis",
+      "confidence": 0.97,
+      "reason": "TV presenter",
+      "traffic": "100+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "michael durrell": {
+      "status": "rejected",
+      "first_seen": "2026-12-17T20:34:30+00:00",
+      "game_name": "",
+      "slug": "michael-durrell",
+      "confidence": 0.98,
+      "reason": "Actor obituary",
+      "traffic": "100+",
+      "sources": [
+        "daily:GB",
+        "daily:CA"
+      ]
+    },
+    "the traitors trailer": {
+      "status": "rejected",
+      "first_seen": "2026-12-17T20:34:30+00:00",
+      "game_name": "",
+      "slug": "the-traitors-trailer",
+      "confidence": 0.97,
+      "reason": "TV show trailer",
+      "traffic": "200+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "david luiz": {
+      "status": "rejected",
+      "first_seen": "2026-12-17T20:34:30+00:00",
+      "game_name": "",
+      "slug": "david-luiz",
+      "confidence": 0.97,
+      "reason": "Footballer",
+      "traffic": "500+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "ajax vs getafe": {
+      "status": "rejected",
+      "first_seen": "2026-12-17T20:34:30+00:00",
+      "game_name": "",
+      "slug": "ajax-vs-getafe",
+      "confidence": 0.97,
+      "reason": "Football match",
+      "traffic": "200+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "conference league": {
+      "status": "rejected",
+      "first_seen": "2026-12-17T20:34:30+00:00",
+      "game_name": "",
+      "slug": "conference-league",
+      "confidence": 0.96,
+      "reason": "Football competition",
+      "traffic": "100+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "groenland": {
+      "status": "rejected",
+      "first_seen": "2026-12-17T20:34:30+00:00",
+      "game_name": "",
+      "slug": "groenland",
+      "confidence": 0.98,
+      "reason": "Geopolitics news",
+      "traffic": "100+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "television show": {
+      "status": "rejected",
+      "first_seen": "2026-12-17T20:34:30+00:00",
+      "game_name": "",
+      "slug": "television-show",
+      "confidence": 0.97,
+      "reason": "Generic TV phrase",
+      "traffic": "100+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "panathinaikos vs brighton": {
+      "status": "rejected",
+      "first_seen": "2026-12-17T20:34:30+00:00",
+      "game_name": "",
+      "slug": "panathinaikos-vs-brighton",
+      "confidence": 0.97,
+      "reason": "Football match",
+      "traffic": "500+",
+      "sources": [
+        "daily:CA",
+        "daily:AU"
+      ]
+    },
+    "teacher": {
+      "status": "rejected",
+      "first_seen": "2026-12-17T20:34:30+00:00",
+      "game_name": "",
+      "slug": "teacher",
+      "confidence": 0.98,
+      "reason": "Crime news",
+      "traffic": "100+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "real ávila cf – real madrid": {
+      "status": "rejected",
+      "first_seen": "2026-12-17T20:34:30+00:00",
+      "game_name": "",
+      "slug": "real-avila-cf-real-madrid",
+      "confidence": 0.97,
+      "reason": "Copa del Rey match",
+      "traffic": "5000+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "kawhi leonard": {
+      "status": "rejected",
+      "first_seen": "2026-12-17T20:34:30+00:00",
+      "game_name": "",
+      "slug": "kawhi-leonard",
+      "confidence": 0.98,
+      "reason": "NBA player injury news",
+      "traffic": "2000+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "death": {
+      "status": "rejected",
+      "first_seen": "2026-12-17T20:34:30+00:00",
+      "game_name": "",
+      "slug": "death",
+      "confidence": 0.98,
+      "reason": "News/generic term",
+      "traffic": "200+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "kmart australia": {
+      "status": "rejected",
+      "first_seen": "2026-12-17T20:34:30+00:00",
+      "game_name": "",
+      "slug": "kmart-australia",
+      "confidence": 0.98,
+      "reason": "Retail news",
+      "traffic": "100+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "school rankings hsc results": {
+      "status": "rejected",
+      "first_seen": "2026-12-17T20:34:30+00:00",
+      "game_name": "",
+      "slug": "school-rankings-hsc-results",
+      "confidence": 0.98,
+      "reason": "Education results news",
+      "traffic": "2000+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "real ávila vs real madrid": {
+      "status": "rejected",
+      "first_seen": "2026-12-17T20:34:30+00:00",
+      "game_name": "",
+      "slug": "real-avila-vs-real-madrid",
+      "confidence": 0.97,
+      "reason": "Football match",
+      "traffic": "2000+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "fleetwood vs everton": {
+      "status": "rejected",
+      "first_seen": "2026-12-17T20:34:30+00:00",
+      "game_name": "",
+      "slug": "fleetwood-vs-everton",
+      "confidence": 0.97,
+      "reason": "Football match",
+      "traffic": "500+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "mark labbett": {
+      "status": "rejected",
+      "first_seen": "2026-12-17T20:34:30+00:00",
+      "game_name": "",
+      "slug": "mark-labbett",
+      "confidence": 0.97,
+      "reason": "TV personality health news",
+      "traffic": "100+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "poe2 steam deck": {
+      "status": "rejected",
+      "first_seen": "2026-12-17T20:34:30+00:00",
+      "game_name": "",
+      "slug": "poe2-steam-deck",
+      "confidence": 0.8,
+      "reason": "Hardware compatibility query for a major franchise, not a new game",
+      "traffic": "+300%",
+      "sources": [
+        "rising:steam"
+      ]
+    },
+    "steam sale winter": {
+      "status": "rejected",
+      "first_seen": "2026-12-17T20:34:30+00:00",
+      "game_name": "",
+      "slug": "steam-sale-winter",
+      "confidence": 0.9,
+      "reason": "Generic store sale phrase",
+      "traffic": "+90%",
+      "sources": [
+        "rising:steam"
+      ]
+    },
+    "yohoho io": {
+      "status": "abandoned",
+      "first_seen": "2026-12-17T20:34:30+00:00",
+      "game_name": "Yohoho.io",
+      "slug": "yohoho-io",
+      "confidence": 0.85,
+      "reason": "谷歌前 10 已有 5 篇同游戏的攻略/资讯",
+      "traffic": "+250%",
+      "sources": [
+        "rising:io games"
+      ],
+      "news": [],
+      "age_days": 14,
+      "age_measured": true,
+      "competitors": {
+        "pages": 5,
+        "dedicated": 0,
+        "oldest_days": 419
+      }
     }
   },
   "domains": {
