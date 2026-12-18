@@ -40616,6 +40616,440 @@
       "sources": [
         "rising:io games"
       ]
+    },
+    "west brom vs sheffield united": {
+      "status": "rejected",
+      "first_seen": "2026-12-18T20:31:40+00:00",
+      "game_name": "",
+      "slug": "west-brom-vs-sheffield-united",
+      "confidence": 0.99,
+      "reason": "Football match, not a video game",
+      "traffic": "200+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "uc football": {
+      "status": "rejected",
+      "first_seen": "2026-12-18T20:31:40+00:00",
+      "game_name": "",
+      "slug": "uc-football",
+      "confidence": 0.99,
+      "reason": "College football team news",
+      "traffic": "500+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "keelon russell": {
+      "status": "rejected",
+      "first_seen": "2026-12-18T20:31:40+00:00",
+      "game_name": "",
+      "slug": "keelon-russell",
+      "confidence": 0.99,
+      "reason": "College football player",
+      "traffic": "200+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "fau basketball": {
+      "status": "rejected",
+      "first_seen": "2026-12-18T20:31:40+00:00",
+      "game_name": "",
+      "slug": "fau-basketball",
+      "confidence": 0.99,
+      "reason": "College basketball team",
+      "traffic": "500+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "cfb playoffs": {
+      "status": "rejected",
+      "first_seen": "2026-12-18T20:31:40+00:00",
+      "game_name": "",
+      "slug": "cfb-playoffs",
+      "confidence": 0.99,
+      "reason": "College football playoffs",
+      "traffic": "1000+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "jon scheyer": {
+      "status": "rejected",
+      "first_seen": "2026-12-18T20:31:40+00:00",
+      "game_name": "",
+      "slug": "jon-scheyer",
+      "confidence": 0.99,
+      "reason": "Basketball coach",
+      "traffic": "2000+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "genevieve bujold": {
+      "status": "rejected",
+      "first_seen": "2026-12-18T20:31:40+00:00",
+      "game_name": "",
+      "slug": "genevieve-bujold",
+      "confidence": 0.99,
+      "reason": "Actress obituary",
+      "traffic": "1000+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "lecce vs inter": {
+      "status": "rejected",
+      "first_seen": "2026-12-18T20:31:40+00:00",
+      "game_name": "",
+      "slug": "lecce-vs-inter",
+      "confidence": 0.99,
+      "reason": "Football match",
+      "traffic": "5000+",
+      "sources": [
+        "daily:US",
+        "daily:CA",
+        "daily:AU"
+      ]
+    },
+    "fallon sherrock partner": {
+      "status": "rejected",
+      "first_seen": "2026-12-18T20:31:40+00:00",
+      "game_name": "",
+      "slug": "fallon-sherrock-partner",
+      "confidence": 0.99,
+      "reason": "Darts player personal life",
+      "traffic": "200+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "rosenborg fc": {
+      "status": "rejected",
+      "first_seen": "2026-12-18T20:31:40+00:00",
+      "game_name": "",
+      "slug": "rosenborg-fc",
+      "confidence": 0.99,
+      "reason": "Football club",
+      "traffic": "200+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "tom cleverley": {
+      "status": "rejected",
+      "first_seen": "2026-12-18T20:31:40+00:00",
+      "game_name": "",
+      "slug": "tom-cleverley",
+      "confidence": 0.99,
+      "reason": "Football manager",
+      "traffic": "200+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "uniphyllin 200 mg recall": {
+      "status": "rejected",
+      "first_seen": "2026-12-18T20:31:40+00:00",
+      "game_name": "",
+      "slug": "uniphyllin-200-mg-recall",
+      "confidence": 0.99,
+      "reason": "Medication recall",
+      "traffic": "100+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "funeral": {
+      "status": "rejected",
+      "first_seen": "2026-12-18T20:31:40+00:00",
+      "game_name": "",
+      "slug": "funeral",
+      "confidence": 0.99,
+      "reason": "Generic news term",
+      "traffic": "1000+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "marcus wareing": {
+      "status": "rejected",
+      "first_seen": "2026-12-18T20:31:40+00:00",
+      "game_name": "",
+      "slug": "marcus-wareing",
+      "confidence": 0.99,
+      "reason": "Celebrity chef",
+      "traffic": "200+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "christmas number 1": {
+      "status": "rejected",
+      "first_seen": "2026-12-18T20:31:40+00:00",
+      "game_name": "",
+      "slug": "christmas-number-1",
+      "confidence": 0.99,
+      "reason": "Music chart",
+      "traffic": "5000+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "proxies netflix": {
+      "status": "rejected",
+      "first_seen": "2026-12-18T20:31:40+00:00",
+      "game_name": "",
+      "slug": "proxies-netflix",
+      "confidence": 0.95,
+      "reason": "Netflix TV series",
+      "traffic": "100+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "enrique iglesias": {
+      "status": "rejected",
+      "first_seen": "2026-12-18T20:31:40+00:00",
+      "game_name": "",
+      "slug": "enrique-iglesias",
+      "confidence": 0.99,
+      "reason": "Singer",
+      "traffic": "200+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "david mitchell": {
+      "status": "rejected",
+      "first_seen": "2026-12-18T20:31:40+00:00",
+      "game_name": "",
+      "slug": "david-mitchell",
+      "confidence": 0.99,
+      "reason": "Comedian",
+      "traffic": "200+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "hayden panettiere": {
+      "status": "rejected",
+      "first_seen": "2026-12-18T20:31:40+00:00",
+      "game_name": "",
+      "slug": "hayden-panettiere",
+      "confidence": 0.99,
+      "reason": "Actress news",
+      "traffic": "100+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "astartes 2": {
+      "status": "rejected",
+      "first_seen": "2026-12-18T20:31:40+00:00",
+      "game_name": "",
+      "slug": "astartes-2",
+      "confidence": 0.95,
+      "reason": "Warhammer animated series, not a game",
+      "traffic": "100+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "thomas castellanos": {
+      "status": "rejected",
+      "first_seen": "2026-12-18T20:31:40+00:00",
+      "game_name": "",
+      "slug": "thomas-castellanos",
+      "confidence": 0.99,
+      "reason": "College football player",
+      "traffic": "200+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "world juniors": {
+      "status": "rejected",
+      "first_seen": "2026-12-18T20:31:40+00:00",
+      "game_name": "",
+      "slug": "world-juniors",
+      "confidence": 0.99,
+      "reason": "Hockey tournament",
+      "traffic": "100+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "lecce – inter": {
+      "status": "rejected",
+      "first_seen": "2026-12-18T20:31:40+00:00",
+      "game_name": "",
+      "slug": "lecce-inter",
+      "confidence": 0.99,
+      "reason": "Football match",
+      "traffic": "200+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "world juniors schedule": {
+      "status": "rejected",
+      "first_seen": "2026-12-18T20:31:40+00:00",
+      "game_name": "",
+      "slug": "world-juniors-schedule",
+      "confidence": 0.99,
+      "reason": "Hockey tournament schedule",
+      "traffic": "100+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "cincinnati vs alabama": {
+      "status": "rejected",
+      "first_seen": "2026-12-18T20:31:40+00:00",
+      "game_name": "",
+      "slug": "cincinnati-vs-alabama",
+      "confidence": 0.99,
+      "reason": "College football bowl game",
+      "traffic": "500+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "serie a": {
+      "status": "rejected",
+      "first_seen": "2026-12-18T20:31:40+00:00",
+      "game_name": "",
+      "slug": "serie-a",
+      "confidence": 0.99,
+      "reason": "Football league",
+      "traffic": "500+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "hacker": {
+      "status": "rejected",
+      "first_seen": "2026-12-18T20:31:40+00:00",
+      "game_name": "",
+      "slug": "hacker",
+      "confidence": 0.95,
+      "reason": "Generic cybersecurity term",
+      "traffic": "200+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "gold coast weather": {
+      "status": "rejected",
+      "first_seen": "2026-12-18T20:31:40+00:00",
+      "game_name": "",
+      "slug": "gold-coast-weather",
+      "confidence": 0.99,
+      "reason": "Weather",
+      "traffic": "500+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "michael neser": {
+      "status": "rejected",
+      "first_seen": "2026-12-18T20:31:40+00:00",
+      "game_name": "",
+      "slug": "michael-neser",
+      "confidence": 0.99,
+      "reason": "Cricketer",
+      "traffic": "100+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "frosinone vs lazio": {
+      "status": "rejected",
+      "first_seen": "2026-12-18T20:31:40+00:00",
+      "game_name": "",
+      "slug": "frosinone-vs-lazio",
+      "confidence": 0.99,
+      "reason": "Football match",
+      "traffic": "200+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "bayern vs werder": {
+      "status": "rejected",
+      "first_seen": "2026-12-18T20:31:40+00:00",
+      "game_name": "",
+      "slug": "bayern-vs-werder",
+      "confidence": 0.99,
+      "reason": "Football match",
+      "traffic": "500+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "adrian sutil": {
+      "status": "rejected",
+      "first_seen": "2026-12-18T20:31:40+00:00",
+      "game_name": "",
+      "slug": "adrian-sutil",
+      "confidence": 0.99,
+      "reason": "Former F1 driver news",
+      "traffic": "500+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "army game": {
+      "status": "rejected",
+      "first_seen": "2026-12-18T20:31:40+00:00",
+      "game_name": "",
+      "slug": "army-game",
+      "confidence": 0.95,
+      "reason": "Army-Navy college football game",
+      "traffic": "+190%",
+      "sources": [
+        "rising:game"
+      ]
+    },
+    "alan wake 2 steam": {
+      "status": "rejected",
+      "first_seen": "2026-12-18T20:31:40+00:00",
+      "game_name": "",
+      "slug": "alan-wake-2-steam",
+      "confidence": 0.9,
+      "reason": "Big AAA game, evergreen, no new release",
+      "traffic": "+50%",
+      "sources": [
+        "rising:steam"
+      ]
+    },
+    "1001 games": {
+      "status": "rejected",
+      "first_seen": "2026-12-18T20:31:40+00:00",
+      "game_name": "",
+      "slug": "1001-games",
+      "confidence": 0.95,
+      "reason": "Generic games phrase",
+      "traffic": "+140%",
+      "sources": [
+        "rising:io games"
+      ]
+    },
+    "granny": {
+      "status": "rejected",
+      "first_seen": "2026-12-18T20:31:40+00:00",
+      "game_name": "",
+      "slug": "granny",
+      "confidence": 0.7,
+      "reason": "Ambiguous generic term; evergreen mobile game with no new viral release",
+      "traffic": "+70%",
+      "sources": [
+        "rising:io games"
+      ]
     }
   },
   "domains": {
