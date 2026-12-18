@@ -39714,6 +39714,451 @@
         "dedicated": 0,
         "oldest_days": 419
       }
+    },
+    "green card social media requirement": {
+      "status": "rejected",
+      "first_seen": "2026-12-18T05:20:18+00:00",
+      "game_name": "",
+      "slug": "green-card-social-media-requirement",
+      "confidence": 0.99,
+      "reason": "Immigration policy news, not a game.",
+      "traffic": "200+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "rich eisen": {
+      "status": "rejected",
+      "first_seen": "2026-12-18T05:20:18+00:00",
+      "game_name": "",
+      "slug": "rich-eisen",
+      "confidence": 0.99,
+      "reason": "Sports broadcaster, not a game.",
+      "traffic": "200+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "viola davis": {
+      "status": "rejected",
+      "first_seen": "2026-12-18T05:20:18+00:00",
+      "game_name": "",
+      "slug": "viola-davis",
+      "confidence": 0.99,
+      "reason": "Celebrity, not a game.",
+      "traffic": "1000+",
+      "sources": [
+        "daily:US",
+        "daily:CA"
+      ]
+    },
+    "simu liu": {
+      "status": "rejected",
+      "first_seen": "2026-12-18T05:20:18+00:00",
+      "game_name": "",
+      "slug": "simu-liu",
+      "confidence": 0.99,
+      "reason": "Actor, not a game.",
+      "traffic": "1000+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "anderson cooper": {
+      "status": "rejected",
+      "first_seen": "2026-12-18T05:20:18+00:00",
+      "game_name": "",
+      "slug": "anderson-cooper",
+      "confidence": 0.99,
+      "reason": "TV host, not a game.",
+      "traffic": "200+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "indio falconer downey": {
+      "status": "rejected",
+      "first_seen": "2026-12-18T05:20:18+00:00",
+      "game_name": "",
+      "slug": "indio-falconer-downey",
+      "confidence": 0.99,
+      "reason": "Celebrity family news, not a game.",
+      "traffic": "200+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "h3 podcast": {
+      "status": "rejected",
+      "first_seen": "2026-12-18T05:20:18+00:00",
+      "game_name": "",
+      "slug": "h3-podcast",
+      "confidence": 0.99,
+      "reason": "Podcast, not a game.",
+      "traffic": "500+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "nz vs aus": {
+      "status": "rejected",
+      "first_seen": "2026-12-18T05:20:18+00:00",
+      "game_name": "",
+      "slug": "nz-vs-aus",
+      "confidence": 0.99,
+      "reason": "Cricket match, not a game.",
+      "traffic": "100+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "betfair": {
+      "status": "rejected",
+      "first_seen": "2026-12-18T05:20:18+00:00",
+      "game_name": "",
+      "slug": "betfair",
+      "confidence": 0.99,
+      "reason": "Betting platform, not a game.",
+      "traffic": "100+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "marvel avengers doomsday": {
+      "status": "rejected",
+      "first_seen": "2026-12-18T05:20:18+00:00",
+      "game_name": "",
+      "slug": "marvel-avengers-doomsday",
+      "confidence": 0.99,
+      "reason": "Movie release, not a game.",
+      "traffic": "1000+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "nuggets vs hawks": {
+      "status": "rejected",
+      "first_seen": "2026-12-18T05:20:18+00:00",
+      "game_name": "",
+      "slug": "nuggets-vs-hawks",
+      "confidence": 0.99,
+      "reason": "NBA match, not a game.",
+      "traffic": "200+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "chris hemsworth": {
+      "status": "rejected",
+      "first_seen": "2026-12-18T05:20:18+00:00",
+      "game_name": "",
+      "slug": "chris-hemsworth",
+      "confidence": 0.99,
+      "reason": "Actor, not a game.",
+      "traffic": "100+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "anthropic": {
+      "status": "rejected",
+      "first_seen": "2026-12-18T05:20:18+00:00",
+      "game_name": "",
+      "slug": "anthropic",
+      "confidence": 0.99,
+      "reason": "AI company news, not a game.",
+      "traffic": "200+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "cooper flagg": {
+      "status": "rejected",
+      "first_seen": "2026-12-18T05:20:18+00:00",
+      "game_name": "",
+      "slug": "cooper-flagg",
+      "confidence": 0.99,
+      "reason": "Basketball player, not a game.",
+      "traffic": "200+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "football carabao cup draw": {
+      "status": "rejected",
+      "first_seen": "2026-12-18T05:20:18+00:00",
+      "game_name": "",
+      "slug": "football-carabao-cup-draw",
+      "confidence": 0.99,
+      "reason": "Football competition news, not a game.",
+      "traffic": "10000+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "fantastic four": {
+      "status": "rejected",
+      "first_seen": "2026-12-18T05:20:18+00:00",
+      "game_name": "",
+      "slug": "fantastic-four",
+      "confidence": 0.98,
+      "reason": "Movie/comic franchise, not a new game.",
+      "traffic": "200+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "quentin johnston": {
+      "status": "rejected",
+      "first_seen": "2026-12-18T05:20:18+00:00",
+      "game_name": "",
+      "slug": "quentin-johnston",
+      "confidence": 0.99,
+      "reason": "NFL player, not a game.",
+      "traffic": "100+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "trevon brazile": {
+      "status": "rejected",
+      "first_seen": "2026-12-18T05:20:18+00:00",
+      "game_name": "",
+      "slug": "trevon-brazile",
+      "confidence": 0.99,
+      "reason": "Basketball player, not a game.",
+      "traffic": "100+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "jessica biel": {
+      "status": "rejected",
+      "first_seen": "2026-12-18T05:20:18+00:00",
+      "game_name": "",
+      "slug": "jessica-biel",
+      "confidence": 0.99,
+      "reason": "Celebrity, not a game.",
+      "traffic": "200+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "nepal vs namibia": {
+      "status": "rejected",
+      "first_seen": "2026-12-18T05:20:18+00:00",
+      "game_name": "",
+      "slug": "nepal-vs-namibia",
+      "confidence": 0.99,
+      "reason": "Cricket match, not a game.",
+      "traffic": "200+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "andrew mahn": {
+      "status": "rejected",
+      "first_seen": "2026-12-18T05:20:18+00:00",
+      "game_name": "",
+      "slug": "andrew-mahn",
+      "confidence": 0.99,
+      "reason": "News fugitive story, not a game.",
+      "traffic": "200+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "evan bouchard": {
+      "status": "rejected",
+      "first_seen": "2026-12-18T05:20:18+00:00",
+      "game_name": "",
+      "slug": "evan-bouchard",
+      "confidence": 0.99,
+      "reason": "Hockey player, not a game.",
+      "traffic": "200+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "au-w vs sl-w": {
+      "status": "rejected",
+      "first_seen": "2026-12-18T05:20:18+00:00",
+      "game_name": "",
+      "slug": "au-w-vs-sl-w",
+      "confidence": 0.99,
+      "reason": "Women's cricket match, not a game.",
+      "traffic": "1000+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "nrl takeover embattled tigers club": {
+      "status": "rejected",
+      "first_seen": "2026-12-18T05:20:18+00:00",
+      "game_name": "",
+      "slug": "nrl-takeover-embattled-tigers-club",
+      "confidence": 0.99,
+      "reason": "Rugby league club news, not a game.",
+      "traffic": "500+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "luke favaloro london": {
+      "status": "rejected",
+      "first_seen": "2026-12-18T05:20:18+00:00",
+      "game_name": "",
+      "slug": "luke-favaloro-london",
+      "confidence": 0.99,
+      "reason": "News/inquest story, not a game.",
+      "traffic": "1000+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "conscription": {
+      "status": "rejected",
+      "first_seen": "2026-12-18T05:20:18+00:00",
+      "game_name": "",
+      "slug": "conscription",
+      "confidence": 0.99,
+      "reason": "Military policy news, not a game.",
+      "traffic": "100+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "roblox replay": {
+      "status": "rejected",
+      "first_seen": "2026-12-18T05:20:18+00:00",
+      "game_name": "",
+      "slug": "roblox-replay",
+      "confidence": 0.8,
+      "reason": "Roblox trends report, not a specific game.",
+      "traffic": "100+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "liam paro": {
+      "status": "rejected",
+      "first_seen": "2026-12-18T05:20:18+00:00",
+      "game_name": "",
+      "slug": "liam-paro",
+      "confidence": 0.99,
+      "reason": "Boxer, not a game.",
+      "traffic": "100+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "ashleigh barty": {
+      "status": "rejected",
+      "first_seen": "2026-12-18T05:20:18+00:00",
+      "game_name": "",
+      "slug": "ashleigh-barty",
+      "confidence": 0.99,
+      "reason": "Tennis player, not a game.",
+      "traffic": "100+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "archie roberts": {
+      "status": "rejected",
+      "first_seen": "2026-12-18T05:20:18+00:00",
+      "game_name": "",
+      "slug": "archie-roberts",
+      "confidence": 0.99,
+      "reason": "Athlete, not a game.",
+      "traffic": "200+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "playstation game ending 2027": {
+      "status": "rejected",
+      "first_seen": "2026-12-18T05:20:18+00:00",
+      "game_name": "",
+      "slug": "playstation-game-ending-2027",
+      "confidence": 0.85,
+      "reason": "Generic/ambiguous query, no specific game identified.",
+      "traffic": "+10950%",
+      "sources": [
+        "rising:game"
+      ]
+    },
+    "new game from bioshock devs": {
+      "status": "rejected",
+      "first_seen": "2026-12-18T05:20:18+00:00",
+      "game_name": "",
+      "slug": "new-game-from-bioshock-devs",
+      "confidence": 0.75,
+      "reason": "Generic developer-based query, not a specific named game.",
+      "traffic": "+7500%",
+      "sources": [
+        "rising:new game"
+      ]
+    },
+    "new lord of the rings game": {
+      "status": "rejected",
+      "first_seen": "2026-12-18T05:20:18+00:00",
+      "game_name": "",
+      "slug": "new-lord-of-the-rings-game",
+      "confidence": 0.9,
+      "reason": "Generic big-franchise query, not a specific new game.",
+      "traffic": "+130%",
+      "sources": [
+        "rising:new game"
+      ]
+    },
+    "new xbox game pass games": {
+      "status": "rejected",
+      "first_seen": "2026-12-18T05:20:18+00:00",
+      "game_name": "",
+      "slug": "new-xbox-game-pass-games",
+      "confidence": 0.98,
+      "reason": "Generic subscription catalog query.",
+      "traffic": "+110%",
+      "sources": [
+        "rising:new game"
+      ]
+    },
+    "new ufc game": {
+      "status": "rejected",
+      "first_seen": "2026-12-18T05:20:18+00:00",
+      "game_name": "",
+      "slug": "new-ufc-game",
+      "confidence": 0.9,
+      "reason": "Generic big-franchise query.",
+      "traffic": "+100%",
+      "sources": [
+        "rising:new game"
+      ]
+    },
+    "new guitar hero game 2026": {
+      "status": "rejected",
+      "first_seen": "2026-12-18T05:20:18+00:00",
+      "game_name": "",
+      "slug": "new-guitar-hero-game-2026",
+      "confidence": 0.9,
+      "reason": "Generic franchise query, no specific game.",
+      "traffic": "+90%",
+      "sources": [
+        "rising:new game"
+      ]
+    },
+    "steam 2013 free game": {
+      "status": "rejected",
+      "first_seen": "2026-12-18T05:20:18+00:00",
+      "game_name": "",
+      "slug": "steam-2013-free-game",
+      "confidence": 0.85,
+      "reason": "Ambiguous generic query, no specific game identified.",
+      "traffic": "+7700%",
+      "sources": [
+        "rising:steam"
+      ]
     }
   },
   "domains": {
