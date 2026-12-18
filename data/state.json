@@ -40159,6 +40159,463 @@
       "sources": [
         "rising:steam"
       ]
+    },
+    "richard allen": {
+      "status": "rejected",
+      "first_seen": "2026-12-18T15:00:34+00:00",
+      "game_name": "",
+      "slug": "richard-allen",
+      "confidence": 0.97,
+      "reason": "Delphi murders case news, not a game",
+      "traffic": "1000+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "nick cannon": {
+      "status": "rejected",
+      "first_seen": "2026-12-18T15:00:34+00:00",
+      "game_name": "",
+      "slug": "nick-cannon",
+      "confidence": 0.98,
+      "reason": "Celebrity news",
+      "traffic": "500+",
+      "sources": [
+        "daily:US",
+        "daily:CA"
+      ]
+    },
+    "marlo thomas moves after phil donahue": {
+      "status": "rejected",
+      "first_seen": "2026-12-18T15:00:34+00:00",
+      "game_name": "",
+      "slug": "marlo-thomas-moves-after-phil-donahue",
+      "confidence": 0.98,
+      "reason": "Celebrity/entertainment news",
+      "traffic": "500+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "apple settlement claim": {
+      "status": "rejected",
+      "first_seen": "2026-12-18T15:00:34+00:00",
+      "game_name": "",
+      "slug": "apple-settlement-claim",
+      "confidence": 0.98,
+      "reason": "Legal settlement/consumer claims",
+      "traffic": "500+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "japan earthquake": {
+      "status": "rejected",
+      "first_seen": "2026-12-18T15:00:34+00:00",
+      "game_name": "",
+      "slug": "japan-earthquake",
+      "confidence": 0.99,
+      "reason": "Natural disaster news",
+      "traffic": "2000+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "the handmaid's tale": {
+      "status": "rejected",
+      "first_seen": "2026-12-18T15:00:34+00:00",
+      "game_name": "",
+      "slug": "the-handmaid-s-tale",
+      "confidence": 0.97,
+      "reason": "TV series",
+      "traffic": "500+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "world chess": {
+      "status": "rejected",
+      "first_seen": "2026-12-18T15:00:34+00:00",
+      "game_name": "",
+      "slug": "world-chess",
+      "confidence": 0.9,
+      "reason": "Chess betting/partnership business news, not a specific game",
+      "traffic": "500+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "xbox free play days": {
+      "status": "rejected",
+      "first_seen": "2026-12-18T15:00:34+00:00",
+      "game_name": "",
+      "slug": "xbox-free-play-days",
+      "confidence": 0.9,
+      "reason": "Generic Xbox promo event, not one specific game",
+      "traffic": "200+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "sex pistols": {
+      "status": "rejected",
+      "first_seen": "2026-12-18T15:00:34+00:00",
+      "game_name": "",
+      "slug": "sex-pistols",
+      "confidence": 0.98,
+      "reason": "Band/tour news",
+      "traffic": "100+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "old firm": {
+      "status": "rejected",
+      "first_seen": "2026-12-18T15:00:34+00:00",
+      "game_name": "",
+      "slug": "old-firm",
+      "confidence": 0.96,
+      "reason": "Scottish football derby",
+      "traffic": "100+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "man city premier league appeal": {
+      "status": "rejected",
+      "first_seen": "2026-12-18T15:00:34+00:00",
+      "game_name": "",
+      "slug": "man-city-premier-league-appeal",
+      "confidence": 0.96,
+      "reason": "Football news",
+      "traffic": "1000+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "cher": {
+      "status": "rejected",
+      "first_seen": "2026-12-18T15:00:34+00:00",
+      "game_name": "",
+      "slug": "cher",
+      "confidence": 0.98,
+      "reason": "Musician/festival news",
+      "traffic": "200+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "nocturne episode 9": {
+      "status": "rejected",
+      "first_seen": "2026-12-18T15:00:34+00:00",
+      "game_name": "",
+      "slug": "nocturne-episode-9",
+      "confidence": 0.97,
+      "reason": "TV episode",
+      "traffic": "100+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "tom shaw": {
+      "status": "rejected",
+      "first_seen": "2026-12-18T15:00:34+00:00",
+      "game_name": "",
+      "slug": "tom-shaw",
+      "confidence": 0.95,
+      "reason": "Football coach appointment",
+      "traffic": "200+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "explosive": {
+      "status": "rejected",
+      "first_seen": "2026-12-18T15:00:34+00:00",
+      "game_name": "",
+      "slug": "explosive",
+      "confidence": 0.95,
+      "reason": "Crime/security news, generic word",
+      "traffic": "200+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "blackberry stock": {
+      "status": "rejected",
+      "first_seen": "2026-12-18T15:00:34+00:00",
+      "game_name": "",
+      "slug": "blackberry-stock",
+      "confidence": 0.98,
+      "reason": "Stock/earnings news",
+      "traffic": "200+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "games": {
+      "status": "rejected",
+      "first_seen": "2026-12-18T15:00:34+00:00",
+      "game_name": "",
+      "slug": "games",
+      "confidence": 0.97,
+      "reason": "Generic word; hockey game previews",
+      "traffic": "1000+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "tubi": {
+      "status": "rejected",
+      "first_seen": "2026-12-18T15:00:34+00:00",
+      "game_name": "",
+      "slug": "tubi",
+      "confidence": 0.96,
+      "reason": "Streaming service",
+      "traffic": "200+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "vpn": {
+      "status": "rejected",
+      "first_seen": "2026-12-18T15:00:34+00:00",
+      "game_name": "",
+      "slug": "vpn",
+      "confidence": 0.98,
+      "reason": "Tech/policy topic",
+      "traffic": "100+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "russie otan": {
+      "status": "rejected",
+      "first_seen": "2026-12-18T15:00:34+00:00",
+      "game_name": "",
+      "slug": "russie-otan",
+      "confidence": 0.97,
+      "reason": "Geopolitics news",
+      "traffic": "100+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "hau hoang": {
+      "status": "rejected",
+      "first_seen": "2026-12-18T15:00:34+00:00",
+      "game_name": "",
+      "slug": "hau-hoang",
+      "confidence": 0.97,
+      "reason": "Person obituary news",
+      "traffic": "200+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "japan": {
+      "status": "rejected",
+      "first_seen": "2026-12-18T15:00:34+00:00",
+      "game_name": "",
+      "slug": "japan",
+      "confidence": 0.98,
+      "reason": "Earthquake news",
+      "traffic": "100+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "le journal de montréal": {
+      "status": "rejected",
+      "first_seen": "2026-12-18T15:00:34+00:00",
+      "game_name": "",
+      "slug": "le-journal-de-montreal",
+      "confidence": 0.98,
+      "reason": "News outlet",
+      "traffic": "500+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "new hampshire": {
+      "status": "rejected",
+      "first_seen": "2026-12-18T15:00:34+00:00",
+      "game_name": "",
+      "slug": "new-hampshire",
+      "confidence": 0.97,
+      "reason": "Manhunt/place news",
+      "traffic": "1000+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "john leguizamo interview": {
+      "status": "rejected",
+      "first_seen": "2026-12-18T15:00:34+00:00",
+      "game_name": "",
+      "slug": "john-leguizamo-interview",
+      "confidence": 0.98,
+      "reason": "Actor interview",
+      "traffic": "2000+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "liberal mp": {
+      "status": "rejected",
+      "first_seen": "2026-12-18T15:00:34+00:00",
+      "game_name": "",
+      "slug": "liberal-mp",
+      "confidence": 0.97,
+      "reason": "Political news",
+      "traffic": "2000+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "f1 news": {
+      "status": "rejected",
+      "first_seen": "2026-12-18T15:00:34+00:00",
+      "game_name": "",
+      "slug": "f1-news",
+      "confidence": 0.96,
+      "reason": "Motorsport news",
+      "traffic": "200+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "chris evans": {
+      "status": "rejected",
+      "first_seen": "2026-12-18T15:00:34+00:00",
+      "game_name": "",
+      "slug": "chris-evans",
+      "confidence": 0.98,
+      "reason": "Actor news",
+      "traffic": "100+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "marco jansen": {
+      "status": "rejected",
+      "first_seen": "2026-12-18T15:00:34+00:00",
+      "game_name": "",
+      "slug": "marco-jansen",
+      "confidence": 0.95,
+      "reason": "Cricket news",
+      "traffic": "100+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "one championship": {
+      "status": "rejected",
+      "first_seen": "2026-12-18T15:00:34+00:00",
+      "game_name": "",
+      "slug": "one-championship",
+      "confidence": 0.95,
+      "reason": "MMA promotion, not a game",
+      "traffic": "100+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "sonny baker": {
+      "status": "rejected",
+      "first_seen": "2026-12-18T15:00:34+00:00",
+      "game_name": "",
+      "slug": "sonny-baker",
+      "confidence": 0.94,
+      "reason": "Cricket transfer news",
+      "traffic": "500+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "swimming australia olympic swimmers feud": {
+      "status": "rejected",
+      "first_seen": "2026-12-18T15:00:34+00:00",
+      "game_name": "",
+      "slug": "swimming-australia-olympic-swimmers-feud",
+      "confidence": 0.97,
+      "reason": "Sports feud news",
+      "traffic": "500+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "uzzle game": {
+      "status": "rejected",
+      "first_seen": "2026-12-18T15:00:34+00:00",
+      "game_name": "",
+      "slug": "uzzle-game",
+      "confidence": 0.7,
+      "reason": "Likely typo for generic 'puzzle game'; no specific verifiable new title",
+      "traffic": "+40%",
+      "sources": [
+        "rising:game"
+      ]
+    },
+    "bioshock 2 new game plus": {
+      "status": "rejected",
+      "first_seen": "2026-12-18T15:00:34+00:00",
+      "game_name": "BioShock 2 (New Game Plus mode)",
+      "slug": "bioshock-2-new-game-plus",
+      "confidence": 0.55,
+      "reason": "Specific newly added New Game Plus mode search for a single game",
+      "traffic": "+600%",
+      "sources": [
+        "rising:new game"
+      ]
+    },
+    "stage tour ps5": {
+      "status": "rejected",
+      "first_seen": "2026-12-18T15:00:34+00:00",
+      "game_name": "",
+      "slug": "stage-tour-ps5",
+      "confidence": 0.45,
+      "reason": "Unclear what it refers to; not verifiable as a specific game",
+      "traffic": "+110%",
+      "sources": [
+        "rising:new game"
+      ]
+    },
+    "dollar general roblox gift card deal": {
+      "status": "rejected",
+      "first_seen": "2026-12-18T15:00:34+00:00",
+      "game_name": "",
+      "slug": "dollar-general-roblox-gift-card-deal",
+      "confidence": 0.9,
+      "reason": "Retail gift card promo, not a game",
+      "traffic": "+6150%",
+      "sources": [
+        "rising:roblox"
+      ]
+    },
+    "winter steam sale": {
+      "status": "rejected",
+      "first_seen": "2026-12-18T15:00:34+00:00",
+      "game_name": "",
+      "slug": "winter-steam-sale",
+      "confidence": 0.95,
+      "reason": "Storewide sale event, not a game",
+      "traffic": "+110%",
+      "sources": [
+        "rising:steam"
+      ]
+    },
+    "worm io": {
+      "status": "rejected",
+      "first_seen": "2026-12-18T15:00:34+00:00",
+      "game_name": "Worm.io",
+      "slug": "worm-io",
+      "confidence": 0.45,
+      "reason": "Small web .io worm game search; could be generic io worm games",
+      "traffic": "+60%",
+      "sources": [
+        "rising:io games"
+      ]
     }
   },
   "domains": {
