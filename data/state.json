@@ -41050,6 +41050,529 @@
       "sources": [
         "rising:io games"
       ]
+    },
+    "matt weiner": {
+      "status": "rejected",
+      "first_seen": "2026-12-19T05:09:18+00:00",
+      "game_name": "",
+      "slug": "matt-weiner",
+      "confidence": 0.98,
+      "reason": "TV showrunner, not a game",
+      "traffic": "200+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "ryan gauld": {
+      "status": "rejected",
+      "first_seen": "2026-12-19T05:09:18+00:00",
+      "game_name": "",
+      "slug": "ryan-gauld",
+      "confidence": 0.99,
+      "reason": "Soccer player",
+      "traffic": "200+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "johnny manziel": {
+      "status": "rejected",
+      "first_seen": "2026-12-19T05:09:18+00:00",
+      "game_name": "",
+      "slug": "johnny-manziel",
+      "confidence": 0.99,
+      "reason": "Former NFL player",
+      "traffic": "200+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "the middle": {
+      "status": "rejected",
+      "first_seen": "2026-12-19T05:09:18+00:00",
+      "game_name": "",
+      "slug": "the-middle",
+      "confidence": 0.98,
+      "reason": "Song/music term",
+      "traffic": "200+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "boise state vs texas": {
+      "status": "rejected",
+      "first_seen": "2026-12-19T05:09:18+00:00",
+      "game_name": "",
+      "slug": "boise-state-vs-texas",
+      "confidence": 0.99,
+      "reason": "College football matchup",
+      "traffic": "200+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "did sentry die in doomsday": {
+      "status": "rejected",
+      "first_seen": "2026-12-19T05:09:18+00:00",
+      "game_name": "",
+      "slug": "did-sentry-die-in-doomsday",
+      "confidence": 0.99,
+      "reason": "Movie plot query",
+      "traffic": "1000+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "tennessee vs iowa": {
+      "status": "rejected",
+      "first_seen": "2026-12-19T05:09:18+00:00",
+      "game_name": "",
+      "slug": "tennessee-vs-iowa",
+      "confidence": 0.99,
+      "reason": "College football matchup",
+      "traffic": "2000+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "deadpool and wolverine": {
+      "status": "rejected",
+      "first_seen": "2026-12-19T05:09:18+00:00",
+      "game_name": "",
+      "slug": "deadpool-and-wolverine",
+      "confidence": 0.99,
+      "reason": "Movie franchise",
+      "traffic": "500+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "google ai": {
+      "status": "rejected",
+      "first_seen": "2026-12-19T05:09:18+00:00",
+      "game_name": "",
+      "slug": "google-ai",
+      "confidence": 0.99,
+      "reason": "Tech/AI news",
+      "traffic": "500+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "heat vs clippers": {
+      "status": "rejected",
+      "first_seen": "2026-12-19T05:09:18+00:00",
+      "game_name": "",
+      "slug": "heat-vs-clippers",
+      "confidence": 0.99,
+      "reason": "NBA matchup",
+      "traffic": "100+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "college football": {
+      "status": "rejected",
+      "first_seen": "2026-12-19T05:09:18+00:00",
+      "game_name": "",
+      "slug": "college-football",
+      "confidence": 0.99,
+      "reason": "Generic sport term",
+      "traffic": "100+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "monkey": {
+      "status": "rejected",
+      "first_seen": "2026-12-19T05:09:18+00:00",
+      "game_name": "",
+      "slug": "monkey",
+      "confidence": 0.95,
+      "reason": "Generic animal/news term",
+      "traffic": "100+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "travis head": {
+      "status": "rejected",
+      "first_seen": "2026-12-19T05:09:18+00:00",
+      "game_name": "",
+      "slug": "travis-head",
+      "confidence": 0.99,
+      "reason": "Cricketer",
+      "traffic": "200+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "mls": {
+      "status": "rejected",
+      "first_seen": "2026-12-19T05:09:18+00:00",
+      "game_name": "",
+      "slug": "mls",
+      "confidence": 0.98,
+      "reason": "Soccer league",
+      "traffic": "200+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "state pension": {
+      "status": "rejected",
+      "first_seen": "2026-12-19T05:09:18+00:00",
+      "game_name": "",
+      "slug": "state-pension",
+      "confidence": 0.99,
+      "reason": "Finance/news term",
+      "traffic": "1000+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "spurs vs bulls": {
+      "status": "rejected",
+      "first_seen": "2026-12-19T05:09:18+00:00",
+      "game_name": "",
+      "slug": "spurs-vs-bulls",
+      "confidence": 0.99,
+      "reason": "NBA matchup",
+      "traffic": "500+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "marvel movies": {
+      "status": "rejected",
+      "first_seen": "2026-12-19T05:09:18+00:00",
+      "game_name": "",
+      "slug": "marvel-movies",
+      "confidence": 0.99,
+      "reason": "Movie franchise",
+      "traffic": "100+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "post credits scene avengers doomsday": {
+      "status": "rejected",
+      "first_seen": "2026-12-19T05:09:18+00:00",
+      "game_name": "",
+      "slug": "post-credits-scene-avengers-doomsday",
+      "confidence": 0.99,
+      "reason": "Movie query",
+      "traffic": "1000+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "t. j. hughes": {
+      "status": "rejected",
+      "first_seen": "2026-12-19T05:09:18+00:00",
+      "game_name": "",
+      "slug": "t-j-hughes",
+      "confidence": 0.97,
+      "reason": "Hockey player",
+      "traffic": "100+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "vancouver": {
+      "status": "rejected",
+      "first_seen": "2026-12-19T05:09:18+00:00",
+      "game_name": "",
+      "slug": "vancouver",
+      "confidence": 0.98,
+      "reason": "City/news term",
+      "traffic": "200+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "jeevan badwal": {
+      "status": "rejected",
+      "first_seen": "2026-12-19T05:09:18+00:00",
+      "game_name": "",
+      "slug": "jeevan-badwal",
+      "confidence": 0.98,
+      "reason": "Soccer player",
+      "traffic": "500+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "neel nanda": {
+      "status": "rejected",
+      "first_seen": "2026-12-19T05:09:18+00:00",
+      "game_name": "",
+      "slug": "neel-nanda",
+      "confidence": 0.98,
+      "reason": "AI researcher",
+      "traffic": "100+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "fabio sementilli": {
+      "status": "rejected",
+      "first_seen": "2026-12-19T05:09:18+00:00",
+      "game_name": "",
+      "slug": "fabio-sementilli",
+      "confidence": 0.98,
+      "reason": "Crime case",
+      "traffic": "100+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "mathías laborda": {
+      "status": "rejected",
+      "first_seen": "2026-12-19T05:09:18+00:00",
+      "game_name": "",
+      "slug": "mathias-laborda",
+      "confidence": 0.98,
+      "reason": "Soccer player",
+      "traffic": "500+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "lamelo ball": {
+      "status": "rejected",
+      "first_seen": "2026-12-19T05:09:18+00:00",
+      "game_name": "",
+      "slug": "lamelo-ball",
+      "confidence": 0.99,
+      "reason": "NBA player",
+      "traffic": "100+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "nick cannon net worth": {
+      "status": "rejected",
+      "first_seen": "2026-12-19T05:09:18+00:00",
+      "game_name": "",
+      "slug": "nick-cannon-net-worth",
+      "confidence": 0.99,
+      "reason": "Celebrity/finance query",
+      "traffic": "200+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "bitcoin": {
+      "status": "rejected",
+      "first_seen": "2026-12-19T05:09:18+00:00",
+      "game_name": "",
+      "slug": "bitcoin",
+      "confidence": 0.99,
+      "reason": "Cryptocurrency",
+      "traffic": "500+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "san antonio spurs vs chicago bulls match player stats": {
+      "status": "rejected",
+      "first_seen": "2026-12-19T05:09:18+00:00",
+      "game_name": "",
+      "slug": "san-antonio-spurs-vs-chicago-bulls-match-player-stats",
+      "confidence": 0.99,
+      "reason": "NBA stats query",
+      "traffic": "100+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "nba standings": {
+      "status": "rejected",
+      "first_seen": "2026-12-19T05:09:18+00:00",
+      "game_name": "",
+      "slug": "nba-standings",
+      "confidence": 0.99,
+      "reason": "Sports standings",
+      "traffic": "200+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "golf australia": {
+      "status": "rejected",
+      "first_seen": "2026-12-19T05:09:18+00:00",
+      "game_name": "",
+      "slug": "golf-australia",
+      "confidence": 0.97,
+      "reason": "Golf organization/news",
+      "traffic": "200+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "microsoft news": {
+      "status": "rejected",
+      "first_seen": "2026-12-19T05:09:18+00:00",
+      "game_name": "",
+      "slug": "microsoft-news",
+      "confidence": 0.99,
+      "reason": "Tech news",
+      "traffic": "200+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "luka dončić": {
+      "status": "rejected",
+      "first_seen": "2026-12-19T05:09:18+00:00",
+      "game_name": "",
+      "slug": "luka-doncic",
+      "confidence": 0.99,
+      "reason": "NBA player",
+      "traffic": "1000+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "wellington phoenix vs auckland fc": {
+      "status": "rejected",
+      "first_seen": "2026-12-19T05:09:18+00:00",
+      "game_name": "",
+      "slug": "wellington-phoenix-vs-auckland-fc",
+      "confidence": 0.99,
+      "reason": "Soccer matchup",
+      "traffic": "1000+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "mobile phone": {
+      "status": "rejected",
+      "first_seen": "2026-12-19T05:09:18+00:00",
+      "game_name": "",
+      "slug": "mobile-phone",
+      "confidence": 0.98,
+      "reason": "Generic device/news term",
+      "traffic": "500+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "game freak new game": {
+      "status": "rejected",
+      "first_seen": "2026-12-19T05:09:18+00:00",
+      "game_name": "",
+      "slug": "game-freak-new-game",
+      "confidence": 0.7,
+      "reason": "Vague developer/announcement query, not a specific game",
+      "traffic": "+180%",
+      "sources": [
+        "rising:new game"
+      ]
+    },
+    "roblox grimwilds codes": {
+      "status": "abandoned",
+      "first_seen": "2026-12-19T05:09:18+00:00",
+      "game_name": "Grimwilds",
+      "slug": "grimwilds",
+      "confidence": 0.62,
+      "reason": "谷歌前 10 已有 7 篇同游戏的攻略/资讯",
+      "traffic": "+16650%",
+      "sources": [
+        "rising:roblox"
+      ],
+      "news": [],
+      "age_days": 7,
+      "age_measured": true,
+      "competitors": {
+        "pages": 7,
+        "dedicated": 1,
+        "oldest_days": 3
+      }
+    },
+    "roblox wrapped 2026": {
+      "status": "rejected",
+      "first_seen": "2026-12-19T05:09:18+00:00",
+      "game_name": "",
+      "slug": "roblox-wrapped-2026",
+      "confidence": 0.9,
+      "reason": "Roblox yearly recap event, not a game",
+      "traffic": "+950%",
+      "sources": [
+        "rising:roblox"
+      ]
+    },
+    "roblox gift card sale dollar general": {
+      "status": "rejected",
+      "first_seen": "2026-12-19T05:09:18+00:00",
+      "game_name": "",
+      "slug": "roblox-gift-card-sale-dollar-general",
+      "confidence": 0.98,
+      "reason": "Gift card retail query",
+      "traffic": "+600%",
+      "sources": [
+        "rising:roblox"
+      ]
+    },
+    "roblox wrapped": {
+      "status": "rejected",
+      "first_seen": "2026-12-19T05:09:18+00:00",
+      "game_name": "",
+      "slug": "roblox-wrapped",
+      "confidence": 0.9,
+      "reason": "Roblox yearly recap event, not a game",
+      "traffic": "+500%",
+      "sources": [
+        "rising:roblox"
+      ]
+    },
+    "codes for build an ai roblox": {
+      "status": "rejected",
+      "first_seen": "2026-12-19T05:09:18+00:00",
+      "game_name": "Build an AI",
+      "slug": "build-an-ai",
+      "confidence": 0.52,
+      "reason": "Likely specific Roblox game codes query",
+      "traffic": "+70%",
+      "sources": [
+        "rising:roblox"
+      ]
+    },
+    "megabonk steam": {
+      "status": "live",
+      "first_seen": "2026-12-19T05:09:18+00:00",
+      "game_name": "Megabonk",
+      "slug": "megabonk",
+      "confidence": 0.62,
+      "reason": "Likely a specific Steam game search; platform included in query.",
+      "traffic": "+300%",
+      "sources": [
+        "rising:steam"
+      ],
+      "news": [],
+      "age_days": 1,
+      "age_measured": true,
+      "competitors": {
+        "pages": 2,
+        "dedicated": 0,
+        "oldest_days": null
+      },
+      "built_at": "2026-12-19T05:09:56+00:00",
+      "url": "https://megabonk.many.pw/",
+      "live_at": "2026-12-19T05:09:56+00:00"
+    },
+    "steam error code e20": {
+      "status": "rejected",
+      "first_seen": "2026-12-19T05:09:18+00:00",
+      "game_name": "",
+      "slug": "steam-error-code-e20",
+      "confidence": 0.98,
+      "reason": "Steam technical error query, not a game.",
+      "traffic": "+300%",
+      "sources": [
+        "rising:steam"
+      ]
     }
   },
   "domains": {

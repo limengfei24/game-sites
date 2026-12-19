@@ -1,0 +1,124 @@
+{
+  "slug": "megabonk",
+  "game_name": "Megabonk",
+  "keyword": "megabonk steam",
+  "created_at": "2026-12-19T05:09:56+00:00",
+  "links": [
+    {
+      "label": "Steam store",
+      "url": "https://store.steampowered.com/app/3405340/"
+    },
+    {
+      "label": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Megabonk"
+    }
+  ],
+  "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3405340/d06cb39a82a703e42541085fc61b42d80904b3f8/header.jpg?t=1797631950",
+  "videos": [
+    {
+      "id": "SEcqhlPrr8E",
+      "title": "Megabonk",
+      "channel": "MoistCr1TiKaL Gaming"
+    },
+    {
+      "id": "IJcHrYXZaTc",
+      "title": "I 100%'d Megabonk. It Ruined Me.",
+      "channel": "Adrian"
+    },
+    {
+      "id": "KB5Z5g5Nk8c",
+      "title": "Megabonk Gameplay (No Commentary)",
+      "channel": "No Commentary Casual Gaming"
+    }
+  ],
+  "news": [],
+  "page": {
+    "title": "Megabonk on Steam: Roguelike Survival Guide & Tips",
+    "meta_description": "Megabonk is a 3D roguelike survival game on Steam for Windows and Linux. Learn how to survive, level up, unlock characters and build crazy runs.",
+    "tagline": "Smash through endless hordes, stack absurd upgrades, and see how long you can survive in Megabonk.",
+    "overview": [
+      "Megabonk is a third-person roguelike survival game from solo developer DaniDev, published under the alias vedinad. It released on September 18, 2025 for Windows and Linux, and its Steam page lists it at 5,36€. You fight through hordes of enemies and bosses on procedurally generated 3D maps while your attacks fire automatically.",
+      "Progress comes from collecting XP gems dropped by defeated enemies. Each level-up offers a random selection of upgrades with varying rarity, so runs develop differently depending on what you take. The game includes 20 unlockable characters with unique abilities, over 70 items, and 240 in-game quests.",
+      "Movement is more active than a typical auto-combat game: you can slide, jump, and use speed boosts to dodge, reposition and exploit maps with verticality. Between runs, Silver currency provides permanent unlocks; it is earned through challenges, silvery-blue pots, and upgrading the Silver Tome."
+    ],
+    "facts": [
+      {
+        "label": "Developer",
+        "value": "DaniDev / vedinad; Steam lists vedinad and Dani"
+      },
+      {
+        "label": "Publisher",
+        "value": "vedinad"
+      },
+      {
+        "label": "Platforms",
+        "value": "Windows, Linux"
+      },
+      {
+        "label": "Release",
+        "value": "September 18, 2025"
+      },
+      {
+        "label": "Genre",
+        "value": "Action, Casual, Indie; roguelike survival"
+      },
+      {
+        "label": "Price",
+        "value": "5,36€ on Steam"
+      },
+      {
+        "label": "Steam App ID",
+        "value": "3405340"
+      },
+      {
+        "label": "Content",
+        "value": "20 characters, 70+ items, 240 in-game quests"
+      },
+      {
+        "label": "Meta-progression",
+        "value": "Silver currency for permanent unlocks"
+      }
+    ],
+    "how_to_play": [
+      "Start a run on a procedurally generated 3D map with a character and their unique ability.",
+      "Keep moving while your attacks fire automatically; use sliding, jumping and speed boosts to avoid enemies.",
+      "Defeat enemies and collect XP gems to fill your level-up bar.",
+      "Level up and choose from random upgrade offers with varying rarity.",
+      "Grab loot and items along the way, then combine upgrades and item synergies into a build.",
+      "Survive waves of enemies and bosses for as long as possible.",
+      "Earn Silver through challenges, silvery-blue pots and upgrading the Silver Tome to permanently unlock content."
+    ],
+    "controls": [],
+    "tips": [
+      "Keep moving and use the map's verticality; sliding and jumping help you dodge and reposition.",
+      "Pick upgrades that work with your current weapons and items rather than chasing raw power alone.",
+      "Since upgrade offers are random and vary in rarity, adapt your build to what the run gives you.",
+      "Collect XP gems quickly so you reach level-ups and new upgrade choices sooner.",
+      "Work through the 240 in-game quests to unlock more characters, weapons and items.",
+      "Use Silver on permanent unlocks between runs rather than expecting every run to carry over.",
+      "Try different characters to find abilities that fit your preferred build style."
+    ],
+    "faq": [
+      {
+        "q": "Is Megabonk on Steam?",
+        "a": "Yes. The Steam page (app 3405340) lists Megabonk for Windows and Linux at 5,36€, released September 18, 2025."
+      },
+      {
+        "q": "What type of game is Megabonk?",
+        "a": "Megabonk is a third-person roguelike survival game described as a 3D Vampire Survivors–like. It features procedural maps, automatic combat against hordes of enemies and bosses, and randomized upgrades."
+      },
+      {
+        "q": "How many characters and items are in Megabonk?",
+        "a": "Megabonk has 20 unlockable characters with unique abilities, over 70 items, and 240 in-game quests."
+      },
+      {
+        "q": "Who developed Megabonk?",
+        "a": "Megabonk was developed by solo developer DaniDev and published under the alias vedinad. The Steam page lists vedinad and Dani as developer and publisher."
+      },
+      {
+        "q": "What is Silver used for in Megabonk?",
+        "a": "Silver is the meta-progression currency used to permanently unlock content. It is earned through challenges, silvery-blue pots, and upgrading the Silver Tome."
+      }
+    ]
+  }
+}
