@@ -41985,6 +41985,554 @@
       "sources": [
         "rising:steam"
       ]
+    },
+    "evening news ratings december 7": {
+      "status": "rejected",
+      "first_seen": "2026-12-19T19:50:57+00:00",
+      "game_name": "",
+      "slug": "evening-news-ratings-december-7",
+      "confidence": 0.98,
+      "reason": "TV news ratings, not a game",
+      "traffic": "200+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "original x-men avengers doomsday farewell": {
+      "status": "rejected",
+      "first_seen": "2026-12-19T19:50:57+00:00",
+      "game_name": "",
+      "slug": "original-x-men-avengers-doomsday-farewell",
+      "confidence": 0.99,
+      "reason": "Movie cast news, not a game",
+      "traffic": "500+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "unc basketball schedule": {
+      "status": "rejected",
+      "first_seen": "2026-12-19T19:50:57+00:00",
+      "game_name": "",
+      "slug": "unc-basketball-schedule",
+      "confidence": 0.99,
+      "reason": "College basketball schedule",
+      "traffic": "200+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "todd bates": {
+      "status": "rejected",
+      "first_seen": "2026-12-19T19:50:57+00:00",
+      "game_name": "",
+      "slug": "todd-bates",
+      "confidence": 0.98,
+      "reason": "Football coach news",
+      "traffic": "500+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "freddie roach alabama": {
+      "status": "rejected",
+      "first_seen": "2026-12-19T19:50:57+00:00",
+      "game_name": "",
+      "slug": "freddie-roach-alabama",
+      "confidence": 0.98,
+      "reason": "College football coaching news",
+      "traffic": "500+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "cooper ranvier": {
+      "status": "rejected",
+      "first_seen": "2026-12-19T19:50:57+00:00",
+      "game_name": "",
+      "slug": "cooper-ranvier",
+      "confidence": 0.98,
+      "reason": "College football player news",
+      "traffic": "200+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "unc vs kentucky": {
+      "status": "rejected",
+      "first_seen": "2026-12-19T19:50:57+00:00",
+      "game_name": "",
+      "slug": "unc-vs-kentucky",
+      "confidence": 0.99,
+      "reason": "Basketball matchup",
+      "traffic": "1000+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "cam buffington": {
+      "status": "rejected",
+      "first_seen": "2026-12-19T19:50:57+00:00",
+      "game_name": "",
+      "slug": "cam-buffington",
+      "confidence": 0.98,
+      "reason": "College football player",
+      "traffic": "500+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "katie miller": {
+      "status": "rejected",
+      "first_seen": "2026-12-19T19:50:57+00:00",
+      "game_name": "",
+      "slug": "katie-miller",
+      "confidence": 0.97,
+      "reason": "Political/person news, not a game",
+      "traffic": "200+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "john nellis": {
+      "status": "rejected",
+      "first_seen": "2026-12-19T19:50:57+00:00",
+      "game_name": "",
+      "slug": "john-nellis",
+      "confidence": 0.99,
+      "reason": "Strictly Come Dancing contestant",
+      "traffic": "5000+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "kai strictly come dancing": {
+      "status": "rejected",
+      "first_seen": "2026-12-19T19:50:57+00:00",
+      "game_name": "",
+      "slug": "kai-strictly-come-dancing",
+      "confidence": 0.99,
+      "reason": "TV dance show",
+      "traffic": "1000+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "connacht vs edinburgh": {
+      "status": "rejected",
+      "first_seen": "2026-12-19T19:50:57+00:00",
+      "game_name": "",
+      "slug": "connacht-vs-edinburgh",
+      "confidence": 0.99,
+      "reason": "Rugby match",
+      "traffic": "200+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "johannes radebe": {
+      "status": "rejected",
+      "first_seen": "2026-12-19T19:50:57+00:00",
+      "game_name": "",
+      "slug": "johannes-radebe",
+      "confidence": 0.99,
+      "reason": "TV presenter/dancer",
+      "traffic": "200+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "leicestershire police": {
+      "status": "rejected",
+      "first_seen": "2026-12-19T19:50:57+00:00",
+      "game_name": "",
+      "slug": "leicestershire-police",
+      "confidence": 0.99,
+      "reason": "Police news",
+      "traffic": "100+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "kendall jenner": {
+      "status": "rejected",
+      "first_seen": "2026-12-19T19:50:57+00:00",
+      "game_name": "",
+      "slug": "kendall-jenner",
+      "confidence": 0.99,
+      "reason": "Celebrity news",
+      "traffic": "1000+",
+      "sources": [
+        "daily:GB",
+        "daily:CA"
+      ]
+    },
+    "katya jones": {
+      "status": "rejected",
+      "first_seen": "2026-12-19T19:50:57+00:00",
+      "game_name": "",
+      "slug": "katya-jones",
+      "confidence": 0.99,
+      "reason": "Strictly Come Dancing pro",
+      "traffic": "2000+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "anton du beke": {
+      "status": "rejected",
+      "first_seen": "2026-12-19T19:50:57+00:00",
+      "game_name": "",
+      "slug": "anton-du-beke",
+      "confidence": 0.99,
+      "reason": "TV personality news",
+      "traffic": "1000+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "mike de decker darts": {
+      "status": "rejected",
+      "first_seen": "2026-12-19T19:50:57+00:00",
+      "game_name": "",
+      "slug": "mike-de-decker-darts",
+      "confidence": 0.99,
+      "reason": "Darts sports query",
+      "traffic": "2000+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "mammoth vs oilers": {
+      "status": "rejected",
+      "first_seen": "2026-12-19T19:50:57+00:00",
+      "game_name": "",
+      "slug": "mammoth-vs-oilers",
+      "confidence": 0.99,
+      "reason": "NHL matchup",
+      "traffic": "500+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "roma – juventus": {
+      "status": "rejected",
+      "first_seen": "2026-12-19T19:50:57+00:00",
+      "game_name": "",
+      "slug": "roma-juventus",
+      "confidence": 0.99,
+      "reason": "Football match",
+      "traffic": "200+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "fredric gary comeau décès": {
+      "status": "rejected",
+      "first_seen": "2026-12-19T19:50:57+00:00",
+      "game_name": "",
+      "slug": "fredric-gary-comeau-deces",
+      "confidence": 0.99,
+      "reason": "Obituary news",
+      "traffic": "200+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "arseny gritsyuk": {
+      "status": "rejected",
+      "first_seen": "2026-12-19T19:50:57+00:00",
+      "game_name": "",
+      "slug": "arseny-gritsyuk",
+      "confidence": 0.99,
+      "reason": "Hockey player news",
+      "traffic": "100+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "pfl": {
+      "status": "rejected",
+      "first_seen": "2026-12-19T19:50:57+00:00",
+      "game_name": "",
+      "slug": "pfl",
+      "confidence": 0.98,
+      "reason": "MMA promotion/sports",
+      "traffic": "100+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "saint-pierre milizac – paris-sg": {
+      "status": "rejected",
+      "first_seen": "2026-12-19T19:50:57+00:00",
+      "game_name": "",
+      "slug": "saint-pierre-milizac-paris-sg",
+      "confidence": 0.99,
+      "reason": "Football match",
+      "traffic": "200+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "saint-pierre milizac vs psg": {
+      "status": "rejected",
+      "first_seen": "2026-12-19T19:50:57+00:00",
+      "game_name": "",
+      "slug": "saint-pierre-milizac-vs-psg",
+      "confidence": 0.99,
+      "reason": "Football match",
+      "traffic": "200+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "barcelona vs real sociedad": {
+      "status": "rejected",
+      "first_seen": "2026-12-19T19:50:57+00:00",
+      "game_name": "",
+      "slug": "barcelona-vs-real-sociedad",
+      "confidence": 0.99,
+      "reason": "Football match",
+      "traffic": "5000+",
+      "sources": [
+        "daily:CA",
+        "daily:AU"
+      ]
+    },
+    "roma vs juventus": {
+      "status": "rejected",
+      "first_seen": "2026-12-19T19:50:57+00:00",
+      "game_name": "",
+      "slug": "roma-vs-juventus",
+      "confidence": 0.99,
+      "reason": "Football match",
+      "traffic": "500+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "afc bournemouth vs coventry city fc standings": {
+      "status": "rejected",
+      "first_seen": "2026-12-19T19:50:57+00:00",
+      "game_name": "",
+      "slug": "afc-bournemouth-vs-coventry-city-fc-standings",
+      "confidence": 0.99,
+      "reason": "Football standings/match",
+      "traffic": "500+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "marvel avengers doomsday movie": {
+      "status": "rejected",
+      "first_seen": "2026-12-19T19:50:57+00:00",
+      "game_name": "",
+      "slug": "marvel-avengers-doomsday-movie",
+      "confidence": 0.99,
+      "reason": "Movie reviews/news",
+      "traffic": "500+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "rb leipzig vs dortmund": {
+      "status": "rejected",
+      "first_seen": "2026-12-19T19:50:57+00:00",
+      "game_name": "",
+      "slug": "rb-leipzig-vs-dortmund",
+      "confidence": 0.99,
+      "reason": "Football match",
+      "traffic": "100+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "liverpool f.c": {
+      "status": "rejected",
+      "first_seen": "2026-12-19T19:50:57+00:00",
+      "game_name": "",
+      "slug": "liverpool-f-c",
+      "confidence": 0.99,
+      "reason": "Football club news",
+      "traffic": "200+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "milan vs como": {
+      "status": "rejected",
+      "first_seen": "2026-12-19T19:50:57+00:00",
+      "game_name": "",
+      "slug": "milan-vs-como",
+      "confidence": 0.99,
+      "reason": "Football match",
+      "traffic": "200+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "efl championship": {
+      "status": "rejected",
+      "first_seen": "2026-12-19T19:50:57+00:00",
+      "game_name": "",
+      "slug": "efl-championship",
+      "confidence": 0.99,
+      "reason": "Football league",
+      "traffic": "100+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "galatasaray vs alanyaspor": {
+      "status": "rejected",
+      "first_seen": "2026-12-19T19:50:57+00:00",
+      "game_name": "",
+      "slug": "galatasaray-vs-alanyaspor",
+      "confidence": 0.99,
+      "reason": "Football match",
+      "traffic": "200+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "classic game boy return": {
+      "status": "rejected",
+      "first_seen": "2026-12-19T19:50:57+00:00",
+      "game_name": "",
+      "slug": "classic-game-boy-return",
+      "confidence": 0.9,
+      "reason": "Hardware/rumor phrase, not a specific game",
+      "traffic": "+2650%",
+      "sources": [
+        "rising:game"
+      ]
+    },
+    "new megaman game": {
+      "status": "rejected",
+      "first_seen": "2026-12-19T19:50:57+00:00",
+      "game_name": "",
+      "slug": "new-megaman-game",
+      "confidence": 0.9,
+      "reason": "Generic franchise query, no specific title",
+      "traffic": "+160%",
+      "sources": [
+        "rising:new game"
+      ]
+    },
+    "new fight night game": {
+      "status": "rejected",
+      "first_seen": "2026-12-19T19:50:57+00:00",
+      "game_name": "",
+      "slug": "new-fight-night-game",
+      "confidence": 0.9,
+      "reason": "Generic franchise query, no specific title",
+      "traffic": "+50%",
+      "sources": [
+        "rising:new game"
+      ]
+    },
+    "ninja civilization roblox codes": {
+      "status": "abandoned",
+      "first_seen": "2026-12-19T19:50:57+00:00",
+      "game_name": "Ninja Civilization",
+      "slug": "ninja-civilization",
+      "confidence": 0.82,
+      "reason": "谷歌前 10 已有 3 个专门站",
+      "traffic": "+16950%",
+      "sources": [
+        "rising:roblox"
+      ],
+      "news": [],
+      "age_days": 6,
+      "age_measured": true,
+      "competitors": {
+        "pages": 2,
+        "dedicated": 3,
+        "oldest_days": 0
+      }
+    },
+    "ninja civilization roblox": {
+      "status": "live",
+      "first_seen": "2026-12-19T19:50:57+00:00",
+      "game_name": "Ninja Civilization",
+      "slug": "ninja-civilization",
+      "confidence": 0.88,
+      "reason": "Specific viral Roblox game",
+      "traffic": "+6550%",
+      "sources": [
+        "rising:roblox"
+      ],
+      "news": [],
+      "age_days": 6,
+      "age_measured": true,
+      "competitors": {
+        "pages": 1,
+        "dedicated": 1,
+        "oldest_days": 0
+      },
+      "built_at": "2026-12-19T19:51:52+00:00",
+      "url": "https://ninja-civilization.many.pw/",
+      "live_at": "2026-12-19T19:54:04+00:00"
+    },
+    "roblox.com": {
+      "status": "rejected",
+      "first_seen": "2026-12-19T19:50:57+00:00",
+      "game_name": "",
+      "slug": "roblox-com",
+      "confidence": 0.99,
+      "reason": "Generic platform domain, not a specific game",
+      "traffic": "+50%",
+      "sources": [
+        "rising:roblox"
+      ]
+    },
+    "steam free games december 18": {
+      "status": "rejected",
+      "first_seen": "2026-12-19T19:50:57+00:00",
+      "game_name": "",
+      "slug": "steam-free-games-december-18",
+      "confidence": 0.95,
+      "reason": "Generic Steam promotion search, not a specific game.",
+      "traffic": "+12650%",
+      "sources": [
+        "rising:steam"
+      ]
+    },
+    "90% off strategy games steam": {
+      "status": "rejected",
+      "first_seen": "2026-12-19T19:50:57+00:00",
+      "game_name": "",
+      "slug": "90-off-strategy-games-steam",
+      "confidence": 0.96,
+      "reason": "Generic discount phrase, not a specific game.",
+      "traffic": "+7400%",
+      "sources": [
+        "rising:steam"
+      ]
+    },
+    "alundra steam": {
+      "status": "live",
+      "first_seen": "2026-12-19T19:50:57+00:00",
+      "game_name": "Alundra",
+      "slug": "alundra",
+      "confidence": 0.78,
+      "reason": "Specific classic action RPG newly searched in relation to Steam.",
+      "traffic": "+5500%",
+      "sources": [
+        "rising:steam"
+      ],
+      "news": [],
+      "age_days": 1,
+      "age_measured": true,
+      "competitors": {
+        "pages": 2,
+        "dedicated": 0,
+        "oldest_days": 2
+      },
+      "built_at": "2026-12-19T19:54:04+00:00",
+      "url": "https://alundra.many.pw/",
+      "live_at": "2026-12-19T19:54:04+00:00"
     }
   },
   "domains": {
