@@ -42535,6 +42535,392 @@
       "url": "https://alundra.many.pw/",
       "live_at": "2026-12-19T19:54:04+00:00",
       "indexnow_at": "2026-12-19T19:54:26+00:00"
+    },
+    "ozark": {
+      "status": "rejected",
+      "first_seen": "2026-12-19T23:01:10+00:00",
+      "game_name": "",
+      "slug": "ozark",
+      "confidence": 0.95,
+      "reason": "Netflix crime drama series, TV entertainment not a game.",
+      "traffic": "200+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "seattle seahawks game today": {
+      "status": "rejected",
+      "first_seen": "2026-12-19T23:01:10+00:00",
+      "game_name": "",
+      "slug": "seattle-seahawks-game-today",
+      "confidence": 0.98,
+      "reason": "NFL sports match search.",
+      "traffic": "500+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "river vs belgrano": {
+      "status": "rejected",
+      "first_seen": "2026-12-19T23:01:10+00:00",
+      "game_name": "",
+      "slug": "river-vs-belgrano",
+      "confidence": 0.98,
+      "reason": "Football match in Argentina.",
+      "traffic": "200+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "jalen hurts": {
+      "status": "rejected",
+      "first_seen": "2026-12-19T23:01:10+00:00",
+      "game_name": "",
+      "slug": "jalen-hurts",
+      "confidence": 0.98,
+      "reason": "NFL athlete.",
+      "traffic": "2000+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "smu basketball": {
+      "status": "rejected",
+      "first_seen": "2026-12-19T23:01:10+00:00",
+      "game_name": "",
+      "slug": "smu-basketball",
+      "confidence": 0.98,
+      "reason": "College basketball team.",
+      "traffic": "1000+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "can the eagles still make the playoffs": {
+      "status": "rejected",
+      "first_seen": "2026-12-19T23:01:10+00:00",
+      "game_name": "",
+      "slug": "can-the-eagles-still-make-the-playoffs",
+      "confidence": 0.98,
+      "reason": "NFL playoff question about a team.",
+      "traffic": "200+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "bill hader movie pulled theaters": {
+      "status": "rejected",
+      "first_seen": "2026-12-19T23:01:10+00:00",
+      "game_name": "",
+      "slug": "bill-hader-movie-pulled-theaters",
+      "confidence": 0.97,
+      "reason": "Movie box office news, not a game.",
+      "traffic": "200+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "iowa state vs kansas state": {
+      "status": "rejected",
+      "first_seen": "2026-12-19T23:01:10+00:00",
+      "game_name": "",
+      "slug": "iowa-state-vs-kansas-state",
+      "confidence": 0.98,
+      "reason": "College sports matchup.",
+      "traffic": "500+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "thomas müller comments on mls": {
+      "status": "rejected",
+      "first_seen": "2026-12-19T23:01:10+00:00",
+      "game_name": "",
+      "slug": "thomas-muller-comments-on-mls",
+      "confidence": 0.98,
+      "reason": "Footballer comments on MLS.",
+      "traffic": "5000+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "highgrove": {
+      "status": "rejected",
+      "first_seen": "2026-12-19T23:01:10+00:00",
+      "game_name": "",
+      "slug": "highgrove",
+      "confidence": 0.97,
+      "reason": "Royal residence/Christmas speech news.",
+      "traffic": "500+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "andy burnham king charles dispute": {
+      "status": "rejected",
+      "first_seen": "2026-12-19T23:01:10+00:00",
+      "game_name": "",
+      "slug": "andy-burnham-king-charles-dispute",
+      "confidence": 0.98,
+      "reason": "UK political news.",
+      "traffic": "1000+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "alba baptista": {
+      "status": "rejected",
+      "first_seen": "2026-12-19T23:01:10+00:00",
+      "game_name": "",
+      "slug": "alba-baptista",
+      "confidence": 0.98,
+      "reason": "Actress/celebrity.",
+      "traffic": "100+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "fc barcelona vs real sociedad standings": {
+      "status": "rejected",
+      "first_seen": "2026-12-19T23:01:10+00:00",
+      "game_name": "",
+      "slug": "fc-barcelona-vs-real-sociedad-standings",
+      "confidence": 0.98,
+      "reason": "La Liga football match.",
+      "traffic": "5000+",
+      "sources": [
+        "daily:GB",
+        "daily:CA"
+      ]
+    },
+    "liv tyler": {
+      "status": "rejected",
+      "first_seen": "2026-12-19T23:01:10+00:00",
+      "game_name": "",
+      "slug": "liv-tyler",
+      "confidence": 0.98,
+      "reason": "Celebrity.",
+      "traffic": "200+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "lanisha cole": {
+      "status": "rejected",
+      "first_seen": "2026-12-19T23:01:10+00:00",
+      "game_name": "",
+      "slug": "lanisha-cole",
+      "confidence": 0.98,
+      "reason": "Celebrity/reality TV personality.",
+      "traffic": "100+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "devin haney": {
+      "status": "rejected",
+      "first_seen": "2026-12-19T23:01:10+00:00",
+      "game_name": "",
+      "slug": "devin-haney",
+      "confidence": 0.98,
+      "reason": "Boxer.",
+      "traffic": "100+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "millie bobby brown": {
+      "status": "rejected",
+      "first_seen": "2026-12-19T23:01:10+00:00",
+      "game_name": "",
+      "slug": "millie-bobby-brown",
+      "confidence": 0.98,
+      "reason": "Actress.",
+      "traffic": "100+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "bre tiesi": {
+      "status": "rejected",
+      "first_seen": "2026-12-19T23:01:10+00:00",
+      "game_name": "",
+      "slug": "bre-tiesi",
+      "confidence": 0.98,
+      "reason": "Reality TV personality.",
+      "traffic": "500+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "government": {
+      "status": "rejected",
+      "first_seen": "2026-12-19T23:01:10+00:00",
+      "game_name": "",
+      "slug": "government",
+      "confidence": 0.97,
+      "reason": "Generic political term, not a game.",
+      "traffic": "100+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "melania trump": {
+      "status": "rejected",
+      "first_seen": "2026-12-19T23:01:10+00:00",
+      "game_name": "",
+      "slug": "melania-trump",
+      "confidence": 0.98,
+      "reason": "Public figure/news.",
+      "traffic": "100+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "nfl": {
+      "status": "rejected",
+      "first_seen": "2026-12-19T23:01:10+00:00",
+      "game_name": "",
+      "slug": "nfl",
+      "confidence": 0.98,
+      "reason": "Sports league.",
+      "traffic": "5000+",
+      "sources": [
+        "daily:CA",
+        "daily:AU"
+      ]
+    },
+    "joe milton": {
+      "status": "rejected",
+      "first_seen": "2026-12-19T23:01:10+00:00",
+      "game_name": "",
+      "slug": "joe-milton",
+      "confidence": 0.98,
+      "reason": "NFL player.",
+      "traffic": "200+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "vedette": {
+      "status": "rejected",
+      "first_seen": "2026-12-19T23:01:10+00:00",
+      "game_name": "",
+      "slug": "vedette",
+      "confidence": 0.95,
+      "reason": "French word for celebrities, entertainment news.",
+      "traffic": "100+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "the gentle parenting backlash has arrived": {
+      "status": "rejected",
+      "first_seen": "2026-12-19T23:01:10+00:00",
+      "game_name": "",
+      "slug": "the-gentle-parenting-backlash-has-arrived",
+      "confidence": 0.97,
+      "reason": "Parenting opinion essay, not a game.",
+      "traffic": "200+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "classement fc barcelone – real sociedad": {
+      "status": "rejected",
+      "first_seen": "2026-12-19T23:01:10+00:00",
+      "game_name": "",
+      "slug": "classement-fc-barcelone-real-sociedad",
+      "confidence": 0.98,
+      "reason": "Football standings.",
+      "traffic": "1000+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "nfl standings": {
+      "status": "rejected",
+      "first_seen": "2026-12-19T23:01:10+00:00",
+      "game_name": "",
+      "slug": "nfl-standings",
+      "confidence": 0.98,
+      "reason": "Sports standings.",
+      "traffic": "100+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "hornets vs trail blazers": {
+      "status": "rejected",
+      "first_seen": "2026-12-19T23:01:10+00:00",
+      "game_name": "",
+      "slug": "hornets-vs-trail-blazers",
+      "confidence": 0.98,
+      "reason": "NBA matchup.",
+      "traffic": "200+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "dazn": {
+      "status": "rejected",
+      "first_seen": "2026-12-19T23:01:10+00:00",
+      "game_name": "",
+      "slug": "dazn",
+      "confidence": 0.96,
+      "reason": "Sports streaming platform.",
+      "traffic": "500+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "secret weight loss medication use": {
+      "status": "rejected",
+      "first_seen": "2026-12-19T23:01:10+00:00",
+      "game_name": "",
+      "slug": "secret-weight-loss-medication-use",
+      "confidence": 0.95,
+      "reason": "Health/medication news.",
+      "traffic": "1000+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "qantas strike": {
+      "status": "rejected",
+      "first_seen": "2026-12-19T23:01:10+00:00",
+      "game_name": "",
+      "slug": "qantas-strike",
+      "confidence": 0.98,
+      "reason": "Airline labor strike news.",
+      "traffic": "100+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "molly picklum": {
+      "status": "rejected",
+      "first_seen": "2026-12-19T23:01:10+00:00",
+      "game_name": "",
+      "slug": "molly-picklum",
+      "confidence": 0.98,
+      "reason": "Surfer/world title news.",
+      "traffic": "1000+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "weather gold coast": {
+      "status": "rejected",
+      "first_seen": "2026-12-19T23:01:10+00:00",
+      "game_name": "",
+      "slug": "weather-gold-coast",
+      "confidence": 0.98,
+      "reason": "Weather query.",
+      "traffic": "200+",
+      "sources": [
+        "daily:AU"
+      ]
     }
   },
   "domains": {
