@@ -41574,6 +41574,417 @@
       "sources": [
         "rising:steam"
       ]
+    },
+    "sassuolo - parma": {
+      "status": "rejected",
+      "first_seen": "2026-12-19T14:09:08+00:00",
+      "game_name": "",
+      "slug": "sassuolo-parma",
+      "confidence": 0.99,
+      "reason": "Serie A football match, not a game",
+      "traffic": "200+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "kenny wallace": {
+      "status": "rejected",
+      "first_seen": "2026-12-19T14:09:08+00:00",
+      "game_name": "",
+      "slug": "kenny-wallace",
+      "confidence": 0.99,
+      "reason": "NASCAR figure/news, not a game",
+      "traffic": "200+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "fpl": {
+      "status": "rejected",
+      "first_seen": "2026-12-19T14:09:08+00:00",
+      "game_name": "",
+      "slug": "fpl",
+      "confidence": 0.92,
+      "reason": "Fantasy Premier League advice/evergreen fantasy sports, not a new video game",
+      "traffic": "200+",
+      "sources": [
+        "daily:US",
+        "daily:AU"
+      ]
+    },
+    "forecasters el nino winter predictions": {
+      "status": "rejected",
+      "first_seen": "2026-12-19T14:09:08+00:00",
+      "game_name": "",
+      "slug": "forecasters-el-nino-winter-predictions",
+      "confidence": 0.99,
+      "reason": "Weather forecast topic",
+      "traffic": "200+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "college gameday today": {
+      "status": "rejected",
+      "first_seen": "2026-12-19T14:09:08+00:00",
+      "game_name": "",
+      "slug": "college-gameday-today",
+      "confidence": 0.99,
+      "reason": "TV sports program, not a game",
+      "traffic": "200+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "harvey barnes": {
+      "status": "rejected",
+      "first_seen": "2026-12-19T14:09:08+00:00",
+      "game_name": "",
+      "slug": "harvey-barnes",
+      "confidence": 0.99,
+      "reason": "Football player, not a game",
+      "traffic": "200+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "the new york times": {
+      "status": "rejected",
+      "first_seen": "2026-12-19T14:09:08+00:00",
+      "game_name": "",
+      "slug": "the-new-york-times",
+      "confidence": 0.99,
+      "reason": "News publication, not a game",
+      "traffic": "100+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "sassuolo vs parma": {
+      "status": "rejected",
+      "first_seen": "2026-12-19T14:09:08+00:00",
+      "game_name": "",
+      "slug": "sassuolo-vs-parma",
+      "confidence": 0.99,
+      "reason": "Football match, not a game",
+      "traffic": "200+",
+      "sources": [
+        "daily:US",
+        "daily:GB"
+      ]
+    },
+    "nvidia investment returns by 2027": {
+      "status": "rejected",
+      "first_seen": "2026-12-19T14:09:08+00:00",
+      "game_name": "",
+      "slug": "nvidia-investment-returns-by-2027",
+      "confidence": 0.99,
+      "reason": "Finance/investing topic",
+      "traffic": "200+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "connections today": {
+      "status": "rejected",
+      "first_seen": "2026-12-19T14:09:08+00:00",
+      "game_name": "",
+      "slug": "connections-today",
+      "confidence": 0.88,
+      "reason": "NYT daily word puzzle answers; evergreen big-media puzzle, not a new/viral game release",
+      "traffic": "200+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "man city vs hull": {
+      "status": "rejected",
+      "first_seen": "2026-12-19T14:09:08+00:00",
+      "game_name": "",
+      "slug": "man-city-vs-hull",
+      "confidence": 0.99,
+      "reason": "Football match, not a game",
+      "traffic": "100+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "auction": {
+      "status": "rejected",
+      "first_seen": "2026-12-19T14:09:08+00:00",
+      "game_name": "",
+      "slug": "auction",
+      "confidence": 0.97,
+      "reason": "Cricket IPL auction news, not a game",
+      "traffic": "100+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "kraków": {
+      "status": "rejected",
+      "first_seen": "2026-12-19T14:09:08+00:00",
+      "game_name": "",
+      "slug": "krakow",
+      "confidence": 0.99,
+      "reason": "Local news topic",
+      "traffic": "100+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "st helens r.f.c.": {
+      "status": "rejected",
+      "first_seen": "2026-12-19T14:09:08+00:00",
+      "game_name": "",
+      "slug": "st-helens-r-f-c",
+      "confidence": 0.99,
+      "reason": "Rugby club, not a game",
+      "traffic": "100+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "newcastle fixtures": {
+      "status": "rejected",
+      "first_seen": "2026-12-19T14:09:08+00:00",
+      "game_name": "",
+      "slug": "newcastle-fixtures",
+      "confidence": 0.99,
+      "reason": "Football fixture information",
+      "traffic": "200+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "trump lee jae myung meeting": {
+      "status": "rejected",
+      "first_seen": "2026-12-19T14:09:08+00:00",
+      "game_name": "",
+      "slug": "trump-lee-jae-myung-meeting",
+      "confidence": 0.99,
+      "reason": "Political news, not a game",
+      "traffic": "100+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "morrisons car parks new rules": {
+      "status": "rejected",
+      "first_seen": "2026-12-19T14:09:08+00:00",
+      "game_name": "",
+      "slug": "morrisons-car-parks-new-rules",
+      "confidence": 0.99,
+      "reason": "Supermarket parking news",
+      "traffic": "2000+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "princess eugenie family relocating dubai": {
+      "status": "rejected",
+      "first_seen": "2026-12-19T14:09:08+00:00",
+      "game_name": "",
+      "slug": "princess-eugenie-family-relocating-dubai",
+      "confidence": 0.99,
+      "reason": "Royal/celebrity news",
+      "traffic": "1000+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "fantasy football": {
+      "status": "rejected",
+      "first_seen": "2026-12-19T14:09:08+00:00",
+      "game_name": "",
+      "slug": "fantasy-football",
+      "confidence": 0.95,
+      "reason": "Generic fantasy sports phrase, not one specific new video game",
+      "traffic": "500+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "murdochville": {
+      "status": "rejected",
+      "first_seen": "2026-12-19T14:09:08+00:00",
+      "game_name": "",
+      "slug": "murdochville",
+      "confidence": 0.99,
+      "reason": "Local/mining news topic",
+      "traffic": "100+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "lottery winners": {
+      "status": "rejected",
+      "first_seen": "2026-12-19T14:09:08+00:00",
+      "game_name": "",
+      "slug": "lottery-winners",
+      "confidence": 0.99,
+      "reason": "Lottery results/news, not a game",
+      "traffic": "200+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "squishy fidget toy in a 2026 craze": {
+      "status": "rejected",
+      "first_seen": "2026-12-19T14:09:08+00:00",
+      "game_name": "",
+      "slug": "squishy-fidget-toy-in-a-2026-craze",
+      "confidence": 0.97,
+      "reason": "Toy trend, not a video/web/mobile game",
+      "traffic": "200+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "luka disparition": {
+      "status": "rejected",
+      "first_seen": "2026-12-19T14:09:08+00:00",
+      "game_name": "",
+      "slug": "luka-disparition",
+      "confidence": 0.99,
+      "reason": "Missing-person news, not a game",
+      "traffic": "100+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "birmingham vs west ham": {
+      "status": "rejected",
+      "first_seen": "2026-12-19T14:09:08+00:00",
+      "game_name": "",
+      "slug": "birmingham-vs-west-ham",
+      "confidence": 0.99,
+      "reason": "Football match, not a game",
+      "traffic": "100+",
+      "sources": [
+        "daily:CA",
+        "daily:AU"
+      ]
+    },
+    "royal bank of canada": {
+      "status": "rejected",
+      "first_seen": "2026-12-19T14:09:08+00:00",
+      "game_name": "",
+      "slug": "royal-bank-of-canada",
+      "confidence": 0.99,
+      "reason": "Bank/news topic",
+      "traffic": "100+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "cheese": {
+      "status": "rejected",
+      "first_seen": "2026-12-19T14:09:08+00:00",
+      "game_name": "",
+      "slug": "cheese",
+      "confidence": 0.99,
+      "reason": "Food recall/news topic",
+      "traffic": "500+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "rohit sharma": {
+      "status": "rejected",
+      "first_seen": "2026-12-19T14:09:08+00:00",
+      "game_name": "",
+      "slug": "rohit-sharma",
+      "confidence": 0.99,
+      "reason": "Cricket player, not a game",
+      "traffic": "100+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "brighton vs chelsea": {
+      "status": "rejected",
+      "first_seen": "2026-12-19T14:09:08+00:00",
+      "game_name": "",
+      "slug": "brighton-vs-chelsea",
+      "confidence": 0.99,
+      "reason": "Football match, not a game",
+      "traffic": "100+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "bryce cotton sixers comeback win": {
+      "status": "rejected",
+      "first_seen": "2026-12-19T14:09:08+00:00",
+      "game_name": "",
+      "slug": "bryce-cotton-sixers-comeback-win",
+      "confidence": 0.99,
+      "reason": "Basketball player/match news",
+      "traffic": "2000+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "india vs south africa": {
+      "status": "rejected",
+      "first_seen": "2026-12-19T14:09:08+00:00",
+      "game_name": "",
+      "slug": "india-vs-south-africa",
+      "confidence": 0.99,
+      "reason": "Cricket match, not a game",
+      "traffic": "1000+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "new york times word game": {
+      "status": "rejected",
+      "first_seen": "2026-12-19T14:09:08+00:00",
+      "game_name": "",
+      "slug": "new-york-times-word-game",
+      "confidence": 0.9,
+      "reason": "Generic phrase for NYT puzzles, not one specific new/viral game",
+      "traffic": "+40%",
+      "sources": [
+        "rising:new game"
+      ]
+    },
+    "assassin's creed new game": {
+      "status": "rejected",
+      "first_seen": "2026-12-19T14:09:08+00:00",
+      "game_name": "",
+      "slug": "assassin-s-creed-new-game",
+      "confidence": 0.94,
+      "reason": "Huge AAA franchise news; big gaming media owns search",
+      "traffic": "+40%",
+      "sources": [
+        "rising:new game"
+      ]
+    },
+    "new assassin's creed game": {
+      "status": "rejected",
+      "first_seen": "2026-12-19T14:09:08+00:00",
+      "game_name": "",
+      "slug": "new-assassin-s-creed-game",
+      "confidence": 0.94,
+      "reason": "Huge AAA franchise news; big gaming media owns search",
+      "traffic": "+40%",
+      "sources": [
+        "rising:new game"
+      ]
+    },
+    "free steam rpg like baldur's gate": {
+      "status": "rejected",
+      "first_seen": "2026-12-19T14:09:08+00:00",
+      "game_name": "",
+      "slug": "free-steam-rpg-like-baldur-s-gate",
+      "confidence": 0.96,
+      "reason": "Generic discovery phrase, not one specific game",
+      "traffic": "+28300%",
+      "sources": [
+        "rising:steam"
+      ]
     }
   },
   "domains": {
