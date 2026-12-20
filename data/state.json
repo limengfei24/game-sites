@@ -43831,6 +43831,427 @@
       "sources": [
         "rising:game"
       ]
+    },
+    "sonny styles": {
+      "status": "rejected",
+      "first_seen": "2026-12-20T20:04:14+00:00",
+      "game_name": "",
+      "slug": "sonny-styles",
+      "confidence": 0.97,
+      "reason": "NFL linebacker, sports news",
+      "traffic": "2000+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "uva basketball": {
+      "status": "rejected",
+      "first_seen": "2026-12-20T20:04:14+00:00",
+      "game_name": "",
+      "slug": "uva-basketball",
+      "confidence": 0.98,
+      "reason": "College basketball team/schedule",
+      "traffic": "500+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "jared verse": {
+      "status": "rejected",
+      "first_seen": "2026-12-20T20:04:14+00:00",
+      "game_name": "",
+      "slug": "jared-verse",
+      "confidence": 0.97,
+      "reason": "NFL player injury news",
+      "traffic": "200+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "rockets vs raptors": {
+      "status": "rejected",
+      "first_seen": "2026-12-20T20:04:14+00:00",
+      "game_name": "",
+      "slug": "rockets-vs-raptors",
+      "confidence": 0.98,
+      "reason": "NBA matchup",
+      "traffic": "5000+",
+      "sources": [
+        "daily:US",
+        "daily:CA"
+      ]
+    },
+    "tommy tremble": {
+      "status": "rejected",
+      "first_seen": "2026-12-20T20:04:14+00:00",
+      "game_name": "",
+      "slug": "tommy-tremble",
+      "confidence": 0.97,
+      "reason": "NFL player fantasy news",
+      "traffic": "2000+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "kyle pitts": {
+      "status": "rejected",
+      "first_seen": "2026-12-20T20:04:14+00:00",
+      "game_name": "",
+      "slug": "kyle-pitts",
+      "confidence": 0.97,
+      "reason": "NFL player fantasy rankings",
+      "traffic": "500+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "jaxson dart": {
+      "status": "rejected",
+      "first_seen": "2026-12-20T20:04:14+00:00",
+      "game_name": "",
+      "slug": "jaxson-dart",
+      "confidence": 0.97,
+      "reason": "NFL quarterback celebrity news",
+      "traffic": "500+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "montaric brown": {
+      "status": "rejected",
+      "first_seen": "2026-12-20T20:04:14+00:00",
+      "game_name": "",
+      "slug": "montaric-brown",
+      "confidence": 0.95,
+      "reason": "NFL player, game preview",
+      "traffic": "200+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "jaylen wright": {
+      "status": "rejected",
+      "first_seen": "2026-12-20T20:04:14+00:00",
+      "game_name": "",
+      "slug": "jaylen-wright",
+      "confidence": 0.97,
+      "reason": "NFL running back injury",
+      "traffic": "200+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "gary oneil": {
+      "status": "rejected",
+      "first_seen": "2026-12-20T20:04:14+00:00",
+      "game_name": "",
+      "slug": "gary-oneil",
+      "confidence": 0.96,
+      "reason": "Premier League manager news",
+      "traffic": "1000+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "death in paradise christmas special 2026": {
+      "status": "rejected",
+      "first_seen": "2026-12-20T20:04:14+00:00",
+      "game_name": "",
+      "slug": "death-in-paradise-christmas-special-2026",
+      "confidence": 0.98,
+      "reason": "TV special",
+      "traffic": "100+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "dune cast": {
+      "status": "rejected",
+      "first_seen": "2026-12-20T20:04:14+00:00",
+      "game_name": "",
+      "slug": "dune-cast",
+      "confidence": 0.98,
+      "reason": "Movie cast",
+      "traffic": "500+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "rwanda": {
+      "status": "rejected",
+      "first_seen": "2026-12-20T20:04:14+00:00",
+      "game_name": "",
+      "slug": "rwanda",
+      "confidence": 0.99,
+      "reason": "Country/political news",
+      "traffic": "100+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "jude law": {
+      "status": "rejected",
+      "first_seen": "2026-12-20T20:04:14+00:00",
+      "game_name": "",
+      "slug": "jude-law",
+      "confidence": 0.98,
+      "reason": "Actor celebrity news",
+      "traffic": "1000+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "getafe": {
+      "status": "rejected",
+      "first_seen": "2026-12-20T20:04:14+00:00",
+      "game_name": "",
+      "slug": "getafe",
+      "confidence": 0.98,
+      "reason": "LaLiga football club",
+      "traffic": "100+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "packers": {
+      "status": "rejected",
+      "first_seen": "2026-12-20T20:04:14+00:00",
+      "game_name": "",
+      "slug": "packers",
+      "confidence": 0.98,
+      "reason": "NFL team",
+      "traffic": "20000+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "cleveland browns": {
+      "status": "rejected",
+      "first_seen": "2026-12-20T20:04:14+00:00",
+      "game_name": "",
+      "slug": "cleveland-browns",
+      "confidence": 0.98,
+      "reason": "NFL team",
+      "traffic": "200+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "noah cates": {
+      "status": "rejected",
+      "first_seen": "2026-12-20T20:04:14+00:00",
+      "game_name": "",
+      "slug": "noah-cates",
+      "confidence": 0.93,
+      "reason": "NHL player goal clip",
+      "traffic": "100+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "ncaa volleyball championship 2026": {
+      "status": "rejected",
+      "first_seen": "2026-12-20T20:04:14+00:00",
+      "game_name": "",
+      "slug": "ncaa-volleyball-championship-2026",
+      "confidence": 0.97,
+      "reason": "College sports event",
+      "traffic": "100+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "starship flight 16": {
+      "status": "rejected",
+      "first_seen": "2026-12-20T20:04:14+00:00",
+      "game_name": "",
+      "slug": "starship-flight-16",
+      "confidence": 0.98,
+      "reason": "SpaceX launch",
+      "traffic": "100+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "wizards vs nets": {
+      "status": "rejected",
+      "first_seen": "2026-12-20T20:04:14+00:00",
+      "game_name": "",
+      "slug": "wizards-vs-nets",
+      "confidence": 0.98,
+      "reason": "NBA matchup",
+      "traffic": "500+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "atalanta vs napoli": {
+      "status": "rejected",
+      "first_seen": "2026-12-20T20:04:14+00:00",
+      "game_name": "",
+      "slug": "atalanta-vs-napoli",
+      "confidence": 0.98,
+      "reason": "Serie A football match",
+      "traffic": "200+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "quinn ewers": {
+      "status": "rejected",
+      "first_seen": "2026-12-20T20:04:14+00:00",
+      "game_name": "",
+      "slug": "quinn-ewers",
+      "confidence": 0.97,
+      "reason": "NFL quarterback news",
+      "traffic": "200+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "xenia schwaller": {
+      "status": "rejected",
+      "first_seen": "2026-12-20T20:04:14+00:00",
+      "game_name": "",
+      "slug": "xenia-schwaller",
+      "confidence": 0.95,
+      "reason": "Curling athlete",
+      "traffic": "100+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "steelers vs ravens": {
+      "status": "rejected",
+      "first_seen": "2026-12-20T20:04:14+00:00",
+      "game_name": "",
+      "slug": "steelers-vs-ravens",
+      "confidence": 0.98,
+      "reason": "NFL matchup",
+      "traffic": "200+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "panthers vs bengals": {
+      "status": "rejected",
+      "first_seen": "2026-12-20T20:04:14+00:00",
+      "game_name": "",
+      "slug": "panthers-vs-bengals",
+      "confidence": 0.98,
+      "reason": "NFL matchup",
+      "traffic": "100+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "deportivo vs real madrid": {
+      "status": "rejected",
+      "first_seen": "2026-12-20T20:04:14+00:00",
+      "game_name": "",
+      "slug": "deportivo-vs-real-madrid",
+      "confidence": 0.98,
+      "reason": "LaLiga football match",
+      "traffic": "500+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "packers vs dolphins": {
+      "status": "rejected",
+      "first_seen": "2026-12-20T20:04:14+00:00",
+      "game_name": "",
+      "slug": "packers-vs-dolphins",
+      "confidence": 0.98,
+      "reason": "NFL matchup",
+      "traffic": "200+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "giants vs browns": {
+      "status": "rejected",
+      "first_seen": "2026-12-20T20:04:14+00:00",
+      "game_name": "",
+      "slug": "giants-vs-browns",
+      "confidence": 0.98,
+      "reason": "NFL matchup",
+      "traffic": "200+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "nottingham forest vs everton f.c. standings": {
+      "status": "rejected",
+      "first_seen": "2026-12-20T20:04:14+00:00",
+      "game_name": "",
+      "slug": "nottingham-forest-vs-everton-f-c-standings",
+      "confidence": 0.98,
+      "reason": "Premier League standings",
+      "traffic": "100+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "sigourney weaver": {
+      "status": "rejected",
+      "first_seen": "2026-12-20T20:04:14+00:00",
+      "game_name": "",
+      "slug": "sigourney-weaver",
+      "confidence": 0.98,
+      "reason": "Actress celebrity news",
+      "traffic": "1000+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "xbox game pass": {
+      "status": "rejected",
+      "first_seen": "2026-12-20T20:04:14+00:00",
+      "game_name": "",
+      "slug": "xbox-game-pass",
+      "confidence": 0.9,
+      "reason": "Evergreen subscription service, not one new game",
+      "traffic": "+40%",
+      "sources": [
+        "rising:game"
+      ]
+    },
+    "new yakuza game": {
+      "status": "rejected",
+      "first_seen": "2026-12-20T20:04:14+00:00",
+      "game_name": "",
+      "slug": "new-yakuza-game",
+      "confidence": 0.8,
+      "reason": "Generic phrase about established franchise",
+      "traffic": "+70%",
+      "sources": [
+        "rising:new game"
+      ]
+    },
+    "new pokemon game switch 2": {
+      "status": "rejected",
+      "first_seen": "2026-12-20T20:04:14+00:00",
+      "game_name": "",
+      "slug": "new-pokemon-game-switch-2",
+      "confidence": 0.9,
+      "reason": "Huge franchise, generic query",
+      "traffic": "+40%",
+      "sources": [
+        "rising:new game"
+      ]
+    },
+    "multiplayer games": {
+      "status": "rejected",
+      "first_seen": "2026-12-20T20:04:14+00:00",
+      "game_name": "",
+      "slug": "multiplayer-games",
+      "confidence": 0.95,
+      "reason": "Generic phrase",
+      "traffic": "+40%",
+      "sources": [
+        "rising:io games"
+      ]
     }
   },
   "domains": {
