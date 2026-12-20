@@ -44252,6 +44252,463 @@
       "sources": [
         "rising:io games"
       ]
+    },
+    "waymo": {
+      "status": "rejected",
+      "first_seen": "2026-12-20T23:33:54+00:00",
+      "game_name": "",
+      "slug": "waymo",
+      "confidence": 0.97,
+      "reason": "Robotaxi company/stock news, not a game",
+      "traffic": "1000+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "municipal - xelajú mc": {
+      "status": "rejected",
+      "first_seen": "2026-12-20T23:33:54+00:00",
+      "game_name": "",
+      "slug": "municipal-xelaju-mc",
+      "confidence": 0.98,
+      "reason": "Football match fixture",
+      "traffic": "200+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "lilly": {
+      "status": "rejected",
+      "first_seen": "2026-12-20T23:33:54+00:00",
+      "game_name": "",
+      "slug": "lilly",
+      "confidence": 0.97,
+      "reason": "Pharma/weight-loss drug news",
+      "traffic": "200+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "thunder vs hawks": {
+      "status": "rejected",
+      "first_seen": "2026-12-20T23:33:54+00:00",
+      "game_name": "",
+      "slug": "thunder-vs-hawks",
+      "confidence": 0.98,
+      "reason": "NBA match",
+      "traffic": "2000+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "cade klubnik": {
+      "status": "rejected",
+      "first_seen": "2026-12-20T23:33:54+00:00",
+      "game_name": "",
+      "slug": "cade-klubnik",
+      "confidence": 0.98,
+      "reason": "NFL player",
+      "traffic": "2000+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "rangers vs islanders": {
+      "status": "rejected",
+      "first_seen": "2026-12-20T23:33:54+00:00",
+      "game_name": "",
+      "slug": "rangers-vs-islanders",
+      "confidence": 0.98,
+      "reason": "NHL match",
+      "traffic": "1000+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "predators vs devils": {
+      "status": "rejected",
+      "first_seen": "2026-12-20T23:33:54+00:00",
+      "game_name": "",
+      "slug": "predators-vs-devils",
+      "confidence": 0.98,
+      "reason": "NHL match",
+      "traffic": "1000+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "ducks vs oilers": {
+      "status": "rejected",
+      "first_seen": "2026-12-20T23:33:54+00:00",
+      "game_name": "",
+      "slug": "ducks-vs-oilers",
+      "confidence": 0.98,
+      "reason": "NHL match",
+      "traffic": "500+",
+      "sources": [
+        "daily:US",
+        "daily:CA"
+      ]
+    },
+    "kim novak": {
+      "status": "rejected",
+      "first_seen": "2026-12-20T23:33:54+00:00",
+      "game_name": "",
+      "slug": "kim-novak",
+      "confidence": 0.98,
+      "reason": "Celebrity/actress",
+      "traffic": "200+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "anne hathaway": {
+      "status": "rejected",
+      "first_seen": "2026-12-20T23:33:54+00:00",
+      "game_name": "",
+      "slug": "anne-hathaway",
+      "confidence": 0.98,
+      "reason": "Actress/streaming film news",
+      "traffic": "500+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "kent police public order bluewater": {
+      "status": "rejected",
+      "first_seen": "2026-12-20T23:33:54+00:00",
+      "game_name": "",
+      "slug": "kent-police-public-order-bluewater",
+      "confidence": 0.97,
+      "reason": "Crime/public order news",
+      "traffic": "1000+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "adele": {
+      "status": "rejected",
+      "first_seen": "2026-12-20T23:33:54+00:00",
+      "game_name": "",
+      "slug": "adele",
+      "confidence": 0.99,
+      "reason": "Singer/tribute concert",
+      "traffic": "100+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "tomasz schafernaker": {
+      "status": "rejected",
+      "first_seen": "2026-12-20T23:33:54+00:00",
+      "game_name": "",
+      "slug": "tomasz-schafernaker",
+      "confidence": 0.96,
+      "reason": "Weather presenter, not a game",
+      "traffic": "1000+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "when is the other bennet sister on tv": {
+      "status": "rejected",
+      "first_seen": "2026-12-20T23:33:54+00:00",
+      "game_name": "",
+      "slug": "when-is-the-other-bennet-sister-on-tv",
+      "confidence": 0.98,
+      "reason": "TV show air date",
+      "traffic": "2000+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "harry meghan notting hill stay": {
+      "status": "rejected",
+      "first_seen": "2026-12-20T23:33:54+00:00",
+      "game_name": "",
+      "slug": "harry-meghan-notting-hill-stay",
+      "confidence": 0.98,
+      "reason": "Royal family news",
+      "traffic": "1000+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "trent alexander-arnold": {
+      "status": "rejected",
+      "first_seen": "2026-12-20T23:33:54+00:00",
+      "game_name": "",
+      "slug": "trent-alexander-arnold",
+      "confidence": 0.98,
+      "reason": "Footballer transfer news",
+      "traffic": "200+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "winter solstice shortest day": {
+      "status": "rejected",
+      "first_seen": "2026-12-20T23:33:54+00:00",
+      "game_name": "",
+      "slug": "winter-solstice-shortest-day",
+      "confidence": 0.99,
+      "reason": "Astronomy/calendar topic",
+      "traffic": "1000+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "spurs vs pelicans": {
+      "status": "rejected",
+      "first_seen": "2026-12-20T23:33:54+00:00",
+      "game_name": "",
+      "slug": "spurs-vs-pelicans",
+      "confidence": 0.98,
+      "reason": "NBA match",
+      "traffic": "200+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "fernando mendoza": {
+      "status": "rejected",
+      "first_seen": "2026-12-20T23:33:54+00:00",
+      "game_name": "",
+      "slug": "fernando-mendoza",
+      "confidence": 0.96,
+      "reason": "Sports figure in NFL coverage",
+      "traffic": "200+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "maple leafs news": {
+      "status": "rejected",
+      "first_seen": "2026-12-20T23:33:54+00:00",
+      "game_name": "",
+      "slug": "maple-leafs-news",
+      "confidence": 0.98,
+      "reason": "NHL team news",
+      "traffic": "2000+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "airline": {
+      "status": "rejected",
+      "first_seen": "2026-12-20T23:33:54+00:00",
+      "game_name": "",
+      "slug": "airline",
+      "confidence": 0.98,
+      "reason": "Aviation business news, generic term",
+      "traffic": "500+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "amen thompson": {
+      "status": "rejected",
+      "first_seen": "2026-12-20T23:33:54+00:00",
+      "game_name": "",
+      "slug": "amen-thompson",
+      "confidence": 0.98,
+      "reason": "NBA player",
+      "traffic": "100+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "micron technology": {
+      "status": "rejected",
+      "first_seen": "2026-12-20T23:33:54+00:00",
+      "game_name": "",
+      "slug": "micron-technology",
+      "confidence": 0.98,
+      "reason": "Stock/memory chip news",
+      "traffic": "100+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "collin murray-boyles": {
+      "status": "rejected",
+      "first_seen": "2026-12-20T23:33:54+00:00",
+      "game_name": "",
+      "slug": "collin-murray-boyles",
+      "confidence": 0.98,
+      "reason": "NBA player",
+      "traffic": "200+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "raptors score": {
+      "status": "rejected",
+      "first_seen": "2026-12-20T23:33:54+00:00",
+      "game_name": "",
+      "slug": "raptors-score",
+      "confidence": 0.98,
+      "reason": "NBA score query",
+      "traffic": "200+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "kerch railway bridge": {
+      "status": "rejected",
+      "first_seen": "2026-12-20T23:33:54+00:00",
+      "game_name": "",
+      "slug": "kerch-railway-bridge",
+      "confidence": 0.97,
+      "reason": "War news",
+      "traffic": "100+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "harry grant": {
+      "status": "rejected",
+      "first_seen": "2026-12-20T23:33:54+00:00",
+      "game_name": "",
+      "slug": "harry-grant",
+      "confidence": 0.96,
+      "reason": "Rugby league player transfer news",
+      "traffic": "1000+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "heat vs kings": {
+      "status": "rejected",
+      "first_seen": "2026-12-20T23:33:54+00:00",
+      "game_name": "",
+      "slug": "heat-vs-kings",
+      "confidence": 0.98,
+      "reason": "NBA match",
+      "traffic": "200+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "cavaliers vs jazz": {
+      "status": "rejected",
+      "first_seen": "2026-12-20T23:33:54+00:00",
+      "game_name": "",
+      "slug": "cavaliers-vs-jazz",
+      "confidence": 0.98,
+      "reason": "NBA match",
+      "traffic": "200+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "prince william catherine christmas photos": {
+      "status": "rejected",
+      "first_seen": "2026-12-20T23:33:54+00:00",
+      "game_name": "",
+      "slug": "prince-william-catherine-christmas-photos",
+      "confidence": 0.99,
+      "reason": "Royal photo news",
+      "traffic": "200+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "mick gatto": {
+      "status": "rejected",
+      "first_seen": "2026-12-20T23:33:54+00:00",
+      "game_name": "",
+      "slug": "mick-gatto",
+      "confidence": 0.97,
+      "reason": "Union/crime news figure",
+      "traffic": "200+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "jack wighton nrl 2027 season": {
+      "status": "rejected",
+      "first_seen": "2026-12-20T23:33:54+00:00",
+      "game_name": "",
+      "slug": "jack-wighton-nrl-2027-season",
+      "confidence": 0.98,
+      "reason": "Rugby league player news",
+      "traffic": "1000+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "bozoma saint john": {
+      "status": "rejected",
+      "first_seen": "2026-12-20T23:33:54+00:00",
+      "game_name": "",
+      "slug": "bozoma-saint-john",
+      "confidence": 0.97,
+      "reason": "Reality TV personality news",
+      "traffic": "200+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "christmas eve supermoon": {
+      "status": "rejected",
+      "first_seen": "2026-12-20T23:33:54+00:00",
+      "game_name": "",
+      "slug": "christmas-eve-supermoon",
+      "confidence": 0.99,
+      "reason": "Astronomy/news topic",
+      "traffic": "200+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "cardinals vs jets": {
+      "status": "rejected",
+      "first_seen": "2026-12-20T23:33:54+00:00",
+      "game_name": "",
+      "slug": "cardinals-vs-jets",
+      "confidence": 0.98,
+      "reason": "NFL match",
+      "traffic": "200+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "new monopoly game": {
+      "status": "rejected",
+      "first_seen": "2026-12-20T23:33:54+00:00",
+      "game_name": "",
+      "slug": "new-monopoly-game",
+      "confidence": 0.6,
+      "reason": "Generic query for a big evergreen board-game franchise; no specific new title identified",
+      "traffic": "+40%",
+      "sources": [
+        "rising:new game"
+      ]
+    },
+    "fun games to play on roblox": {
+      "status": "rejected",
+      "first_seen": "2026-12-20T23:33:54+00:00",
+      "game_name": "",
+      "slug": "fun-games-to-play-on-roblox",
+      "confidence": 0.9,
+      "reason": "Generic phrase, not a specific game",
+      "traffic": "+40%",
+      "sources": [
+        "rising:roblox"
+      ]
+    },
+    "horror games io": {
+      "status": "rejected",
+      "first_seen": "2026-12-20T23:33:54+00:00",
+      "game_name": "",
+      "slug": "horror-games-io",
+      "confidence": 0.9,
+      "reason": "Generic phrase, not a specific game",
+      "traffic": "+40%",
+      "sources": [
+        "rising:io games"
+      ]
     }
   },
   "domains": {
