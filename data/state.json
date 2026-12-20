@@ -43432,6 +43432,405 @@
       "sources": [
         "rising:io games"
       ]
+    },
+    "pink 1969 shelby gt500 found": {
+      "status": "rejected",
+      "first_seen": "2026-12-20T14:32:26+00:00",
+      "game_name": "",
+      "slug": "pink-1969-shelby-gt500-found",
+      "confidence": 0.99,
+      "reason": "Car/collector news, not a game.",
+      "traffic": "500+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "senate ndaa": {
+      "status": "rejected",
+      "first_seen": "2026-12-20T14:32:26+00:00",
+      "game_name": "",
+      "slug": "senate-ndaa",
+      "confidence": 0.99,
+      "reason": "US politics/news.",
+      "traffic": "2000+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "venezia vs monza": {
+      "status": "rejected",
+      "first_seen": "2026-12-20T14:32:26+00:00",
+      "game_name": "",
+      "slug": "venezia-vs-monza",
+      "confidence": 0.99,
+      "reason": "Football match.",
+      "traffic": "200+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "feyenoord vs twente": {
+      "status": "rejected",
+      "first_seen": "2026-12-20T14:32:26+00:00",
+      "game_name": "",
+      "slug": "feyenoord-vs-twente",
+      "confidence": 0.99,
+      "reason": "Football match.",
+      "traffic": "100+",
+      "sources": [
+        "daily:US",
+        "daily:GB"
+      ]
+    },
+    "torino vs cagliari": {
+      "status": "rejected",
+      "first_seen": "2026-12-20T14:32:26+00:00",
+      "game_name": "",
+      "slug": "torino-vs-cagliari",
+      "confidence": 0.99,
+      "reason": "Football match.",
+      "traffic": "200+",
+      "sources": [
+        "daily:US",
+        "daily:GB"
+      ]
+    },
+    "kate middleton prince william marriage": {
+      "status": "rejected",
+      "first_seen": "2026-12-20T14:32:26+00:00",
+      "game_name": "",
+      "slug": "kate-middleton-prince-william-marriage",
+      "confidence": 0.99,
+      "reason": "Royal celebrity news.",
+      "traffic": "500+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "volleyball championship": {
+      "status": "rejected",
+      "first_seen": "2026-12-20T14:32:26+00:00",
+      "game_name": "",
+      "slug": "volleyball-championship",
+      "confidence": 0.99,
+      "reason": "Sports event, not a video game.",
+      "traffic": "200+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "powerball numbers last night": {
+      "status": "rejected",
+      "first_seen": "2026-12-20T14:32:26+00:00",
+      "game_name": "",
+      "slug": "powerball-numbers-last-night",
+      "confidence": 0.99,
+      "reason": "Lottery results.",
+      "traffic": "100+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "albacete - r.c.d. mallorca": {
+      "status": "rejected",
+      "first_seen": "2026-12-20T14:32:26+00:00",
+      "game_name": "",
+      "slug": "albacete-r-c-d-mallorca",
+      "confidence": 0.99,
+      "reason": "Football match.",
+      "traffic": "100+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "bristol vs harlequins": {
+      "status": "rejected",
+      "first_seen": "2026-12-20T14:32:26+00:00",
+      "game_name": "",
+      "slug": "bristol-vs-harlequins",
+      "confidence": 0.99,
+      "reason": "Rugby match.",
+      "traffic": "500+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "edinburgh airport": {
+      "status": "rejected",
+      "first_seen": "2026-12-20T14:32:26+00:00",
+      "game_name": "",
+      "slug": "edinburgh-airport",
+      "confidence": 0.99,
+      "reason": "Travel/news.",
+      "traffic": "200+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "man utd vs tottenham": {
+      "status": "rejected",
+      "first_seen": "2026-12-20T14:32:26+00:00",
+      "game_name": "",
+      "slug": "man-utd-vs-tottenham",
+      "confidence": 0.99,
+      "reason": "Football match.",
+      "traffic": "500+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "spfl table": {
+      "status": "rejected",
+      "first_seen": "2026-12-20T14:32:26+00:00",
+      "game_name": "",
+      "slug": "spfl-table",
+      "confidence": 0.99,
+      "reason": "Football league table.",
+      "traffic": "200+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "warszawa": {
+      "status": "rejected",
+      "first_seen": "2026-12-20T14:32:26+00:00",
+      "game_name": "",
+      "slug": "warszawa",
+      "confidence": 0.99,
+      "reason": "Local news, not a game.",
+      "traffic": "100+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "west ham vs birmingham city": {
+      "status": "rejected",
+      "first_seen": "2026-12-20T14:32:26+00:00",
+      "game_name": "",
+      "slug": "west-ham-vs-birmingham-city",
+      "confidence": 0.99,
+      "reason": "Football match.",
+      "traffic": "5000+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "rangers game today": {
+      "status": "rejected",
+      "first_seen": "2026-12-20T14:32:26+00:00",
+      "game_name": "",
+      "slug": "rangers-game-today",
+      "confidence": 0.99,
+      "reason": "Football team news/schedule.",
+      "traffic": "500+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "prince william dragging christmas tree": {
+      "status": "rejected",
+      "first_seen": "2026-12-20T14:32:26+00:00",
+      "game_name": "",
+      "slug": "prince-william-dragging-christmas-tree",
+      "confidence": 0.99,
+      "reason": "Royal celebrity news.",
+      "traffic": "2000+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "castanet – marseille": {
+      "status": "rejected",
+      "first_seen": "2026-12-20T14:32:26+00:00",
+      "game_name": "",
+      "slug": "castanet-marseille",
+      "confidence": 0.99,
+      "reason": "Football match.",
+      "traffic": "200+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "martha stewart": {
+      "status": "rejected",
+      "first_seen": "2026-12-20T14:32:26+00:00",
+      "game_name": "",
+      "slug": "martha-stewart",
+      "confidence": 0.99,
+      "reason": "Celebrity/lifestyle news.",
+      "traffic": "100+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "trade union": {
+      "status": "rejected",
+      "first_seen": "2026-12-20T14:32:26+00:00",
+      "game_name": "",
+      "slug": "trade-union",
+      "confidence": 0.99,
+      "reason": "Generic/news term.",
+      "traffic": "200+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "injury": {
+      "status": "rejected",
+      "first_seen": "2026-12-20T14:32:26+00:00",
+      "game_name": "",
+      "slug": "injury",
+      "confidence": 0.99,
+      "reason": "Generic sports injury term.",
+      "traffic": "100+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "senators": {
+      "status": "rejected",
+      "first_seen": "2026-12-20T14:32:26+00:00",
+      "game_name": "",
+      "slug": "senators",
+      "confidence": 0.99,
+      "reason": "Politics/news, not a game.",
+      "traffic": "100+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "nottm forest vs everton": {
+      "status": "rejected",
+      "first_seen": "2026-12-20T14:32:26+00:00",
+      "game_name": "",
+      "slug": "nottm-forest-vs-everton",
+      "confidence": 0.99,
+      "reason": "Football match.",
+      "traffic": "200+",
+      "sources": [
+        "daily:CA",
+        "daily:AU"
+      ]
+    },
+    "arsenal vs man united": {
+      "status": "rejected",
+      "first_seen": "2026-12-20T14:32:26+00:00",
+      "game_name": "",
+      "slug": "arsenal-vs-man-united",
+      "confidence": 0.99,
+      "reason": "Football match.",
+      "traffic": "100+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "celebration 2027": {
+      "status": "rejected",
+      "first_seen": "2026-12-20T14:32:26+00:00",
+      "game_name": "",
+      "slug": "celebration-2027",
+      "confidence": 0.99,
+      "reason": "Star Wars event, not a game.",
+      "traffic": "100+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "toronto maple leafs fire hiller": {
+      "status": "rejected",
+      "first_seen": "2026-12-20T14:32:26+00:00",
+      "game_name": "",
+      "slug": "toronto-maple-leafs-fire-hiller",
+      "confidence": 0.99,
+      "reason": "Hockey team/coaching news.",
+      "traffic": "2000+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "brighton vs ipswich town": {
+      "status": "rejected",
+      "first_seen": "2026-12-20T14:32:26+00:00",
+      "game_name": "",
+      "slug": "brighton-vs-ipswich-town",
+      "confidence": 0.99,
+      "reason": "Football match.",
+      "traffic": "200+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "sunderland vs palace": {
+      "status": "rejected",
+      "first_seen": "2026-12-20T14:32:26+00:00",
+      "game_name": "",
+      "slug": "sunderland-vs-palace",
+      "confidence": 0.99,
+      "reason": "Football match.",
+      "traffic": "500+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "bigg boss 20 winner": {
+      "status": "rejected",
+      "first_seen": "2026-12-20T14:32:26+00:00",
+      "game_name": "",
+      "slug": "bigg-boss-20-winner",
+      "confidence": 0.99,
+      "reason": "TV reality show.",
+      "traffic": "200+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "charlton vs arsenal": {
+      "status": "rejected",
+      "first_seen": "2026-12-20T14:32:26+00:00",
+      "game_name": "",
+      "slug": "charlton-vs-arsenal",
+      "confidence": 0.99,
+      "reason": "Football match.",
+      "traffic": "200+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "aberdeen vs celtic": {
+      "status": "rejected",
+      "first_seen": "2026-12-20T14:32:26+00:00",
+      "game_name": "",
+      "slug": "aberdeen-vs-celtic",
+      "confidence": 0.99,
+      "reason": "Football match.",
+      "traffic": "1000+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "lhuan-dre pretorius": {
+      "status": "rejected",
+      "first_seen": "2026-12-20T14:32:26+00:00",
+      "game_name": "",
+      "slug": "lhuan-dre-pretorius",
+      "confidence": 0.99,
+      "reason": "Cricket player news.",
+      "traffic": "200+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "free pokémon game ending 2027": {
+      "status": "rejected",
+      "first_seen": "2026-12-20T14:32:26+00:00",
+      "game_name": "",
+      "slug": "free-pokemon-game-ending-2027",
+      "confidence": 0.9,
+      "reason": "Generic/uncertain Pokémon query tied to a huge franchise, not a specific new game title.",
+      "traffic": "+2950%",
+      "sources": [
+        "rising:game"
+      ]
     }
   },
   "domains": {
