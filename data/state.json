@@ -42921,6 +42921,516 @@
       "sources": [
         "daily:AU"
       ]
+    },
+    "lions schedule": {
+      "status": "rejected",
+      "first_seen": "2026-12-20T04:58:24+00:00",
+      "game_name": "",
+      "slug": "lions-schedule",
+      "confidence": 0.97,
+      "reason": "NFL team schedule",
+      "traffic": "1000+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "ben roberts": {
+      "status": "rejected",
+      "first_seen": "2026-12-20T04:58:24+00:00",
+      "game_name": "",
+      "slug": "ben-roberts",
+      "confidence": 0.97,
+      "reason": "Person in news",
+      "traffic": "200+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "denver broncos schedule": {
+      "status": "rejected",
+      "first_seen": "2026-12-20T04:58:24+00:00",
+      "game_name": "",
+      "slug": "denver-broncos-schedule",
+      "confidence": 0.97,
+      "reason": "NFL team schedule",
+      "traffic": "500+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "michael b jordan": {
+      "status": "rejected",
+      "first_seen": "2026-12-20T04:58:24+00:00",
+      "game_name": "",
+      "slug": "michael-b-jordan",
+      "confidence": 0.97,
+      "reason": "Actor/celebrity",
+      "traffic": "500+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "bears schedule 2026": {
+      "status": "rejected",
+      "first_seen": "2026-12-20T04:58:24+00:00",
+      "game_name": "",
+      "slug": "bears-schedule-2026",
+      "confidence": 0.96,
+      "reason": "NFL team schedule",
+      "traffic": "200+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "nfc north standings": {
+      "status": "rejected",
+      "first_seen": "2026-12-20T04:58:24+00:00",
+      "game_name": "",
+      "slug": "nfc-north-standings",
+      "confidence": 0.98,
+      "reason": "NFL standings",
+      "traffic": "5000+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "government migrant crime data": {
+      "status": "rejected",
+      "first_seen": "2026-12-20T04:58:24+00:00",
+      "game_name": "",
+      "slug": "government-migrant-crime-data",
+      "confidence": 0.98,
+      "reason": "News topic",
+      "traffic": "1000+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "nuggets vs lakers": {
+      "status": "rejected",
+      "first_seen": "2026-12-20T04:58:24+00:00",
+      "game_name": "",
+      "slug": "nuggets-vs-lakers",
+      "confidence": 0.97,
+      "reason": "NBA matchup",
+      "traffic": "500+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "aew worlds end 2026": {
+      "status": "rejected",
+      "first_seen": "2026-12-20T04:58:24+00:00",
+      "game_name": "",
+      "slug": "aew-worlds-end-2026",
+      "confidence": 0.95,
+      "reason": "Wrestling PPV event",
+      "traffic": "200+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "bills": {
+      "status": "rejected",
+      "first_seen": "2026-12-20T04:58:24+00:00",
+      "game_name": "",
+      "slug": "bills",
+      "confidence": 0.95,
+      "reason": "NFL team",
+      "traffic": "200+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "mavericks vs bulls": {
+      "status": "rejected",
+      "first_seen": "2026-12-20T04:58:24+00:00",
+      "game_name": "",
+      "slug": "mavericks-vs-bulls",
+      "confidence": 0.97,
+      "reason": "NBA matchup",
+      "traffic": "500+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "chicago bears": {
+      "status": "rejected",
+      "first_seen": "2026-12-20T04:58:24+00:00",
+      "game_name": "",
+      "slug": "chicago-bears",
+      "confidence": 0.97,
+      "reason": "NFL team",
+      "traffic": "200+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "chicago bears standings": {
+      "status": "rejected",
+      "first_seen": "2026-12-20T04:58:24+00:00",
+      "game_name": "",
+      "slug": "chicago-bears-standings",
+      "confidence": 0.98,
+      "reason": "NFL standings",
+      "traffic": "200+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "quentin grimes": {
+      "status": "rejected",
+      "first_seen": "2026-12-20T04:58:24+00:00",
+      "game_name": "",
+      "slug": "quentin-grimes",
+      "confidence": 0.96,
+      "reason": "NBA player",
+      "traffic": "100+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "kylie jenner": {
+      "status": "rejected",
+      "first_seen": "2026-12-20T04:58:24+00:00",
+      "game_name": "",
+      "slug": "kylie-jenner",
+      "confidence": 0.98,
+      "reason": "Celebrity",
+      "traffic": "100+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "alice huang": {
+      "status": "rejected",
+      "first_seen": "2026-12-20T04:58:24+00:00",
+      "game_name": "",
+      "slug": "alice-huang",
+      "confidence": 0.95,
+      "reason": "Person in business news",
+      "traffic": "100+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "most reliable car brands 2027": {
+      "status": "rejected",
+      "first_seen": "2026-12-20T04:58:24+00:00",
+      "game_name": "",
+      "slug": "most-reliable-car-brands-2027",
+      "confidence": 0.98,
+      "reason": "Car rankings",
+      "traffic": "500+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "jamal murray": {
+      "status": "rejected",
+      "first_seen": "2026-12-20T04:58:24+00:00",
+      "game_name": "",
+      "slug": "jamal-murray",
+      "confidence": 0.96,
+      "reason": "NBA player",
+      "traffic": "100+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "cfb": {
+      "status": "rejected",
+      "first_seen": "2026-12-20T04:58:24+00:00",
+      "game_name": "",
+      "slug": "cfb",
+      "confidence": 0.95,
+      "reason": "College football",
+      "traffic": "100+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "australia vs sri lanka": {
+      "status": "rejected",
+      "first_seen": "2026-12-20T04:58:24+00:00",
+      "game_name": "",
+      "slug": "australia-vs-sri-lanka",
+      "confidence": 0.97,
+      "reason": "Cricket match",
+      "traffic": "1000+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "santa claus rally": {
+      "status": "rejected",
+      "first_seen": "2026-12-20T04:58:24+00:00",
+      "game_name": "",
+      "slug": "santa-claus-rally",
+      "confidence": 0.97,
+      "reason": "Stock market term",
+      "traffic": "200+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "devon conway": {
+      "status": "rejected",
+      "first_seen": "2026-12-20T04:58:24+00:00",
+      "game_name": "",
+      "slug": "devon-conway",
+      "confidence": 0.96,
+      "reason": "Cricketer",
+      "traffic": "500+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "daryl mitchell": {
+      "status": "rejected",
+      "first_seen": "2026-12-20T04:58:24+00:00",
+      "game_name": "",
+      "slug": "daryl-mitchell",
+      "confidence": 0.95,
+      "reason": "Cricketer",
+      "traffic": "200+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "milwaukee bucks": {
+      "status": "rejected",
+      "first_seen": "2026-12-20T04:58:24+00:00",
+      "game_name": "",
+      "slug": "milwaukee-bucks",
+      "confidence": 0.97,
+      "reason": "NBA team",
+      "traffic": "100+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "thor": {
+      "status": "rejected",
+      "first_seen": "2026-12-20T04:58:24+00:00",
+      "game_name": "",
+      "slug": "thor",
+      "confidence": 0.9,
+      "reason": "Movie character news",
+      "traffic": "100+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "harry grant titans transfer news": {
+      "status": "rejected",
+      "first_seen": "2026-12-20T04:58:24+00:00",
+      "game_name": "",
+      "slug": "harry-grant-titans-transfer-news",
+      "confidence": 0.95,
+      "reason": "Rugby league transfer",
+      "traffic": "100+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "brisbane broncos new signing recovery": {
+      "status": "rejected",
+      "first_seen": "2026-12-20T04:58:24+00:00",
+      "game_name": "",
+      "slug": "brisbane-broncos-new-signing-recovery",
+      "confidence": 0.95,
+      "reason": "Rugby league news",
+      "traffic": "100+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "tech game today": {
+      "status": "rejected",
+      "first_seen": "2026-12-20T04:58:24+00:00",
+      "game_name": "",
+      "slug": "tech-game-today",
+      "confidence": 0.88,
+      "reason": "College football game (Georgia/Texas Tech)",
+      "traffic": "+500%",
+      "sources": [
+        "rising:game"
+      ]
+    },
+    "ut game score": {
+      "status": "rejected",
+      "first_seen": "2026-12-20T04:58:24+00:00",
+      "game_name": "",
+      "slug": "ut-game-score",
+      "confidence": 0.9,
+      "reason": "College football score",
+      "traffic": "+450%",
+      "sources": [
+        "rising:game"
+      ]
+    },
+    "tech game": {
+      "status": "rejected",
+      "first_seen": "2026-12-20T04:58:24+00:00",
+      "game_name": "",
+      "slug": "tech-game",
+      "confidence": 0.88,
+      "reason": "College football game",
+      "traffic": "+120%",
+      "sources": [
+        "rising:game"
+      ]
+    },
+    "besrs game": {
+      "status": "rejected",
+      "first_seen": "2026-12-20T04:58:24+00:00",
+      "game_name": "",
+      "slug": "besrs-game",
+      "confidence": 0.75,
+      "reason": "Likely typo for Bears game; unclear",
+      "traffic": "+110%",
+      "sources": [
+        "rising:game"
+      ]
+    },
+    "publix new stores 2027": {
+      "status": "rejected",
+      "first_seen": "2026-12-20T04:58:24+00:00",
+      "game_name": "",
+      "slug": "publix-new-stores-2027",
+      "confidence": 0.97,
+      "reason": "Retail news",
+      "traffic": "+3750%",
+      "sources": [
+        "rising:new game"
+      ]
+    },
+    "new best selling steam game": {
+      "status": "rejected",
+      "first_seen": "2026-12-20T04:58:24+00:00",
+      "game_name": "",
+      "slug": "new-best-selling-steam-game",
+      "confidence": 0.9,
+      "reason": "Generic phrase",
+      "traffic": "+3550%",
+      "sources": [
+        "rising:new game"
+      ]
+    },
+    "roblox 2026 wrapped": {
+      "status": "rejected",
+      "first_seen": "2026-12-20T04:58:24+00:00",
+      "game_name": "",
+      "slug": "roblox-2026-wrapped",
+      "confidence": 0.85,
+      "reason": "Generic Roblox recap phrase, not a specific game",
+      "traffic": "+13250%",
+      "sources": [
+        "rising:roblox"
+      ]
+    },
+    "calamity roblox codes": {
+      "status": "abandoned",
+      "first_seen": "2026-12-20T04:58:24+00:00",
+      "game_name": "Calamity",
+      "slug": "calamity-roblox",
+      "confidence": 0.86,
+      "reason": "谷歌前 10 已有 5 篇同游戏的攻略/资讯",
+      "traffic": "+1350%",
+      "sources": [
+        "rising:roblox"
+      ],
+      "news": [],
+      "age_days": 3,
+      "age_measured": true,
+      "competitors": {
+        "pages": 5,
+        "dedicated": 0,
+        "oldest_days": 678
+      }
+    },
+    "roblox shinobi origins codes": {
+      "status": "abandoned",
+      "first_seen": "2026-12-20T04:58:24+00:00",
+      "game_name": "Shinobi Origins",
+      "slug": "shinobi-origins",
+      "confidence": 0.84,
+      "reason": "谷歌前 10 已有 7 篇同游戏的攻略/资讯",
+      "traffic": "+1300%",
+      "sources": [
+        "rising:roblox"
+      ],
+      "news": [],
+      "age_days": 4,
+      "age_measured": true,
+      "competitors": {
+        "pages": 7,
+        "dedicated": 0,
+        "oldest_days": 4
+      }
+    },
+    "mootspace codes roblox": {
+      "status": "live",
+      "first_seen": "2026-12-20T04:58:24+00:00",
+      "game_name": "Mootspace",
+      "slug": "mootspace",
+      "confidence": 0.8,
+      "reason": "Specific Roblox game code searches",
+      "traffic": "+1000%",
+      "sources": [
+        "rising:roblox"
+      ],
+      "news": [],
+      "age_days": 6,
+      "age_measured": true,
+      "competitors": {
+        "pages": 3,
+        "dedicated": 1,
+        "oldest_days": 5
+      },
+      "built_at": "2026-12-20T05:06:21+00:00",
+      "url": "https://mootspace.many.pw/",
+      "live_at": "2026-12-20T05:06:26+00:00"
+    },
+    "free steam cozy sim": {
+      "status": "rejected",
+      "first_seen": "2026-12-20T04:58:24+00:00",
+      "game_name": "",
+      "slug": "free-steam-cozy-sim",
+      "confidence": 0.85,
+      "reason": "Generic descriptor, no specific title",
+      "traffic": "+1000%",
+      "sources": [
+        "rising:steam"
+      ]
+    },
+    "snow rider 3d": {
+      "status": "abandoned",
+      "first_seen": "2026-12-20T04:58:24+00:00",
+      "game_name": "Snow Rider 3D",
+      "slug": "snow-rider-3d",
+      "confidence": 0.88,
+      "reason": "已经火了 91 天，超过 30 天",
+      "traffic": "+70%",
+      "sources": [
+        "rising:io games"
+      ],
+      "news": [],
+      "age_days": 91,
+      "age_measured": true
+    },
+    "1v1": {
+      "status": "rejected",
+      "first_seen": "2026-12-20T04:58:24+00:00",
+      "game_name": "",
+      "slug": "1v1",
+      "confidence": 0.85,
+      "reason": "Generic phrase",
+      "traffic": "+60%",
+      "sources": [
+        "rising:io games"
+      ]
     }
   },
   "domains": {
