@@ -45251,6 +45251,454 @@
       "sources": [
         "rising:io games"
       ]
+    },
+    "friday the 13th": {
+      "status": "rejected",
+      "first_seen": "2026-12-21T17:54:57+00:00",
+      "game_name": "",
+      "slug": "friday-the-13th",
+      "confidence": 0.95,
+      "reason": "News about a Friday the 13th movie reboot, not a game",
+      "traffic": "200+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "jenna bush hager holiday card": {
+      "status": "rejected",
+      "first_seen": "2026-12-21T17:54:57+00:00",
+      "game_name": "",
+      "slug": "jenna-bush-hager-holiday-card",
+      "confidence": 0.98,
+      "reason": "Celebrity lifestyle story",
+      "traffic": "200+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "detroit mercy vs michigan": {
+      "status": "rejected",
+      "first_seen": "2026-12-21T17:54:57+00:00",
+      "game_name": "",
+      "slug": "detroit-mercy-vs-michigan",
+      "confidence": 0.98,
+      "reason": "College basketball matchup",
+      "traffic": "200+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "elizabeth smart": {
+      "status": "rejected",
+      "first_seen": "2026-12-21T17:54:57+00:00",
+      "game_name": "",
+      "slug": "elizabeth-smart",
+      "confidence": 0.98,
+      "reason": "News about a person",
+      "traffic": "200+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "space x stock price": {
+      "status": "rejected",
+      "first_seen": "2026-12-21T17:54:57+00:00",
+      "game_name": "",
+      "slug": "space-x-stock-price",
+      "confidence": 0.97,
+      "reason": "Finance/stock topic",
+      "traffic": "1000+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "hubble exploding star photo": {
+      "status": "rejected",
+      "first_seen": "2026-12-21T17:54:57+00:00",
+      "game_name": "",
+      "slug": "hubble-exploding-star-photo",
+      "confidence": 0.97,
+      "reason": "Astronomy news",
+      "traffic": "500+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "al-riyadh vs al hilal sfc standings": {
+      "status": "rejected",
+      "first_seen": "2026-12-21T17:54:57+00:00",
+      "game_name": "",
+      "slug": "al-riyadh-vs-al-hilal-sfc-standings",
+      "confidence": 0.98,
+      "reason": "Football standings",
+      "traffic": "500+",
+      "sources": [
+        "daily:US",
+        "daily:GB"
+      ]
+    },
+    "capital one cars.com acquisition": {
+      "status": "rejected",
+      "first_seen": "2026-12-21T17:54:57+00:00",
+      "game_name": "",
+      "slug": "capital-one-cars-com-acquisition",
+      "confidence": 0.97,
+      "reason": "Business acquisition news",
+      "traffic": "1000+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "trump accounts for kids": {
+      "status": "rejected",
+      "first_seen": "2026-12-21T17:54:57+00:00",
+      "game_name": "",
+      "slug": "trump-accounts-for-kids",
+      "confidence": 0.96,
+      "reason": "Policy/politics news",
+      "traffic": "2000+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "prison break": {
+      "status": "rejected",
+      "first_seen": "2026-12-21T17:54:57+00:00",
+      "game_name": "",
+      "slug": "prison-break",
+      "confidence": 0.95,
+      "reason": "TV series revival",
+      "traffic": "100+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "jamie laing": {
+      "status": "rejected",
+      "first_seen": "2026-12-21T17:54:57+00:00",
+      "game_name": "",
+      "slug": "jamie-laing",
+      "confidence": 0.97,
+      "reason": "Celebrity home feature",
+      "traffic": "1000+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "mauritius": {
+      "status": "rejected",
+      "first_seen": "2026-12-21T17:54:57+00:00",
+      "game_name": "",
+      "slug": "mauritius",
+      "confidence": 0.96,
+      "reason": "Geopolitics news",
+      "traffic": "200+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "gerwyn price darts decision": {
+      "status": "rejected",
+      "first_seen": "2026-12-21T17:54:57+00:00",
+      "game_name": "",
+      "slug": "gerwyn-price-darts-decision",
+      "confidence": 0.96,
+      "reason": "Darts athlete news",
+      "traffic": "5000+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "al-ittihad vs al-shabab": {
+      "status": "rejected",
+      "first_seen": "2026-12-21T17:54:57+00:00",
+      "game_name": "",
+      "slug": "al-ittihad-vs-al-shabab",
+      "confidence": 0.98,
+      "reason": "Football match",
+      "traffic": "200+",
+      "sources": [
+        "daily:GB",
+        "daily:CA"
+      ]
+    },
+    "money": {
+      "status": "rejected",
+      "first_seen": "2026-12-21T17:54:57+00:00",
+      "game_name": "",
+      "slug": "money",
+      "confidence": 0.95,
+      "reason": "Generic finance news",
+      "traffic": "2000+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "ian ure": {
+      "status": "rejected",
+      "first_seen": "2026-12-21T17:54:57+00:00",
+      "game_name": "",
+      "slug": "ian-ure",
+      "confidence": 0.97,
+      "reason": "Obituary of a footballer",
+      "traffic": "200+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "trabzonspor vs kocaelispor": {
+      "status": "rejected",
+      "first_seen": "2026-12-21T17:54:57+00:00",
+      "game_name": "",
+      "slug": "trabzonspor-vs-kocaelispor",
+      "confidence": 0.98,
+      "reason": "Football match",
+      "traffic": "2000+",
+      "sources": [
+        "daily:GB",
+        "daily:CA"
+      ]
+    },
+    "morgan barron": {
+      "status": "rejected",
+      "first_seen": "2026-12-21T17:54:57+00:00",
+      "game_name": "",
+      "slug": "morgan-barron",
+      "confidence": 0.97,
+      "reason": "NHL player contract news",
+      "traffic": "500+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "sault ste marie snow squalls": {
+      "status": "rejected",
+      "first_seen": "2026-12-21T17:54:57+00:00",
+      "game_name": "",
+      "slug": "sault-ste-marie-snow-squalls",
+      "confidence": 0.97,
+      "reason": "Weather news",
+      "traffic": "200+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "video game development": {
+      "status": "rejected",
+      "first_seen": "2026-12-21T17:54:57+00:00",
+      "game_name": "",
+      "slug": "video-game-development",
+      "confidence": 0.9,
+      "reason": "Generic industry phrase, no specific game",
+      "traffic": "100+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "elena kagan": {
+      "status": "rejected",
+      "first_seen": "2026-12-21T17:54:57+00:00",
+      "game_name": "",
+      "slug": "elena-kagan",
+      "confidence": 0.97,
+      "reason": "Supreme Court news",
+      "traffic": "500+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "the body netflix": {
+      "status": "rejected",
+      "first_seen": "2026-12-21T17:54:57+00:00",
+      "game_name": "",
+      "slug": "the-body-netflix",
+      "confidence": 0.96,
+      "reason": "Netflix series",
+      "traffic": "1000+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "premier ministre du groenland": {
+      "status": "rejected",
+      "first_seen": "2026-12-21T17:54:57+00:00",
+      "game_name": "",
+      "slug": "premier-ministre-du-groenland",
+      "confidence": 0.96,
+      "reason": "Politics news",
+      "traffic": "200+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "maison": {
+      "status": "rejected",
+      "first_seen": "2026-12-21T17:54:57+00:00",
+      "game_name": "",
+      "slug": "maison",
+      "confidence": 0.94,
+      "reason": "French news about a house fire; generic word",
+      "traffic": "200+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "melbourne heatwave": {
+      "status": "rejected",
+      "first_seen": "2026-12-21T17:54:57+00:00",
+      "game_name": "",
+      "slug": "melbourne-heatwave",
+      "confidence": 0.97,
+      "reason": "Weather news",
+      "traffic": "2000+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "melbourne stars vs brisbane heat standings": {
+      "status": "rejected",
+      "first_seen": "2026-12-21T17:54:57+00:00",
+      "game_name": "",
+      "slug": "melbourne-stars-vs-brisbane-heat-standings",
+      "confidence": 0.98,
+      "reason": "Cricket match/standings",
+      "traffic": "20000+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "nicole kidman first single christmas": {
+      "status": "rejected",
+      "first_seen": "2026-12-21T17:54:57+00:00",
+      "game_name": "",
+      "slug": "nicole-kidman-first-single-christmas",
+      "confidence": 0.96,
+      "reason": "Celebrity news",
+      "traffic": "2000+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "nextdc": {
+      "status": "rejected",
+      "first_seen": "2026-12-21T17:54:57+00:00",
+      "game_name": "",
+      "slug": "nextdc",
+      "confidence": 0.96,
+      "reason": "Company stock news",
+      "traffic": "1000+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "brittany bell": {
+      "status": "rejected",
+      "first_seen": "2026-12-21T17:54:57+00:00",
+      "game_name": "",
+      "slug": "brittany-bell",
+      "confidence": 0.96,
+      "reason": "Celebrity/reality TV news",
+      "traffic": "100+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "usman khawaja": {
+      "status": "rejected",
+      "first_seen": "2026-12-21T17:54:57+00:00",
+      "game_name": "",
+      "slug": "usman-khawaja",
+      "confidence": 0.97,
+      "reason": "Cricket player news",
+      "traffic": "200+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "محمد منير": {
+      "status": "rejected",
+      "first_seen": "2026-12-21T17:54:57+00:00",
+      "game_name": "",
+      "slug": "",
+      "confidence": 0.95,
+      "reason": "Egyptian singer news",
+      "traffic": "200+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "a league": {
+      "status": "rejected",
+      "first_seen": "2026-12-21T17:54:57+00:00",
+      "game_name": "",
+      "slug": "a-league",
+      "confidence": 0.95,
+      "reason": "Football league, not a game",
+      "traffic": "500+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "mahjong game": {
+      "status": "rejected",
+      "first_seen": "2026-12-21T17:54:57+00:00",
+      "game_name": "",
+      "slug": "mahjong-game",
+      "confidence": 0.85,
+      "reason": "Generic evergreen phrase, no specific new game",
+      "traffic": "+40%",
+      "sources": [
+        "rising:game"
+      ]
+    },
+    "magical athlete board game": {
+      "status": "rejected",
+      "first_seen": "2026-12-21T17:54:57+00:00",
+      "game_name": "",
+      "slug": "magical-athlete-board-game",
+      "confidence": 0.5,
+      "reason": "Vague descriptive phrase, cannot identify a specific game",
+      "traffic": "+40%",
+      "sources": [
+        "rising:game"
+      ]
+    },
+    "steam free games december 21": {
+      "status": "rejected",
+      "first_seen": "2026-12-21T17:54:57+00:00",
+      "game_name": "",
+      "slug": "steam-free-games-december-21",
+      "confidence": 0.9,
+      "reason": "Generic phrase about free game listings",
+      "traffic": "+2750%",
+      "sources": [
+        "rising:games",
+        "rising:steam"
+      ]
+    },
+    "ai upscaled ps1 steam releases": {
+      "status": "rejected",
+      "first_seen": "2026-12-21T17:54:57+00:00",
+      "game_name": "",
+      "slug": "ai-upscaled-ps1-steam-releases",
+      "confidence": 0.8,
+      "reason": "Trend topic covering multiple releases, not a single game",
+      "traffic": "+51800%",
+      "sources": [
+        "rising:steam"
+      ]
+    },
+    "steam decl": {
+      "status": "rejected",
+      "first_seen": "2026-12-21T17:54:57+00:00",
+      "game_name": "",
+      "slug": "steam-decl",
+      "confidence": 0.7,
+      "reason": "Ambiguous fragment, not an identifiable game",
+      "traffic": "+90%",
+      "sources": [
+        "rising:steam"
+      ]
     }
   },
   "domains": {
