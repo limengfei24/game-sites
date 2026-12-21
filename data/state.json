@@ -44709,6 +44709,546 @@
       "sources": [
         "rising:io games"
       ]
+    },
+    "jeremiah fears": {
+      "status": "rejected",
+      "first_seen": "2026-12-21T05:38:10+00:00",
+      "game_name": "",
+      "slug": "jeremiah-fears",
+      "confidence": 0.97,
+      "reason": "Person/sports-related query, not a game",
+      "traffic": "200+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "janelle brown": {
+      "status": "rejected",
+      "first_seen": "2026-12-21T05:38:10+00:00",
+      "game_name": "",
+      "slug": "janelle-brown",
+      "confidence": 0.98,
+      "reason": "Reality TV celebrity news",
+      "traffic": "200+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "pike": {
+      "status": "rejected",
+      "first_seen": "2026-12-21T05:38:10+00:00",
+      "game_name": "",
+      "slug": "pike",
+      "confidence": 0.96,
+      "reason": "News about Christa Pike",
+      "traffic": "500+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "pge power outage": {
+      "status": "rejected",
+      "first_seen": "2026-12-21T05:38:10+00:00",
+      "game_name": "",
+      "slug": "pge-power-outage",
+      "confidence": 0.99,
+      "reason": "Utility outage news",
+      "traffic": "200+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "brad bird": {
+      "status": "rejected",
+      "first_seen": "2026-12-21T05:38:10+00:00",
+      "game_name": "",
+      "slug": "brad-bird",
+      "confidence": 0.98,
+      "reason": "Director/film news",
+      "traffic": "2000+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "saniyah hall": {
+      "status": "rejected",
+      "first_seen": "2026-12-21T05:38:10+00:00",
+      "game_name": "",
+      "slug": "saniyah-hall",
+      "confidence": 0.98,
+      "reason": "College basketball player",
+      "traffic": "200+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "reno weather": {
+      "status": "rejected",
+      "first_seen": "2026-12-21T05:38:10+00:00",
+      "game_name": "",
+      "slug": "reno-weather",
+      "confidence": 0.97,
+      "reason": "Weather query",
+      "traffic": "200+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "vikings nfl standings": {
+      "status": "rejected",
+      "first_seen": "2026-12-21T05:38:10+00:00",
+      "game_name": "",
+      "slug": "vikings-nfl-standings",
+      "confidence": 0.99,
+      "reason": "NFL standings",
+      "traffic": "200000+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "nepal vs kuwait": {
+      "status": "rejected",
+      "first_seen": "2026-12-21T05:38:10+00:00",
+      "game_name": "",
+      "slug": "nepal-vs-kuwait",
+      "confidence": 0.98,
+      "reason": "Cricket match",
+      "traffic": "200+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "frankie valli": {
+      "status": "rejected",
+      "first_seen": "2026-12-21T05:38:10+00:00",
+      "game_name": "",
+      "slug": "frankie-valli",
+      "confidence": 0.99,
+      "reason": "Musician/celebrity news",
+      "traffic": "2000+",
+      "sources": [
+        "daily:GB",
+        "daily:CA",
+        "daily:AU"
+      ]
+    },
+    "sean dyche": {
+      "status": "rejected",
+      "first_seen": "2026-12-21T05:38:10+00:00",
+      "game_name": "",
+      "slug": "sean-dyche",
+      "confidence": 0.98,
+      "reason": "Football manager news",
+      "traffic": "100+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "dementia jab": {
+      "status": "rejected",
+      "first_seen": "2026-12-21T05:38:10+00:00",
+      "game_name": "",
+      "slug": "dementia-jab",
+      "confidence": 0.99,
+      "reason": "Medical news",
+      "traffic": "100+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "lance henriksen": {
+      "status": "rejected",
+      "first_seen": "2026-12-21T05:38:10+00:00",
+      "game_name": "",
+      "slug": "lance-henriksen",
+      "confidence": 0.99,
+      "reason": "Actor obituary",
+      "traffic": "2000+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "bing": {
+      "status": "rejected",
+      "first_seen": "2026-12-21T05:38:10+00:00",
+      "game_name": "",
+      "slug": "bing",
+      "confidence": 0.95,
+      "reason": "Search engine/AI news",
+      "traffic": "200+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "celtics vs pistons": {
+      "status": "rejected",
+      "first_seen": "2026-12-21T05:38:10+00:00",
+      "game_name": "",
+      "slug": "celtics-vs-pistons",
+      "confidence": 0.99,
+      "reason": "NBA game",
+      "traffic": "200+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "snow forecast": {
+      "status": "rejected",
+      "first_seen": "2026-12-21T05:38:10+00:00",
+      "game_name": "",
+      "slug": "snow-forecast",
+      "confidence": 0.99,
+      "reason": "Weather query",
+      "traffic": "500+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "king charles christmas speech location": {
+      "status": "rejected",
+      "first_seen": "2026-12-21T05:38:10+00:00",
+      "game_name": "",
+      "slug": "king-charles-christmas-speech-location",
+      "confidence": 0.98,
+      "reason": "Royal news",
+      "traffic": "100+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "minnesota vikings standings": {
+      "status": "rejected",
+      "first_seen": "2026-12-21T05:38:10+00:00",
+      "game_name": "",
+      "slug": "minnesota-vikings-standings",
+      "confidence": 0.99,
+      "reason": "NFL standings",
+      "traffic": "1000+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "carhartt": {
+      "status": "rejected",
+      "first_seen": "2026-12-21T05:38:10+00:00",
+      "game_name": "",
+      "slug": "carhartt",
+      "confidence": 0.98,
+      "reason": "Clothing brand/shopping",
+      "traffic": "200+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "jameson williams": {
+      "status": "rejected",
+      "first_seen": "2026-12-21T05:38:10+00:00",
+      "game_name": "",
+      "slug": "jameson-williams",
+      "confidence": 0.98,
+      "reason": "NFL player",
+      "traffic": "100+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "cale makar": {
+      "status": "rejected",
+      "first_seen": "2026-12-21T05:38:10+00:00",
+      "game_name": "",
+      "slug": "cale-makar",
+      "confidence": 0.97,
+      "reason": "NHL player",
+      "traffic": "100+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "tj hockenson": {
+      "status": "rejected",
+      "first_seen": "2026-12-21T05:38:10+00:00",
+      "game_name": "",
+      "slug": "tj-hockenson",
+      "confidence": 0.98,
+      "reason": "NFL player",
+      "traffic": "100+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "andrew scott": {
+      "status": "rejected",
+      "first_seen": "2026-12-21T05:38:10+00:00",
+      "game_name": "",
+      "slug": "andrew-scott",
+      "confidence": 0.98,
+      "reason": "Actor/film news",
+      "traffic": "100+",
+      "sources": [
+        "daily:CA",
+        "daily:AU"
+      ]
+    },
+    "gilded age season 5": {
+      "status": "rejected",
+      "first_seen": "2026-12-21T05:38:10+00:00",
+      "game_name": "",
+      "slug": "gilded-age-season-5",
+      "confidence": 0.99,
+      "reason": "TV series news",
+      "traffic": "200+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "사이버 공격": {
+      "status": "rejected",
+      "first_seen": "2026-12-21T05:38:10+00:00",
+      "game_name": "",
+      "slug": "",
+      "confidence": 0.98,
+      "reason": "Cybersecurity news",
+      "traffic": "200+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "steve smith": {
+      "status": "rejected",
+      "first_seen": "2026-12-21T05:38:10+00:00",
+      "game_name": "",
+      "slug": "steve-smith",
+      "confidence": 0.96,
+      "reason": "Cricket personality",
+      "traffic": "500+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "baba miller": {
+      "status": "rejected",
+      "first_seen": "2026-12-21T05:38:10+00:00",
+      "game_name": "",
+      "slug": "baba-miller",
+      "confidence": 0.97,
+      "reason": "Basketball player",
+      "traffic": "100+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "ellyse perry": {
+      "status": "rejected",
+      "first_seen": "2026-12-21T05:38:10+00:00",
+      "game_name": "",
+      "slug": "ellyse-perry",
+      "confidence": 0.98,
+      "reason": "Cricket player",
+      "traffic": "100+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "beau greaves": {
+      "status": "rejected",
+      "first_seen": "2026-12-21T05:38:10+00:00",
+      "game_name": "",
+      "slug": "beau-greaves",
+      "confidence": 0.97,
+      "reason": "Darts player",
+      "traffic": "500+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "mary fowler": {
+      "status": "rejected",
+      "first_seen": "2026-12-21T05:38:10+00:00",
+      "game_name": "",
+      "slug": "mary-fowler",
+      "confidence": 0.97,
+      "reason": "Football player/celebrity",
+      "traffic": "500+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "minnesota vikings vs detroit lions match player stats": {
+      "status": "rejected",
+      "first_seen": "2026-12-21T05:38:10+00:00",
+      "game_name": "",
+      "slug": "minnesota-vikings-vs-detroit-lions-match-player-stats",
+      "confidence": 0.99,
+      "reason": "NFL game stats",
+      "traffic": "200+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "jahmyr gibbs": {
+      "status": "rejected",
+      "first_seen": "2026-12-21T05:38:10+00:00",
+      "game_name": "",
+      "slug": "jahmyr-gibbs",
+      "confidence": 0.98,
+      "reason": "NFL player",
+      "traffic": "100+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "ryan bayldon lumsden": {
+      "status": "rejected",
+      "first_seen": "2026-12-21T05:38:10+00:00",
+      "game_name": "",
+      "slug": "ryan-bayldon-lumsden",
+      "confidence": 0.97,
+      "reason": "Court/news story",
+      "traffic": "200+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "crillion game": {
+      "status": "abandoned",
+      "first_seen": "2026-12-21T05:38:10+00:00",
+      "game_name": "Crillion",
+      "slug": "crillion",
+      "confidence": 0.62,
+      "reason": "已经火了 74 天，超过 30 天",
+      "traffic": "+60%",
+      "sources": [
+        "rising:game"
+      ],
+      "news": [],
+      "age_days": 74,
+      "age_measured": true
+    },
+    "xbox game pass games": {
+      "status": "rejected",
+      "first_seen": "2026-12-21T05:38:10+00:00",
+      "game_name": "",
+      "slug": "xbox-game-pass-games",
+      "confidence": 0.95,
+      "reason": "Generic catalog phrase",
+      "traffic": "+40%",
+      "sources": [
+        "rising:game"
+      ]
+    },
+    "new york times daily game with a zen mode": {
+      "status": "rejected",
+      "first_seen": "2026-12-21T05:38:10+00:00",
+      "game_name": "Pips",
+      "slug": "pips",
+      "confidence": 0.5,
+      "reason": "Descriptive NYT daily puzzle query likely referring to Pips",
+      "traffic": "+6850%",
+      "sources": [
+        "rising:new game"
+      ]
+    },
+    "call of duty new game": {
+      "status": "rejected",
+      "first_seen": "2026-12-21T05:38:10+00:00",
+      "game_name": "",
+      "slug": "call-of-duty-new-game",
+      "confidence": 0.97,
+      "reason": "Big AAA franchise news, not suitable",
+      "traffic": "+50%",
+      "sources": [
+        "rising:new game"
+      ]
+    },
+    "roblox superhero tycoon": {
+      "status": "live",
+      "first_seen": "2026-12-21T05:38:10+00:00",
+      "game_name": "Superhero Tycoon",
+      "slug": "roblox-superhero-tycoon",
+      "confidence": 0.86,
+      "reason": "Specific Roblox game",
+      "traffic": "+6250%",
+      "sources": [
+        "rising:roblox"
+      ],
+      "news": [],
+      "age_days": 2,
+      "age_measured": true,
+      "competitors": {
+        "pages": 1,
+        "dedicated": 0,
+        "oldest_days": null
+      },
+      "built_at": "2026-12-21T05:43:46+00:00",
+      "url": "https://roblox-superhero-tycoon.many.pw/",
+      "live_at": "2026-12-21T05:44:35+00:00"
+    },
+    "calamity roblox": {
+      "status": "live",
+      "first_seen": "2026-12-21T05:38:10+00:00",
+      "game_name": "Calamity",
+      "slug": "calamity-roblox",
+      "confidence": 0.72,
+      "reason": "Specific Roblox game",
+      "traffic": "+850%",
+      "sources": [
+        "rising:roblox"
+      ],
+      "news": [],
+      "age_days": 4,
+      "age_measured": true,
+      "competitors": {
+        "pages": 4,
+        "dedicated": 0,
+        "oldest_days": 0
+      },
+      "built_at": "2026-12-21T05:44:25+00:00",
+      "url": "https://calamity-roblox.many.pw/",
+      "live_at": "2026-12-21T05:44:35+00:00"
+    },
+    "grimwilds roblox codes": {
+      "status": "abandoned",
+      "first_seen": "2026-12-21T05:38:10+00:00",
+      "game_name": "Grimwilds",
+      "slug": "grimwilds",
+      "confidence": 0.9,
+      "reason": "谷歌前 10 已有 8 篇同游戏的攻略/资讯",
+      "traffic": "+300%",
+      "sources": [
+        "rising:roblox"
+      ],
+      "news": [],
+      "age_days": 8,
+      "age_measured": true,
+      "competitors": {
+        "pages": 8,
+        "dedicated": 0,
+        "oldest_days": 5
+      }
+    },
+    "vibe coded ps1 ports steam": {
+      "status": "rejected",
+      "first_seen": "2026-12-21T05:38:10+00:00",
+      "game_name": "",
+      "slug": "vibe-coded-ps1-ports-steam",
+      "confidence": 0.9,
+      "reason": "Generic phrase describing a trend of PS1-style Steam ports, not one specific game.",
+      "traffic": "+2150%",
+      "sources": [
+        "rising:steam"
+      ]
+    },
+    "flappy bird": {
+      "status": "rejected",
+      "first_seen": "2026-12-21T05:38:10+00:00",
+      "game_name": "",
+      "slug": "flappy-bird",
+      "confidence": 0.85,
+      "reason": "Old evergreen mobile game with no indicated new release or specific new mode.",
+      "traffic": "+20150%",
+      "sources": [
+        "rising:io games"
+      ]
     }
   },
   "domains": {
