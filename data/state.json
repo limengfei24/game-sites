@@ -45699,6 +45699,487 @@
       "sources": [
         "rising:steam"
       ]
+    },
+    "andy borregales": {
+      "status": "rejected",
+      "first_seen": "2026-12-22T02:09:11+00:00",
+      "game_name": "",
+      "slug": "andy-borregales",
+      "confidence": 0.97,
+      "reason": "NFL kicker, athlete news",
+      "traffic": "500+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "super bowl 2026": {
+      "status": "rejected",
+      "first_seen": "2026-12-22T02:09:11+00:00",
+      "game_name": "",
+      "slug": "super-bowl-2026",
+      "confidence": 0.98,
+      "reason": "NFL event news",
+      "traffic": "500+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "north west": {
+      "status": "rejected",
+      "first_seen": "2026-12-22T02:09:11+00:00",
+      "game_name": "",
+      "slug": "north-west",
+      "confidence": 0.95,
+      "reason": "Celebrity (Kanye West/Bianca Censori) news",
+      "traffic": "1000+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "carter bryant": {
+      "status": "rejected",
+      "first_seen": "2026-12-22T02:09:11+00:00",
+      "game_name": "",
+      "slug": "carter-bryant",
+      "confidence": 0.95,
+      "reason": "NFL player news",
+      "traffic": "500+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "chiefs standings": {
+      "status": "rejected",
+      "first_seen": "2026-12-22T02:09:11+00:00",
+      "game_name": "",
+      "slug": "chiefs-standings",
+      "confidence": 0.98,
+      "reason": "Sports standings",
+      "traffic": "200+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "chiefs": {
+      "status": "rejected",
+      "first_seen": "2026-12-22T02:09:11+00:00",
+      "game_name": "",
+      "slug": "chiefs",
+      "confidence": 0.99,
+      "reason": "NFL team",
+      "traffic": "200000+",
+      "sources": [
+        "daily:US",
+        "daily:GB"
+      ]
+    },
+    "isiah pacheco": {
+      "status": "rejected",
+      "first_seen": "2026-12-22T02:09:11+00:00",
+      "game_name": "",
+      "slug": "isiah-pacheco",
+      "confidence": 0.97,
+      "reason": "NFL player/fantasy news",
+      "traffic": "2000+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "pats": {
+      "status": "rejected",
+      "first_seen": "2026-12-22T02:09:11+00:00",
+      "game_name": "",
+      "slug": "pats",
+      "confidence": 0.97,
+      "reason": "New England Patriots team",
+      "traffic": "2000+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "justin tucker": {
+      "status": "rejected",
+      "first_seen": "2026-12-22T02:09:11+00:00",
+      "game_name": "",
+      "slug": "justin-tucker",
+      "confidence": 0.97,
+      "reason": "NFL kicker news",
+      "traffic": "1000+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "george karlaftis": {
+      "status": "rejected",
+      "first_seen": "2026-12-22T02:09:11+00:00",
+      "game_name": "",
+      "slug": "george-karlaftis",
+      "confidence": 0.97,
+      "reason": "NFL player news",
+      "traffic": "500+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "ramadan 2027": {
+      "status": "rejected",
+      "first_seen": "2026-12-22T02:09:11+00:00",
+      "game_name": "",
+      "slug": "ramadan-2027",
+      "confidence": 0.98,
+      "reason": "Religious observance dates",
+      "traffic": "200+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "timberwolves vs suns": {
+      "status": "rejected",
+      "first_seen": "2026-12-22T02:09:11+00:00",
+      "game_name": "",
+      "slug": "timberwolves-vs-suns",
+      "confidence": 0.98,
+      "reason": "NBA matchup",
+      "traffic": "100+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "spurs vs bucks": {
+      "status": "rejected",
+      "first_seen": "2026-12-22T02:09:11+00:00",
+      "game_name": "",
+      "slug": "spurs-vs-bucks",
+      "confidence": 0.98,
+      "reason": "NBA matchup",
+      "traffic": "100+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "amanda bynes": {
+      "status": "rejected",
+      "first_seen": "2026-12-22T02:09:11+00:00",
+      "game_name": "",
+      "slug": "amanda-bynes",
+      "confidence": 0.98,
+      "reason": "Celebrity news",
+      "traffic": "200+",
+      "sources": [
+        "daily:GB",
+        "daily:AU"
+      ]
+    },
+    "heat vs bulls": {
+      "status": "rejected",
+      "first_seen": "2026-12-22T02:09:11+00:00",
+      "game_name": "",
+      "slug": "heat-vs-bulls",
+      "confidence": 0.98,
+      "reason": "NBA matchup",
+      "traffic": "200+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "spider-man: brand new day": {
+      "status": "rejected",
+      "first_seen": "2026-12-22T02:09:11+00:00",
+      "game_name": "",
+      "slug": "spider-man-brand-new-day",
+      "confidence": 0.97,
+      "reason": "Movie news",
+      "traffic": "200+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "michael bolton": {
+      "status": "rejected",
+      "first_seen": "2026-12-22T02:09:11+00:00",
+      "game_name": "",
+      "slug": "michael-bolton",
+      "confidence": 0.97,
+      "reason": "Celebrity news",
+      "traffic": "100+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "white": {
+      "status": "rejected",
+      "first_seen": "2026-12-22T02:09:11+00:00",
+      "game_name": "",
+      "slug": "white",
+      "confidence": 0.95,
+      "reason": "Generic, weather-related",
+      "traffic": "50000+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "chiefs vs patriots": {
+      "status": "rejected",
+      "first_seen": "2026-12-22T02:09:11+00:00",
+      "game_name": "",
+      "slug": "chiefs-vs-patriots",
+      "confidence": 0.98,
+      "reason": "NFL matchup",
+      "traffic": "1000+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "philadelphia flyers": {
+      "status": "rejected",
+      "first_seen": "2026-12-22T02:09:11+00:00",
+      "game_name": "",
+      "slug": "philadelphia-flyers",
+      "confidence": 0.97,
+      "reason": "NHL team news",
+      "traffic": "100+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "yeti": {
+      "status": "rejected",
+      "first_seen": "2026-12-22T02:09:11+00:00",
+      "game_name": "",
+      "slug": "yeti",
+      "confidence": 0.93,
+      "reason": "Retail deals, not a game",
+      "traffic": "200+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "concacaf champions cup": {
+      "status": "rejected",
+      "first_seen": "2026-12-22T02:09:11+00:00",
+      "game_name": "",
+      "slug": "concacaf-champions-cup",
+      "confidence": 0.97,
+      "reason": "Soccer competition",
+      "traffic": "100+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "weather tomorrow": {
+      "status": "rejected",
+      "first_seen": "2026-12-22T02:09:11+00:00",
+      "game_name": "",
+      "slug": "weather-tomorrow",
+      "confidence": 0.99,
+      "reason": "Weather query",
+      "traffic": "20000+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "kuwait": {
+      "status": "rejected",
+      "first_seen": "2026-12-22T02:09:11+00:00",
+      "game_name": "",
+      "slug": "kuwait",
+      "confidence": 0.97,
+      "reason": "Geopolitical news",
+      "traffic": "200+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "tommy devito": {
+      "status": "rejected",
+      "first_seen": "2026-12-22T02:09:11+00:00",
+      "game_name": "",
+      "slug": "tommy-devito",
+      "confidence": 0.96,
+      "reason": "NFL player news",
+      "traffic": "200+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "newfoundland winter storm road closures": {
+      "status": "rejected",
+      "first_seen": "2026-12-22T02:09:11+00:00",
+      "game_name": "",
+      "slug": "newfoundland-winter-storm-road-closures",
+      "confidence": 0.99,
+      "reason": "Weather/traffic news",
+      "traffic": "10000+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "coby white": {
+      "status": "rejected",
+      "first_seen": "2026-12-22T02:09:11+00:00",
+      "game_name": "",
+      "slug": "coby-white",
+      "confidence": 0.96,
+      "reason": "NBA player news",
+      "traffic": "200+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "jordie barrett": {
+      "status": "rejected",
+      "first_seen": "2026-12-22T02:09:11+00:00",
+      "game_name": "",
+      "slug": "jordie-barrett",
+      "confidence": 0.95,
+      "reason": "Rugby player news",
+      "traffic": "100+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "pelicans vs grizzlies": {
+      "status": "rejected",
+      "first_seen": "2026-12-22T02:09:11+00:00",
+      "game_name": "",
+      "slug": "pelicans-vs-grizzlies",
+      "confidence": 0.98,
+      "reason": "NBA matchup",
+      "traffic": "100+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "cyclone": {
+      "status": "rejected",
+      "first_seen": "2026-12-22T02:09:11+00:00",
+      "game_name": "",
+      "slug": "cyclone",
+      "confidence": 0.93,
+      "reason": "Weather news",
+      "traffic": "500+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "hobart weather": {
+      "status": "rejected",
+      "first_seen": "2026-12-22T02:09:11+00:00",
+      "game_name": "",
+      "slug": "hobart-weather",
+      "confidence": 0.99,
+      "reason": "Weather query",
+      "traffic": "200+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "cue": {
+      "status": "rejected",
+      "first_seen": "2026-12-22T02:09:11+00:00",
+      "game_name": "",
+      "slug": "cue",
+      "confidence": 0.93,
+      "reason": "Retail chain collapse news",
+      "traffic": "100+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "winter solstice": {
+      "status": "rejected",
+      "first_seen": "2026-12-22T02:09:11+00:00",
+      "game_name": "",
+      "slug": "winter-solstice",
+      "confidence": 0.97,
+      "reason": "Astronomical event",
+      "traffic": "100+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "last cannon hunger games": {
+      "status": "rejected",
+      "first_seen": "2026-12-22T02:09:11+00:00",
+      "game_name": "",
+      "slug": "last-cannon-hunger-games",
+      "confidence": 0.4,
+      "reason": "Unclear whether a specific game; likely Hunger Games/film or launcher reference",
+      "traffic": "+2850%",
+      "sources": [
+        "rising:games"
+      ]
+    },
+    "new call of duty game": {
+      "status": "rejected",
+      "first_seen": "2026-12-22T02:09:11+00:00",
+      "game_name": "",
+      "slug": "new-call-of-duty-game",
+      "confidence": 0.9,
+      "reason": "Huge AAA franchise, generic news query",
+      "traffic": "+50%",
+      "sources": [
+        "rising:new game"
+      ]
+    },
+    "new york times connections": {
+      "status": "rejected",
+      "first_seen": "2026-12-22T02:09:11+00:00",
+      "game_name": "",
+      "slug": "new-york-times-connections",
+      "confidence": 0.85,
+      "reason": "Evergreen NYT puzzle, no new release",
+      "traffic": "+50%",
+      "sources": [
+        "rising:new game"
+      ]
+    },
+    "zelda new game": {
+      "status": "rejected",
+      "first_seen": "2026-12-22T02:09:11+00:00",
+      "game_name": "",
+      "slug": "zelda-new-game",
+      "confidence": 0.92,
+      "reason": "Huge AAA franchise news query",
+      "traffic": "+40%",
+      "sources": [
+        "rising:new game"
+      ]
+    },
+    "parents sue roblox gaming platform": {
+      "status": "rejected",
+      "first_seen": "2026-12-22T02:09:11+00:00",
+      "game_name": "",
+      "slug": "parents-sue-roblox-gaming-platform",
+      "confidence": 0.95,
+      "reason": "Legal news about platform, not a game",
+      "traffic": "+13450%",
+      "sources": [
+        "rising:roblox"
+      ]
+    },
+    "survive a million villains roblox codes": {
+      "status": "live",
+      "first_seen": "2026-12-22T02:09:11+00:00",
+      "game_name": "Survive a Million Villains",
+      "slug": "survive-a-million-villains",
+      "confidence": 0.85,
+      "reason": "Specific Roblox game, codes searches spiking",
+      "traffic": "+4150%",
+      "sources": [
+        "rising:roblox"
+      ],
+      "news": [],
+      "age_days": 3,
+      "age_measured": true,
+      "competitors": {
+        "pages": 0,
+        "dedicated": 0,
+        "oldest_days": null
+      },
+      "built_at": "2026-12-22T02:11:07+00:00",
+      "url": "https://survive-a-million-villains.many.pw/",
+      "live_at": "2026-12-22T02:11:07+00:00"
     }
   },
   "domains": {
