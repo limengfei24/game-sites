@@ -46181,6 +46181,512 @@
       "url": "https://survive-a-million-villains.many.pw/",
       "live_at": "2026-12-22T02:11:07+00:00",
       "indexnow_at": "2026-12-22T02:11:32+00:00"
+    },
+    "xbox outage": {
+      "status": "rejected",
+      "first_seen": "2026-12-22T11:35:00+00:00",
+      "game_name": "",
+      "slug": "xbox-outage",
+      "confidence": 0.95,
+      "reason": "Service outage/support topic, not a specific game",
+      "traffic": "200+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "national weather service": {
+      "status": "rejected",
+      "first_seen": "2026-12-22T11:35:00+00:00",
+      "game_name": "",
+      "slug": "national-weather-service",
+      "confidence": 0.98,
+      "reason": "Weather agency",
+      "traffic": "10000+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "xbox down": {
+      "status": "rejected",
+      "first_seen": "2026-12-22T11:35:00+00:00",
+      "game_name": "",
+      "slug": "xbox-down",
+      "confidence": 0.95,
+      "reason": "Outage news, not a game",
+      "traffic": "200+",
+      "sources": [
+        "daily:US",
+        "daily:GB"
+      ]
+    },
+    "alan ritchson prime video viewership": {
+      "status": "rejected",
+      "first_seen": "2026-12-22T11:35:00+00:00",
+      "game_name": "",
+      "slug": "alan-ritchson-prime-video-viewership",
+      "confidence": 0.97,
+      "reason": "Actor/streaming viewership",
+      "traffic": "100+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "six flags": {
+      "status": "rejected",
+      "first_seen": "2026-12-22T11:35:00+00:00",
+      "game_name": "",
+      "slug": "six-flags",
+      "confidence": 0.98,
+      "reason": "Theme park company",
+      "traffic": "100+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "boston globe": {
+      "status": "rejected",
+      "first_seen": "2026-12-22T11:35:00+00:00",
+      "game_name": "",
+      "slug": "boston-globe",
+      "confidence": 0.99,
+      "reason": "Newspaper",
+      "traffic": "100+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "flood watch": {
+      "status": "rejected",
+      "first_seen": "2026-12-22T11:35:00+00:00",
+      "game_name": "",
+      "slug": "flood-watch",
+      "confidence": 0.98,
+      "reason": "Weather alert",
+      "traffic": "10000+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "xbox": {
+      "status": "rejected",
+      "first_seen": "2026-12-22T11:35:00+00:00",
+      "game_name": "",
+      "slug": "xbox",
+      "confidence": 0.92,
+      "reason": "Console brand/hardware news, evergreen franchise",
+      "traffic": "500+",
+      "sources": [
+        "daily:US",
+        "daily:AU"
+      ]
+    },
+    "nebraska volleyball player returning": {
+      "status": "rejected",
+      "first_seen": "2026-12-22T11:35:00+00:00",
+      "game_name": "",
+      "slug": "nebraska-volleyball-player-returning",
+      "confidence": 0.97,
+      "reason": "College sports",
+      "traffic": "200+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "togo": {
+      "status": "rejected",
+      "first_seen": "2026-12-22T11:35:00+00:00",
+      "game_name": "",
+      "slug": "togo",
+      "confidence": 0.95,
+      "reason": "Country/news",
+      "traffic": "100+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "anthony barry": {
+      "status": "rejected",
+      "first_seen": "2026-12-22T11:35:00+00:00",
+      "game_name": "",
+      "slug": "anthony-barry",
+      "confidence": 0.95,
+      "reason": "Football manager news",
+      "traffic": "200+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "michael smith": {
+      "status": "rejected",
+      "first_seen": "2026-12-22T11:35:00+00:00",
+      "game_name": "",
+      "slug": "michael-smith",
+      "confidence": 0.93,
+      "reason": "Darts player",
+      "traffic": "100+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "m20": {
+      "status": "rejected",
+      "first_seen": "2026-12-22T11:35:00+00:00",
+      "game_name": "",
+      "slug": "m20",
+      "confidence": 0.95,
+      "reason": "Motorway",
+      "traffic": "100+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "paul scholes": {
+      "status": "rejected",
+      "first_seen": "2026-12-22T11:35:00+00:00",
+      "game_name": "",
+      "slug": "paul-scholes",
+      "confidence": 0.96,
+      "reason": "Football pundit",
+      "traffic": "200+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "nick ferrari": {
+      "status": "rejected",
+      "first_seen": "2026-12-22T11:35:00+00:00",
+      "game_name": "",
+      "slug": "nick-ferrari",
+      "confidence": 0.96,
+      "reason": "Radio presenter, health news",
+      "traffic": "1000+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "rangers celtic falkirk transfer news": {
+      "status": "rejected",
+      "first_seen": "2026-12-22T11:35:00+00:00",
+      "game_name": "",
+      "slug": "rangers-celtic-falkirk-transfer-news",
+      "confidence": 0.97,
+      "reason": "Football transfers",
+      "traffic": "200+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "cholesterol": {
+      "status": "rejected",
+      "first_seen": "2026-12-22T11:35:00+00:00",
+      "game_name": "",
+      "slug": "cholesterol",
+      "confidence": 0.98,
+      "reason": "Health topic",
+      "traffic": "1000+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "m5": {
+      "status": "rejected",
+      "first_seen": "2026-12-22T11:35:00+00:00",
+      "game_name": "",
+      "slug": "m5",
+      "confidence": 0.95,
+      "reason": "Motorway crash",
+      "traffic": "1000+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "car insurance": {
+      "status": "rejected",
+      "first_seen": "2026-12-22T11:35:00+00:00",
+      "game_name": "",
+      "slug": "car-insurance",
+      "confidence": 0.97,
+      "reason": "Insurance news",
+      "traffic": "100+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "cuban president": {
+      "status": "rejected",
+      "first_seen": "2026-12-22T11:35:00+00:00",
+      "game_name": "",
+      "slug": "cuban-president",
+      "confidence": 0.97,
+      "reason": "Politics",
+      "traffic": "100+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "google gemini": {
+      "status": "rejected",
+      "first_seen": "2026-12-22T11:35:00+00:00",
+      "game_name": "",
+      "slug": "google-gemini",
+      "confidence": 0.95,
+      "reason": "AI product",
+      "traffic": "100+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "apple": {
+      "status": "rejected",
+      "first_seen": "2026-12-22T11:35:00+00:00",
+      "game_name": "",
+      "slug": "apple",
+      "confidence": 0.97,
+      "reason": "Tech company news",
+      "traffic": "200+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "grand theft auto vi snow": {
+      "status": "rejected",
+      "first_seen": "2026-12-22T11:35:00+00:00",
+      "game_name": "",
+      "slug": "grand-theft-auto-vi-snow",
+      "confidence": 0.9,
+      "reason": "Huge AAA franchise, owned by big media",
+      "traffic": "500+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "coal tariffs": {
+      "status": "rejected",
+      "first_seen": "2026-12-22T11:35:00+00:00",
+      "game_name": "",
+      "slug": "coal-tariffs",
+      "confidence": 0.98,
+      "reason": "Trade policy",
+      "traffic": "2000+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "b": {
+      "status": "rejected",
+      "first_seen": "2026-12-22T11:35:00+00:00",
+      "game_name": "",
+      "slug": "b",
+      "confidence": 0.95,
+      "reason": "Bomber aircraft news",
+      "traffic": "100+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "mauricio pochettino": {
+      "status": "rejected",
+      "first_seen": "2026-12-22T11:35:00+00:00",
+      "game_name": "",
+      "slug": "mauricio-pochettino",
+      "confidence": 0.96,
+      "reason": "Football manager",
+      "traffic": "100+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "الطقس غدًا": {
+      "status": "rejected",
+      "first_seen": "2026-12-22T11:35:00+00:00",
+      "game_name": "",
+      "slug": "",
+      "confidence": 0.97,
+      "reason": "Weather forecast",
+      "traffic": "200+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "sam elliott": {
+      "status": "rejected",
+      "first_seen": "2026-12-22T11:35:00+00:00",
+      "game_name": "",
+      "slug": "sam-elliott",
+      "confidence": 0.97,
+      "reason": "Actor",
+      "traffic": "200+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "goliath": {
+      "status": "rejected",
+      "first_seen": "2026-12-22T11:35:00+00:00",
+      "game_name": "",
+      "slug": "goliath",
+      "confidence": 0.85,
+      "reason": "TV series on Netflix, not a game",
+      "traffic": "200+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "bail": {
+      "status": "rejected",
+      "first_seen": "2026-12-22T11:35:00+00:00",
+      "game_name": "",
+      "slug": "bail",
+      "confidence": 0.96,
+      "reason": "Law/politics",
+      "traffic": "200+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "dye and durham": {
+      "status": "rejected",
+      "first_seen": "2026-12-22T11:35:00+00:00",
+      "game_name": "",
+      "slug": "dye-and-durham",
+      "confidence": 0.96,
+      "reason": "Software company/cyber breach",
+      "traffic": "200+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "left right christmas game": {
+      "status": "rejected",
+      "first_seen": "2026-12-22T11:35:00+00:00",
+      "game_name": "",
+      "slug": "left-right-christmas-game",
+      "confidence": 0.7,
+      "reason": "Generic Christmas party game, not a specific title",
+      "traffic": "+50%",
+      "sources": [
+        "rising:game"
+      ]
+    },
+    "new zelda game": {
+      "status": "rejected",
+      "first_seen": "2026-12-22T11:35:00+00:00",
+      "game_name": "",
+      "slug": "new-zelda-game",
+      "confidence": 0.9,
+      "reason": "Huge evergreen franchise, no new release",
+      "traffic": "+40%",
+      "sources": [
+        "rising:new game"
+      ]
+    },
+    "calamity codes roblox": {
+      "status": "abandoned",
+      "first_seen": "2026-12-22T11:35:00+00:00",
+      "game_name": "Calamity",
+      "slug": "calamity-roblox-codes",
+      "confidence": 0.85,
+      "reason": "谷歌前 10 已有 5 篇同游戏的攻略/资讯",
+      "traffic": "+3050%",
+      "sources": [
+        "rising:roblox"
+      ],
+      "news": [],
+      "age_days": 5,
+      "age_measured": true,
+      "competitors": {
+        "pages": 5,
+        "dedicated": 0,
+        "oldest_days": 4
+      }
+    },
+    "asendia online roblox codes": {
+      "status": "live",
+      "first_seen": "2026-12-22T11:35:00+00:00",
+      "game_name": "Asendia Online",
+      "slug": "asendia-online-roblox-codes",
+      "confidence": 0.85,
+      "reason": "Roblox game codes spiking",
+      "traffic": "+140%",
+      "sources": [
+        "rising:roblox"
+      ],
+      "news": [],
+      "age_days": 9,
+      "age_measured": true,
+      "competitors": {
+        "pages": 0,
+        "dedicated": 0,
+        "oldest_days": null
+      },
+      "built_at": "2026-12-22T11:38:34+00:00",
+      "url": "https://asendia-online-roblox-codes.many.pw/",
+      "live_at": "2026-12-22T11:39:33+00:00"
+    },
+    "be a basketball manager roblox codes": {
+      "status": "live",
+      "first_seen": "2026-12-22T11:35:00+00:00",
+      "game_name": "Be a Basketball Manager",
+      "slug": "be-a-basketball-manager-roblox-codes",
+      "confidence": 0.85,
+      "reason": "Roblox game codes spiking",
+      "traffic": "+50%",
+      "sources": [
+        "rising:roblox"
+      ],
+      "news": [],
+      "age_days": 14,
+      "age_measured": true,
+      "competitors": {
+        "pages": 4,
+        "dedicated": 0,
+        "oldest_days": 7
+      },
+      "built_at": "2026-12-22T11:39:24+00:00",
+      "url": "https://be-a-basketball-manager-roblox-codes.many.pw/",
+      "live_at": "2026-12-22T11:39:33+00:00"
+    },
+    "steam dexk": {
+      "status": "rejected",
+      "first_seen": "2026-12-22T11:35:00+00:00",
+      "game_name": "",
+      "slug": "steam-dexk",
+      "confidence": 0.9,
+      "reason": "Typo for Steam Deck hardware",
+      "traffic": "+110%",
+      "sources": [
+        "rising:steam"
+      ]
+    },
+    "snake.io": {
+      "status": "abandoned",
+      "first_seen": "2026-12-22T11:35:00+00:00",
+      "game_name": "Snake.io",
+      "slug": "snake-io",
+      "confidence": 0.65,
+      "reason": "已经火了 91 天，超过 30 天",
+      "traffic": "+110%",
+      "sources": [
+        "rising:io games"
+      ],
+      "news": [],
+      "age_days": 91,
+      "age_measured": true
+    },
+    "slope 2": {
+      "status": "abandoned",
+      "first_seen": "2026-12-22T11:35:00+00:00",
+      "game_name": "Slope 2",
+      "slug": "slope-2",
+      "confidence": 0.8,
+      "reason": "已经火了 91 天，超过 30 天",
+      "traffic": "+50%",
+      "sources": [
+        "rising:io games"
+      ],
+      "news": [],
+      "age_days": 91,
+      "age_measured": true
     }
   },
   "domains": {
