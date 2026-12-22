@@ -46689,6 +46689,462 @@
       "news": [],
       "age_days": 91,
       "age_measured": true
+    },
+    "andy dalton passes joe montana": {
+      "status": "rejected",
+      "first_seen": "2026-12-22T19:18:40+00:00",
+      "game_name": "",
+      "slug": "andy-dalton-passes-joe-montana",
+      "confidence": 0.97,
+      "reason": "NFL passing yards news, not a game",
+      "traffic": "200+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "cody campbell texas tech ncaa": {
+      "status": "rejected",
+      "first_seen": "2026-12-22T19:18:40+00:00",
+      "game_name": "",
+      "slug": "cody-campbell-texas-tech-ncaa",
+      "confidence": 0.97,
+      "reason": "College football booster news",
+      "traffic": "200+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "kentucky basketball": {
+      "status": "rejected",
+      "first_seen": "2026-12-22T19:18:40+00:00",
+      "game_name": "",
+      "slug": "kentucky-basketball",
+      "confidence": 0.98,
+      "reason": "College basketball team/game coverage",
+      "traffic": "5000+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "meghan harry family outing london": {
+      "status": "rejected",
+      "first_seen": "2026-12-22T19:18:40+00:00",
+      "game_name": "",
+      "slug": "meghan-harry-family-outing-london",
+      "confidence": 0.99,
+      "reason": "Royal family news",
+      "traffic": "500+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "barnet vs leicester city": {
+      "status": "rejected",
+      "first_seen": "2026-12-22T19:18:40+00:00",
+      "game_name": "",
+      "slug": "barnet-vs-leicester-city",
+      "confidence": 0.98,
+      "reason": "Football match",
+      "traffic": "200+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "jeremy pruitt": {
+      "status": "rejected",
+      "first_seen": "2026-12-22T19:18:40+00:00",
+      "game_name": "",
+      "slug": "jeremy-pruitt",
+      "confidence": 0.97,
+      "reason": "Football coach news",
+      "traffic": "1000+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "weapons": {
+      "status": "rejected",
+      "first_seen": "2026-12-22T19:18:40+00:00",
+      "game_name": "",
+      "slug": "weapons",
+      "confidence": 0.9,
+      "reason": "News about Iran chemical weapons, not a game",
+      "traffic": "500+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "shannon brown": {
+      "status": "rejected",
+      "first_seen": "2026-12-22T19:18:40+00:00",
+      "game_name": "",
+      "slug": "shannon-brown",
+      "confidence": 0.97,
+      "reason": "Celebrity/former NBA player news",
+      "traffic": "2000+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "alabama a&m vs nc state": {
+      "status": "rejected",
+      "first_seen": "2026-12-22T19:18:40+00:00",
+      "game_name": "",
+      "slug": "alabama-a-m-vs-nc-state",
+      "confidence": 0.98,
+      "reason": "College basketball match",
+      "traffic": "1000+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "catherine tyldesley": {
+      "status": "rejected",
+      "first_seen": "2026-12-22T19:18:40+00:00",
+      "game_name": "",
+      "slug": "catherine-tyldesley",
+      "confidence": 0.98,
+      "reason": "Actress/TV news",
+      "traffic": "200+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "man utd mauricio pochettino news": {
+      "status": "rejected",
+      "first_seen": "2026-12-22T19:18:40+00:00",
+      "game_name": "",
+      "slug": "man-utd-mauricio-pochettino-news",
+      "confidence": 0.98,
+      "reason": "Football manager news",
+      "traffic": "2000+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "celebrity escape to the country": {
+      "status": "rejected",
+      "first_seen": "2026-12-22T19:18:40+00:00",
+      "game_name": "",
+      "slug": "celebrity-escape-to-the-country",
+      "confidence": 0.98,
+      "reason": "TV show",
+      "traffic": "100+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "wycombe vs arsenal u-21": {
+      "status": "rejected",
+      "first_seen": "2026-12-22T19:18:40+00:00",
+      "game_name": "",
+      "slug": "wycombe-vs-arsenal-u-21",
+      "confidence": 0.98,
+      "reason": "Football match",
+      "traffic": "200+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "lucy beaumont": {
+      "status": "rejected",
+      "first_seen": "2026-12-22T19:18:40+00:00",
+      "game_name": "",
+      "slug": "lucy-beaumont",
+      "confidence": 0.98,
+      "reason": "Comedian/TV news",
+      "traffic": "200+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "happy valley": {
+      "status": "rejected",
+      "first_seen": "2026-12-22T19:18:40+00:00",
+      "game_name": "",
+      "slug": "happy-valley",
+      "confidence": 0.95,
+      "reason": "Horse racing/TV, not a game",
+      "traffic": "100+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "the secret diary of adrian mole tv series 2026": {
+      "status": "rejected",
+      "first_seen": "2026-12-22T19:18:40+00:00",
+      "game_name": "",
+      "slug": "the-secret-diary-of-adrian-mole-tv-series-2026",
+      "confidence": 0.98,
+      "reason": "TV series",
+      "traffic": "100+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "xavier miles": {
+      "status": "rejected",
+      "first_seen": "2026-12-22T19:18:40+00:00",
+      "game_name": "",
+      "slug": "xavier-miles",
+      "confidence": 0.98,
+      "reason": "Football player news",
+      "traffic": "100+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "pspp quebec": {
+      "status": "rejected",
+      "first_seen": "2026-12-22T19:18:40+00:00",
+      "game_name": "",
+      "slug": "pspp-quebec",
+      "confidence": 0.98,
+      "reason": "Political party news",
+      "traffic": "1000+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "mcdavid": {
+      "status": "rejected",
+      "first_seen": "2026-12-22T19:18:40+00:00",
+      "game_name": "",
+      "slug": "mcdavid",
+      "confidence": 0.98,
+      "reason": "NHL player news",
+      "traffic": "200+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "cedric doumbe": {
+      "status": "rejected",
+      "first_seen": "2026-12-22T19:18:40+00:00",
+      "game_name": "",
+      "slug": "cedric-doumbe",
+      "confidence": 0.97,
+      "reason": "MMA fighter/boxing card",
+      "traffic": "100+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "full moon horoscope": {
+      "status": "rejected",
+      "first_seen": "2026-12-22T19:18:40+00:00",
+      "game_name": "",
+      "slug": "full-moon-horoscope",
+      "confidence": 0.98,
+      "reason": "Astrology content",
+      "traffic": "200+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "christian gonzalez": {
+      "status": "rejected",
+      "first_seen": "2026-12-22T19:18:40+00:00",
+      "game_name": "",
+      "slug": "christian-gonzalez",
+      "confidence": 0.95,
+      "reason": "NFL player news",
+      "traffic": "200+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "freezing rain": {
+      "status": "rejected",
+      "first_seen": "2026-12-22T19:18:40+00:00",
+      "game_name": "",
+      "slug": "freezing-rain",
+      "confidence": 0.99,
+      "reason": "Weather",
+      "traffic": "200+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "mosaic": {
+      "status": "rejected",
+      "first_seen": "2026-12-22T19:18:40+00:00",
+      "game_name": "",
+      "slug": "mosaic",
+      "confidence": 0.97,
+      "reason": "Archaeology news",
+      "traffic": "200+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "emma stone": {
+      "status": "rejected",
+      "first_seen": "2026-12-22T19:18:40+00:00",
+      "game_name": "",
+      "slug": "emma-stone",
+      "confidence": 0.99,
+      "reason": "Celebrity news",
+      "traffic": "100+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "x": {
+      "status": "rejected",
+      "first_seen": "2026-12-22T19:18:40+00:00",
+      "game_name": "",
+      "slug": "x",
+      "confidence": 0.97,
+      "reason": "X Factor/celebrity news",
+      "traffic": "100+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "microsoft xbox outages": {
+      "status": "rejected",
+      "first_seen": "2026-12-22T19:18:40+00:00",
+      "game_name": "",
+      "slug": "microsoft-xbox-outages",
+      "confidence": 0.95,
+      "reason": "Service outage, not a specific game",
+      "traffic": "10000+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "weather radar": {
+      "status": "rejected",
+      "first_seen": "2026-12-22T19:18:40+00:00",
+      "game_name": "",
+      "slug": "weather-radar",
+      "confidence": 0.99,
+      "reason": "Weather",
+      "traffic": "100+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "sam kerr": {
+      "status": "rejected",
+      "first_seen": "2026-12-22T19:18:40+00:00",
+      "game_name": "",
+      "slug": "sam-kerr",
+      "confidence": 0.98,
+      "reason": "Football transfer news",
+      "traffic": "500+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "kamindu mendis": {
+      "status": "rejected",
+      "first_seen": "2026-12-22T19:18:40+00:00",
+      "game_name": "",
+      "slug": "kamindu-mendis",
+      "confidence": 0.98,
+      "reason": "Cricket player",
+      "traffic": "200+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "woolworths billion dollar cyber loss": {
+      "status": "rejected",
+      "first_seen": "2026-12-22T19:18:40+00:00",
+      "game_name": "",
+      "slug": "woolworths-billion-dollar-cyber-loss",
+      "confidence": 0.99,
+      "reason": "Cybersecurity/business news",
+      "traffic": "5000+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "sam neill": {
+      "status": "rejected",
+      "first_seen": "2026-12-22T19:18:40+00:00",
+      "game_name": "",
+      "slug": "sam-neill",
+      "confidence": 0.95,
+      "reason": "Actor / Zelda movie trailer news",
+      "traffic": "500+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "four are built in a game of mahjong": {
+      "status": "rejected",
+      "first_seen": "2026-12-22T19:18:40+00:00",
+      "game_name": "",
+      "slug": "four-are-built-in-a-game-of-mahjong",
+      "confidence": 0.9,
+      "reason": "Crossword-style clue phrase, not a game title",
+      "traffic": "+4950%",
+      "sources": [
+        "rising:game"
+      ]
+    },
+    "ticket to ride board game": {
+      "status": "rejected",
+      "first_seen": "2026-12-22T19:18:40+00:00",
+      "game_name": "",
+      "slug": "ticket-to-ride-board-game",
+      "confidence": 0.8,
+      "reason": "Evergreen board game, not a new release",
+      "traffic": "+40%",
+      "sources": [
+        "rising:game"
+      ]
+    },
+    "epic games free games": {
+      "status": "rejected",
+      "first_seen": "2026-12-22T19:18:40+00:00",
+      "game_name": "",
+      "slug": "epic-games-free-games",
+      "confidence": 0.95,
+      "reason": "Generic phrase",
+      "traffic": "+70%",
+      "sources": [
+        "rising:games"
+      ]
+    },
+    "new castlevania game": {
+      "status": "rejected",
+      "first_seen": "2026-12-22T19:18:40+00:00",
+      "game_name": "",
+      "slug": "new-castlevania-game",
+      "confidence": 0.85,
+      "reason": "AAA franchise news, owned by big media",
+      "traffic": "+50%",
+      "sources": [
+        "rising:new game"
+      ]
+    },
+    "steam free releases december 22": {
+      "status": "rejected",
+      "first_seen": "2026-12-22T19:18:40+00:00",
+      "game_name": "",
+      "slug": "steam-free-releases-december-22",
+      "confidence": 0.9,
+      "reason": "Generic release-list query, not one game",
+      "traffic": "+7650%",
+      "sources": [
+        "rising:steam"
+      ]
+    },
+    "cozy games on steam": {
+      "status": "rejected",
+      "first_seen": "2026-12-22T19:18:40+00:00",
+      "game_name": "",
+      "slug": "cozy-games-on-steam",
+      "confidence": 0.95,
+      "reason": "Generic genre phrase",
+      "traffic": "+100%",
+      "sources": [
+        "rising:steam"
+      ]
     }
   },
   "domains": {
