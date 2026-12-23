@@ -47575,6 +47575,434 @@
       "sources": [
         "rising:io games"
       ]
+    },
+    "flightaware": {
+      "status": "rejected",
+      "first_seen": "2026-12-23T11:28:29+00:00",
+      "game_name": "",
+      "slug": "flightaware",
+      "confidence": 0.99,
+      "reason": "Flight tracking service, not a game",
+      "traffic": "200+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "jonas brothers": {
+      "status": "rejected",
+      "first_seen": "2026-12-23T11:28:29+00:00",
+      "game_name": "",
+      "slug": "jonas-brothers",
+      "confidence": 0.99,
+      "reason": "Music/celebrity topic",
+      "traffic": "500+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "self-deportation": {
+      "status": "rejected",
+      "first_seen": "2026-12-23T11:28:29+00:00",
+      "game_name": "",
+      "slug": "self-deportation",
+      "confidence": 0.99,
+      "reason": "News/policy term",
+      "traffic": "200+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "steelers news": {
+      "status": "rejected",
+      "first_seen": "2026-12-23T11:28:29+00:00",
+      "game_name": "",
+      "slug": "steelers-news",
+      "confidence": 0.99,
+      "reason": "Sports team news",
+      "traffic": "100+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "jake paul next fight": {
+      "status": "rejected",
+      "first_seen": "2026-12-23T11:28:29+00:00",
+      "game_name": "",
+      "slug": "jake-paul-next-fight",
+      "confidence": 0.99,
+      "reason": "Boxing/celebrity topic",
+      "traffic": "100+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "philadelphia weather": {
+      "status": "rejected",
+      "first_seen": "2026-12-23T11:28:29+00:00",
+      "game_name": "",
+      "slug": "philadelphia-weather",
+      "confidence": 0.99,
+      "reason": "Weather search",
+      "traffic": "200+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "joe manganiello": {
+      "status": "rejected",
+      "first_seen": "2026-12-23T11:28:29+00:00",
+      "game_name": "",
+      "slug": "joe-manganiello",
+      "confidence": 0.99,
+      "reason": "Celebrity topic",
+      "traffic": "500+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "power outages": {
+      "status": "rejected",
+      "first_seen": "2026-12-23T11:28:29+00:00",
+      "game_name": "",
+      "slug": "power-outages",
+      "confidence": 0.99,
+      "reason": "Utility/weather news",
+      "traffic": "200+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "weather atlanta": {
+      "status": "rejected",
+      "first_seen": "2026-12-23T11:28:29+00:00",
+      "game_name": "",
+      "slug": "weather-atlanta",
+      "confidence": 0.99,
+      "reason": "Weather search",
+      "traffic": "100+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "melbourne united": {
+      "status": "rejected",
+      "first_seen": "2026-12-23T11:28:29+00:00",
+      "game_name": "",
+      "slug": "melbourne-united",
+      "confidence": 0.99,
+      "reason": "Basketball team",
+      "traffic": "100+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "icc test rankings": {
+      "status": "rejected",
+      "first_seen": "2026-12-23T11:28:29+00:00",
+      "game_name": "",
+      "slug": "icc-test-rankings",
+      "confidence": 0.99,
+      "reason": "Cricket rankings",
+      "traffic": "100+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "gary o'neil": {
+      "status": "rejected",
+      "first_seen": "2026-12-23T11:28:29+00:00",
+      "game_name": "",
+      "slug": "gary-o-neil",
+      "confidence": 0.99,
+      "reason": "Football manager/coach topic",
+      "traffic": "100+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "ryan mulvey": {
+      "status": "rejected",
+      "first_seen": "2026-12-23T11:28:29+00:00",
+      "game_name": "",
+      "slug": "ryan-mulvey",
+      "confidence": 0.99,
+      "reason": "Actor/celebrity topic",
+      "traffic": "200+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "will best": {
+      "status": "rejected",
+      "first_seen": "2026-12-23T11:28:29+00:00",
+      "game_name": "",
+      "slug": "will-best",
+      "confidence": 0.99,
+      "reason": "TV presenter topic",
+      "traffic": "200+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "dillian whyte": {
+      "status": "rejected",
+      "first_seen": "2026-12-23T11:28:29+00:00",
+      "game_name": "",
+      "slug": "dillian-whyte",
+      "confidence": 0.99,
+      "reason": "Boxer",
+      "traffic": "200+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "coventry city football club": {
+      "status": "rejected",
+      "first_seen": "2026-12-23T11:28:29+00:00",
+      "game_name": "",
+      "slug": "coventry-city-football-club",
+      "confidence": 0.99,
+      "reason": "Football club",
+      "traffic": "200+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "emmerdale": {
+      "status": "rejected",
+      "first_seen": "2026-12-23T11:28:29+00:00",
+      "game_name": "",
+      "slug": "emmerdale",
+      "confidence": 0.99,
+      "reason": "TV soap",
+      "traffic": "500+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "lewandowski": {
+      "status": "rejected",
+      "first_seen": "2026-12-23T11:28:29+00:00",
+      "game_name": "",
+      "slug": "lewandowski",
+      "confidence": 0.99,
+      "reason": "Football player",
+      "traffic": "100+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "export": {
+      "status": "rejected",
+      "first_seen": "2026-12-23T11:28:29+00:00",
+      "game_name": "",
+      "slug": "export",
+      "confidence": 0.99,
+      "reason": "Generic economic/news term",
+      "traffic": "1000+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "rick": {
+      "status": "rejected",
+      "first_seen": "2026-12-23T11:28:29+00:00",
+      "game_name": "",
+      "slug": "rick",
+      "confidence": 0.99,
+      "reason": "Ambiguous non-game term",
+      "traffic": "100+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "apple security breach": {
+      "status": "rejected",
+      "first_seen": "2026-12-23T11:28:29+00:00",
+      "game_name": "",
+      "slug": "apple-security-breach",
+      "confidence": 0.99,
+      "reason": "Cybersecurity news",
+      "traffic": "200+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "gas prices": {
+      "status": "rejected",
+      "first_seen": "2026-12-23T11:28:29+00:00",
+      "game_name": "",
+      "slug": "gas-prices",
+      "confidence": 0.99,
+      "reason": "Generic finance/news term",
+      "traffic": "100+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "loto quebec": {
+      "status": "rejected",
+      "first_seen": "2026-12-23T11:28:29+00:00",
+      "game_name": "",
+      "slug": "loto-quebec",
+      "confidence": 0.99,
+      "reason": "Lottery operator",
+      "traffic": "200+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "perquisition": {
+      "status": "rejected",
+      "first_seen": "2026-12-23T11:28:29+00:00",
+      "game_name": "",
+      "slug": "perquisition",
+      "confidence": 0.99,
+      "reason": "French news/legal term",
+      "traffic": "200+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "yen": {
+      "status": "rejected",
+      "first_seen": "2026-12-23T11:28:29+00:00",
+      "game_name": "",
+      "slug": "yen",
+      "confidence": 0.99,
+      "reason": "Currency term",
+      "traffic": "200+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "alc": {
+      "status": "rejected",
+      "first_seen": "2026-12-23T11:28:29+00:00",
+      "game_name": "",
+      "slug": "alc",
+      "confidence": 0.99,
+      "reason": "Ambiguous stock/news term",
+      "traffic": "100+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "julian clary": {
+      "status": "rejected",
+      "first_seen": "2026-12-23T11:28:29+00:00",
+      "game_name": "",
+      "slug": "julian-clary",
+      "confidence": 0.99,
+      "reason": "Entertainer/celebrity",
+      "traffic": "200+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "kyrgyzstan": {
+      "status": "rejected",
+      "first_seen": "2026-12-23T11:28:29+00:00",
+      "game_name": "",
+      "slug": "kyrgyzstan",
+      "confidence": 0.99,
+      "reason": "Country/news term",
+      "traffic": "100+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "carjacking": {
+      "status": "rejected",
+      "first_seen": "2026-12-23T11:28:29+00:00",
+      "game_name": "",
+      "slug": "carjacking",
+      "confidence": 0.99,
+      "reason": "Crime/news term",
+      "traffic": "100+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "nocturne season 2": {
+      "status": "rejected",
+      "first_seen": "2026-12-23T11:28:29+00:00",
+      "game_name": "",
+      "slug": "nocturne-season-2",
+      "confidence": 0.99,
+      "reason": "TV series",
+      "traffic": "200+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "apple iphone security": {
+      "status": "rejected",
+      "first_seen": "2026-12-23T11:28:29+00:00",
+      "game_name": "",
+      "slug": "apple-iphone-security",
+      "confidence": 0.99,
+      "reason": "Cybersecurity/news topic",
+      "traffic": "5000+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "killion game": {
+      "status": "rejected",
+      "first_seen": "2026-12-23T11:28:29+00:00",
+      "game_name": "",
+      "slug": "killion-game",
+      "confidence": 0.8,
+      "reason": "Manga/drama title, not a specific video game",
+      "traffic": "+40%",
+      "sources": [
+        "rising:game"
+      ]
+    },
+    "legend of zelda new game": {
+      "status": "rejected",
+      "first_seen": "2026-12-23T11:28:29+00:00",
+      "game_name": "",
+      "slug": "legend-of-zelda-new-game",
+      "confidence": 0.99,
+      "reason": "Huge evergreen AAA franchise; reject",
+      "traffic": "+50%",
+      "sources": [
+        "rising:new game"
+      ]
+    },
+    "new game plus": {
+      "status": "rejected",
+      "first_seen": "2026-12-23T11:28:29+00:00",
+      "game_name": "",
+      "slug": "new-game-plus",
+      "confidence": 0.95,
+      "reason": "Generic gaming phrase, not a specific game",
+      "traffic": "+50%",
+      "sources": [
+        "rising:new game"
+      ]
+    },
+    "cryzen io": {
+      "status": "abandoned",
+      "first_seen": "2026-12-23T11:28:29+00:00",
+      "game_name": "Cryzen.io",
+      "slug": "cryzen-io",
+      "confidence": 0.75,
+      "reason": "谷歌前 10 已有 7 篇同游戏的攻略/资讯",
+      "traffic": "+170%",
+      "sources": [
+        "rising:io games"
+      ],
+      "news": [],
+      "age_days": 12,
+      "age_measured": true,
+      "competitors": {
+        "pages": 7,
+        "dedicated": 1,
+        "oldest_days": null
+      }
     }
   },
   "domains": {
