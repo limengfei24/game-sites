@@ -48003,6 +48003,591 @@
         "dedicated": 1,
         "oldest_days": null
       }
+    },
+    "cooper cousins": {
+      "status": "rejected",
+      "first_seen": "2026-12-23T18:59:49+00:00",
+      "game_name": "",
+      "slug": "cooper-cousins",
+      "confidence": 0.95,
+      "reason": "College football player transfer news",
+      "traffic": "200+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "steve harvey": {
+      "status": "rejected",
+      "first_seen": "2026-12-23T18:59:49+00:00",
+      "game_name": "",
+      "slug": "steve-harvey",
+      "confidence": 0.95,
+      "reason": "Celebrity and NCAA news",
+      "traffic": "5000+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "louisiana vs jax state": {
+      "status": "rejected",
+      "first_seen": "2026-12-23T18:59:49+00:00",
+      "game_name": "",
+      "slug": "louisiana-vs-jax-state",
+      "confidence": 0.95,
+      "reason": "College football bowl game",
+      "traffic": "5000+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "american airlines flight aa127 compensation": {
+      "status": "rejected",
+      "first_seen": "2026-12-23T18:59:49+00:00",
+      "game_name": "",
+      "slug": "american-airlines-flight-aa127-compensation",
+      "confidence": 0.95,
+      "reason": "Airline compensation news",
+      "traffic": "200+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "uconn vs villanova": {
+      "status": "rejected",
+      "first_seen": "2026-12-23T18:59:49+00:00",
+      "game_name": "",
+      "slug": "uconn-vs-villanova",
+      "confidence": 0.95,
+      "reason": "College basketball game",
+      "traffic": "2000+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "olympiacos fc": {
+      "status": "rejected",
+      "first_seen": "2026-12-23T18:59:49+00:00",
+      "game_name": "",
+      "slug": "olympiacos-fc",
+      "confidence": 0.95,
+      "reason": "Football club news",
+      "traffic": "500+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "pozole": {
+      "status": "rejected",
+      "first_seen": "2026-12-23T18:59:49+00:00",
+      "game_name": "",
+      "slug": "pozole",
+      "confidence": 0.95,
+      "reason": "Food and holiday menu",
+      "traffic": "500+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "heston kjerstad": {
+      "status": "rejected",
+      "first_seen": "2026-12-23T18:59:49+00:00",
+      "game_name": "",
+      "slug": "heston-kjerstad",
+      "confidence": 0.95,
+      "reason": "MLB player news",
+      "traffic": "200+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "wagner basketball": {
+      "status": "rejected",
+      "first_seen": "2026-12-23T18:59:49+00:00",
+      "game_name": "",
+      "slug": "wagner-basketball",
+      "confidence": 0.95,
+      "reason": "College basketball game",
+      "traffic": "1000+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "sully": {
+      "status": "rejected",
+      "first_seen": "2026-12-23T18:59:49+00:00",
+      "game_name": "",
+      "slug": "sully",
+      "confidence": 0.95,
+      "reason": "Movie and Clint Eastwood news",
+      "traffic": "100+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "waste": {
+      "status": "rejected",
+      "first_seen": "2026-12-23T18:59:49+00:00",
+      "game_name": "",
+      "slug": "waste",
+      "confidence": 0.95,
+      "reason": "Illegal waste dumping news",
+      "traffic": "200+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "nigel farage": {
+      "status": "rejected",
+      "first_seen": "2026-12-23T18:59:49+00:00",
+      "game_name": "",
+      "slug": "nigel-farage",
+      "confidence": 0.95,
+      "reason": "Politician news",
+      "traffic": "20000+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "conor gallagher": {
+      "status": "rejected",
+      "first_seen": "2026-12-23T18:59:49+00:00",
+      "game_name": "",
+      "slug": "conor-gallagher",
+      "confidence": 0.95,
+      "reason": "Football transfer news",
+      "traffic": "200+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "mrbeast": {
+      "status": "rejected",
+      "first_seen": "2026-12-23T18:59:49+00:00",
+      "game_name": "",
+      "slug": "mrbeast",
+      "confidence": 0.95,
+      "reason": "Celebrity news",
+      "traffic": "100+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "sars-cov-2 variant vaccine updates": {
+      "status": "rejected",
+      "first_seen": "2026-12-23T18:59:49+00:00",
+      "game_name": "",
+      "slug": "sars-cov-2-variant-vaccine-updates",
+      "confidence": 0.95,
+      "reason": "Health news",
+      "traffic": "500+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "ksi": {
+      "status": "rejected",
+      "first_seen": "2026-12-23T18:59:49+00:00",
+      "game_name": "",
+      "slug": "ksi",
+      "confidence": 0.95,
+      "reason": "Celebrity and boxing news",
+      "traffic": "200+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "finland drone": {
+      "status": "rejected",
+      "first_seen": "2026-12-23T18:59:49+00:00",
+      "game_name": "",
+      "slug": "finland-drone",
+      "confidence": 0.95,
+      "reason": "Military news",
+      "traffic": "500+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "red": {
+      "status": "rejected",
+      "first_seen": "2026-12-23T18:59:49+00:00",
+      "game_name": "",
+      "slug": "red",
+      "confidence": 0.95,
+      "reason": "Red Cross news",
+      "traffic": "1000+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "russian ukraine war": {
+      "status": "rejected",
+      "first_seen": "2026-12-23T18:59:49+00:00",
+      "game_name": "",
+      "slug": "russian-ukraine-war",
+      "confidence": 0.95,
+      "reason": "War news",
+      "traffic": "200+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "full moon supermoon": {
+      "status": "rejected",
+      "first_seen": "2026-12-23T18:59:49+00:00",
+      "game_name": "",
+      "slug": "full-moon-supermoon",
+      "confidence": 0.95,
+      "reason": "Astronomy event",
+      "traffic": "2000+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "european central bank cyber warning": {
+      "status": "rejected",
+      "first_seen": "2026-12-23T18:59:49+00:00",
+      "game_name": "",
+      "slug": "european-central-bank-cyber-warning",
+      "confidence": 0.95,
+      "reason": "Finance and cybersecurity news",
+      "traffic": "200+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "silvye alves": {
+      "status": "rejected",
+      "first_seen": "2026-12-23T18:59:49+00:00",
+      "game_name": "",
+      "slug": "silvye-alves",
+      "confidence": 0.95,
+      "reason": "Politician news",
+      "traffic": "100+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "olympiacos vs aek": {
+      "status": "rejected",
+      "first_seen": "2026-12-23T18:59:49+00:00",
+      "game_name": "",
+      "slug": "olympiacos-vs-aek",
+      "confidence": 0.95,
+      "reason": "Football match",
+      "traffic": "200+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "canadian building damaged in kyiv": {
+      "status": "rejected",
+      "first_seen": "2026-12-23T18:59:49+00:00",
+      "game_name": "",
+      "slug": "canadian-building-damaged-in-kyiv",
+      "confidence": 0.95,
+      "reason": "War news",
+      "traffic": "1000+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "iihf canada jerseys dispute": {
+      "status": "rejected",
+      "first_seen": "2026-12-23T18:59:49+00:00",
+      "game_name": "",
+      "slug": "iihf-canada-jerseys-dispute",
+      "confidence": 0.95,
+      "reason": "Hockey news",
+      "traffic": "10000+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "galatasaray vs muş 1984 muşspor": {
+      "status": "rejected",
+      "first_seen": "2026-12-23T18:59:49+00:00",
+      "game_name": "",
+      "slug": "galatasaray-vs-mus-1984-musspor",
+      "confidence": 0.95,
+      "reason": "Football match",
+      "traffic": "1000+",
+      "sources": [
+        "daily:CA",
+        "daily:AU"
+      ]
+    },
+    "mario lirette": {
+      "status": "rejected",
+      "first_seen": "2026-12-23T18:59:49+00:00",
+      "game_name": "",
+      "slug": "mario-lirette",
+      "confidence": 0.95,
+      "reason": "TV host news",
+      "traffic": "1000+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "dec 22 lotto max winning numbers": {
+      "status": "rejected",
+      "first_seen": "2026-12-23T18:59:49+00:00",
+      "game_name": "",
+      "slug": "dec-22-lotto-max-winning-numbers",
+      "confidence": 0.95,
+      "reason": "Lottery results",
+      "traffic": "50000+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "tash peterson assets frozen": {
+      "status": "rejected",
+      "first_seen": "2026-12-23T18:59:49+00:00",
+      "game_name": "",
+      "slug": "tash-peterson-assets-frozen",
+      "confidence": 0.95,
+      "reason": "Activist news",
+      "traffic": "200+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "werwulf": {
+      "status": "rejected",
+      "first_seen": "2026-12-23T18:59:49+00:00",
+      "game_name": "",
+      "slug": "werwulf",
+      "confidence": 0.95,
+      "reason": "Movie review",
+      "traffic": "100+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "al-ahli vs al-nassr": {
+      "status": "rejected",
+      "first_seen": "2026-12-23T18:59:49+00:00",
+      "game_name": "",
+      "slug": "al-ahli-vs-al-nassr",
+      "confidence": 0.95,
+      "reason": "Football match",
+      "traffic": "2000+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "ai": {
+      "status": "rejected",
+      "first_seen": "2026-12-23T18:59:49+00:00",
+      "game_name": "",
+      "slug": "ai",
+      "confidence": 0.95,
+      "reason": "Generic technology news",
+      "traffic": "100+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "severe storms": {
+      "status": "rejected",
+      "first_seen": "2026-12-23T18:59:49+00:00",
+      "game_name": "",
+      "slug": "severe-storms",
+      "confidence": 0.95,
+      "reason": "Weather news",
+      "traffic": "200+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "sydney thunder vs adelaide strikers standings": {
+      "status": "rejected",
+      "first_seen": "2026-12-23T18:59:49+00:00",
+      "game_name": "",
+      "slug": "sydney-thunder-vs-adelaide-strikers-standings",
+      "confidence": 0.95,
+      "reason": "Cricket standings",
+      "traffic": "10000+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "church": {
+      "status": "rejected",
+      "first_seen": "2026-12-23T18:59:49+00:00",
+      "game_name": "",
+      "slug": "church",
+      "confidence": 0.95,
+      "reason": "News about church attack",
+      "traffic": "1000+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "ff7 revelation game informer": {
+      "status": "rejected",
+      "first_seen": "2026-12-23T18:59:49+00:00",
+      "game_name": "",
+      "slug": "ff7-revelation-game-informer",
+      "confidence": 0.9,
+      "reason": "News about huge AAA franchise Final Fantasy VII",
+      "traffic": "+4650%",
+      "sources": [
+        "rising:game"
+      ]
+    },
+    "flip 7 card game": {
+      "status": "rejected",
+      "first_seen": "2026-12-23T18:59:49+00:00",
+      "game_name": "",
+      "slug": "flip-7-card-game",
+      "confidence": 0.85,
+      "reason": "Physical card game, not video/web/mobile game",
+      "traffic": "+40%",
+      "sources": [
+        "rising:game"
+      ]
+    },
+    "rozz games": {
+      "status": "rejected",
+      "first_seen": "2026-12-23T18:59:49+00:00",
+      "game_name": "Rozz Games",
+      "slug": "rozz-games",
+      "confidence": 0.5,
+      "reason": "Likely a newly viral small/web game, but uncertain",
+      "traffic": "+32000%",
+      "sources": [
+        "rising:games"
+      ]
+    },
+    "nba christmas games": {
+      "status": "rejected",
+      "first_seen": "2026-12-23T18:59:49+00:00",
+      "game_name": "",
+      "slug": "nba-christmas-games",
+      "confidence": 0.95,
+      "reason": "Generic sports schedule",
+      "traffic": "+180%",
+      "sources": [
+        "rising:games"
+      ]
+    },
+    "christmas games to play with family": {
+      "status": "rejected",
+      "first_seen": "2026-12-23T18:59:49+00:00",
+      "game_name": "",
+      "slug": "christmas-games-to-play-with-family",
+      "confidence": 0.95,
+      "reason": "Generic phrase",
+      "traffic": "+130%",
+      "sources": [
+        "rising:games"
+      ]
+    },
+    "family christmas games": {
+      "status": "rejected",
+      "first_seen": "2026-12-23T18:59:49+00:00",
+      "game_name": "",
+      "slug": "family-christmas-games",
+      "confidence": 0.93,
+      "reason": "Generic list-style phrase, not a specific game.",
+      "traffic": "+80%",
+      "sources": [
+        "rising:games"
+      ]
+    },
+    "calamity codes": {
+      "status": "rejected",
+      "first_seen": "2026-12-23T18:59:49+00:00",
+      "game_name": "Calamity",
+      "slug": "calamity",
+      "confidence": 0.55,
+      "reason": "Codes searches point to a specific game named Calamity; moderate certainty.",
+      "traffic": "+4350%",
+      "sources": [
+        "rising:roblox"
+      ]
+    },
+    "parkour fighting game roblox codes": {
+      "status": "rejected",
+      "first_seen": "2026-12-23T18:59:49+00:00",
+      "game_name": "",
+      "slug": "parkour-fighting-game-roblox-codes",
+      "confidence": 0.7,
+      "reason": "Descriptive generic phrase, no single identifiable game title.",
+      "traffic": "+900%",
+      "sources": [
+        "rising:roblox"
+      ]
+    },
+    "shinobi origins roblox codes": {
+      "status": "abandoned",
+      "first_seen": "2026-12-23T18:59:49+00:00",
+      "game_name": "Shinobi Origins",
+      "slug": "shinobi-origins",
+      "confidence": 0.9,
+      "reason": "谷歌前 10 已有 8 篇同游戏的攻略/资讯",
+      "traffic": "+550%",
+      "sources": [
+        "rising:roblox"
+      ],
+      "news": [],
+      "age_days": 6,
+      "age_measured": true,
+      "competitors": {
+        "pages": 8,
+        "dedicated": 0,
+        "oldest_days": 7
+      }
+    },
+    "good roblox horror games": {
+      "status": "rejected",
+      "first_seen": "2026-12-23T18:59:49+00:00",
+      "game_name": "",
+      "slug": "good-roblox-horror-games",
+      "confidence": 0.9,
+      "reason": "Generic discovery/list phrase.",
+      "traffic": "+40%",
+      "sources": [
+        "rising:roblox"
+      ]
+    },
+    "steam sale pc games 2026": {
+      "status": "rejected",
+      "first_seen": "2026-12-23T18:59:49+00:00",
+      "game_name": "",
+      "slug": "steam-sale-pc-games-2026",
+      "confidence": 0.92,
+      "reason": "Generic sale/event phrase.",
+      "traffic": "+600%",
+      "sources": [
+        "rising:steam"
+      ]
+    },
+    "best steam games": {
+      "status": "rejected",
+      "first_seen": "2026-12-23T18:59:49+00:00",
+      "game_name": "",
+      "slug": "best-steam-games",
+      "confidence": 0.93,
+      "reason": "Evergreen generic list phrase.",
+      "traffic": "+70%",
+      "sources": [
+        "rising:steam"
+      ]
+    },
+    "gimkit": {
+      "status": "rejected",
+      "first_seen": "2026-12-23T18:59:49+00:00",
+      "game_name": "",
+      "slug": "gimkit",
+      "confidence": 0.8,
+      "reason": "Established educational quiz platform, no new release.",
+      "traffic": "+40%",
+      "sources": [
+        "rising:unblocked games"
+      ]
     }
   },
   "domains": {
