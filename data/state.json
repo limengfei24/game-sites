@@ -47145,6 +47145,436 @@
       "sources": [
         "rising:steam"
       ]
+    },
+    "kings vs wild": {
+      "status": "rejected",
+      "first_seen": "2026-12-23T00:29:08+00:00",
+      "game_name": "",
+      "slug": "kings-vs-wild",
+      "confidence": 0.98,
+      "reason": "NHL matchup search (Kings vs Wild), sports fixture",
+      "traffic": "500+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "flames vs stars": {
+      "status": "rejected",
+      "first_seen": "2026-12-23T00:29:08+00:00",
+      "game_name": "",
+      "slug": "flames-vs-stars",
+      "confidence": 0.98,
+      "reason": "NHL matchup, sports fixture",
+      "traffic": "500+",
+      "sources": [
+        "daily:US",
+        "daily:CA"
+      ]
+    },
+    "matthew schaefer": {
+      "status": "rejected",
+      "first_seen": "2026-12-23T00:29:08+00:00",
+      "game_name": "",
+      "slug": "matthew-schaefer",
+      "confidence": 0.97,
+      "reason": "NHL player/athlete",
+      "traffic": "200+",
+      "sources": [
+        "daily:US",
+        "daily:CA"
+      ]
+    },
+    "jets vs predators": {
+      "status": "rejected",
+      "first_seen": "2026-12-23T00:29:08+00:00",
+      "game_name": "",
+      "slug": "jets-vs-predators",
+      "confidence": 0.98,
+      "reason": "NHL matchup, sports fixture",
+      "traffic": "200+",
+      "sources": [
+        "daily:US",
+        "daily:CA"
+      ]
+    },
+    "pistons vs thunder": {
+      "status": "rejected",
+      "first_seen": "2026-12-23T00:29:08+00:00",
+      "game_name": "",
+      "slug": "pistons-vs-thunder",
+      "confidence": 0.98,
+      "reason": "NBA matchup, sports fixture",
+      "traffic": "5000+",
+      "sources": [
+        "daily:US",
+        "daily:CA"
+      ]
+    },
+    "iu basketball": {
+      "status": "rejected",
+      "first_seen": "2026-12-23T00:29:08+00:00",
+      "game_name": "",
+      "slug": "iu-basketball",
+      "confidence": 0.98,
+      "reason": "College basketball team/program",
+      "traffic": "2000+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "canadiens vs blue jackets": {
+      "status": "rejected",
+      "first_seen": "2026-12-23T00:29:08+00:00",
+      "game_name": "",
+      "slug": "canadiens-vs-blue-jackets",
+      "confidence": 0.98,
+      "reason": "NHL matchup, sports fixture",
+      "traffic": "1000+",
+      "sources": [
+        "daily:US",
+        "daily:CA"
+      ]
+    },
+    "zion elee": {
+      "status": "rejected",
+      "first_seen": "2026-12-23T00:29:08+00:00",
+      "game_name": "",
+      "slug": "zion-elee",
+      "confidence": 0.97,
+      "reason": "College football player transfer news",
+      "traffic": "500+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "ciudadano": {
+      "status": "rejected",
+      "first_seen": "2026-12-23T00:29:08+00:00",
+      "game_name": "",
+      "slug": "ciudadano",
+      "confidence": 0.95,
+      "reason": "Spanish word for citizen; immigration news",
+      "traffic": "200+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "penn state basketball": {
+      "status": "rejected",
+      "first_seen": "2026-12-23T00:29:08+00:00",
+      "game_name": "",
+      "slug": "penn-state-basketball",
+      "confidence": 0.98,
+      "reason": "College basketball team",
+      "traffic": "200+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "wetherspoons": {
+      "status": "rejected",
+      "first_seen": "2026-12-23T00:29:08+00:00",
+      "game_name": "",
+      "slug": "wetherspoons",
+      "confidence": 0.97,
+      "reason": "UK pub chain news",
+      "traffic": "100+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "wizards vs raptors": {
+      "status": "rejected",
+      "first_seen": "2026-12-23T00:29:08+00:00",
+      "game_name": "",
+      "slug": "wizards-vs-raptors",
+      "confidence": 0.98,
+      "reason": "NBA matchup, sports fixture",
+      "traffic": "200+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "mariah carey net worth": {
+      "status": "rejected",
+      "first_seen": "2026-12-23T00:29:08+00:00",
+      "game_name": "",
+      "slug": "mariah-carey-net-worth",
+      "confidence": 0.99,
+      "reason": "Celebrity net worth",
+      "traffic": "200+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "sky ferreira": {
+      "status": "rejected",
+      "first_seen": "2026-12-23T00:29:08+00:00",
+      "game_name": "",
+      "slug": "sky-ferreira",
+      "confidence": 0.98,
+      "reason": "Musician/celebrity news",
+      "traffic": "100+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "bam margera": {
+      "status": "rejected",
+      "first_seen": "2026-12-23T00:29:08+00:00",
+      "game_name": "",
+      "slug": "bam-margera",
+      "confidence": 0.98,
+      "reason": "Celebrity arrest news",
+      "traffic": "500+",
+      "sources": [
+        "daily:GB",
+        "daily:AU"
+      ]
+    },
+    "ebola": {
+      "status": "rejected",
+      "first_seen": "2026-12-23T00:29:08+00:00",
+      "game_name": "",
+      "slug": "ebola",
+      "confidence": 0.99,
+      "reason": "Disease/health news",
+      "traffic": "200+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "sciencedaily": {
+      "status": "rejected",
+      "first_seen": "2026-12-23T00:29:08+00:00",
+      "game_name": "",
+      "slug": "sciencedaily",
+      "confidence": 0.99,
+      "reason": "Science news site",
+      "traffic": "100+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "maple leafs – red wings": {
+      "status": "rejected",
+      "first_seen": "2026-12-23T00:29:08+00:00",
+      "game_name": "",
+      "slug": "maple-leafs-red-wings",
+      "confidence": 0.98,
+      "reason": "NHL matchup",
+      "traffic": "500+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "kirby dach": {
+      "status": "rejected",
+      "first_seen": "2026-12-23T00:29:08+00:00",
+      "game_name": "",
+      "slug": "kirby-dach",
+      "confidence": 0.97,
+      "reason": "NHL player",
+      "traffic": "200+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "national defense authorization act": {
+      "status": "rejected",
+      "first_seen": "2026-12-23T00:29:08+00:00",
+      "game_name": "",
+      "slug": "national-defense-authorization-act",
+      "confidence": 0.99,
+      "reason": "US legislation",
+      "traffic": "200+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "saudi arabia": {
+      "status": "rejected",
+      "first_seen": "2026-12-23T00:29:08+00:00",
+      "game_name": "",
+      "slug": "saudi-arabia",
+      "confidence": 0.99,
+      "reason": "Country/geopolitical news",
+      "traffic": "100+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "centrelink early holiday payment dates": {
+      "status": "rejected",
+      "first_seen": "2026-12-23T00:29:08+00:00",
+      "game_name": "",
+      "slug": "centrelink-early-holiday-payment-dates",
+      "confidence": 0.99,
+      "reason": "Australian welfare payment schedule",
+      "traffic": "200+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "thunder vs pistons": {
+      "status": "rejected",
+      "first_seen": "2026-12-23T00:29:08+00:00",
+      "game_name": "",
+      "slug": "thunder-vs-pistons",
+      "confidence": 0.98,
+      "reason": "NBA matchup",
+      "traffic": "200+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "qantas": {
+      "status": "rejected",
+      "first_seen": "2026-12-23T00:29:08+00:00",
+      "game_name": "",
+      "slug": "qantas",
+      "confidence": 0.99,
+      "reason": "Airline news",
+      "traffic": "1000+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "pele record vs ronaldo goals": {
+      "status": "rejected",
+      "first_seen": "2026-12-23T00:29:08+00:00",
+      "game_name": "",
+      "slug": "pele-record-vs-ronaldo-goals",
+      "confidence": 0.98,
+      "reason": "Football goals record news",
+      "traffic": "100+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "cold front eastern australia weather": {
+      "status": "rejected",
+      "first_seen": "2026-12-23T00:29:08+00:00",
+      "game_name": "",
+      "slug": "cold-front-eastern-australia-weather",
+      "confidence": 0.99,
+      "reason": "Weather forecast",
+      "traffic": "2000+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "akira santillan": {
+      "status": "rejected",
+      "first_seen": "2026-12-23T00:29:08+00:00",
+      "game_name": "",
+      "slug": "akira-santillan",
+      "confidence": 0.97,
+      "reason": "Tennis player doping ban",
+      "traffic": "100+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "earthquake": {
+      "status": "rejected",
+      "first_seen": "2026-12-23T00:29:08+00:00",
+      "game_name": "",
+      "slug": "earthquake",
+      "confidence": 0.99,
+      "reason": "Natural disaster/weather",
+      "traffic": "100+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "video game stores near me": {
+      "status": "rejected",
+      "first_seen": "2026-12-23T00:29:08+00:00",
+      "game_name": "",
+      "slug": "video-game-stores-near-me",
+      "confidence": 0.97,
+      "reason": "Generic local retail phrase",
+      "traffic": "+40%",
+      "sources": [
+        "rising:game"
+      ]
+    },
+    "fun christmas games": {
+      "status": "rejected",
+      "first_seen": "2026-12-23T00:29:08+00:00",
+      "game_name": "",
+      "slug": "fun-christmas-games",
+      "confidence": 0.95,
+      "reason": "Generic phrase, not a specific game",
+      "traffic": "+50%",
+      "sources": [
+        "rising:games"
+      ]
+    },
+    "supes roblox codes": {
+      "status": "abandoned",
+      "first_seen": "2026-12-23T00:29:08+00:00",
+      "game_name": "Supes",
+      "slug": "supes-roblox",
+      "confidence": 0.82,
+      "reason": "谷歌前 10 已有 6 篇同游戏的攻略/资讯",
+      "traffic": "+350%",
+      "sources": [
+        "rising:roblox"
+      ],
+      "news": [],
+      "age_days": 8,
+      "age_measured": true,
+      "competitors": {
+        "pages": 6,
+        "dedicated": 0,
+        "oldest_days": 83
+      }
+    },
+    "ascendia online roblox codes": {
+      "status": "abandoned",
+      "first_seen": "2026-12-23T00:29:08+00:00",
+      "game_name": "Ascendia Online",
+      "slug": "ascendia-online",
+      "confidence": 0.8,
+      "reason": "谷歌前 10 已有 7 篇同游戏的攻略/资讯",
+      "traffic": "+90%",
+      "sources": [
+        "rising:roblox"
+      ],
+      "news": [],
+      "age_days": 14,
+      "age_measured": true,
+      "competitors": {
+        "pages": 7,
+        "dedicated": 0,
+        "oldest_days": 2
+      }
+    },
+    "gimkit join": {
+      "status": "rejected",
+      "first_seen": "2026-12-23T00:29:08+00:00",
+      "game_name": "",
+      "slug": "gimkit-join",
+      "confidence": 0.6,
+      "reason": "Evergreen classroom quiz platform join-code query, not a new/viral game",
+      "traffic": "+50%",
+      "sources": [
+        "rising:unblocked games"
+      ]
+    },
+    "slither.io": {
+      "status": "rejected",
+      "first_seen": "2026-12-23T00:29:08+00:00",
+      "game_name": "",
+      "slug": "slither-io",
+      "confidence": 0.7,
+      "reason": "Long-standing evergreen web game, no new release",
+      "traffic": "+130%",
+      "sources": [
+        "rising:io games"
+      ]
     }
   },
   "domains": {
