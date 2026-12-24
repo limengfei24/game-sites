@@ -49121,6 +49121,593 @@
       "sources": [
         "rising:unblocked games"
       ]
+    },
+    "car accident lawyer": {
+      "status": "rejected",
+      "first_seen": "2026-12-24T11:28:34+00:00",
+      "game_name": "",
+      "slug": "car-accident-lawyer",
+      "confidence": 0.97,
+      "reason": "Legal services search, not a game",
+      "traffic": "200+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "weather chicago": {
+      "status": "rejected",
+      "first_seen": "2026-12-24T11:28:34+00:00",
+      "game_name": "",
+      "slug": "weather-chicago",
+      "confidence": 0.98,
+      "reason": "Weather forecast",
+      "traffic": "500+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "joe montana": {
+      "status": "rejected",
+      "first_seen": "2026-12-24T11:28:34+00:00",
+      "game_name": "",
+      "slug": "joe-montana",
+      "confidence": 0.98,
+      "reason": "NFL athlete",
+      "traffic": "100+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "florida": {
+      "status": "rejected",
+      "first_seen": "2026-12-24T11:28:34+00:00",
+      "game_name": "",
+      "slug": "florida",
+      "confidence": 0.97,
+      "reason": "Place/weather news",
+      "traffic": "100+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "to": {
+      "status": "rejected",
+      "first_seen": "2026-12-24T11:28:34+00:00",
+      "game_name": "",
+      "slug": "to",
+      "confidence": 0.99,
+      "reason": "Generic stopword/AI news",
+      "traffic": "100+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "pittsburgh weather": {
+      "status": "rejected",
+      "first_seen": "2026-12-24T11:28:34+00:00",
+      "game_name": "",
+      "slug": "pittsburgh-weather",
+      "confidence": 0.98,
+      "reason": "Weather forecast",
+      "traffic": "200+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "bet365": {
+      "status": "rejected",
+      "first_seen": "2026-12-24T11:28:34+00:00",
+      "game_name": "",
+      "slug": "bet365",
+      "confidence": 0.95,
+      "reason": "Betting brand, not a game",
+      "traffic": "200+",
+      "sources": [
+        "daily:US",
+        "daily:CA"
+      ]
+    },
+    "peco": {
+      "status": "rejected",
+      "first_seen": "2026-12-24T11:28:34+00:00",
+      "game_name": "",
+      "slug": "peco",
+      "confidence": 0.97,
+      "reason": "Utility company/power outage news",
+      "traffic": "100+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "royal air force secret mission": {
+      "status": "rejected",
+      "first_seen": "2026-12-24T11:28:34+00:00",
+      "game_name": "",
+      "slug": "royal-air-force-secret-mission",
+      "confidence": 0.95,
+      "reason": "Military news",
+      "traffic": "200+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "vini jr": {
+      "status": "rejected",
+      "first_seen": "2026-12-24T11:28:34+00:00",
+      "game_name": "",
+      "slug": "vini-jr",
+      "confidence": 0.98,
+      "reason": "Footballer transfer news",
+      "traffic": "100+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "what is the latest uk christmas eve traffic and birmingham new street closure news?": {
+      "status": "rejected",
+      "first_seen": "2026-12-24T11:28:34+00:00",
+      "game_name": "",
+      "slug": "what-is-the-latest-uk-christmas-eve-traffic-and-birmingham-new",
+      "confidence": 0.98,
+      "reason": "Traffic/travel news query",
+      "traffic": "100+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "man utd pochettino transfer news": {
+      "status": "rejected",
+      "first_seen": "2026-12-24T11:28:34+00:00",
+      "game_name": "",
+      "slug": "man-utd-pochettino-transfer-news",
+      "confidence": 0.98,
+      "reason": "Football transfer news",
+      "traffic": "200+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "hbo harry potter": {
+      "status": "rejected",
+      "first_seen": "2026-12-24T11:28:34+00:00",
+      "game_name": "",
+      "slug": "hbo-harry-potter",
+      "confidence": 0.96,
+      "reason": "TV series",
+      "traffic": "200+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "موت": {
+      "status": "rejected",
+      "first_seen": "2026-12-24T11:28:34+00:00",
+      "game_name": "",
+      "slug": "",
+      "confidence": 0.97,
+      "reason": "News about deaths/floods",
+      "traffic": "100+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "antonio nusa": {
+      "status": "rejected",
+      "first_seen": "2026-12-24T11:28:34+00:00",
+      "game_name": "",
+      "slug": "antonio-nusa",
+      "confidence": 0.98,
+      "reason": "Footballer transfer news",
+      "traffic": "200+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "surfing": {
+      "status": "rejected",
+      "first_seen": "2026-12-24T11:28:34+00:00",
+      "game_name": "",
+      "slug": "surfing",
+      "confidence": 0.95,
+      "reason": "Activity/seasonal news",
+      "traffic": "100+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "ukraina": {
+      "status": "rejected",
+      "first_seen": "2026-12-24T11:28:34+00:00",
+      "game_name": "",
+      "slug": "ukraina",
+      "confidence": 0.98,
+      "reason": "War/ceasefire news",
+      "traffic": "200+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "allardyce on carragher man united": {
+      "status": "rejected",
+      "first_seen": "2026-12-24T11:28:34+00:00",
+      "game_name": "",
+      "slug": "allardyce-on-carragher-man-united",
+      "confidence": 0.98,
+      "reason": "Football punditry news",
+      "traffic": "100+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "cash withdrawal rush canada": {
+      "status": "rejected",
+      "first_seen": "2026-12-24T11:28:34+00:00",
+      "game_name": "",
+      "slug": "cash-withdrawal-rush-canada",
+      "confidence": 0.98,
+      "reason": "Banking news",
+      "traffic": "2000+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "essence": {
+      "status": "rejected",
+      "first_seen": "2026-12-24T11:28:34+00:00",
+      "game_name": "",
+      "slug": "essence",
+      "confidence": 0.96,
+      "reason": "Fuel prices news",
+      "traffic": "1000+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "ikea canada data breach": {
+      "status": "rejected",
+      "first_seen": "2026-12-24T11:28:34+00:00",
+      "game_name": "",
+      "slug": "ikea-canada-data-breach",
+      "confidence": 0.98,
+      "reason": "Data breach news",
+      "traffic": "2000+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "china mers virus": {
+      "status": "rejected",
+      "first_seen": "2026-12-24T11:28:34+00:00",
+      "game_name": "",
+      "slug": "china-mers-virus",
+      "confidence": 0.98,
+      "reason": "Health news",
+      "traffic": "500+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "shoppers": {
+      "status": "rejected",
+      "first_seen": "2026-12-24T11:28:34+00:00",
+      "game_name": "",
+      "slug": "shoppers",
+      "confidence": 0.97,
+      "reason": "Holiday shopping news",
+      "traffic": "100+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "stake": {
+      "status": "rejected",
+      "first_seen": "2026-12-24T11:28:34+00:00",
+      "game_name": "",
+      "slug": "stake",
+      "confidence": 0.93,
+      "reason": "Business/crypto stake news",
+      "traffic": "500+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "tiktok": {
+      "status": "rejected",
+      "first_seen": "2026-12-24T11:28:34+00:00",
+      "game_name": "",
+      "slug": "tiktok",
+      "confidence": 0.96,
+      "reason": "Social platform/regulation news",
+      "traffic": "500+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "one in a krillion": {
+      "status": "abandoned",
+      "first_seen": "2026-12-24T11:28:34+00:00",
+      "game_name": "Krillion",
+      "slug": "krillion",
+      "confidence": 0.78,
+      "reason": "已经火了 63 天，超过 30 天",
+      "traffic": "100+",
+      "sources": [
+        "daily:CA"
+      ],
+      "news": [
+        {
+          "title": "'Krillion' answers today: 'One in a Krillion' questions, answers for Dec. 23, 2026",
+          "url": "https://mashable.com/entertainment/krillion-game-answers-today-one-in-a-krillion-dec-23-2026",
+          "source": "Mashable"
+        },
+        {
+          "title": "Why Krillion is the new Wordle",
+          "url": "https://www.theglobeandmail.com/life/article-why-krillion-is-the-new-wordle/",
+          "source": "The Globe and Mail"
+        },
+        {
+          "title": "Krillion takes over Staples",
+          "url": "https://www.inklingsnews.com/b/2026/12/20/krillion-takes-over-staples/",
+          "source": "Inklings News"
+        }
+      ],
+      "age_days": 63,
+      "age_measured": true
+    },
+    "dallas cowboys": {
+      "status": "rejected",
+      "first_seen": "2026-12-24T11:28:34+00:00",
+      "game_name": "",
+      "slug": "dallas-cowboys",
+      "confidence": 0.98,
+      "reason": "NFL team news",
+      "traffic": "200+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "harry potter": {
+      "status": "rejected",
+      "first_seen": "2026-12-24T11:28:34+00:00",
+      "game_name": "",
+      "slug": "harry-potter",
+      "confidence": 0.95,
+      "reason": "Franchise/TV discussion, no new game",
+      "traffic": "500+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "will ferrell": {
+      "status": "rejected",
+      "first_seen": "2026-12-24T11:28:34+00:00",
+      "game_name": "",
+      "slug": "will-ferrell",
+      "confidence": 0.98,
+      "reason": "Actor/movie news",
+      "traffic": "100+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "cbd": {
+      "status": "rejected",
+      "first_seen": "2026-12-24T11:28:34+00:00",
+      "game_name": "",
+      "slug": "cbd",
+      "confidence": 0.95,
+      "reason": "City district crime news",
+      "traffic": "200+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "lando norris": {
+      "status": "rejected",
+      "first_seen": "2026-12-24T11:28:34+00:00",
+      "game_name": "",
+      "slug": "lando-norris",
+      "confidence": 0.98,
+      "reason": "F1 driver",
+      "traffic": "200+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "jake fraser-mcgurk": {
+      "status": "rejected",
+      "first_seen": "2026-12-24T11:28:34+00:00",
+      "game_name": "",
+      "slug": "jake-fraser-mcgurk",
+      "confidence": 0.98,
+      "reason": "Cricketer",
+      "traffic": "1000+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "australian diamonds netball world cup": {
+      "status": "rejected",
+      "first_seen": "2026-12-24T11:28:34+00:00",
+      "game_name": "",
+      "slug": "australian-diamonds-netball-world-cup",
+      "confidence": 0.98,
+      "reason": "Netball sports news",
+      "traffic": "100+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "mission impossible": {
+      "status": "rejected",
+      "first_seen": "2026-12-24T11:28:34+00:00",
+      "game_name": "",
+      "slug": "mission-impossible",
+      "confidence": 0.97,
+      "reason": "Movie franchise",
+      "traffic": "100+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "claudia schiffer": {
+      "status": "rejected",
+      "first_seen": "2026-12-24T11:28:34+00:00",
+      "game_name": "",
+      "slug": "claudia-schiffer",
+      "confidence": 0.98,
+      "reason": "Celebrity",
+      "traffic": "100+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "bookillion game": {
+      "status": "rejected",
+      "first_seen": "2026-12-24T11:28:34+00:00",
+      "game_name": "Bookillion",
+      "slug": "bookillion",
+      "confidence": 0.55,
+      "reason": "Spiking puzzle/browser game name with 'game' qualifier; likely a new viral Wordle-style title",
+      "traffic": "+1900%",
+      "sources": [
+        "rising:game"
+      ]
+    },
+    "game stop": {
+      "status": "rejected",
+      "first_seen": "2026-12-24T11:28:34+00:00",
+      "game_name": "",
+      "slug": "game-stop",
+      "confidence": 0.9,
+      "reason": "Retailer/stock, not a specific game",
+      "traffic": "+50%",
+      "sources": [
+        "rising:game"
+      ]
+    },
+    "itch.io games": {
+      "status": "rejected",
+      "first_seen": "2026-12-24T11:28:34+00:00",
+      "game_name": "",
+      "slug": "itch-io-games",
+      "confidence": 0.85,
+      "reason": "Generic platform phrase, not one specific game",
+      "traffic": "+60%",
+      "sources": [
+        "rising:games"
+      ]
+    },
+    "activate games": {
+      "status": "rejected",
+      "first_seen": "2026-12-24T11:28:34+00:00",
+      "game_name": "",
+      "slug": "activate-games",
+      "confidence": 0.85,
+      "reason": "Generic/unclear phrase, not a specific game",
+      "traffic": "+40%",
+      "sources": [
+        "rising:games"
+      ]
+    },
+    "new zelda game switch 2": {
+      "status": "rejected",
+      "first_seen": "2026-12-24T11:28:34+00:00",
+      "game_name": "",
+      "slug": "new-zelda-game-switch-2",
+      "confidence": 0.9,
+      "reason": "Huge Nintendo franchise, big media dominate",
+      "traffic": "+60%",
+      "sources": [
+        "rising:new game"
+      ]
+    },
+    "new madden game": {
+      "status": "rejected",
+      "first_seen": "2026-12-24T11:28:34+00:00",
+      "game_name": "",
+      "slug": "new-madden-game",
+      "confidence": 0.95,
+      "reason": "Huge EA AAA franchise (Madden NFL); big media dominate and no single specific new title",
+      "traffic": "+60%",
+      "sources": [
+        "rising:new game"
+      ]
+    },
+    "new pokemon game": {
+      "status": "rejected",
+      "first_seen": "2026-12-24T11:28:34+00:00",
+      "game_name": "",
+      "slug": "new-pokemon-game",
+      "confidence": 0.95,
+      "reason": "Huge evergreen AAA franchise; not a single small new game",
+      "traffic": "+40%",
+      "sources": [
+        "rising:new game"
+      ]
+    },
+    "roblox ascendia online codes": {
+      "status": "rejected",
+      "first_seen": "2026-12-24T11:28:34+00:00",
+      "game_name": "Ascendia Online",
+      "slug": "ascendia-online",
+      "confidence": 0.55,
+      "reason": "Codes search for a specific Roblox game; likely a small viral Roblox title",
+      "traffic": "+80%",
+      "sources": [
+        "rising:roblox"
+      ]
+    },
+    "how to gift a game on steam": {
+      "status": "rejected",
+      "first_seen": "2026-12-24T11:28:34+00:00",
+      "game_name": "",
+      "slug": "how-to-gift-a-game-on-steam",
+      "confidence": 0.9,
+      "reason": "Generic how-to query about Steam gifting, not a game",
+      "traffic": "+110%",
+      "sources": [
+        "rising:steam"
+      ]
+    },
+    "steam logo": {
+      "status": "rejected",
+      "first_seen": "2026-12-24T11:28:34+00:00",
+      "game_name": "",
+      "slug": "steam-logo",
+      "confidence": 0.95,
+      "reason": "Brand logo query, not a game",
+      "traffic": "+80%",
+      "sources": [
+        "rising:steam"
+      ]
+    },
+    "2v2io": {
+      "status": "abandoned",
+      "first_seen": "2026-12-24T11:28:34+00:00",
+      "game_name": "2v2.io",
+      "slug": "2v2io",
+      "confidence": 0.8,
+      "reason": "已经火了 91 天，超过 30 天",
+      "traffic": "+90%",
+      "sources": [
+        "rising:io games"
+      ],
+      "news": [],
+      "age_days": 91,
+      "age_measured": true
+    },
+    "2 player games": {
+      "status": "rejected",
+      "first_seen": "2026-12-24T11:28:34+00:00",
+      "game_name": "",
+      "slug": "2-player-games",
+      "confidence": 0.9,
+      "reason": "Generic category phrase, not a specific game",
+      "traffic": "+40%",
+      "sources": [
+        "rising:io games"
+      ]
     }
   },
   "domains": {
