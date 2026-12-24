@@ -49708,6 +49708,442 @@
       "sources": [
         "rising:io games"
       ]
+    },
+    "nba games today": {
+      "status": "rejected",
+      "first_seen": "2026-12-24T18:44:14+00:00",
+      "game_name": "",
+      "slug": "nba-games-today",
+      "confidence": 0.98,
+      "reason": "NBA schedule/sports, not a video game",
+      "traffic": "1000+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "meghan markle princess lilibet video": {
+      "status": "rejected",
+      "first_seen": "2026-12-24T18:44:14+00:00",
+      "game_name": "",
+      "slug": "meghan-markle-princess-lilibet-video",
+      "confidence": 0.99,
+      "reason": "Celebrity/royal news",
+      "traffic": "2000+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "xo kitty season 4": {
+      "status": "rejected",
+      "first_seen": "2026-12-24T18:44:14+00:00",
+      "game_name": "",
+      "slug": "xo-kitty-season-4",
+      "confidence": 0.99,
+      "reason": "Netflix TV series",
+      "traffic": "200+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "ceramica cleopatra vs al ahly": {
+      "status": "rejected",
+      "first_seen": "2026-12-24T18:44:14+00:00",
+      "game_name": "",
+      "slug": "ceramica-cleopatra-vs-al-ahly",
+      "confidence": 0.99,
+      "reason": "Football match",
+      "traffic": "500+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "norad response to peta": {
+      "status": "rejected",
+      "first_seen": "2026-12-24T18:44:14+00:00",
+      "game_name": "",
+      "slug": "norad-response-to-peta",
+      "confidence": 0.98,
+      "reason": "News story about NORAD/PETA",
+      "traffic": "200+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "skye nicolson": {
+      "status": "rejected",
+      "first_seen": "2026-12-24T18:44:14+00:00",
+      "game_name": "",
+      "slug": "skye-nicolson",
+      "confidence": 0.99,
+      "reason": "Boxer/athlete",
+      "traffic": "500+",
+      "sources": [
+        "daily:US",
+        "daily:GB"
+      ]
+    },
+    "alex singleton": {
+      "status": "rejected",
+      "first_seen": "2026-12-24T18:44:14+00:00",
+      "game_name": "",
+      "slug": "alex-singleton",
+      "confidence": 0.98,
+      "reason": "NFL player news",
+      "traffic": "200+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "davidson shooting": {
+      "status": "rejected",
+      "first_seen": "2026-12-24T18:44:14+00:00",
+      "game_name": "",
+      "slug": "davidson-shooting",
+      "confidence": 0.99,
+      "reason": "Local news incident",
+      "traffic": "1000+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "mizuki hiruta": {
+      "status": "rejected",
+      "first_seen": "2026-12-24T18:44:14+00:00",
+      "game_name": "",
+      "slug": "mizuki-hiruta",
+      "confidence": 0.99,
+      "reason": "Boxer",
+      "traffic": "200+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "emma heming willis": {
+      "status": "rejected",
+      "first_seen": "2026-12-24T18:44:14+00:00",
+      "game_name": "",
+      "slug": "emma-heming-willis",
+      "confidence": 0.99,
+      "reason": "Celebrity news",
+      "traffic": "20000+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "catherine ohara": {
+      "status": "rejected",
+      "first_seen": "2026-12-24T18:44:14+00:00",
+      "game_name": "",
+      "slug": "catherine-ohara",
+      "confidence": 0.99,
+      "reason": "Actress/news",
+      "traffic": "100+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "call the midwife christmas special 2026": {
+      "status": "rejected",
+      "first_seen": "2026-12-24T18:44:14+00:00",
+      "game_name": "",
+      "slug": "call-the-midwife-christmas-special-2026",
+      "confidence": 0.99,
+      "reason": "TV special",
+      "traffic": "100+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "helen mirren": {
+      "status": "rejected",
+      "first_seen": "2026-12-24T18:44:14+00:00",
+      "game_name": "",
+      "slug": "helen-mirren",
+      "confidence": 0.99,
+      "reason": "Actress",
+      "traffic": "200+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "chelsea transfer news 2027": {
+      "status": "rejected",
+      "first_seen": "2026-12-24T18:44:14+00:00",
+      "game_name": "",
+      "slug": "chelsea-transfer-news-2027",
+      "confidence": 0.99,
+      "reason": "Football transfers",
+      "traffic": "100+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "tim allen": {
+      "status": "rejected",
+      "first_seen": "2026-12-24T18:44:14+00:00",
+      "game_name": "",
+      "slug": "tim-allen",
+      "confidence": 0.99,
+      "reason": "Actor",
+      "traffic": "100+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "olivia colman": {
+      "status": "rejected",
+      "first_seen": "2026-12-24T18:44:14+00:00",
+      "game_name": "",
+      "slug": "olivia-colman",
+      "confidence": 0.99,
+      "reason": "Actress",
+      "traffic": "200+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "beşiktaş vs eskişehirspor": {
+      "status": "rejected",
+      "first_seen": "2026-12-24T18:44:14+00:00",
+      "game_name": "",
+      "slug": "besiktas-vs-eskisehirspor",
+      "confidence": 0.99,
+      "reason": "Football match",
+      "traffic": "100+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "électricité": {
+      "status": "rejected",
+      "first_seen": "2026-12-24T18:44:14+00:00",
+      "game_name": "",
+      "slug": "electricite",
+      "confidence": 0.99,
+      "reason": "Power outage news",
+      "traffic": "100+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "neige etats unis": {
+      "status": "rejected",
+      "first_seen": "2026-12-24T18:44:14+00:00",
+      "game_name": "",
+      "slug": "neige-etats-unis",
+      "confidence": 0.99,
+      "reason": "Weather news",
+      "traffic": "200+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "microsoft smb": {
+      "status": "rejected",
+      "first_seen": "2026-12-24T18:44:14+00:00",
+      "game_name": "",
+      "slug": "microsoft-smb",
+      "confidence": 0.98,
+      "reason": "Windows security vulnerability",
+      "traffic": "200+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "justin timberlake jessica biel": {
+      "status": "rejected",
+      "first_seen": "2026-12-24T18:44:14+00:00",
+      "game_name": "",
+      "slug": "justin-timberlake-jessica-biel",
+      "confidence": 0.99,
+      "reason": "Celebrity news",
+      "traffic": "1000+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "hydro one outage": {
+      "status": "rejected",
+      "first_seen": "2026-12-24T18:44:14+00:00",
+      "game_name": "",
+      "slug": "hydro-one-outage",
+      "confidence": 0.99,
+      "reason": "Utility outage news",
+      "traffic": "100+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "paige spiranac": {
+      "status": "rejected",
+      "first_seen": "2026-12-24T18:44:14+00:00",
+      "game_name": "",
+      "slug": "paige-spiranac",
+      "confidence": 0.99,
+      "reason": "Influencer/golf personality",
+      "traffic": "100+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "mason mctavish": {
+      "status": "rejected",
+      "first_seen": "2026-12-24T18:44:14+00:00",
+      "game_name": "",
+      "slug": "mason-mctavish",
+      "confidence": 0.98,
+      "reason": "NHL player",
+      "traffic": "1000+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "sydney weather forecast christmas day": {
+      "status": "rejected",
+      "first_seen": "2026-12-24T18:44:14+00:00",
+      "game_name": "",
+      "slug": "sydney-weather-forecast-christmas-day",
+      "confidence": 0.99,
+      "reason": "Weather",
+      "traffic": "200+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "gemini ai": {
+      "status": "rejected",
+      "first_seen": "2026-12-24T18:44:14+00:00",
+      "game_name": "",
+      "slug": "gemini-ai",
+      "confidence": 0.97,
+      "reason": "AI models comparison, not a game",
+      "traffic": "100+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "perth weather": {
+      "status": "rejected",
+      "first_seen": "2026-12-24T18:44:14+00:00",
+      "game_name": "",
+      "slug": "perth-weather",
+      "confidence": 0.99,
+      "reason": "Weather",
+      "traffic": "100+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "christmas tree": {
+      "status": "rejected",
+      "first_seen": "2026-12-24T18:44:14+00:00",
+      "game_name": "",
+      "slug": "christmas-tree",
+      "confidence": 0.98,
+      "reason": "News/generic topic",
+      "traffic": "200+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "india vs sri lanka": {
+      "status": "rejected",
+      "first_seen": "2026-12-24T18:44:14+00:00",
+      "game_name": "",
+      "slug": "india-vs-sri-lanka",
+      "confidence": 0.99,
+      "reason": "Cricket match",
+      "traffic": "5000+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "christmas family games": {
+      "status": "rejected",
+      "first_seen": "2026-12-24T18:44:14+00:00",
+      "game_name": "",
+      "slug": "christmas-family-games",
+      "confidence": 0.9,
+      "reason": "Generic phrase, not a specific game",
+      "traffic": "+160%",
+      "sources": [
+        "rising:games"
+      ]
+    },
+    "new cod game": {
+      "status": "rejected",
+      "first_seen": "2026-12-24T18:44:14+00:00",
+      "game_name": "",
+      "slug": "new-cod-game",
+      "confidence": 0.85,
+      "reason": "Generic AAA franchise query (Call of Duty)",
+      "traffic": "+50%",
+      "sources": [
+        "rising:new game"
+      ]
+    },
+    "fun roblox games to play with friends": {
+      "status": "rejected",
+      "first_seen": "2026-12-24T18:44:14+00:00",
+      "game_name": "",
+      "slug": "fun-roblox-games-to-play-with-friends",
+      "confidence": 0.93,
+      "reason": "Generic discovery phrase",
+      "traffic": "+60%",
+      "sources": [
+        "rising:roblox"
+      ]
+    },
+    "free high fantasy rpg steam": {
+      "status": "rejected",
+      "first_seen": "2026-12-24T18:44:14+00:00",
+      "game_name": "",
+      "slug": "free-high-fantasy-rpg-steam",
+      "confidence": 0.9,
+      "reason": "Generic genre/store phrase, no specific title",
+      "traffic": "+6550%",
+      "sources": [
+        "rising:steam"
+      ]
+    },
+    "steam card online": {
+      "status": "rejected",
+      "first_seen": "2026-12-24T18:44:14+00:00",
+      "game_name": "",
+      "slug": "steam-card-online",
+      "confidence": 0.8,
+      "reason": "Ambiguous gift-card/shop query, not a specific game",
+      "traffic": "+120%",
+      "sources": [
+        "rising:steam"
+      ]
+    },
+    "minefun io": {
+      "status": "abandoned",
+      "first_seen": "2026-12-24T18:44:14+00:00",
+      "game_name": "MineFun.io",
+      "slug": "minefun-io",
+      "confidence": 0.6,
+      "reason": "已经火了 91 天，超过 30 天",
+      "traffic": "+130%",
+      "sources": [
+        "rising:io games"
+      ],
+      "news": [],
+      "age_days": 91,
+      "age_measured": true
+    },
+    "itch io horror games": {
+      "status": "rejected",
+      "first_seen": "2026-12-24T18:44:14+00:00",
+      "game_name": "",
+      "slug": "itch-io-horror-games",
+      "confidence": 0.92,
+      "reason": "Generic platform/category phrase, no specific game",
+      "traffic": "+80%",
+      "sources": [
+        "rising:io games"
+      ]
     }
   },
   "domains": {
