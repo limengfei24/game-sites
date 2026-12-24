@@ -48588,6 +48588,539 @@
       "sources": [
         "rising:unblocked games"
       ]
+    },
+    "lake effect snow warning": {
+      "status": "rejected",
+      "first_seen": "2026-12-24T00:20:49+00:00",
+      "game_name": "",
+      "slug": "lake-effect-snow-warning",
+      "confidence": 0.98,
+      "reason": "Weather news, not a game",
+      "traffic": "2000+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "timberwolves vs bucks": {
+      "status": "rejected",
+      "first_seen": "2026-12-24T00:20:49+00:00",
+      "game_name": "",
+      "slug": "timberwolves-vs-bucks",
+      "confidence": 0.99,
+      "reason": "NBA matchup",
+      "traffic": "200+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "mcdonnell douglas f/a-18 hornet": {
+      "status": "rejected",
+      "first_seen": "2026-12-24T00:20:49+00:00",
+      "game_name": "",
+      "slug": "mcdonnell-douglas-f-a-18-hornet",
+      "confidence": 0.97,
+      "reason": "Military aircraft news",
+      "traffic": "1000+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "thunder vs pelicans": {
+      "status": "rejected",
+      "first_seen": "2026-12-24T00:20:49+00:00",
+      "game_name": "",
+      "slug": "thunder-vs-pelicans",
+      "confidence": 0.99,
+      "reason": "NBA matchup",
+      "traffic": "2000+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "spacex starlink ukraine": {
+      "status": "rejected",
+      "first_seen": "2026-12-24T00:20:49+00:00",
+      "game_name": "",
+      "slug": "spacex-starlink-ukraine",
+      "confidence": 0.98,
+      "reason": "Tech/geopolitics news",
+      "traffic": "200+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "utsa football coach": {
+      "status": "rejected",
+      "first_seen": "2026-12-24T00:20:49+00:00",
+      "game_name": "",
+      "slug": "utsa-football-coach",
+      "confidence": 0.98,
+      "reason": "College football news",
+      "traffic": "200+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "trail blazers vs celtics": {
+      "status": "rejected",
+      "first_seen": "2026-12-24T00:20:49+00:00",
+      "game_name": "",
+      "slug": "trail-blazers-vs-celtics",
+      "confidence": 0.99,
+      "reason": "NBA matchup",
+      "traffic": "10000+",
+      "sources": [
+        "daily:US",
+        "daily:CA"
+      ]
+    },
+    "travis barker and kourtney kardashian": {
+      "status": "rejected",
+      "first_seen": "2026-12-24T00:20:49+00:00",
+      "game_name": "",
+      "slug": "travis-barker-and-kourtney-kardashian",
+      "confidence": 0.99,
+      "reason": "Celebrity news",
+      "traffic": "2000+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "covid 19 vaccine": {
+      "status": "rejected",
+      "first_seen": "2026-12-24T00:20:49+00:00",
+      "game_name": "",
+      "slug": "covid-19-vaccine",
+      "confidence": 0.99,
+      "reason": "Health news",
+      "traffic": "1000+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "jonathan majors": {
+      "status": "rejected",
+      "first_seen": "2026-12-24T00:20:49+00:00",
+      "game_name": "",
+      "slug": "jonathan-majors",
+      "confidence": 0.99,
+      "reason": "Celebrity/movie news",
+      "traffic": "100+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "marine le pen": {
+      "status": "rejected",
+      "first_seen": "2026-12-24T00:20:49+00:00",
+      "game_name": "",
+      "slug": "marine-le-pen",
+      "confidence": 0.99,
+      "reason": "Politics",
+      "traffic": "100+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "facundo herrera": {
+      "status": "rejected",
+      "first_seen": "2026-12-24T00:20:49+00:00",
+      "game_name": "",
+      "slug": "facundo-herrera",
+      "confidence": 0.98,
+      "reason": "Football transfer news",
+      "traffic": "100+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "paul giamatti": {
+      "status": "rejected",
+      "first_seen": "2026-12-24T00:20:49+00:00",
+      "game_name": "",
+      "slug": "paul-giamatti",
+      "confidence": 0.99,
+      "reason": "Actor",
+      "traffic": "100+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "katie holmes": {
+      "status": "rejected",
+      "first_seen": "2026-12-24T00:20:49+00:00",
+      "game_name": "",
+      "slug": "katie-holmes",
+      "confidence": 0.99,
+      "reason": "Celebrity news",
+      "traffic": "100+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "walnut whip": {
+      "status": "rejected",
+      "first_seen": "2026-12-24T00:20:49+00:00",
+      "game_name": "",
+      "slug": "walnut-whip",
+      "confidence": 0.99,
+      "reason": "Food recall news",
+      "traffic": "100+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "raptors vs grizzlies": {
+      "status": "rejected",
+      "first_seen": "2026-12-24T00:20:49+00:00",
+      "game_name": "",
+      "slug": "raptors-vs-grizzlies",
+      "confidence": 0.99,
+      "reason": "NBA matchup",
+      "traffic": "2000+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "jazz vs knicks": {
+      "status": "rejected",
+      "first_seen": "2026-12-24T00:20:49+00:00",
+      "game_name": "",
+      "slug": "jazz-vs-knicks",
+      "confidence": 0.99,
+      "reason": "NBA matchup",
+      "traffic": "200+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "the young and the restless": {
+      "status": "rejected",
+      "first_seen": "2026-12-24T00:20:49+00:00",
+      "game_name": "",
+      "slug": "the-young-and-the-restless",
+      "confidence": 0.99,
+      "reason": "TV soap opera",
+      "traffic": "100+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "albertans personal data leaked online": {
+      "status": "rejected",
+      "first_seen": "2026-12-24T00:20:49+00:00",
+      "game_name": "",
+      "slug": "albertans-personal-data-leaked-online",
+      "confidence": 0.99,
+      "reason": "Data breach news",
+      "traffic": "200+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "spurs vs nets": {
+      "status": "rejected",
+      "first_seen": "2026-12-24T00:20:49+00:00",
+      "game_name": "",
+      "slug": "spurs-vs-nets",
+      "confidence": 0.99,
+      "reason": "NBA matchup",
+      "traffic": "500+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "2027 international experience canada season": {
+      "status": "rejected",
+      "first_seen": "2026-12-24T00:20:49+00:00",
+      "game_name": "",
+      "slug": "2027-international-experience-canada-season",
+      "confidence": 0.9,
+      "reason": "Hockey event/tournament",
+      "traffic": "500+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "knicks vs jazz": {
+      "status": "rejected",
+      "first_seen": "2026-12-24T00:20:49+00:00",
+      "game_name": "",
+      "slug": "knicks-vs-jazz",
+      "confidence": 0.99,
+      "reason": "NBA matchup",
+      "traffic": "200+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "sydney cricket ground": {
+      "status": "rejected",
+      "first_seen": "2026-12-24T00:20:49+00:00",
+      "game_name": "",
+      "slug": "sydney-cricket-ground",
+      "confidence": 0.99,
+      "reason": "Cricket venue news",
+      "traffic": "200+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "hawks vs pistons": {
+      "status": "rejected",
+      "first_seen": "2026-12-24T00:20:49+00:00",
+      "game_name": "",
+      "slug": "hawks-vs-pistons",
+      "confidence": 0.99,
+      "reason": "NBA matchup",
+      "traffic": "200+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "nets vs spurs": {
+      "status": "rejected",
+      "first_seen": "2026-12-24T00:20:49+00:00",
+      "game_name": "",
+      "slug": "nets-vs-spurs",
+      "confidence": 0.99,
+      "reason": "NBA matchup",
+      "traffic": "200+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "wizards vs cavaliers": {
+      "status": "rejected",
+      "first_seen": "2026-12-24T00:20:49+00:00",
+      "game_name": "",
+      "slug": "wizards-vs-cavaliers",
+      "confidence": 0.99,
+      "reason": "NBA matchup",
+      "traffic": "200+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "charles leclerc": {
+      "status": "rejected",
+      "first_seen": "2026-12-24T00:20:49+00:00",
+      "game_name": "",
+      "slug": "charles-leclerc",
+      "confidence": 0.98,
+      "reason": "F1 driver",
+      "traffic": "100+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "valerii zaluzhnyi": {
+      "status": "rejected",
+      "first_seen": "2026-12-24T00:20:49+00:00",
+      "game_name": "",
+      "slug": "valerii-zaluzhnyi",
+      "confidence": 0.99,
+      "reason": "Politics/diplomacy",
+      "traffic": "200+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "2027 f1 team name changes": {
+      "status": "rejected",
+      "first_seen": "2026-12-24T00:20:49+00:00",
+      "game_name": "",
+      "slug": "2027-f1-team-name-changes",
+      "confidence": 0.97,
+      "reason": "F1 team branding news",
+      "traffic": "100+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "kotor remake game pass leak": {
+      "status": "rejected",
+      "first_seen": "2026-12-24T00:20:49+00:00",
+      "game_name": "",
+      "slug": "kotor-remake-game-pass-leak",
+      "confidence": 0.7,
+      "reason": "Leak/rumor about a big Star Wars remake, not a new release",
+      "traffic": "+1400%",
+      "sources": [
+        "rising:game"
+      ]
+    },
+    "dimes game": {
+      "status": "rejected",
+      "first_seen": "2026-12-24T00:20:49+00:00",
+      "game_name": "",
+      "slug": "dimes-game",
+      "confidence": 0.6,
+      "reason": "Ambiguous, no identifiable specific game",
+      "traffic": "+60%",
+      "sources": [
+        "rising:game"
+      ]
+    },
+    "ftc vs epic games": {
+      "status": "rejected",
+      "first_seen": "2026-12-24T00:20:49+00:00",
+      "game_name": "",
+      "slug": "ftc-vs-epic-games",
+      "confidence": 0.9,
+      "reason": "Legal/corporate news, not a game",
+      "traffic": "+2450%",
+      "sources": [
+        "rising:games"
+      ]
+    },
+    "fun christmas games for family": {
+      "status": "rejected",
+      "first_seen": "2026-12-24T00:20:49+00:00",
+      "game_name": "",
+      "slug": "fun-christmas-games-for-family",
+      "confidence": 0.97,
+      "reason": "Generic phrase",
+      "traffic": "+160%",
+      "sources": [
+        "rising:games"
+      ]
+    },
+    "minute to win it christmas games": {
+      "status": "rejected",
+      "first_seen": "2026-12-24T00:20:49+00:00",
+      "game_name": "",
+      "slug": "minute-to-win-it-christmas-games",
+      "confidence": 0.95,
+      "reason": "Generic party game ideas",
+      "traffic": "+50%",
+      "sources": [
+        "rising:games"
+      ]
+    },
+    "zelda games": {
+      "status": "rejected",
+      "first_seen": "2026-12-24T00:20:49+00:00",
+      "game_name": "",
+      "slug": "zelda-games",
+      "confidence": 0.9,
+      "reason": "Evergreen big franchise, no new release",
+      "traffic": "+40%",
+      "sources": [
+        "rising:games"
+      ]
+    },
+    "christmas games for kids": {
+      "status": "rejected",
+      "first_seen": "2026-12-24T00:20:49+00:00",
+      "game_name": "",
+      "slug": "christmas-games-for-kids",
+      "confidence": 0.97,
+      "reason": "Generic phrase",
+      "traffic": "+40%",
+      "sources": [
+        "rising:games"
+      ]
+    },
+    "new legend of zelda game": {
+      "status": "rejected",
+      "first_seen": "2026-12-24T00:20:49+00:00",
+      "game_name": "",
+      "slug": "new-legend-of-zelda-game",
+      "confidence": 0.9,
+      "reason": "Huge AAA franchise, no specific new release",
+      "traffic": "+60%",
+      "sources": [
+        "rising:new game"
+      ]
+    },
+    "grimwilds codes roblox": {
+      "status": "abandoned",
+      "first_seen": "2026-12-24T00:20:49+00:00",
+      "game_name": "Grimwilds",
+      "slug": "grimwilds",
+      "confidence": 0.85,
+      "reason": "谷歌前 10 已有 8 篇同游戏的攻略/资讯",
+      "traffic": "+200%",
+      "sources": [
+        "rising:roblox"
+      ],
+      "news": [],
+      "age_days": 11,
+      "age_measured": true,
+      "competitors": {
+        "pages": 8,
+        "dedicated": 0,
+        "oldest_days": 8
+      }
+    },
+    "roblox supes codes": {
+      "status": "abandoned",
+      "first_seen": "2026-12-24T00:20:49+00:00",
+      "game_name": "Supes",
+      "slug": "supes-roblox",
+      "confidence": 0.82,
+      "reason": "谷歌前 10 已有 5 篇同游戏的攻略/资讯",
+      "traffic": "+170%",
+      "sources": [
+        "rising:roblox"
+      ],
+      "news": [],
+      "age_days": 9,
+      "age_measured": true,
+      "competitors": {
+        "pages": 5,
+        "dedicated": 0,
+        "oldest_days": 2
+      }
+    },
+    "cheap steam deck games 2026": {
+      "status": "rejected",
+      "first_seen": "2026-12-24T00:20:49+00:00",
+      "game_name": "",
+      "slug": "cheap-steam-deck-games-2026",
+      "confidence": 0.9,
+      "reason": "Generic shopping/deals phrase",
+      "traffic": "+3400%",
+      "sources": [
+        "rising:steam"
+      ]
+    },
+    "steam giveaway ending december 24": {
+      "status": "rejected",
+      "first_seen": "2026-12-24T00:20:49+00:00",
+      "game_name": "",
+      "slug": "steam-giveaway-ending-december-24",
+      "confidence": 0.9,
+      "reason": "Generic promotional query about Steam giveaways, not a specific game.",
+      "traffic": "+2650%",
+      "sources": [
+        "rising:steam"
+      ]
+    },
+    "steam free games limited time": {
+      "status": "rejected",
+      "first_seen": "2026-12-24T00:20:49+00:00",
+      "game_name": "",
+      "slug": "steam-free-games-limited-time",
+      "confidence": 0.92,
+      "reason": "Generic phrase about free games; no specific title.",
+      "traffic": "+700%",
+      "sources": [
+        "rising:steam"
+      ]
+    },
+    "horror games": {
+      "status": "rejected",
+      "first_seen": "2026-12-24T00:20:49+00:00",
+      "game_name": "",
+      "slug": "horror-games",
+      "confidence": 0.9,
+      "reason": "Generic genre phrase, not one specific game.",
+      "traffic": "+50%",
+      "sources": [
+        "rising:unblocked games"
+      ]
     }
   },
   "domains": {
