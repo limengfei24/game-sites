@@ -50685,6 +50685,410 @@
       "sources": [
         "rising:io games"
       ]
+    },
+    "power outage nyc": {
+      "status": "rejected",
+      "first_seen": "2026-12-25T06:02:30+00:00",
+      "game_name": "",
+      "slug": "power-outage-nyc",
+      "confidence": 0.98,
+      "reason": "Local utility/weather news, not a game",
+      "traffic": "200+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "fireworks": {
+      "status": "rejected",
+      "first_seen": "2026-12-25T06:02:30+00:00",
+      "game_name": "",
+      "slug": "fireworks",
+      "confidence": 0.97,
+      "reason": "Generic holiday topic/local news",
+      "traffic": "200+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "miami heat dancer collapse": {
+      "status": "rejected",
+      "first_seen": "2026-12-25T06:02:30+00:00",
+      "game_name": "",
+      "slug": "miami-heat-dancer-collapse",
+      "confidence": 0.99,
+      "reason": "Sports/entertainment news",
+      "traffic": "500+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "brooke shields": {
+      "status": "rejected",
+      "first_seen": "2026-12-25T06:02:30+00:00",
+      "game_name": "",
+      "slug": "brooke-shields",
+      "confidence": 0.99,
+      "reason": "Celebrity news",
+      "traffic": "200+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "flight attendant assists united landing": {
+      "status": "rejected",
+      "first_seen": "2026-12-25T06:02:30+00:00",
+      "game_name": "",
+      "slug": "flight-attendant-assists-united-landing",
+      "confidence": 0.99,
+      "reason": "Aviation news story",
+      "traffic": "200+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "chicago weather": {
+      "status": "rejected",
+      "first_seen": "2026-12-25T06:02:30+00:00",
+      "game_name": "",
+      "slug": "chicago-weather",
+      "confidence": 0.99,
+      "reason": "Weather",
+      "traffic": "1000+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "eastenders lauren": {
+      "status": "rejected",
+      "first_seen": "2026-12-25T06:02:30+00:00",
+      "game_name": "",
+      "slug": "eastenders-lauren",
+      "confidence": 0.99,
+      "reason": "TV soap storyline",
+      "traffic": "500+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "weather forecast": {
+      "status": "rejected",
+      "first_seen": "2026-12-25T06:02:30+00:00",
+      "game_name": "",
+      "slug": "weather-forecast",
+      "confidence": 0.99,
+      "reason": "Weather",
+      "traffic": "100+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "h": {
+      "status": "rejected",
+      "first_seen": "2026-12-25T06:02:30+00:00",
+      "game_name": "",
+      "slug": "h",
+      "confidence": 0.95,
+      "reason": "Ambiguous single letter, news-driven",
+      "traffic": "200+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "norad santa tracker christmas eve": {
+      "status": "rejected",
+      "first_seen": "2026-12-25T06:02:30+00:00",
+      "game_name": "",
+      "slug": "norad-santa-tracker-christmas-eve",
+      "confidence": 0.97,
+      "reason": "Holiday tracker/news, not a game release",
+      "traffic": "2000+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "eagles vs texans": {
+      "status": "rejected",
+      "first_seen": "2026-12-25T06:02:30+00:00",
+      "game_name": "",
+      "slug": "eagles-vs-texans",
+      "confidence": 0.99,
+      "reason": "NFL matchup",
+      "traffic": "2000+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "apple tv shows cancelled": {
+      "status": "rejected",
+      "first_seen": "2026-12-25T06:02:30+00:00",
+      "game_name": "",
+      "slug": "apple-tv-shows-cancelled",
+      "confidence": 0.99,
+      "reason": "Streaming TV news",
+      "traffic": "2000+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "christmas countdown": {
+      "status": "rejected",
+      "first_seen": "2026-12-25T06:02:30+00:00",
+      "game_name": "",
+      "slug": "christmas-countdown",
+      "confidence": 0.95,
+      "reason": "Holiday countdown/book extract",
+      "traffic": "100+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "keke wyatt": {
+      "status": "rejected",
+      "first_seen": "2026-12-25T06:02:30+00:00",
+      "game_name": "",
+      "slug": "keke-wyatt",
+      "confidence": 0.99,
+      "reason": "Celebrity news",
+      "traffic": "100+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "canada cash": {
+      "status": "rejected",
+      "first_seen": "2026-12-25T06:02:30+00:00",
+      "game_name": "",
+      "slug": "canada-cash",
+      "confidence": 0.98,
+      "reason": "Finance/news",
+      "traffic": "10000+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "frank ocean": {
+      "status": "rejected",
+      "first_seen": "2026-12-25T06:02:30+00:00",
+      "game_name": "",
+      "slug": "frank-ocean",
+      "confidence": 0.98,
+      "reason": "Music/celebrity news",
+      "traffic": "500+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "holiday food hardship after bills": {
+      "status": "rejected",
+      "first_seen": "2026-12-25T06:02:30+00:00",
+      "game_name": "",
+      "slug": "holiday-food-hardship-after-bills",
+      "confidence": 0.98,
+      "reason": "News/social topic",
+      "traffic": "500+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "kate winslet": {
+      "status": "rejected",
+      "first_seen": "2026-12-25T06:02:30+00:00",
+      "game_name": "",
+      "slug": "kate-winslet",
+      "confidence": 0.99,
+      "reason": "Celebrity news",
+      "traffic": "100+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "gadget": {
+      "status": "rejected",
+      "first_seen": "2026-12-25T06:02:30+00:00",
+      "game_name": "",
+      "slug": "gadget",
+      "confidence": 0.97,
+      "reason": "Generic tech phrase",
+      "traffic": "200+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "australian cyber attacks": {
+      "status": "rejected",
+      "first_seen": "2026-12-25T06:02:30+00:00",
+      "game_name": "",
+      "slug": "australian-cyber-attacks",
+      "confidence": 0.98,
+      "reason": "Cybersecurity news",
+      "traffic": "200+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "melanie lynskey": {
+      "status": "rejected",
+      "first_seen": "2026-12-25T06:02:30+00:00",
+      "game_name": "",
+      "slug": "melanie-lynskey",
+      "confidence": 0.99,
+      "reason": "Celebrity news",
+      "traffic": "100+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "samsung galaxy s27 ultra": {
+      "status": "rejected",
+      "first_seen": "2026-12-25T06:02:30+00:00",
+      "game_name": "",
+      "slug": "samsung-galaxy-s27-ultra",
+      "confidence": 0.99,
+      "reason": "Phone hardware leak",
+      "traffic": "100+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "stanley": {
+      "status": "rejected",
+      "first_seen": "2026-12-25T06:02:30+00:00",
+      "game_name": "",
+      "slug": "stanley",
+      "confidence": 0.95,
+      "reason": "Obituaries/ambiguous name",
+      "traffic": "100+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "mel gibson": {
+      "status": "rejected",
+      "first_seen": "2026-12-25T06:02:30+00:00",
+      "game_name": "",
+      "slug": "mel-gibson",
+      "confidence": 0.99,
+      "reason": "Celebrity news",
+      "traffic": "200+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "lcr dice game": {
+      "status": "rejected",
+      "first_seen": "2026-12-25T06:02:30+00:00",
+      "game_name": "",
+      "slug": "lcr-dice-game",
+      "confidence": 0.85,
+      "reason": "Evergreen tabletop dice game, not a new/viral release",
+      "traffic": "+200%",
+      "sources": [
+        "rising:game"
+      ]
+    },
+    "spoons game": {
+      "status": "rejected",
+      "first_seen": "2026-12-25T06:02:30+00:00",
+      "game_name": "",
+      "slug": "spoons-game",
+      "confidence": 0.85,
+      "reason": "Evergreen card game, not a new release",
+      "traffic": "+130%",
+      "sources": [
+        "rising:game"
+      ]
+    },
+    "how to play white elephant game": {
+      "status": "rejected",
+      "first_seen": "2026-12-25T06:02:30+00:00",
+      "game_name": "",
+      "slug": "how-to-play-white-elephant-game",
+      "confidence": 0.9,
+      "reason": "Party gift-exchange activity, not a video game",
+      "traffic": "+70%",
+      "sources": [
+        "rising:game"
+      ]
+    },
+    "games on tonight": {
+      "status": "rejected",
+      "first_seen": "2026-12-25T06:02:30+00:00",
+      "game_name": "",
+      "slug": "games-on-tonight",
+      "confidence": 0.95,
+      "reason": "Generic sports schedule query",
+      "traffic": "+70%",
+      "sources": [
+        "rising:games"
+      ]
+    },
+    "fun games to play": {
+      "status": "rejected",
+      "first_seen": "2026-12-25T06:02:30+00:00",
+      "game_name": "",
+      "slug": "fun-games-to-play",
+      "confidence": 0.97,
+      "reason": "Generic phrase",
+      "traffic": "+60%",
+      "sources": [
+        "rising:games"
+      ]
+    },
+    "redeem roblox code": {
+      "status": "rejected",
+      "first_seen": "2026-12-25T06:02:30+00:00",
+      "game_name": "",
+      "slug": "redeem-roblox-code",
+      "confidence": 0.9,
+      "reason": "Generic Roblox redemption query, evergreen franchise",
+      "traffic": "+60%",
+      "sources": [
+        "rising:roblox"
+      ]
+    },
+    "roblox gift card redeem": {
+      "status": "rejected",
+      "first_seen": "2026-12-25T06:02:30+00:00",
+      "game_name": "",
+      "slug": "roblox-gift-card-redeem",
+      "confidence": 0.9,
+      "reason": "Generic gift card query, evergreen franchise",
+      "traffic": "+60%",
+      "sources": [
+        "rising:roblox"
+      ]
+    },
+    "roblox redeem": {
+      "status": "rejected",
+      "first_seen": "2026-12-25T06:02:30+00:00",
+      "game_name": "",
+      "slug": "roblox-redeem",
+      "confidence": 0.9,
+      "reason": "Generic Roblox query, evergreen franchise",
+      "traffic": "+50%",
+      "sources": [
+        "rising:roblox"
+      ]
+    },
+    "deadshot io": {
+      "status": "abandoned",
+      "first_seen": "2026-12-25T06:02:30+00:00",
+      "game_name": "Deadshot.io",
+      "slug": "deadshot-io",
+      "confidence": 0.72,
+      "reason": "谷歌前 10 已有 5 个专门站",
+      "traffic": "+50%",
+      "sources": [
+        "rising:io games"
+      ],
+      "news": [],
+      "age_days": 14,
+      "age_measured": true,
+      "competitors": {
+        "pages": 2,
+        "dedicated": 5,
+        "oldest_days": 220
+      }
     }
   },
   "domains": {
