@@ -51545,6 +51545,475 @@
       "sources": [
         "rising:io games"
       ]
+    },
+    "nfc standings": {
+      "status": "rejected",
+      "first_seen": "2026-12-25T21:19:22+00:00",
+      "game_name": "",
+      "slug": "nfc-standings",
+      "confidence": 0.98,
+      "reason": "NFL standings, not a game",
+      "traffic": "20000+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "jonah coleman": {
+      "status": "rejected",
+      "first_seen": "2026-12-25T21:19:22+00:00",
+      "game_name": "",
+      "slug": "jonah-coleman",
+      "confidence": 0.97,
+      "reason": "NFL player",
+      "traffic": "500+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "michael strahan": {
+      "status": "rejected",
+      "first_seen": "2026-12-25T21:19:22+00:00",
+      "game_name": "",
+      "slug": "michael-strahan",
+      "confidence": 0.98,
+      "reason": "TV personality/celebrity",
+      "traffic": "1000+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "malik muhammad": {
+      "status": "rejected",
+      "first_seen": "2026-12-25T21:19:22+00:00",
+      "game_name": "",
+      "slug": "malik-muhammad",
+      "confidence": 0.97,
+      "reason": "NFL player",
+      "traffic": "500+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "skyy moore": {
+      "status": "rejected",
+      "first_seen": "2026-12-25T21:19:22+00:00",
+      "game_name": "",
+      "slug": "skyy-moore",
+      "confidence": 0.97,
+      "reason": "NFL player",
+      "traffic": "200+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "adria arjona": {
+      "status": "rejected",
+      "first_seen": "2026-12-25T21:19:22+00:00",
+      "game_name": "",
+      "slug": "adria-arjona",
+      "confidence": 0.98,
+      "reason": "Actress/movie",
+      "traffic": "200+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "if the packers lose are they out of the playoffs": {
+      "status": "rejected",
+      "first_seen": "2026-12-25T21:19:22+00:00",
+      "game_name": "",
+      "slug": "if-the-packers-lose-are-they-out-of-the-playoffs",
+      "confidence": 0.99,
+      "reason": "NFL playoff scenario",
+      "traffic": "200+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "kurt russell": {
+      "status": "rejected",
+      "first_seen": "2026-12-25T21:19:22+00:00",
+      "game_name": "",
+      "slug": "kurt-russell",
+      "confidence": 0.98,
+      "reason": "Celebrity",
+      "traffic": "2000+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "aaron banks": {
+      "status": "rejected",
+      "first_seen": "2026-12-25T21:19:22+00:00",
+      "game_name": "",
+      "slug": "aaron-banks",
+      "confidence": 0.97,
+      "reason": "NFL player",
+      "traffic": "1000+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "tottenham transfer news": {
+      "status": "rejected",
+      "first_seen": "2026-12-25T21:19:22+00:00",
+      "game_name": "",
+      "slug": "tottenham-transfer-news",
+      "confidence": 0.99,
+      "reason": "Football transfer news",
+      "traffic": "200+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "pokemon winds": {
+      "status": "rejected",
+      "first_seen": "2026-12-25T21:19:22+00:00",
+      "game_name": "",
+      "slug": "pokemon-winds",
+      "confidence": 0.9,
+      "reason": "Huge AAA franchise (Pokémon), big media owns it",
+      "traffic": "1000+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "lee mack": {
+      "status": "rejected",
+      "first_seen": "2026-12-25T21:19:22+00:00",
+      "game_name": "",
+      "slug": "lee-mack",
+      "confidence": 0.97,
+      "reason": "TV host",
+      "traffic": "1000+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "broncos vs bills": {
+      "status": "rejected",
+      "first_seen": "2026-12-25T21:19:22+00:00",
+      "game_name": "",
+      "slug": "broncos-vs-bills",
+      "confidence": 0.99,
+      "reason": "NFL matchup",
+      "traffic": "500+",
+      "sources": [
+        "daily:GB",
+        "daily:AU"
+      ]
+    },
+    "peter phillips": {
+      "status": "rejected",
+      "first_seen": "2026-12-25T21:19:22+00:00",
+      "game_name": "",
+      "slug": "peter-phillips",
+      "confidence": 0.97,
+      "reason": "Royal family news",
+      "traffic": "100+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "ted grossman": {
+      "status": "rejected",
+      "first_seen": "2026-12-25T21:19:22+00:00",
+      "game_name": "",
+      "slug": "ted-grossman",
+      "confidence": 0.98,
+      "reason": "Actor obituary",
+      "traffic": "500+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "euromillions results": {
+      "status": "rejected",
+      "first_seen": "2026-12-25T21:19:22+00:00",
+      "game_name": "",
+      "slug": "euromillions-results",
+      "confidence": 0.99,
+      "reason": "Lottery results",
+      "traffic": "10000+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "call the midwife christmas special 2026 cast": {
+      "status": "rejected",
+      "first_seen": "2026-12-25T21:19:22+00:00",
+      "game_name": "",
+      "slug": "call-the-midwife-christmas-special-2026-cast",
+      "confidence": 0.98,
+      "reason": "TV show",
+      "traffic": "2000+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "76ers vs lakers": {
+      "status": "rejected",
+      "first_seen": "2026-12-25T21:19:22+00:00",
+      "game_name": "",
+      "slug": "76ers-vs-lakers",
+      "confidence": 0.99,
+      "reason": "NBA matchup",
+      "traffic": "200+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "jordan walsh": {
+      "status": "rejected",
+      "first_seen": "2026-12-25T21:19:22+00:00",
+      "game_name": "",
+      "slug": "jordan-walsh",
+      "confidence": 0.97,
+      "reason": "NBA player",
+      "traffic": "100+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "coinbase": {
+      "status": "rejected",
+      "first_seen": "2026-12-25T21:19:22+00:00",
+      "game_name": "",
+      "slug": "coinbase",
+      "confidence": 0.99,
+      "reason": "Crypto news",
+      "traffic": "100+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "klay thompson": {
+      "status": "rejected",
+      "first_seen": "2026-12-25T21:19:22+00:00",
+      "game_name": "",
+      "slug": "klay-thompson",
+      "confidence": 0.98,
+      "reason": "NBA player",
+      "traffic": "100+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "savion williams": {
+      "status": "rejected",
+      "first_seen": "2026-12-25T21:19:22+00:00",
+      "game_name": "",
+      "slug": "savion-williams",
+      "confidence": 0.97,
+      "reason": "NFL player",
+      "traffic": "200+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "drug cartel": {
+      "status": "rejected",
+      "first_seen": "2026-12-25T21:19:22+00:00",
+      "game_name": "",
+      "slug": "drug-cartel",
+      "confidence": 0.97,
+      "reason": "News topic",
+      "traffic": "200+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "nfl scores today": {
+      "status": "rejected",
+      "first_seen": "2026-12-25T21:19:22+00:00",
+      "game_name": "",
+      "slug": "nfl-scores-today",
+      "confidence": 0.99,
+      "reason": "NFL scores",
+      "traffic": "200+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "josh jacobs": {
+      "status": "rejected",
+      "first_seen": "2026-12-25T21:19:22+00:00",
+      "game_name": "",
+      "slug": "josh-jacobs",
+      "confidence": 0.97,
+      "reason": "NFL player",
+      "traffic": "100+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "finland": {
+      "status": "rejected",
+      "first_seen": "2026-12-25T21:19:22+00:00",
+      "game_name": "",
+      "slug": "finland",
+      "confidence": 0.98,
+      "reason": "Geopolitical news",
+      "traffic": "1000+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "ubuntu anacron": {
+      "status": "rejected",
+      "first_seen": "2026-12-25T21:19:22+00:00",
+      "game_name": "",
+      "slug": "ubuntu-anacron",
+      "confidence": 0.98,
+      "reason": "Linux security news",
+      "traffic": "100+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "are shops open on boxing day": {
+      "status": "rejected",
+      "first_seen": "2026-12-25T21:19:22+00:00",
+      "game_name": "",
+      "slug": "are-shops-open-on-boxing-day",
+      "confidence": 0.99,
+      "reason": "Generic retail query",
+      "traffic": "2000+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "celtics vs heat": {
+      "status": "rejected",
+      "first_seen": "2026-12-25T21:19:22+00:00",
+      "game_name": "",
+      "slug": "celtics-vs-heat",
+      "confidence": 0.99,
+      "reason": "NBA matchup",
+      "traffic": "1000+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "swoop card game": {
+      "status": "rejected",
+      "first_seen": "2026-12-25T21:19:22+00:00",
+      "game_name": "Swoop",
+      "slug": "swoop",
+      "confidence": 0.55,
+      "reason": "Specific named card game trending; likely a viral card game",
+      "traffic": "+120%",
+      "sources": [
+        "rising:game"
+      ]
+    },
+    "christmas day games": {
+      "status": "rejected",
+      "first_seen": "2026-12-25T21:19:22+00:00",
+      "game_name": "",
+      "slug": "christmas-day-games",
+      "confidence": 0.9,
+      "reason": "Generic phrase, not one specific game",
+      "traffic": "+450%",
+      "sources": [
+        "rising:games"
+      ]
+    },
+    "fun family christmas games": {
+      "status": "rejected",
+      "first_seen": "2026-12-25T21:19:22+00:00",
+      "game_name": "",
+      "slug": "fun-family-christmas-games",
+      "confidence": 0.95,
+      "reason": "Generic phrase",
+      "traffic": "+170%",
+      "sources": [
+        "rising:games"
+      ]
+    },
+    "roblox redeem code": {
+      "status": "rejected",
+      "first_seen": "2026-12-25T21:19:22+00:00",
+      "game_name": "",
+      "slug": "roblox-redeem-code",
+      "confidence": 0.9,
+      "reason": "Generic Roblox code query, not a specific game",
+      "traffic": "+200%",
+      "sources": [
+        "rising:roblox"
+      ]
+    },
+    "redeem robux": {
+      "status": "rejected",
+      "first_seen": "2026-12-25T21:19:22+00:00",
+      "game_name": "",
+      "slug": "redeem-robux",
+      "confidence": 0.92,
+      "reason": "Generic Robux query",
+      "traffic": "+160%",
+      "sources": [
+        "rising:roblox"
+      ]
+    },
+    "roblox buy robux": {
+      "status": "rejected",
+      "first_seen": "2026-12-25T21:19:22+00:00",
+      "game_name": "",
+      "slug": "roblox-buy-robux",
+      "confidence": 0.92,
+      "reason": "Generic Robux query",
+      "traffic": "+60%",
+      "sources": [
+        "rising:roblox"
+      ]
+    },
+    "renpho codes roblox": {
+      "status": "rejected",
+      "first_seen": "2026-12-25T21:19:22+00:00",
+      "game_name": "",
+      "slug": "renpho-codes-roblox",
+      "confidence": 0.75,
+      "reason": "Unclear code query, likely not a specific game",
+      "traffic": "+50%",
+      "sources": [
+        "rising:roblox"
+      ]
+    },
+    "wl steam purchase": {
+      "status": "rejected",
+      "first_seen": "2026-12-25T21:19:22+00:00",
+      "game_name": "",
+      "slug": "wl-steam-purchase",
+      "confidence": 0.8,
+      "reason": "Unclear/non-game purchase query",
+      "traffic": "+140%",
+      "sources": [
+        "rising:steam"
+      ]
+    },
+    "agar.io": {
+      "status": "rejected",
+      "first_seen": "2026-12-25T21:19:22+00:00",
+      "game_name": "",
+      "slug": "agar-io",
+      "confidence": 0.85,
+      "reason": "Big evergreen web game, no new release",
+      "traffic": "+110%",
+      "sources": [
+        "rising:io games"
+      ]
+    },
+    "card games io": {
+      "status": "rejected",
+      "first_seen": "2026-12-25T21:19:22+00:00",
+      "game_name": "",
+      "slug": "card-games-io",
+      "confidence": 0.92,
+      "reason": "Generic phrase",
+      "traffic": "+50%",
+      "sources": [
+        "rising:io games"
+      ]
     }
   },
   "domains": {
