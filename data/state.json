@@ -51089,6 +51089,462 @@
         "dedicated": 5,
         "oldest_days": 220
       }
+    },
+    "nieve": {
+      "status": "rejected",
+      "first_seen": "2026-12-25T15:44:01+00:00",
+      "game_name": "",
+      "slug": "nieve",
+      "confidence": 0.98,
+      "reason": "Spanish for snow; weather news",
+      "traffic": "500+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "harlan coben netflix thriller comparison": {
+      "status": "rejected",
+      "first_seen": "2026-12-25T15:44:01+00:00",
+      "game_name": "",
+      "slug": "harlan-coben-netflix-thriller-comparison",
+      "confidence": 0.98,
+      "reason": "Netflix TV thriller",
+      "traffic": "200+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "plymouth nh flooding": {
+      "status": "rejected",
+      "first_seen": "2026-12-25T15:44:01+00:00",
+      "game_name": "",
+      "slug": "plymouth-nh-flooding",
+      "confidence": 0.99,
+      "reason": "Flooding weather news",
+      "traffic": "200+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "reese witherspoon": {
+      "status": "rejected",
+      "first_seen": "2026-12-25T15:44:01+00:00",
+      "game_name": "",
+      "slug": "reese-witherspoon",
+      "confidence": 0.99,
+      "reason": "Celebrity",
+      "traffic": "200+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "mookie betts": {
+      "status": "rejected",
+      "first_seen": "2026-12-25T15:44:01+00:00",
+      "game_name": "",
+      "slug": "mookie-betts",
+      "confidence": 0.99,
+      "reason": "MLB athlete",
+      "traffic": "200+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "clarence munyai": {
+      "status": "rejected",
+      "first_seen": "2026-12-25T15:44:01+00:00",
+      "game_name": "",
+      "slug": "clarence-munyai",
+      "confidence": 0.99,
+      "reason": "Sprinter death news",
+      "traffic": "200+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "toronto blue jays": {
+      "status": "rejected",
+      "first_seen": "2026-12-25T15:44:01+00:00",
+      "game_name": "",
+      "slug": "toronto-blue-jays",
+      "confidence": 0.99,
+      "reason": "MLB team",
+      "traffic": "500+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "iphone 15": {
+      "status": "rejected",
+      "first_seen": "2026-12-25T15:44:01+00:00",
+      "game_name": "",
+      "slug": "iphone-15",
+      "confidence": 0.99,
+      "reason": "Phone hardware",
+      "traffic": "200+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "kelly ripa": {
+      "status": "rejected",
+      "first_seen": "2026-12-25T15:44:01+00:00",
+      "game_name": "",
+      "slug": "kelly-ripa",
+      "confidence": 0.99,
+      "reason": "Celebrity",
+      "traffic": "200+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "jennifer grey": {
+      "status": "rejected",
+      "first_seen": "2026-12-25T15:44:01+00:00",
+      "game_name": "",
+      "slug": "jennifer-grey",
+      "confidence": 0.99,
+      "reason": "Actress",
+      "traffic": "200+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "david walliams": {
+      "status": "rejected",
+      "first_seen": "2026-12-25T15:44:01+00:00",
+      "game_name": "",
+      "slug": "david-walliams",
+      "confidence": 0.99,
+      "reason": "Comedian",
+      "traffic": "100+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "david attenborough": {
+      "status": "rejected",
+      "first_seen": "2026-12-25T15:44:01+00:00",
+      "game_name": "",
+      "slug": "david-attenborough",
+      "confidence": 0.99,
+      "reason": "Documentary presenter",
+      "traffic": "500+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "arabella stanton": {
+      "status": "rejected",
+      "first_seen": "2026-12-25T15:44:01+00:00",
+      "game_name": "",
+      "slug": "arabella-stanton",
+      "confidence": 0.99,
+      "reason": "Actress",
+      "traffic": "200+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "strictly christmas special 2026": {
+      "status": "rejected",
+      "first_seen": "2026-12-25T15:44:01+00:00",
+      "game_name": "",
+      "slug": "strictly-christmas-special-2026",
+      "confidence": 0.99,
+      "reason": "TV special",
+      "traffic": "1000+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "warwick davis": {
+      "status": "rejected",
+      "first_seen": "2026-12-25T15:44:01+00:00",
+      "game_name": "",
+      "slug": "warwick-davis",
+      "confidence": 0.99,
+      "reason": "Actor",
+      "traffic": "200+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "nick frost": {
+      "status": "rejected",
+      "first_seen": "2026-12-25T15:44:01+00:00",
+      "game_name": "",
+      "slug": "nick-frost",
+      "confidence": 0.99,
+      "reason": "Actor",
+      "traffic": "100+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "russian cruise missile": {
+      "status": "rejected",
+      "first_seen": "2026-12-25T15:44:01+00:00",
+      "game_name": "",
+      "slug": "russian-cruise-missile",
+      "confidence": 0.99,
+      "reason": "Geopolitical news",
+      "traffic": "1000+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "trump canada auto tariffs deadline": {
+      "status": "rejected",
+      "first_seen": "2026-12-25T15:44:01+00:00",
+      "game_name": "",
+      "slug": "trump-canada-auto-tariffs-deadline",
+      "confidence": 0.99,
+      "reason": "Trade policy news",
+      "traffic": "500+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "disney christmas parade": {
+      "status": "rejected",
+      "first_seen": "2026-12-25T15:44:01+00:00",
+      "game_name": "",
+      "slug": "disney-christmas-parade",
+      "confidence": 0.99,
+      "reason": "TV parade broadcast",
+      "traffic": "100+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "cinema": {
+      "status": "rejected",
+      "first_seen": "2026-12-25T15:44:01+00:00",
+      "game_name": "",
+      "slug": "cinema",
+      "confidence": 0.97,
+      "reason": "Generic movie-theater term",
+      "traffic": "100+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "anacron": {
+      "status": "rejected",
+      "first_seen": "2026-12-25T15:44:01+00:00",
+      "game_name": "",
+      "slug": "anacron",
+      "confidence": 0.99,
+      "reason": "Linux package security news",
+      "traffic": "100+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "world junior schedule": {
+      "status": "rejected",
+      "first_seen": "2026-12-25T15:44:01+00:00",
+      "game_name": "",
+      "slug": "world-junior-schedule",
+      "confidence": 0.99,
+      "reason": "Hockey tournament",
+      "traffic": "100+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "musician": {
+      "status": "rejected",
+      "first_seen": "2026-12-25T15:44:01+00:00",
+      "game_name": "",
+      "slug": "musician",
+      "confidence": 0.97,
+      "reason": "Generic obituary news",
+      "traffic": "100+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "queen camilla seasonal flu": {
+      "status": "rejected",
+      "first_seen": "2026-12-25T15:44:01+00:00",
+      "game_name": "",
+      "slug": "queen-camilla-seasonal-flu",
+      "confidence": 0.99,
+      "reason": "Royal health news",
+      "traffic": "1000+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "seed": {
+      "status": "rejected",
+      "first_seen": "2026-12-25T15:44:01+00:00",
+      "game_name": "",
+      "slug": "seed",
+      "confidence": 0.9,
+      "reason": "NFL game preview context, not a game title",
+      "traffic": "100+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "h&m": {
+      "status": "rejected",
+      "first_seen": "2026-12-25T15:44:01+00:00",
+      "game_name": "",
+      "slug": "h-m",
+      "confidence": 0.99,
+      "reason": "Retail brand",
+      "traffic": "200+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "christmas snowfall in australia": {
+      "status": "rejected",
+      "first_seen": "2026-12-25T15:44:01+00:00",
+      "game_name": "",
+      "slug": "christmas-snowfall-in-australia",
+      "confidence": 0.99,
+      "reason": "Weather news",
+      "traffic": "2000+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "wildfires christchurch": {
+      "status": "rejected",
+      "first_seen": "2026-12-25T15:44:01+00:00",
+      "game_name": "",
+      "slug": "wildfires-christchurch",
+      "confidence": 0.99,
+      "reason": "Wildfire news",
+      "traffic": "200+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "universal": {
+      "status": "rejected",
+      "first_seen": "2026-12-25T15:44:01+00:00",
+      "game_name": "",
+      "slug": "universal",
+      "confidence": 0.98,
+      "reason": "Theme park incident news",
+      "traffic": "500+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "sunday": {
+      "status": "rejected",
+      "first_seen": "2026-12-25T15:44:01+00:00",
+      "game_name": "",
+      "slug": "sunday",
+      "confidence": 0.98,
+      "reason": "Weather forecast day",
+      "traffic": "100+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "when is boxing day": {
+      "status": "rejected",
+      "first_seen": "2026-12-25T15:44:01+00:00",
+      "game_name": "",
+      "slug": "when-is-boxing-day",
+      "confidence": 0.99,
+      "reason": "Generic calendar query",
+      "traffic": "100+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "family games": {
+      "status": "rejected",
+      "first_seen": "2026-12-25T15:44:01+00:00",
+      "game_name": "",
+      "slug": "family-games",
+      "confidence": 0.95,
+      "reason": "Generic phrase",
+      "traffic": "+130%",
+      "sources": [
+        "rising:games"
+      ]
+    },
+    "new battlefield game": {
+      "status": "rejected",
+      "first_seen": "2026-12-25T15:44:01+00:00",
+      "game_name": "",
+      "slug": "new-battlefield-game",
+      "confidence": 0.85,
+      "reason": "Huge AAA franchise owned by big media",
+      "traffic": "+130%",
+      "sources": [
+        "rising:new game"
+      ]
+    },
+    "new mortal kombat game": {
+      "status": "rejected",
+      "first_seen": "2026-12-25T15:44:01+00:00",
+      "game_name": "",
+      "slug": "new-mortal-kombat-game",
+      "confidence": 0.85,
+      "reason": "Huge AAA franchise owned by big media",
+      "traffic": "+50%",
+      "sources": [
+        "rising:new game"
+      ]
+    },
+    "roblox.com redeem code": {
+      "status": "rejected",
+      "first_seen": "2026-12-25T15:44:01+00:00",
+      "game_name": "",
+      "slug": "roblox-com-redeem-code",
+      "confidence": 0.9,
+      "reason": "Evergreen platform currency query, not a specific game",
+      "traffic": "+160%",
+      "sources": [
+        "rising:roblox"
+      ]
+    },
+    "roblox robux redeem": {
+      "status": "rejected",
+      "first_seen": "2026-12-25T15:44:01+00:00",
+      "game_name": "",
+      "slug": "roblox-robux-redeem",
+      "confidence": 0.9,
+      "reason": "Platform currency query",
+      "traffic": "+110%",
+      "sources": [
+        "rising:roblox"
+      ]
+    },
+    "robux gift card": {
+      "status": "rejected",
+      "first_seen": "2026-12-25T15:44:01+00:00",
+      "game_name": "",
+      "slug": "robux-gift-card",
+      "confidence": 0.92,
+      "reason": "Gift card product query",
+      "traffic": "+60%",
+      "sources": [
+        "rising:roblox"
+      ]
+    },
+    "best io games": {
+      "status": "rejected",
+      "first_seen": "2026-12-25T15:44:01+00:00",
+      "game_name": "",
+      "slug": "best-io-games",
+      "confidence": 0.95,
+      "reason": "Generic genre list phrase",
+      "traffic": "+40%",
+      "sources": [
+        "rising:io games"
+      ]
     }
   },
   "domains": {
