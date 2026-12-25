@@ -50144,6 +50144,547 @@
       "sources": [
         "rising:io games"
       ]
+    },
+    "tanner mckee": {
+      "status": "rejected",
+      "first_seen": "2026-12-25T00:15:08+00:00",
+      "game_name": "",
+      "slug": "tanner-mckee",
+      "confidence": 0.95,
+      "reason": "NFL player, sports news",
+      "traffic": "2000+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "ice online detainee locator ruling": {
+      "status": "rejected",
+      "first_seen": "2026-12-25T00:15:08+00:00",
+      "game_name": "",
+      "slug": "ice-online-detainee-locator-ruling",
+      "confidence": 0.97,
+      "reason": "Legal/news story about ICE tracker",
+      "traffic": "1000+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "traffic": {
+      "status": "rejected",
+      "first_seen": "2026-12-25T00:15:08+00:00",
+      "game_name": "",
+      "slug": "traffic",
+      "confidence": 0.98,
+      "reason": "Generic road traffic news",
+      "traffic": "200+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "police dog auction backlash nebraska": {
+      "status": "rejected",
+      "first_seen": "2026-12-25T00:15:08+00:00",
+      "game_name": "",
+      "slug": "police-dog-auction-backlash-nebraska",
+      "confidence": 0.97,
+      "reason": "Local news story",
+      "traffic": "200+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "bob woodward": {
+      "status": "rejected",
+      "first_seen": "2026-12-25T00:15:08+00:00",
+      "game_name": "",
+      "slug": "bob-woodward",
+      "confidence": 0.97,
+      "reason": "Journalist, not a game",
+      "traffic": "500+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "christmas songs": {
+      "status": "rejected",
+      "first_seen": "2026-12-25T00:15:08+00:00",
+      "game_name": "",
+      "slug": "christmas-songs",
+      "confidence": 0.98,
+      "reason": "Generic music topic",
+      "traffic": "1000+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "christine baranski": {
+      "status": "rejected",
+      "first_seen": "2026-12-25T00:15:08+00:00",
+      "game_name": "",
+      "slug": "christine-baranski",
+      "confidence": 0.97,
+      "reason": "Actress",
+      "traffic": "2000+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "amazon driver saves christmas surprise": {
+      "status": "rejected",
+      "first_seen": "2026-12-25T00:15:08+00:00",
+      "game_name": "",
+      "slug": "amazon-driver-saves-christmas-surprise",
+      "confidence": 0.97,
+      "reason": "Viral human-interest news",
+      "traffic": "200+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "denise richards": {
+      "status": "rejected",
+      "first_seen": "2026-12-25T00:15:08+00:00",
+      "game_name": "",
+      "slug": "denise-richards",
+      "confidence": 0.97,
+      "reason": "Celebrity",
+      "traffic": "100+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "countdown to christmas": {
+      "status": "rejected",
+      "first_seen": "2026-12-25T00:15:08+00:00",
+      "game_name": "",
+      "slug": "countdown-to-christmas",
+      "confidence": 0.96,
+      "reason": "Holiday topic, not a game",
+      "traffic": "200+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "countdown": {
+      "status": "rejected",
+      "first_seen": "2026-12-25T00:15:08+00:00",
+      "game_name": "",
+      "slug": "countdown",
+      "confidence": 0.95,
+      "reason": "Generic phrase / football preview",
+      "traffic": "100+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "louis page": {
+      "status": "rejected",
+      "first_seen": "2026-12-25T00:15:08+00:00",
+      "game_name": "",
+      "slug": "louis-page",
+      "confidence": 0.95,
+      "reason": "Footballer transfer news",
+      "traffic": "100+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "christmas 2026 eve": {
+      "status": "rejected",
+      "first_seen": "2026-12-25T00:15:08+00:00",
+      "game_name": "",
+      "slug": "christmas-2026-eve",
+      "confidence": 0.97,
+      "reason": "Holiday/supermoon news",
+      "traffic": "500+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "new york weather storm": {
+      "status": "rejected",
+      "first_seen": "2026-12-25T00:15:08+00:00",
+      "game_name": "",
+      "slug": "new-york-weather-storm",
+      "confidence": 0.97,
+      "reason": "Weather news",
+      "traffic": "2000+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "glen hansard": {
+      "status": "rejected",
+      "first_seen": "2026-12-25T00:15:08+00:00",
+      "game_name": "",
+      "slug": "glen-hansard",
+      "confidence": 0.95,
+      "reason": "Musician",
+      "traffic": "2000+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "inbetweeners": {
+      "status": "rejected",
+      "first_seen": "2026-12-25T00:15:08+00:00",
+      "game_name": "",
+      "slug": "inbetweeners",
+      "confidence": 0.93,
+      "reason": "TV show/film news",
+      "traffic": "100+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "sam allardyce": {
+      "status": "rejected",
+      "first_seen": "2026-12-25T00:15:08+00:00",
+      "game_name": "",
+      "slug": "sam-allardyce",
+      "confidence": 0.96,
+      "reason": "Football manager punditry",
+      "traffic": "200+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "shah rukh khan": {
+      "status": "rejected",
+      "first_seen": "2026-12-25T00:15:08+00:00",
+      "game_name": "",
+      "slug": "shah-rukh-khan",
+      "confidence": 0.96,
+      "reason": "Actor / film release",
+      "traffic": "500+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "finnish air force": {
+      "status": "rejected",
+      "first_seen": "2026-12-25T00:15:08+00:00",
+      "game_name": "",
+      "slug": "finnish-air-force",
+      "confidence": 0.96,
+      "reason": "Geopolitical/military news",
+      "traffic": "2000+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "cybercrime": {
+      "status": "rejected",
+      "first_seen": "2026-12-25T00:15:08+00:00",
+      "game_name": "",
+      "slug": "cybercrime",
+      "confidence": 0.96,
+      "reason": "Generic news topic",
+      "traffic": "100+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "apple tv cancellations": {
+      "status": "rejected",
+      "first_seen": "2026-12-25T00:15:08+00:00",
+      "game_name": "",
+      "slug": "apple-tv-cancellations",
+      "confidence": 0.95,
+      "reason": "Streaming TV news",
+      "traffic": "200+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "nhl toronto maple leafs": {
+      "status": "rejected",
+      "first_seen": "2026-12-25T00:15:08+00:00",
+      "game_name": "",
+      "slug": "nhl-toronto-maple-leafs",
+      "confidence": 0.97,
+      "reason": "Sports team",
+      "traffic": "100+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "macaulay culkin": {
+      "status": "rejected",
+      "first_seen": "2026-12-25T00:15:08+00:00",
+      "game_name": "",
+      "slug": "macaulay-culkin",
+      "confidence": 0.96,
+      "reason": "Celebrity",
+      "traffic": "200+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "chinese new year 2027": {
+      "status": "rejected",
+      "first_seen": "2026-12-25T00:15:08+00:00",
+      "game_name": "",
+      "slug": "chinese-new-year-2027",
+      "confidence": 0.96,
+      "reason": "Holiday/travel topic",
+      "traffic": "100+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "michael schumacher": {
+      "status": "rejected",
+      "first_seen": "2026-12-25T00:15:08+00:00",
+      "game_name": "",
+      "slug": "michael-schumacher",
+      "confidence": 0.95,
+      "reason": "F1 figure",
+      "traffic": "100+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "ryan reynolds": {
+      "status": "rejected",
+      "first_seen": "2026-12-25T00:15:08+00:00",
+      "game_name": "",
+      "slug": "ryan-reynolds",
+      "confidence": 0.95,
+      "reason": "Actor/film news",
+      "traffic": "500+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "tesla": {
+      "status": "rejected",
+      "first_seen": "2026-12-25T00:15:08+00:00",
+      "game_name": "",
+      "slug": "tesla",
+      "confidence": 0.95,
+      "reason": "Company/vehicle news",
+      "traffic": "200+",
+      "sources": [
+        "daily:CA",
+        "daily:AU"
+      ]
+    },
+    "white christmas snowy mountains": {
+      "status": "rejected",
+      "first_seen": "2026-12-25T00:15:08+00:00",
+      "game_name": "",
+      "slug": "white-christmas-snowy-mountains",
+      "confidence": 0.93,
+      "reason": "Weather/holiday topic",
+      "traffic": "2000+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "demar derozan": {
+      "status": "rejected",
+      "first_seen": "2026-12-25T00:15:08+00:00",
+      "game_name": "",
+      "slug": "demar-derozan",
+      "confidence": 0.95,
+      "reason": "NBA player",
+      "traffic": "100+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "todd murphy": {
+      "status": "rejected",
+      "first_seen": "2026-12-25T00:15:08+00:00",
+      "game_name": "",
+      "slug": "todd-murphy",
+      "confidence": 0.94,
+      "reason": "Cricketer",
+      "traffic": "1000+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "meta glasses": {
+      "status": "rejected",
+      "first_seen": "2026-12-25T00:15:08+00:00",
+      "game_name": "",
+      "slug": "meta-glasses",
+      "confidence": 0.93,
+      "reason": "Hardware/privacy news",
+      "traffic": "100+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "rob farnham carols by candlelight": {
+      "status": "rejected",
+      "first_seen": "2026-12-25T00:15:08+00:00",
+      "game_name": "",
+      "slug": "rob-farnham-carols-by-candlelight",
+      "confidence": 0.95,
+      "reason": "Event/performer news",
+      "traffic": "100+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "australia snow christmas eve": {
+      "status": "rejected",
+      "first_seen": "2026-12-25T00:15:08+00:00",
+      "game_name": "",
+      "slug": "australia-snow-christmas-eve",
+      "confidence": 0.96,
+      "reason": "Weather news",
+      "traffic": "1000+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "coffee open christmas day": {
+      "status": "rejected",
+      "first_seen": "2026-12-25T00:15:08+00:00",
+      "game_name": "",
+      "slug": "coffee-open-christmas-day",
+      "confidence": 0.96,
+      "reason": "Holiday opening hours",
+      "traffic": "100+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "snort funny game": {
+      "status": "rejected",
+      "first_seen": "2026-12-25T00:15:08+00:00",
+      "game_name": "",
+      "slug": "snort-funny-game",
+      "confidence": 0.65,
+      "reason": "Vague descriptive phrase, no identifiable specific game",
+      "traffic": "+80%",
+      "sources": [
+        "rising:game"
+      ]
+    },
+    "loteria game": {
+      "status": "rejected",
+      "first_seen": "2026-12-25T00:15:08+00:00",
+      "game_name": "",
+      "slug": "loteria-game",
+      "confidence": 0.75,
+      "reason": "Traditional bingo-style game, not a new release",
+      "traffic": "+60%",
+      "sources": [
+        "rising:game"
+      ]
+    },
+    "is the new zelda game only on switch 2": {
+      "status": "rejected",
+      "first_seen": "2026-12-25T00:15:08+00:00",
+      "game_name": "",
+      "slug": "is-the-new-zelda-game-only-on-switch-2",
+      "confidence": 0.9,
+      "reason": "AAA franchise question, dominated by big media",
+      "traffic": "+120%",
+      "sources": [
+        "rising:new game"
+      ]
+    },
+    "mortal kombat new game": {
+      "status": "rejected",
+      "first_seen": "2026-12-25T00:15:08+00:00",
+      "game_name": "",
+      "slug": "mortal-kombat-new-game",
+      "confidence": 0.9,
+      "reason": "Huge AAA franchise, evergreen speculation",
+      "traffic": "+50%",
+      "sources": [
+        "rising:new game"
+      ]
+    },
+    "space civilization game roblox": {
+      "status": "rejected",
+      "first_seen": "2026-12-25T00:15:08+00:00",
+      "game_name": "Space Civilization (Roblox)",
+      "slug": "space-civilization-roblox",
+      "confidence": 0.55,
+      "reason": "Spike looks like a specific Roblox experience; name is descriptive so moderate confidence",
+      "traffic": "+9800%",
+      "sources": [
+        "rising:roblox"
+      ]
+    },
+    "robux redeem": {
+      "status": "rejected",
+      "first_seen": "2026-12-25T00:15:08+00:00",
+      "game_name": "",
+      "slug": "robux-redeem",
+      "confidence": 0.8,
+      "reason": "Roblox currency/service query, not a specific game",
+      "traffic": "+50%",
+      "sources": [
+        "rising:roblox"
+      ]
+    },
+    "www roblox redeem code": {
+      "status": "rejected",
+      "first_seen": "2026-12-25T00:15:08+00:00",
+      "game_name": "",
+      "slug": "www-roblox-redeem-code",
+      "confidence": 0.95,
+      "reason": "Generic Roblox promo-code search, not a specific game",
+      "traffic": "+40%",
+      "sources": [
+        "rising:roblox"
+      ]
+    },
+    "8 new free steam games": {
+      "status": "rejected",
+      "first_seen": "2026-12-25T00:15:08+00:00",
+      "game_name": "",
+      "slug": "8-new-free-steam-games",
+      "confidence": 0.93,
+      "reason": "Generic listicle phrase, not a single named game",
+      "traffic": "+1550%",
+      "sources": [
+        "rising:steam"
+      ]
+    },
+    "poki": {
+      "status": "rejected",
+      "first_seen": "2026-12-25T00:15:08+00:00",
+      "game_name": "",
+      "slug": "poki",
+      "confidence": 0.92,
+      "reason": "Evergreen web-game platform, not a specific game",
+      "traffic": "+50%",
+      "sources": [
+        "rising:unblocked games"
+      ]
+    },
+    "playhop": {
+      "status": "rejected",
+      "first_seen": "2026-12-25T00:15:08+00:00",
+      "game_name": "",
+      "slug": "playhop",
+      "confidence": 0.9,
+      "reason": "Web-game platform brand, not a specific new game",
+      "traffic": "+160%",
+      "sources": [
+        "rising:io games"
+      ]
+    },
+    "itch io": {
+      "status": "rejected",
+      "first_seen": "2026-12-25T00:15:08+00:00",
+      "game_name": "",
+      "slug": "itch-io",
+      "confidence": 0.94,
+      "reason": "Indie game storefront/platform, not a specific game",
+      "traffic": "+40%",
+      "sources": [
+        "rising:io games"
+      ]
     }
   },
   "domains": {
