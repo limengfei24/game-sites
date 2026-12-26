@@ -52014,6 +52014,666 @@
       "sources": [
         "rising:io games"
       ]
+    },
+    "julian strawther": {
+      "status": "rejected",
+      "first_seen": "2026-12-26T05:51:29+00:00",
+      "game_name": "",
+      "slug": "julian-strawther",
+      "confidence": 0.98,
+      "reason": "NBA athlete/news",
+      "traffic": "200+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "martin short": {
+      "status": "rejected",
+      "first_seen": "2026-12-26T05:51:29+00:00",
+      "game_name": "",
+      "slug": "martin-short",
+      "confidence": 0.99,
+      "reason": "Celebrity",
+      "traffic": "200+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "stephen amell": {
+      "status": "rejected",
+      "first_seen": "2026-12-26T05:51:29+00:00",
+      "game_name": "",
+      "slug": "stephen-amell",
+      "confidence": 0.99,
+      "reason": "Actor/TV news",
+      "traffic": "500+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "iren": {
+      "status": "rejected",
+      "first_seen": "2026-12-26T05:51:29+00:00",
+      "game_name": "",
+      "slug": "iren",
+      "confidence": 0.98,
+      "reason": "Stock/company",
+      "traffic": "200+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "paddy pimblett": {
+      "status": "rejected",
+      "first_seen": "2026-12-26T05:51:29+00:00",
+      "game_name": "",
+      "slug": "paddy-pimblett",
+      "confidence": 0.98,
+      "reason": "UFC athlete",
+      "traffic": "500+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "brandin podziemski": {
+      "status": "rejected",
+      "first_seen": "2026-12-26T05:51:29+00:00",
+      "game_name": "",
+      "slug": "brandin-podziemski",
+      "confidence": 0.98,
+      "reason": "NBA athlete",
+      "traffic": "1000+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "masked singer": {
+      "status": "rejected",
+      "first_seen": "2026-12-26T05:51:29+00:00",
+      "game_name": "",
+      "slug": "masked-singer",
+      "confidence": 0.99,
+      "reason": "TV show",
+      "traffic": "1000+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "world news": {
+      "status": "rejected",
+      "first_seen": "2026-12-26T05:51:29+00:00",
+      "game_name": "",
+      "slug": "world-news",
+      "confidence": 0.99,
+      "reason": "Generic news",
+      "traffic": "100+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "warriors vs nuggets": {
+      "status": "rejected",
+      "first_seen": "2026-12-26T05:51:29+00:00",
+      "game_name": "",
+      "slug": "warriors-vs-nuggets",
+      "confidence": 0.99,
+      "reason": "Sports matchup",
+      "traffic": "500+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "cuba": {
+      "status": "rejected",
+      "first_seen": "2026-12-26T05:51:29+00:00",
+      "game_name": "",
+      "slug": "cuba",
+      "confidence": 0.99,
+      "reason": "News/geography",
+      "traffic": "200+",
+      "sources": [
+        "daily:GB",
+        "daily:AU"
+      ]
+    },
+    "satoshi nakamoto": {
+      "status": "rejected",
+      "first_seen": "2026-12-26T05:51:29+00:00",
+      "game_name": "",
+      "slug": "satoshi-nakamoto",
+      "confidence": 0.99,
+      "reason": "Crypto/person",
+      "traffic": "100+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "la rams": {
+      "status": "rejected",
+      "first_seen": "2026-12-26T05:51:29+00:00",
+      "game_name": "",
+      "slug": "la-rams",
+      "confidence": 0.99,
+      "reason": "NFL team",
+      "traffic": "100+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "monsoon": {
+      "status": "rejected",
+      "first_seen": "2026-12-26T05:51:29+00:00",
+      "game_name": "",
+      "slug": "monsoon",
+      "confidence": 0.99,
+      "reason": "Weather",
+      "traffic": "100+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "james garner": {
+      "status": "rejected",
+      "first_seen": "2026-12-26T05:51:29+00:00",
+      "game_name": "",
+      "slug": "james-garner",
+      "confidence": 0.98,
+      "reason": "Actor/entertainment",
+      "traffic": "100+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "food places open near me": {
+      "status": "rejected",
+      "first_seen": "2026-12-26T05:51:29+00:00",
+      "game_name": "",
+      "slug": "food-places-open-near-me",
+      "confidence": 0.99,
+      "reason": "Generic local search",
+      "traffic": "200+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "vans": {
+      "status": "rejected",
+      "first_seen": "2026-12-26T05:51:29+00:00",
+      "game_name": "",
+      "slug": "vans",
+      "confidence": 0.99,
+      "reason": "Brand/apparel",
+      "traffic": "100+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "indigo": {
+      "status": "rejected",
+      "first_seen": "2026-12-26T05:51:29+00:00",
+      "game_name": "",
+      "slug": "indigo",
+      "confidence": 0.98,
+      "reason": "Airline/news",
+      "traffic": "1000+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "pink": {
+      "status": "rejected",
+      "first_seen": "2026-12-26T05:51:29+00:00",
+      "game_name": "",
+      "slug": "pink",
+      "confidence": 0.99,
+      "reason": "Celebrity",
+      "traffic": "200+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "shoes": {
+      "status": "rejected",
+      "first_seen": "2026-12-26T05:51:29+00:00",
+      "game_name": "",
+      "slug": "shoes",
+      "confidence": 0.99,
+      "reason": "Generic product",
+      "traffic": "100+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "landon dupont": {
+      "status": "rejected",
+      "first_seen": "2026-12-26T05:51:29+00:00",
+      "game_name": "",
+      "slug": "landon-dupont",
+      "confidence": 0.98,
+      "reason": "Hockey prospect",
+      "traffic": "100+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "myles garrett": {
+      "status": "rejected",
+      "first_seen": "2026-12-26T05:51:29+00:00",
+      "game_name": "",
+      "slug": "myles-garrett",
+      "confidence": 0.99,
+      "reason": "NFL athlete",
+      "traffic": "100+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "nfc playoff picture": {
+      "status": "rejected",
+      "first_seen": "2026-12-26T05:51:29+00:00",
+      "game_name": "",
+      "slug": "nfc-playoff-picture",
+      "confidence": 0.99,
+      "reason": "Sports standings",
+      "traffic": "100+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "golden state warriors": {
+      "status": "rejected",
+      "first_seen": "2026-12-26T05:51:29+00:00",
+      "game_name": "",
+      "slug": "golden-state-warriors",
+      "confidence": 0.99,
+      "reason": "NBA team",
+      "traffic": "200+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "nhill": {
+      "status": "rejected",
+      "first_seen": "2026-12-26T05:51:29+00:00",
+      "game_name": "",
+      "slug": "nhill",
+      "confidence": 0.98,
+      "reason": "Location/racing news",
+      "traffic": "100+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "electrolux australian websites payment breach": {
+      "status": "rejected",
+      "first_seen": "2026-12-26T05:51:29+00:00",
+      "game_name": "",
+      "slug": "electrolux-australian-websites-payment-breach",
+      "confidence": 0.99,
+      "reason": "Cybersecurity news",
+      "traffic": "1000+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "golden state warriors vs denver nuggets match player stats": {
+      "status": "rejected",
+      "first_seen": "2026-12-26T05:51:29+00:00",
+      "game_name": "",
+      "slug": "golden-state-warriors-vs-denver-nuggets-match-player-stats",
+      "confidence": 0.99,
+      "reason": "Sports stats",
+      "traffic": "100+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "lady louise windsor": {
+      "status": "rejected",
+      "first_seen": "2026-12-26T05:51:29+00:00",
+      "game_name": "",
+      "slug": "lady-louise-windsor",
+      "confidence": 0.99,
+      "reason": "Royal/celebrity news",
+      "traffic": "100+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "draymond green": {
+      "status": "rejected",
+      "first_seen": "2026-12-26T05:51:29+00:00",
+      "game_name": "",
+      "slug": "draymond-green",
+      "confidence": 0.99,
+      "reason": "NBA athlete",
+      "traffic": "100+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "clint eastwood funeral": {
+      "status": "rejected",
+      "first_seen": "2026-12-26T05:51:29+00:00",
+      "game_name": "",
+      "slug": "clint-eastwood-funeral",
+      "confidence": 0.99,
+      "reason": "Celebrity news",
+      "traffic": "1000+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "jaxon smith-njigba": {
+      "status": "rejected",
+      "first_seen": "2026-12-26T05:51:29+00:00",
+      "game_name": "",
+      "slug": "jaxon-smith-njigba",
+      "confidence": 0.99,
+      "reason": "NFL athlete",
+      "traffic": "2000+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "melbourne to hobart weather cancellation": {
+      "status": "rejected",
+      "first_seen": "2026-12-26T05:51:29+00:00",
+      "game_name": "",
+      "slug": "melbourne-to-hobart-weather-cancellation",
+      "confidence": 0.99,
+      "reason": "Weather/event news",
+      "traffic": "2000+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "space civilization game codes": {
+      "status": "live",
+      "first_seen": "2026-12-26T05:51:29+00:00",
+      "game_name": "Space Civilization",
+      "slug": "space-civilization",
+      "confidence": 0.62,
+      "reason": "Specific game codes query",
+      "traffic": "+2700%",
+      "sources": [
+        "rising:game"
+      ],
+      "news": [],
+      "age_days": 2,
+      "age_measured": true,
+      "competitors": {
+        "pages": 3,
+        "dedicated": 0,
+        "oldest_days": 2
+      },
+      "built_at": "2026-12-26T05:53:03+00:00",
+      "url": "https://space-civilization.many.pw/",
+      "live_at": "2026-12-26T05:58:33+00:00"
+    },
+    "how to play spoons card game": {
+      "status": "rejected",
+      "first_seen": "2026-12-26T05:51:29+00:00",
+      "game_name": "",
+      "slug": "how-to-play-spoons-card-game",
+      "confidence": 0.97,
+      "reason": "Traditional card game, not video game",
+      "traffic": "+200%",
+      "sources": [
+        "rising:game"
+      ]
+    },
+    "broncos game": {
+      "status": "rejected",
+      "first_seen": "2026-12-26T05:51:29+00:00",
+      "game_name": "",
+      "slug": "broncos-game",
+      "confidence": 0.99,
+      "reason": "Sports team/game",
+      "traffic": "+180%",
+      "sources": [
+        "rising:game"
+      ]
+    },
+    "xmas football games": {
+      "status": "rejected",
+      "first_seen": "2026-12-26T05:51:29+00:00",
+      "game_name": "",
+      "slug": "xmas-football-games",
+      "confidence": 0.99,
+      "reason": "Sports/generic",
+      "traffic": "+1000%",
+      "sources": [
+        "rising:games"
+      ]
+    },
+    "new iron man game release date": {
+      "status": "rejected",
+      "first_seen": "2026-12-26T05:51:29+00:00",
+      "game_name": "",
+      "slug": "new-iron-man-game-release-date",
+      "confidence": 0.9,
+      "reason": "AAA franchise news, not small/viral release",
+      "traffic": "+100%",
+      "sources": [
+        "rising:new game"
+      ]
+    },
+    "new zelda game ocarina of time": {
+      "status": "rejected",
+      "first_seen": "2026-12-26T05:51:29+00:00",
+      "game_name": "",
+      "slug": "new-zelda-game-ocarina-of-time",
+      "confidence": 0.95,
+      "reason": "Big evergreen franchise/rumor",
+      "traffic": "+40%",
+      "sources": [
+        "rising:new game"
+      ]
+    },
+    "redeem code roblox": {
+      "status": "rejected",
+      "first_seen": "2026-12-26T05:51:29+00:00",
+      "game_name": "",
+      "slug": "redeem-code-roblox",
+      "confidence": 0.95,
+      "reason": "Generic Roblox codes query",
+      "traffic": "+250%",
+      "sources": [
+        "rising:roblox"
+      ]
+    },
+    "redeem": {
+      "status": "rejected",
+      "first_seen": "2026-12-26T05:51:29+00:00",
+      "game_name": "",
+      "slug": "redeem",
+      "confidence": 0.99,
+      "reason": "Generic phrase",
+      "traffic": "+200%",
+      "sources": [
+        "rising:roblox"
+      ]
+    },
+    "codes for ninja civilization roblox": {
+      "status": "duplicate",
+      "first_seen": "2026-12-26T05:51:29+00:00",
+      "game_name": "Ninja Civilization",
+      "slug": "ninja-civilization",
+      "confidence": 0.8,
+      "reason": "Specific Roblox game codes",
+      "traffic": "+200%",
+      "sources": [
+        "rising:roblox"
+      ],
+      "news": []
+    },
+    "robux gift card redeem": {
+      "status": "rejected",
+      "first_seen": "2026-12-26T05:51:29+00:00",
+      "game_name": "",
+      "slug": "robux-gift-card-redeem",
+      "confidence": 0.95,
+      "reason": "Generic Roblox currency/gift card redemption query, not a game",
+      "traffic": "+180%",
+      "sources": [
+        "rising:roblox"
+      ]
+    },
+    "roblox.com redeem": {
+      "status": "rejected",
+      "first_seen": "2026-12-26T05:51:29+00:00",
+      "game_name": "",
+      "slug": "roblox-com-redeem",
+      "confidence": 0.95,
+      "reason": "Generic Roblox platform redemption page, not a game",
+      "traffic": "+140%",
+      "sources": [
+        "rising:roblox"
+      ]
+    },
+    "roblox gift card codes": {
+      "status": "rejected",
+      "first_seen": "2026-12-26T05:51:29+00:00",
+      "game_name": "",
+      "slug": "roblox-gift-card-codes",
+      "confidence": 0.95,
+      "reason": "Generic gift card codes query for the Roblox platform",
+      "traffic": "+70%",
+      "sources": [
+        "rising:roblox"
+      ]
+    },
+    "buy robux": {
+      "status": "rejected",
+      "first_seen": "2026-12-26T05:51:29+00:00",
+      "game_name": "",
+      "slug": "buy-robux",
+      "confidence": 0.97,
+      "reason": "In-game currency purchase, generic platform query",
+      "traffic": "+60%",
+      "sources": [
+        "rising:roblox"
+      ]
+    },
+    "the woods codes roblox": {
+      "status": "live",
+      "first_seen": "2026-12-26T05:51:29+00:00",
+      "game_name": "The Woods",
+      "slug": "the-woods-roblox",
+      "confidence": 0.6,
+      "reason": "Codes query for the specific Roblox horror game 'The Woods'; narrow but game-specific",
+      "traffic": "+60%",
+      "sources": [
+        "rising:roblox"
+      ],
+      "news": [],
+      "age_days": 14,
+      "age_measured": true,
+      "competitors": {
+        "pages": 4,
+        "dedicated": 0,
+        "oldest_days": 5
+      },
+      "built_at": "2026-12-26T05:58:33+00:00",
+      "url": "https://the-woods-roblox.many.pw/",
+      "live_at": "2026-12-26T05:58:33+00:00"
+    },
+    "steam free games keep forever": {
+      "status": "rejected",
+      "first_seen": "2026-12-26T05:51:29+00:00",
+      "game_name": "",
+      "slug": "steam-free-games-keep-forever",
+      "confidence": 0.9,
+      "reason": "Generic phrase about free Steam games, no specific title",
+      "traffic": "+650%",
+      "sources": [
+        "rising:steam"
+      ]
+    },
+    "steam deck fps games": {
+      "status": "rejected",
+      "first_seen": "2026-12-26T05:51:29+00:00",
+      "game_name": "",
+      "slug": "steam-deck-fps-games",
+      "confidence": 0.92,
+      "reason": "Generic genre/hardware recommendation phrase, no specific game",
+      "traffic": "+250%",
+      "sources": [
+        "rising:steam"
+      ]
+    },
+    "steam powered giraffe": {
+      "status": "rejected",
+      "first_seen": "2026-12-26T05:51:29+00:00",
+      "game_name": "",
+      "slug": "steam-powered-giraffe",
+      "confidence": 0.9,
+      "reason": "Animatronic band/entertainment act, not a video game",
+      "traffic": "+90%",
+      "sources": [
+        "rising:steam"
+      ]
+    },
+    "steam installer": {
+      "status": "rejected",
+      "first_seen": "2026-12-26T05:51:29+00:00",
+      "game_name": "",
+      "slug": "steam-installer",
+      "confidence": 0.97,
+      "reason": "Software download query for the Steam client",
+      "traffic": "+60%",
+      "sources": [
+        "rising:steam"
+      ]
+    },
+    "steam card": {
+      "status": "rejected",
+      "first_seen": "2026-12-26T05:51:29+00:00",
+      "game_name": "",
+      "slug": "steam-card",
+      "confidence": 0.96,
+      "reason": "Gift card/wallet product, not a game",
+      "traffic": "+60%",
+      "sources": [
+        "rising:steam"
+      ]
+    },
+    "refund steam game": {
+      "status": "rejected",
+      "first_seen": "2026-12-26T05:51:29+00:00",
+      "game_name": "",
+      "slug": "refund-steam-game",
+      "confidence": 0.95,
+      "reason": "Generic Steam refund help query",
+      "traffic": "+60%",
+      "sources": [
+        "rising:steam"
+      ]
+    },
+    "discord download": {
+      "status": "rejected",
+      "first_seen": "2026-12-26T05:51:29+00:00",
+      "game_name": "",
+      "slug": "discord-download",
+      "confidence": 0.97,
+      "reason": "Chat app download, not a game",
+      "traffic": "+60%",
+      "sources": [
+        "rising:steam"
+      ]
+    },
+    "how to refund a game on steam": {
+      "status": "rejected",
+      "first_seen": "2026-12-26T05:51:29+00:00",
+      "game_name": "",
+      "slug": "how-to-refund-a-game-on-steam",
+      "confidence": 0.95,
+      "reason": "Generic how-to support query, no specific title",
+      "traffic": "+50%",
+      "sources": [
+        "rising:steam"
+      ]
     }
   },
   "domains": {
