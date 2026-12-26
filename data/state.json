@@ -53223,6 +53223,496 @@
       "sources": [
         "rising:io games"
       ]
+    },
+    "billy napier": {
+      "status": "rejected",
+      "first_seen": "2026-12-26T20:08:10+00:00",
+      "game_name": "",
+      "slug": "billy-napier",
+      "confidence": 0.97,
+      "reason": "College football coach, sports news",
+      "traffic": "500+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "hornets vs hawks": {
+      "status": "rejected",
+      "first_seen": "2026-12-26T20:08:10+00:00",
+      "game_name": "",
+      "slug": "hornets-vs-hawks",
+      "confidence": 0.98,
+      "reason": "NBA matchup",
+      "traffic": "5000+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "rhamondre stevenson injury": {
+      "status": "rejected",
+      "first_seen": "2026-12-26T20:08:10+00:00",
+      "game_name": "",
+      "slug": "rhamondre-stevenson-injury",
+      "confidence": 0.97,
+      "reason": "NFL player injury news",
+      "traffic": "200+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "illinois vs unc": {
+      "status": "rejected",
+      "first_seen": "2026-12-26T20:08:10+00:00",
+      "game_name": "",
+      "slug": "illinois-vs-unc",
+      "confidence": 0.98,
+      "reason": "College football bowl game",
+      "traffic": "20000+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "joe gomez": {
+      "status": "rejected",
+      "first_seen": "2026-12-26T20:08:10+00:00",
+      "game_name": "",
+      "slug": "joe-gomez",
+      "confidence": 0.97,
+      "reason": "Premier League footballer",
+      "traffic": "200+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "newcastle vs man city": {
+      "status": "rejected",
+      "first_seen": "2026-12-26T20:08:10+00:00",
+      "game_name": "",
+      "slug": "newcastle-vs-man-city",
+      "confidence": 0.98,
+      "reason": "Premier League match",
+      "traffic": "20000+",
+      "sources": [
+        "daily:US",
+        "daily:CA",
+        "daily:AU"
+      ]
+    },
+    "wasabi fenway bowl": {
+      "status": "rejected",
+      "first_seen": "2026-12-26T20:08:10+00:00",
+      "game_name": "",
+      "slug": "wasabi-fenway-bowl",
+      "confidence": 0.96,
+      "reason": "College football bowl",
+      "traffic": "2000+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "jevon kearse": {
+      "status": "rejected",
+      "first_seen": "2026-12-26T20:08:10+00:00",
+      "game_name": "",
+      "slug": "jevon-kearse",
+      "confidence": 0.97,
+      "reason": "Former NFL player",
+      "traffic": "1000+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "matias fernandez-pardo": {
+      "status": "rejected",
+      "first_seen": "2026-12-26T20:08:10+00:00",
+      "game_name": "",
+      "slug": "matias-fernandez-pardo",
+      "confidence": 0.96,
+      "reason": "Footballer transfer news",
+      "traffic": "200+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "newcastle manager": {
+      "status": "rejected",
+      "first_seen": "2026-12-26T20:08:10+00:00",
+      "game_name": "",
+      "slug": "newcastle-manager",
+      "confidence": 0.97,
+      "reason": "Football team news",
+      "traffic": "200+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "elliot anderson": {
+      "status": "rejected",
+      "first_seen": "2026-12-26T20:08:10+00:00",
+      "game_name": "",
+      "slug": "elliot-anderson",
+      "confidence": 0.97,
+      "reason": "Premier League footballer",
+      "traffic": "200+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "kim min su": {
+      "status": "rejected",
+      "first_seen": "2026-12-26T20:08:10+00:00",
+      "game_name": "",
+      "slug": "kim-min-su",
+      "confidence": 0.94,
+      "reason": "Footballer news",
+      "traffic": "100+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "zac efron": {
+      "status": "rejected",
+      "first_seen": "2026-12-26T20:08:10+00:00",
+      "game_name": "",
+      "slug": "zac-efron",
+      "confidence": 0.98,
+      "reason": "Actor / movie news",
+      "traffic": "1000+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "big fat quiz of everything 2026": {
+      "status": "rejected",
+      "first_seen": "2026-12-26T20:08:10+00:00",
+      "game_name": "",
+      "slug": "big-fat-quiz-of-everything-2026",
+      "confidence": 0.95,
+      "reason": "Channel 4 TV quiz show",
+      "traffic": "100+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "luton town f.c. vs bromley f.c.": {
+      "status": "rejected",
+      "first_seen": "2026-12-26T20:08:10+00:00",
+      "game_name": "",
+      "slug": "luton-town-f-c-vs-bromley-f-c",
+      "confidence": 0.98,
+      "reason": "Football match",
+      "traffic": "2000+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "apple iphone air 2": {
+      "status": "rejected",
+      "first_seen": "2026-12-26T20:08:10+00:00",
+      "game_name": "",
+      "slug": "apple-iphone-air-2",
+      "confidence": 0.98,
+      "reason": "Phone hardware rumor",
+      "traffic": "500+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "maddox schultz": {
+      "status": "rejected",
+      "first_seen": "2026-12-26T20:08:10+00:00",
+      "game_name": "",
+      "slug": "maddox-schultz",
+      "confidence": 0.93,
+      "reason": "Hockey prospect",
+      "traffic": "500+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "freedom": {
+      "status": "rejected",
+      "first_seen": "2026-12-26T20:08:10+00:00",
+      "game_name": "",
+      "slug": "freedom",
+      "confidence": 0.95,
+      "reason": "Generic word tied to news story",
+      "traffic": "100+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "championnat mondial junior hockey 2027": {
+      "status": "rejected",
+      "first_seen": "2026-12-26T20:08:10+00:00",
+      "game_name": "",
+      "slug": "championnat-mondial-junior-hockey-2027",
+      "confidence": 0.97,
+      "reason": "World Junior hockey tournament",
+      "traffic": "100+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "demi moore": {
+      "status": "rejected",
+      "first_seen": "2026-12-26T20:08:10+00:00",
+      "game_name": "",
+      "slug": "demi-moore",
+      "confidence": 0.98,
+      "reason": "Celebrity",
+      "traffic": "200+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "cr belouizdad – olympique akbou": {
+      "status": "rejected",
+      "first_seen": "2026-12-26T20:08:10+00:00",
+      "game_name": "",
+      "slug": "cr-belouizdad-olympique-akbou",
+      "confidence": 0.97,
+      "reason": "Algerian football fixture",
+      "traffic": "100+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "adam novotny": {
+      "status": "rejected",
+      "first_seen": "2026-12-26T20:08:10+00:00",
+      "game_name": "",
+      "slug": "adam-novotny",
+      "confidence": 0.93,
+      "reason": "Hockey prospect",
+      "traffic": "200+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "team canada": {
+      "status": "rejected",
+      "first_seen": "2026-12-26T20:08:10+00:00",
+      "game_name": "",
+      "slug": "team-canada",
+      "confidence": 0.95,
+      "reason": "National hockey team news",
+      "traffic": "200+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "sri lanka national cricket team": {
+      "status": "rejected",
+      "first_seen": "2026-12-26T20:08:10+00:00",
+      "game_name": "",
+      "slug": "sri-lanka-national-cricket-team",
+      "confidence": 0.98,
+      "reason": "Cricket team",
+      "traffic": "200+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "kilmarnock vs rangers": {
+      "status": "rejected",
+      "first_seen": "2026-12-26T20:08:10+00:00",
+      "game_name": "",
+      "slug": "kilmarnock-vs-rangers",
+      "confidence": 0.98,
+      "reason": "Scottish football match",
+      "traffic": "500+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "daniel ricciardo": {
+      "status": "rejected",
+      "first_seen": "2026-12-26T20:08:10+00:00",
+      "game_name": "",
+      "slug": "daniel-ricciardo",
+      "confidence": 0.97,
+      "reason": "F1 driver news",
+      "traffic": "100+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "wizards vs trail blazers": {
+      "status": "rejected",
+      "first_seen": "2026-12-26T20:08:10+00:00",
+      "game_name": "",
+      "slug": "wizards-vs-trail-blazers",
+      "confidence": 0.98,
+      "reason": "NBA matchup",
+      "traffic": "200+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "harry potter series hbo": {
+      "status": "rejected",
+      "first_seen": "2026-12-26T20:08:10+00:00",
+      "game_name": "",
+      "slug": "harry-potter-series-hbo",
+      "confidence": 0.97,
+      "reason": "TV series, not a game",
+      "traffic": "10000+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "south africa vs india": {
+      "status": "rejected",
+      "first_seen": "2026-12-26T20:08:10+00:00",
+      "game_name": "",
+      "slug": "south-africa-vs-india",
+      "confidence": 0.98,
+      "reason": "Cricket series",
+      "traffic": "500+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "celtic fc": {
+      "status": "rejected",
+      "first_seen": "2026-12-26T20:08:10+00:00",
+      "game_name": "",
+      "slug": "celtic-fc",
+      "confidence": 0.98,
+      "reason": "Football club",
+      "traffic": "200+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "hull vs liverpool": {
+      "status": "rejected",
+      "first_seen": "2026-12-26T20:08:10+00:00",
+      "game_name": "",
+      "slug": "hull-vs-liverpool",
+      "confidence": 0.98,
+      "reason": "Premier League match",
+      "traffic": "5000+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "xbox game pass game removals": {
+      "status": "rejected",
+      "first_seen": "2026-12-26T20:08:10+00:00",
+      "game_name": "",
+      "slug": "xbox-game-pass-game-removals",
+      "confidence": 0.95,
+      "reason": "Generic subscription catalog query, no single game",
+      "traffic": "+15900%",
+      "sources": [
+        "rising:game"
+      ]
+    },
+    "ps5 games": {
+      "status": "rejected",
+      "first_seen": "2026-12-26T20:08:10+00:00",
+      "game_name": "",
+      "slug": "ps5-games",
+      "confidence": 0.96,
+      "reason": "Generic platform phrase",
+      "traffic": "+110%",
+      "sources": [
+        "rising:games"
+      ]
+    },
+    "new call of duty": {
+      "status": "rejected",
+      "first_seen": "2026-12-26T20:08:10+00:00",
+      "game_name": "",
+      "slug": "new-call-of-duty",
+      "confidence": 0.92,
+      "reason": "Huge AAA franchise, no specific new title",
+      "traffic": "+40%",
+      "sources": [
+        "rising:new game"
+      ]
+    },
+    "codes for road to area 51 roblox": {
+      "status": "abandoned",
+      "first_seen": "2026-12-26T20:08:10+00:00",
+      "game_name": "Road to Area 51",
+      "slug": "road-to-area-51",
+      "confidence": 0.72,
+      "reason": "谷歌前 10 已有 5 篇同游戏的攻略/资讯",
+      "traffic": "+70%",
+      "sources": [
+        "rising:roblox"
+      ],
+      "news": [],
+      "age_days": 14,
+      "age_measured": true,
+      "competitors": {
+        "pages": 5,
+        "dedicated": 0,
+        "oldest_days": 18
+      }
+    },
+    "roblox robux": {
+      "status": "rejected",
+      "first_seen": "2026-12-26T20:08:10+00:00",
+      "game_name": "",
+      "slug": "roblox-robux",
+      "confidence": 0.96,
+      "reason": "In-game currency, not a game",
+      "traffic": "+50%",
+      "sources": [
+        "rising:roblox"
+      ]
+    },
+    "robux": {
+      "status": "rejected",
+      "first_seen": "2026-12-26T20:08:10+00:00",
+      "game_name": "",
+      "slug": "robux",
+      "confidence": 0.97,
+      "reason": "Currency",
+      "traffic": "+50%",
+      "sources": [
+        "rising:roblox"
+      ]
+    },
+    "steam redeem code": {
+      "status": "rejected",
+      "first_seen": "2026-12-26T20:08:10+00:00",
+      "game_name": "",
+      "slug": "steam-redeem-code",
+      "confidence": 0.96,
+      "reason": "Generic store/code query",
+      "traffic": "+50%",
+      "sources": [
+        "rising:steam"
+      ]
+    },
+    "steam powered": {
+      "status": "rejected",
+      "first_seen": "2026-12-26T20:08:10+00:00",
+      "game_name": "",
+      "slug": "steam-powered",
+      "confidence": 0.95,
+      "reason": "Brand phrase, not a specific game",
+      "traffic": "+50%",
+      "sources": [
+        "rising:steam"
+      ]
+    },
+    "quizzara": {
+      "status": "rejected",
+      "first_seen": "2026-12-26T20:08:10+00:00",
+      "game_name": "Quizzara",
+      "slug": "quizzara",
+      "confidence": 0.45,
+      "reason": "Brand-new quiz-style game/app spiking; low certainty it is a game",
+      "traffic": "+130%",
+      "sources": [
+        "rising:io games"
+      ]
     }
   },
   "domains": {
