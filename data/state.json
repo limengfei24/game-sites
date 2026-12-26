@@ -53713,6 +53713,426 @@
       "sources": [
         "rising:io games"
       ]
+    },
+    "lioness netflix": {
+      "status": "rejected",
+      "first_seen": "2026-12-26T23:40:16+00:00",
+      "game_name": "",
+      "slug": "lioness-netflix",
+      "confidence": 0.98,
+      "reason": "Netflix TV thriller series, not a game",
+      "traffic": "500+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "denny hamlin": {
+      "status": "rejected",
+      "first_seen": "2026-12-26T23:40:16+00:00",
+      "game_name": "",
+      "slug": "denny-hamlin",
+      "confidence": 0.99,
+      "reason": "NASCAR driver/athlete",
+      "traffic": "200+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "islanders vs bruins": {
+      "status": "rejected",
+      "first_seen": "2026-12-26T23:40:16+00:00",
+      "game_name": "",
+      "slug": "islanders-vs-bruins",
+      "confidence": 0.99,
+      "reason": "NHL sports match",
+      "traffic": "2000+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "penguins vs hurricanes": {
+      "status": "rejected",
+      "first_seen": "2026-12-26T23:40:16+00:00",
+      "game_name": "",
+      "slug": "penguins-vs-hurricanes",
+      "confidence": 0.99,
+      "reason": "NHL sports match",
+      "traffic": "1000+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "red wings vs predators": {
+      "status": "rejected",
+      "first_seen": "2026-12-26T23:40:16+00:00",
+      "game_name": "",
+      "slug": "red-wings-vs-predators",
+      "confidence": 0.99,
+      "reason": "NHL sports match",
+      "traffic": "1000+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "january weather forecast": {
+      "status": "rejected",
+      "first_seen": "2026-12-26T23:40:16+00:00",
+      "game_name": "",
+      "slug": "january-weather-forecast",
+      "confidence": 0.99,
+      "reason": "Weather forecast, not a game",
+      "traffic": "1000+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "maple leafs vs canadiens": {
+      "status": "rejected",
+      "first_seen": "2026-12-26T23:40:16+00:00",
+      "game_name": "",
+      "slug": "maple-leafs-vs-canadiens",
+      "confidence": 0.99,
+      "reason": "NHL sports match",
+      "traffic": "2000+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "raptors vs magic": {
+      "status": "rejected",
+      "first_seen": "2026-12-26T23:40:16+00:00",
+      "game_name": "",
+      "slug": "raptors-vs-magic",
+      "confidence": 0.99,
+      "reason": "NBA sports match",
+      "traffic": "5000+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "hbo max sci-fi series": {
+      "status": "rejected",
+      "first_seen": "2026-12-26T23:40:16+00:00",
+      "game_name": "",
+      "slug": "hbo-max-sci-fi-series",
+      "confidence": 0.97,
+      "reason": "TV series query, not a game",
+      "traffic": "500+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "bristol harbourside marquee": {
+      "status": "rejected",
+      "first_seen": "2026-12-26T23:40:16+00:00",
+      "game_name": "",
+      "slug": "bristol-harbourside-marquee",
+      "confidence": 0.99,
+      "reason": "Local news incident",
+      "traffic": "200+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "simon pegg": {
+      "status": "rejected",
+      "first_seen": "2026-12-26T23:40:16+00:00",
+      "game_name": "",
+      "slug": "simon-pegg",
+      "confidence": 0.99,
+      "reason": "Actor/celebrity",
+      "traffic": "100+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "türkiye": {
+      "status": "rejected",
+      "first_seen": "2026-12-26T23:40:16+00:00",
+      "game_name": "",
+      "slug": "turkiye",
+      "confidence": 0.99,
+      "reason": "Country/news",
+      "traffic": "100+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "arbeloa": {
+      "status": "rejected",
+      "first_seen": "2026-12-26T23:40:16+00:00",
+      "game_name": "",
+      "slug": "arbeloa",
+      "confidence": 0.99,
+      "reason": "Football manager/athlete",
+      "traffic": "200+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "xbox game pass january 2027": {
+      "status": "rejected",
+      "first_seen": "2026-12-26T23:40:16+00:00",
+      "game_name": "",
+      "slug": "xbox-game-pass-january-2027",
+      "confidence": 0.95,
+      "reason": "Generic subscription game list, not one specific game",
+      "traffic": "100+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "traitors": {
+      "status": "rejected",
+      "first_seen": "2026-12-26T23:40:16+00:00",
+      "game_name": "",
+      "slug": "traitors",
+      "confidence": 0.97,
+      "reason": "Reality TV show",
+      "traffic": "200+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "cootes": {
+      "status": "rejected",
+      "first_seen": "2026-12-26T23:40:16+00:00",
+      "game_name": "",
+      "slug": "cootes",
+      "confidence": 0.95,
+      "reason": "Hockey-related news/name, not a game",
+      "traffic": "1000+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "jonah neuenschwander": {
+      "status": "rejected",
+      "first_seen": "2026-12-26T23:40:16+00:00",
+      "game_name": "",
+      "slug": "jonah-neuenschwander",
+      "confidence": 0.97,
+      "reason": "Hockey prospect/athlete",
+      "traffic": "200+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "manny malhotra": {
+      "status": "rejected",
+      "first_seen": "2026-12-26T23:40:16+00:00",
+      "game_name": "",
+      "slug": "manny-malhotra",
+      "confidence": 0.97,
+      "reason": "Hockey player/athlete",
+      "traffic": "200+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "ilhan omar": {
+      "status": "rejected",
+      "first_seen": "2026-12-26T23:40:16+00:00",
+      "game_name": "",
+      "slug": "ilhan-omar",
+      "confidence": 0.99,
+      "reason": "Politician/news",
+      "traffic": "100+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "hamas": {
+      "status": "rejected",
+      "first_seen": "2026-12-26T23:40:16+00:00",
+      "game_name": "",
+      "slug": "hamas",
+      "confidence": 0.99,
+      "reason": "News/geopolitics",
+      "traffic": "100+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "connor bedard": {
+      "status": "rejected",
+      "first_seen": "2026-12-26T23:40:16+00:00",
+      "game_name": "",
+      "slug": "connor-bedard",
+      "confidence": 0.99,
+      "reason": "NHL athlete",
+      "traffic": "100+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "chase reid": {
+      "status": "rejected",
+      "first_seen": "2026-12-26T23:40:16+00:00",
+      "game_name": "",
+      "slug": "chase-reid",
+      "confidence": 0.97,
+      "reason": "Hockey prospect/athlete",
+      "traffic": "100+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "daxon rudolph": {
+      "status": "rejected",
+      "first_seen": "2026-12-26T23:40:16+00:00",
+      "game_name": "",
+      "slug": "daxon-rudolph",
+      "confidence": 0.97,
+      "reason": "Hockey prospect/athlete",
+      "traffic": "200+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "cameron green": {
+      "status": "rejected",
+      "first_seen": "2026-12-26T23:40:16+00:00",
+      "game_name": "",
+      "slug": "cameron-green",
+      "confidence": 0.99,
+      "reason": "Cricket player/athlete",
+      "traffic": "500+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "hola": {
+      "status": "rejected",
+      "first_seen": "2026-12-26T23:40:16+00:00",
+      "game_name": "",
+      "slug": "hola",
+      "confidence": 0.95,
+      "reason": "Spanish celebrity/magazine news",
+      "traffic": "200+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "nets vs pelicans": {
+      "status": "rejected",
+      "first_seen": "2026-12-26T23:40:16+00:00",
+      "game_name": "",
+      "slug": "nets-vs-pelicans",
+      "confidence": 0.99,
+      "reason": "NBA sports match",
+      "traffic": "200+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "cricket start time today": {
+      "status": "rejected",
+      "first_seen": "2026-12-26T23:40:16+00:00",
+      "game_name": "",
+      "slug": "cricket-start-time-today",
+      "confidence": 0.99,
+      "reason": "Cricket match schedule",
+      "traffic": "50000+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "hms glasgow": {
+      "status": "rejected",
+      "first_seen": "2026-12-26T23:40:16+00:00",
+      "game_name": "",
+      "slug": "hms-glasgow",
+      "confidence": 0.99,
+      "reason": "Naval ship news",
+      "traffic": "100+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "david jones 2026 retail collapse": {
+      "status": "rejected",
+      "first_seen": "2026-12-26T23:40:16+00:00",
+      "game_name": "",
+      "slug": "david-jones-2026-retail-collapse",
+      "confidence": 0.99,
+      "reason": "Retail/business news",
+      "traffic": "2000+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "lee clark": {
+      "status": "rejected",
+      "first_seen": "2026-12-26T23:40:16+00:00",
+      "game_name": "",
+      "slug": "lee-clark",
+      "confidence": 0.99,
+      "reason": "Footballer/celebrity news",
+      "traffic": "200+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "left center right game": {
+      "status": "rejected",
+      "first_seen": "2026-12-26T23:40:16+00:00",
+      "game_name": "",
+      "slug": "left-center-right-game",
+      "confidence": 0.8,
+      "reason": "Evergreen tabletop dice game, not a new video game release",
+      "traffic": "+160%",
+      "sources": [
+        "rising:game"
+      ]
+    },
+    "new yoshi game": {
+      "status": "rejected",
+      "first_seen": "2026-12-26T23:40:16+00:00",
+      "game_name": "",
+      "slug": "new-yoshi-game",
+      "confidence": 0.85,
+      "reason": "Nintendo franchise query, no specific new release; big evergreen IP",
+      "traffic": "+50%",
+      "sources": [
+        "rising:new game"
+      ]
+    },
+    "alan wake steam discount": {
+      "status": "rejected",
+      "first_seen": "2026-12-26T23:40:16+00:00",
+      "game_name": "",
+      "slug": "alan-wake-steam-discount",
+      "confidence": 0.8,
+      "reason": "Discount query for an old game, not a new/viral release",
+      "traffic": "+10850%",
+      "sources": [
+        "rising:steam"
+      ]
+    },
+    "steam download": {
+      "status": "rejected",
+      "first_seen": "2026-12-26T23:40:16+00:00",
+      "game_name": "",
+      "slug": "steam-download",
+      "confidence": 0.99,
+      "reason": "Generic phrase",
+      "traffic": "+40%",
+      "sources": [
+        "rising:steam"
+      ]
+    },
+    "io card games": {
+      "status": "rejected",
+      "first_seen": "2026-12-26T23:40:16+00:00",
+      "game_name": "",
+      "slug": "io-card-games",
+      "confidence": 0.9,
+      "reason": "Generic .io game category phrase, not one specific game",
+      "traffic": "+60%",
+      "sources": [
+        "rising:io games"
+      ]
     }
   },
   "domains": {
