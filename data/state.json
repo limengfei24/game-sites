@@ -52676,6 +52676,553 @@
       "sources": [
         "rising:steam"
       ]
+    },
+    "celtic vs motherwell": {
+      "status": "rejected",
+      "first_seen": "2026-12-26T14:54:27+00:00",
+      "game_name": "",
+      "slug": "celtic-vs-motherwell",
+      "confidence": 0.98,
+      "reason": "Football match fixture",
+      "traffic": "200+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "football today on tv": {
+      "status": "rejected",
+      "first_seen": "2026-12-26T14:54:27+00:00",
+      "game_name": "",
+      "slug": "football-today-on-tv",
+      "confidence": 0.98,
+      "reason": "Generic TV/sports schedule phrase",
+      "traffic": "200+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "wolves vs swansea": {
+      "status": "rejected",
+      "first_seen": "2026-12-26T14:54:27+00:00",
+      "game_name": "",
+      "slug": "wolves-vs-swansea",
+      "confidence": 0.98,
+      "reason": "Football match fixture",
+      "traffic": "200+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "west ham vs norwich city": {
+      "status": "rejected",
+      "first_seen": "2026-12-26T14:54:27+00:00",
+      "game_name": "",
+      "slug": "west-ham-vs-norwich-city",
+      "confidence": 0.98,
+      "reason": "Football match fixture",
+      "traffic": "200+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "stoke city vs wrexham": {
+      "status": "rejected",
+      "first_seen": "2026-12-26T14:54:27+00:00",
+      "game_name": "",
+      "slug": "stoke-city-vs-wrexham",
+      "confidence": 0.98,
+      "reason": "Football match fixture",
+      "traffic": "1000+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "ipswich town vs brentford": {
+      "status": "rejected",
+      "first_seen": "2026-12-26T14:54:27+00:00",
+      "game_name": "",
+      "slug": "ipswich-town-vs-brentford",
+      "confidence": 0.98,
+      "reason": "Football match fixture",
+      "traffic": "1000+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "rasean dinkins": {
+      "status": "rejected",
+      "first_seen": "2026-12-26T14:54:27+00:00",
+      "game_name": "",
+      "slug": "rasean-dinkins",
+      "confidence": 0.98,
+      "reason": "College football player",
+      "traffic": "500+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "king charles prince louis christmas": {
+      "status": "rejected",
+      "first_seen": "2026-12-26T14:54:27+00:00",
+      "game_name": "",
+      "slug": "king-charles-prince-louis-christmas",
+      "confidence": 0.99,
+      "reason": "Royal family news",
+      "traffic": "2000+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "huddersfield vs blackpool": {
+      "status": "rejected",
+      "first_seen": "2026-12-26T14:54:27+00:00",
+      "game_name": "",
+      "slug": "huddersfield-vs-blackpool",
+      "confidence": 0.98,
+      "reason": "Football match fixture",
+      "traffic": "500+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "bristol rovers vs walsall": {
+      "status": "rejected",
+      "first_seen": "2026-12-26T14:54:27+00:00",
+      "game_name": "",
+      "slug": "bristol-rovers-vs-walsall",
+      "confidence": 0.98,
+      "reason": "Football match fixture",
+      "traffic": "500+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "dundee vs st. mirren": {
+      "status": "rejected",
+      "first_seen": "2026-12-26T14:54:27+00:00",
+      "game_name": "",
+      "slug": "dundee-vs-st-mirren",
+      "confidence": 0.98,
+      "reason": "Football match fixture",
+      "traffic": "200+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "doncaster vs wigan athletic": {
+      "status": "rejected",
+      "first_seen": "2026-12-26T14:54:27+00:00",
+      "game_name": "",
+      "slug": "doncaster-vs-wigan-athletic",
+      "confidence": 0.98,
+      "reason": "Football match fixture",
+      "traffic": "200+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "salford city vs grimsby": {
+      "status": "rejected",
+      "first_seen": "2026-12-26T14:54:27+00:00",
+      "game_name": "",
+      "slug": "salford-city-vs-grimsby",
+      "confidence": 0.98,
+      "reason": "Football match fixture",
+      "traffic": "200+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "shrewsbury vs swindon town": {
+      "status": "rejected",
+      "first_seen": "2026-12-26T14:54:27+00:00",
+      "game_name": "",
+      "slug": "shrewsbury-vs-swindon-town",
+      "confidence": 0.98,
+      "reason": "Football match fixture",
+      "traffic": "200+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "southend utd vs hornchurch": {
+      "status": "rejected",
+      "first_seen": "2026-12-26T14:54:27+00:00",
+      "game_name": "",
+      "slug": "southend-utd-vs-hornchurch",
+      "confidence": 0.98,
+      "reason": "Football match fixture",
+      "traffic": "200+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "oldham athletic vs york city": {
+      "status": "rejected",
+      "first_seen": "2026-12-26T14:54:27+00:00",
+      "game_name": "",
+      "slug": "oldham-athletic-vs-york-city",
+      "confidence": 0.98,
+      "reason": "Football match fixture",
+      "traffic": "200+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "rotherham vs rochdale": {
+      "status": "rejected",
+      "first_seen": "2026-12-26T14:54:27+00:00",
+      "game_name": "",
+      "slug": "rotherham-vs-rochdale",
+      "confidence": 0.98,
+      "reason": "Football match fixture",
+      "traffic": "200+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "exeter city vs newport county": {
+      "status": "rejected",
+      "first_seen": "2026-12-26T14:54:27+00:00",
+      "game_name": "",
+      "slug": "exeter-city-vs-newport-county",
+      "confidence": 0.98,
+      "reason": "Football match fixture",
+      "traffic": "200+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "ben guerdane – es tunis": {
+      "status": "rejected",
+      "first_seen": "2026-12-26T14:54:27+00:00",
+      "game_name": "",
+      "slug": "ben-guerdane-es-tunis",
+      "confidence": 0.97,
+      "reason": "Football match fixture",
+      "traffic": "100+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "everton vs sunderland": {
+      "status": "rejected",
+      "first_seen": "2026-12-26T14:54:27+00:00",
+      "game_name": "",
+      "slug": "everton-vs-sunderland",
+      "confidence": 0.98,
+      "reason": "Football match fixture",
+      "traffic": "200+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "kwanzaa": {
+      "status": "rejected",
+      "first_seen": "2026-12-26T14:54:27+00:00",
+      "game_name": "",
+      "slug": "kwanzaa",
+      "confidence": 0.99,
+      "reason": "Holiday observance",
+      "traffic": "100+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "spurs vs bournemouth": {
+      "status": "rejected",
+      "first_seen": "2026-12-26T14:54:27+00:00",
+      "game_name": "",
+      "slug": "spurs-vs-bournemouth",
+      "confidence": 0.98,
+      "reason": "Football match fixture",
+      "traffic": "500+",
+      "sources": [
+        "daily:CA",
+        "daily:AU"
+      ]
+    },
+    "spengler cup 2026": {
+      "status": "rejected",
+      "first_seen": "2026-12-26T14:54:27+00:00",
+      "game_name": "",
+      "slug": "spengler-cup-2026",
+      "confidence": 0.97,
+      "reason": "Ice hockey tournament",
+      "traffic": "100+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "bc ferries": {
+      "status": "rejected",
+      "first_seen": "2026-12-26T14:54:27+00:00",
+      "game_name": "",
+      "slug": "bc-ferries",
+      "confidence": 0.99,
+      "reason": "Transport service",
+      "traffic": "500+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "aerial operations over united kingdom": {
+      "status": "rejected",
+      "first_seen": "2026-12-26T14:54:27+00:00",
+      "game_name": "",
+      "slug": "aerial-operations-over-united-kingdom",
+      "confidence": 0.95,
+      "reason": "Military/aviation news",
+      "traffic": "200+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "grocery stores open today": {
+      "status": "rejected",
+      "first_seen": "2026-12-26T14:54:27+00:00",
+      "game_name": "",
+      "slug": "grocery-stores-open-today",
+      "confidence": 0.99,
+      "reason": "Holiday hours query",
+      "traffic": "2000+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "temba bavuma": {
+      "status": "rejected",
+      "first_seen": "2026-12-26T14:54:27+00:00",
+      "game_name": "",
+      "slug": "temba-bavuma",
+      "confidence": 0.98,
+      "reason": "Cricketer",
+      "traffic": "100+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "sheffield united vs middlesbrough": {
+      "status": "rejected",
+      "first_seen": "2026-12-26T14:54:27+00:00",
+      "game_name": "",
+      "slug": "sheffield-united-vs-middlesbrough",
+      "confidence": 0.98,
+      "reason": "Football match fixture",
+      "traffic": "200+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "mitch marsh": {
+      "status": "rejected",
+      "first_seen": "2026-12-26T14:54:27+00:00",
+      "game_name": "",
+      "slug": "mitch-marsh",
+      "confidence": 0.98,
+      "reason": "Cricketer",
+      "traffic": "500+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "telstra nsw act data issue": {
+      "status": "rejected",
+      "first_seen": "2026-12-26T14:54:27+00:00",
+      "game_name": "",
+      "slug": "telstra-nsw-act-data-issue",
+      "confidence": 0.99,
+      "reason": "Telecom outage news",
+      "traffic": "20000+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "lance morris": {
+      "status": "rejected",
+      "first_seen": "2026-12-26T14:54:27+00:00",
+      "game_name": "",
+      "slug": "lance-morris",
+      "confidence": 0.97,
+      "reason": "Cricketer",
+      "traffic": "200+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "aston villa vs leeds": {
+      "status": "rejected",
+      "first_seen": "2026-12-26T14:54:27+00:00",
+      "game_name": "",
+      "slug": "aston-villa-vs-leeds",
+      "confidence": 0.98,
+      "reason": "Football match fixture",
+      "traffic": "5000+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "glenn maxwell": {
+      "status": "rejected",
+      "first_seen": "2026-12-26T14:54:27+00:00",
+      "game_name": "",
+      "slug": "glenn-maxwell",
+      "confidence": 0.98,
+      "reason": "Cricketer",
+      "traffic": "500+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "passengers": {
+      "status": "rejected",
+      "first_seen": "2026-12-26T14:54:27+00:00",
+      "game_name": "",
+      "slug": "passengers",
+      "confidence": 0.9,
+      "reason": "Generic news term about airline/cruise passengers",
+      "traffic": "200+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "mahli beardman": {
+      "status": "rejected",
+      "first_seen": "2026-12-26T14:54:27+00:00",
+      "game_name": "",
+      "slug": "mahli-beardman",
+      "confidence": 0.95,
+      "reason": "Cricket player",
+      "traffic": "200+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "screw your neighbor card game rules": {
+      "status": "rejected",
+      "first_seen": "2026-12-26T14:54:27+00:00",
+      "game_name": "",
+      "slug": "screw-your-neighbor-card-game-rules",
+      "confidence": 0.75,
+      "reason": "Rules lookup for a physical party card game, not a video game",
+      "traffic": "+200%",
+      "sources": [
+        "rising:game"
+      ]
+    },
+    "christmas nba games": {
+      "status": "rejected",
+      "first_seen": "2026-12-26T14:54:27+00:00",
+      "game_name": "",
+      "slug": "christmas-nba-games",
+      "confidence": 0.98,
+      "reason": "Sports fixtures",
+      "traffic": "+650%",
+      "sources": [
+        "rising:games"
+      ]
+    },
+    "the new zelda game": {
+      "status": "rejected",
+      "first_seen": "2026-12-26T14:54:27+00:00",
+      "game_name": "",
+      "slug": "the-new-zelda-game",
+      "confidence": 0.85,
+      "reason": "Huge evergreen AAA franchise; big media dominate",
+      "traffic": "+60%",
+      "sources": [
+        "rising:new game"
+      ]
+    },
+    "roblox code redeem": {
+      "status": "rejected",
+      "first_seen": "2026-12-26T14:54:27+00:00",
+      "game_name": "",
+      "slug": "roblox-code-redeem",
+      "confidence": 0.9,
+      "reason": "Generic evergreen platform query, not a specific game",
+      "traffic": "+250%",
+      "sources": [
+        "rising:roblox"
+      ]
+    },
+    "best games on steam": {
+      "status": "rejected",
+      "first_seen": "2026-12-26T14:54:27+00:00",
+      "game_name": "",
+      "slug": "best-games-on-steam",
+      "confidence": 0.95,
+      "reason": "Generic phrase",
+      "traffic": "+60%",
+      "sources": [
+        "rising:steam"
+      ]
+    },
+    "steam refund": {
+      "status": "rejected",
+      "first_seen": "2026-12-26T14:54:27+00:00",
+      "game_name": "",
+      "slug": "steam-refund",
+      "confidence": 0.95,
+      "reason": "Generic platform/support query about Steam refunds, not a game",
+      "traffic": "+50%",
+      "sources": [
+        "rising:steam"
+      ]
+    },
+    "bitlife": {
+      "status": "abandoned",
+      "first_seen": "2026-12-26T14:54:27+00:00",
+      "game_name": "BitLife - Life Simulator",
+      "slug": "bitlife",
+      "confidence": 0.62,
+      "reason": "已经火了 91 天，超过 30 天",
+      "traffic": "+40%",
+      "sources": [
+        "rising:unblocked games"
+      ],
+      "news": [],
+      "age_days": 91,
+      "age_measured": true
+    },
+    "itch.io": {
+      "status": "rejected",
+      "first_seen": "2026-12-26T14:54:27+00:00",
+      "game_name": "",
+      "slug": "itch-io",
+      "confidence": 0.95,
+      "reason": "Indie game marketplace platform, not a specific game",
+      "traffic": "+60%",
+      "sources": [
+        "rising:io games"
+      ]
+    },
+    "taming io": {
+      "status": "abandoned",
+      "first_seen": "2026-12-26T14:54:27+00:00",
+      "game_name": "Taming.io",
+      "slug": "taming-io",
+      "confidence": 0.9,
+      "reason": "已经火了 86 天，超过 30 天",
+      "traffic": "+40%",
+      "sources": [
+        "rising:io games"
+      ],
+      "news": [],
+      "age_days": 86,
+      "age_measured": true
+    },
+    "multiplayer io games": {
+      "status": "rejected",
+      "first_seen": "2026-12-26T14:54:27+00:00",
+      "game_name": "",
+      "slug": "multiplayer-io-games",
+      "confidence": 0.9,
+      "reason": "Generic category phrase, not one specific game",
+      "traffic": "+40%",
+      "sources": [
+        "rising:io games"
+      ]
     }
   },
   "domains": {
