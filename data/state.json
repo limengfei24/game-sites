@@ -55089,6 +55089,463 @@
       "url": "https://skribble-io.many.pw/",
       "live_at": "2026-12-27T15:22:30+00:00",
       "indexnow_at": "2026-12-27T15:22:56+00:00"
+    },
+    "charles barkley": {
+      "status": "rejected",
+      "first_seen": "2026-12-27T20:40:11+00:00",
+      "game_name": "",
+      "slug": "charles-barkley",
+      "confidence": 0.99,
+      "reason": "NBA analyst/celebrity news",
+      "traffic": "500+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "patriots playoff chances": {
+      "status": "rejected",
+      "first_seen": "2026-12-27T20:40:11+00:00",
+      "game_name": "",
+      "slug": "patriots-playoff-chances",
+      "confidence": 0.99,
+      "reason": "NFL sports news",
+      "traffic": "100000+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "alcorn vs lsu": {
+      "status": "rejected",
+      "first_seen": "2026-12-27T20:40:11+00:00",
+      "game_name": "",
+      "slug": "alcorn-vs-lsu",
+      "confidence": 0.99,
+      "reason": "college basketball matchup",
+      "traffic": "500+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "tyreek hill": {
+      "status": "rejected",
+      "first_seen": "2026-12-27T20:40:11+00:00",
+      "game_name": "",
+      "slug": "tyreek-hill",
+      "confidence": 0.99,
+      "reason": "NFL player",
+      "traffic": "500+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "kyle hamilton": {
+      "status": "rejected",
+      "first_seen": "2026-12-27T20:40:11+00:00",
+      "game_name": "",
+      "slug": "kyle-hamilton",
+      "confidence": 0.99,
+      "reason": "NFL player",
+      "traffic": "1000+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "josiah trotter": {
+      "status": "rejected",
+      "first_seen": "2026-12-27T20:40:11+00:00",
+      "game_name": "",
+      "slug": "josiah-trotter",
+      "confidence": 0.99,
+      "reason": "NFL player",
+      "traffic": "200+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "elijah sarratt": {
+      "status": "rejected",
+      "first_seen": "2026-12-27T20:40:11+00:00",
+      "game_name": "",
+      "slug": "elijah-sarratt",
+      "confidence": 0.98,
+      "reason": "NFL player",
+      "traffic": "2000+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "adonai mitchell": {
+      "status": "rejected",
+      "first_seen": "2026-12-27T20:40:11+00:00",
+      "game_name": "",
+      "slug": "adonai-mitchell",
+      "confidence": 0.98,
+      "reason": "NFL player",
+      "traffic": "500+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "marcus freeman": {
+      "status": "rejected",
+      "first_seen": "2026-12-27T20:40:11+00:00",
+      "game_name": "",
+      "slug": "marcus-freeman",
+      "confidence": 0.99,
+      "reason": "coach, sports news",
+      "traffic": "200+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "chris boswell": {
+      "status": "rejected",
+      "first_seen": "2026-12-27T20:40:11+00:00",
+      "game_name": "",
+      "slug": "chris-boswell",
+      "confidence": 0.99,
+      "reason": "NFL kicker",
+      "traffic": "1000+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "snow forecast uk": {
+      "status": "rejected",
+      "first_seen": "2026-12-27T20:40:11+00:00",
+      "game_name": "",
+      "slug": "snow-forecast-uk",
+      "confidence": 0.99,
+      "reason": "weather",
+      "traffic": "500+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "eze": {
+      "status": "rejected",
+      "first_seen": "2026-12-27T20:40:11+00:00",
+      "game_name": "",
+      "slug": "eze",
+      "confidence": 0.97,
+      "reason": "footballer Eberechi Eze",
+      "traffic": "200+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "noni madueke": {
+      "status": "rejected",
+      "first_seen": "2026-12-27T20:40:11+00:00",
+      "game_name": "",
+      "slug": "noni-madueke",
+      "confidence": 0.99,
+      "reason": "footballer",
+      "traffic": "200+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "michael film": {
+      "status": "rejected",
+      "first_seen": "2026-12-27T20:40:11+00:00",
+      "game_name": "",
+      "slug": "michael-film",
+      "confidence": 0.98,
+      "reason": "Michael Caine films/obituary content",
+      "traffic": "200+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "sisters in arms": {
+      "status": "rejected",
+      "first_seen": "2026-12-27T20:40:11+00:00",
+      "game_name": "",
+      "slug": "sisters-in-arms",
+      "confidence": 0.95,
+      "reason": "Call the Midwife TV special",
+      "traffic": "1000+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "rockets vs thunder": {
+      "status": "rejected",
+      "first_seen": "2026-12-27T20:40:11+00:00",
+      "game_name": "",
+      "slug": "rockets-vs-thunder",
+      "confidence": 0.99,
+      "reason": "NBA matchup",
+      "traffic": "200+",
+      "sources": [
+        "daily:GB",
+        "daily:AU"
+      ]
+    },
+    "saliba": {
+      "status": "rejected",
+      "first_seen": "2026-12-27T20:40:11+00:00",
+      "game_name": "",
+      "slug": "saliba",
+      "confidence": 0.99,
+      "reason": "footballer William Saliba",
+      "traffic": "200+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "jack drayton darts": {
+      "status": "rejected",
+      "first_seen": "2026-12-27T20:40:11+00:00",
+      "game_name": "",
+      "slug": "jack-drayton-darts",
+      "confidence": 0.95,
+      "reason": "darts player",
+      "traffic": "200+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "best films 2026": {
+      "status": "rejected",
+      "first_seen": "2026-12-27T20:40:11+00:00",
+      "game_name": "",
+      "slug": "best-films-2026",
+      "confidence": 0.99,
+      "reason": "movie listicle",
+      "traffic": "200+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "winter storm warnings snow gusts": {
+      "status": "rejected",
+      "first_seen": "2026-12-27T20:40:11+00:00",
+      "game_name": "",
+      "slug": "winter-storm-warnings-snow-gusts",
+      "confidence": 0.99,
+      "reason": "weather",
+      "traffic": "10000+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "49ers vs chiefs": {
+      "status": "rejected",
+      "first_seen": "2026-12-27T20:40:11+00:00",
+      "game_name": "",
+      "slug": "49ers-vs-chiefs",
+      "confidence": 0.99,
+      "reason": "NFL matchup",
+      "traffic": "100+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "tgl": {
+      "status": "rejected",
+      "first_seen": "2026-12-27T20:40:11+00:00",
+      "game_name": "",
+      "slug": "tgl",
+      "confidence": 0.97,
+      "reason": "TGL golf league",
+      "traffic": "100+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "titans vs raiders": {
+      "status": "rejected",
+      "first_seen": "2026-12-27T20:40:11+00:00",
+      "game_name": "",
+      "slug": "titans-vs-raiders",
+      "confidence": 0.99,
+      "reason": "NFL matchup",
+      "traffic": "200+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "toronto marlies": {
+      "status": "rejected",
+      "first_seen": "2026-12-27T20:40:11+00:00",
+      "game_name": "",
+      "slug": "toronto-marlies",
+      "confidence": 0.98,
+      "reason": "AHL hockey team",
+      "traffic": "100+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "american dream": {
+      "status": "rejected",
+      "first_seen": "2026-12-27T20:40:11+00:00",
+      "game_name": "",
+      "slug": "american-dream",
+      "confidence": 0.97,
+      "reason": "mall shooting news",
+      "traffic": "1000+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "thunder vs rockets": {
+      "status": "rejected",
+      "first_seen": "2026-12-27T20:40:11+00:00",
+      "game_name": "",
+      "slug": "thunder-vs-rockets",
+      "confidence": 0.99,
+      "reason": "NBA matchup",
+      "traffic": "1000+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "mmff awards": {
+      "status": "rejected",
+      "first_seen": "2026-12-27T20:40:11+00:00",
+      "game_name": "",
+      "slug": "mmff-awards",
+      "confidence": 0.99,
+      "reason": "film festival awards",
+      "traffic": "1000+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "ukraine ballistic missile": {
+      "status": "rejected",
+      "first_seen": "2026-12-27T20:40:11+00:00",
+      "game_name": "",
+      "slug": "ukraine-ballistic-missile",
+      "confidence": 0.99,
+      "reason": "war news",
+      "traffic": "2000+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "flyers vs blackhawks": {
+      "status": "rejected",
+      "first_seen": "2026-12-27T20:40:11+00:00",
+      "game_name": "",
+      "slug": "flyers-vs-blackhawks",
+      "confidence": 0.99,
+      "reason": "NHL matchup",
+      "traffic": "2000+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "interest rate": {
+      "status": "rejected",
+      "first_seen": "2026-12-27T20:40:11+00:00",
+      "game_name": "",
+      "slug": "interest-rate",
+      "confidence": 0.99,
+      "reason": "finance news",
+      "traffic": "200+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "karl stefanovic": {
+      "status": "rejected",
+      "first_seen": "2026-12-27T20:40:11+00:00",
+      "game_name": "",
+      "slug": "karl-stefanovic",
+      "confidence": 0.99,
+      "reason": "TV presenter",
+      "traffic": "200+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "dolphins vs chargers": {
+      "status": "rejected",
+      "first_seen": "2026-12-27T20:40:11+00:00",
+      "game_name": "",
+      "slug": "dolphins-vs-chargers",
+      "confidence": 0.99,
+      "reason": "NFL matchup",
+      "traffic": "100+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "sydney hobart tracker": {
+      "status": "rejected",
+      "first_seen": "2026-12-27T20:40:11+00:00",
+      "game_name": "",
+      "slug": "sydney-hobart-tracker",
+      "confidence": 0.99,
+      "reason": "yacht race tracker",
+      "traffic": "100+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "steelers vs panthers": {
+      "status": "rejected",
+      "first_seen": "2026-12-27T20:40:11+00:00",
+      "game_name": "",
+      "slug": "steelers-vs-panthers",
+      "confidence": 0.99,
+      "reason": "NFL matchup",
+      "traffic": "100+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "ravens vs browns": {
+      "status": "rejected",
+      "first_seen": "2026-12-27T20:40:11+00:00",
+      "game_name": "",
+      "slug": "ravens-vs-browns",
+      "confidence": 0.99,
+      "reason": "NFL matchup",
+      "traffic": "200+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "jets vs patriots": {
+      "status": "rejected",
+      "first_seen": "2026-12-27T20:40:11+00:00",
+      "game_name": "",
+      "slug": "jets-vs-patriots",
+      "confidence": 0.99,
+      "reason": "NFL matchup",
+      "traffic": "500+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "zelda game": {
+      "status": "rejected",
+      "first_seen": "2026-12-27T20:40:11+00:00",
+      "game_name": "",
+      "slug": "zelda-game",
+      "confidence": 0.9,
+      "reason": "evergreen AAA franchise, no new release",
+      "traffic": "+60%",
+      "sources": [
+        "rising:new game"
+      ]
+    },
+    "minecraft": {
+      "status": "rejected",
+      "first_seen": "2026-12-27T20:40:11+00:00",
+      "game_name": "",
+      "slug": "minecraft",
+      "confidence": 0.95,
+      "reason": "evergreen franchise, no new release",
+      "traffic": "+40%",
+      "sources": [
+        "rising:unblocked games"
+      ]
     }
   },
   "domains": {
