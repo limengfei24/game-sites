@@ -54133,6 +54133,457 @@
       "sources": [
         "rising:io games"
       ]
+    },
+    "hogwarts legacy 2 major change": {
+      "status": "rejected",
+      "first_seen": "2026-12-27T05:42:47+00:00",
+      "game_name": "",
+      "slug": "hogwarts-legacy-2-major-change",
+      "confidence": 0.95,
+      "reason": "AAA franchise news; big media owns this",
+      "traffic": "200+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "lucien laviscount": {
+      "status": "rejected",
+      "first_seen": "2026-12-27T05:42:47+00:00",
+      "game_name": "",
+      "slug": "lucien-laviscount",
+      "confidence": 0.99,
+      "reason": "celebrity/actor",
+      "traffic": "200+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "sj sharks": {
+      "status": "rejected",
+      "first_seen": "2026-12-27T05:42:47+00:00",
+      "game_name": "",
+      "slug": "sj-sharks",
+      "confidence": 0.99,
+      "reason": "sports team",
+      "traffic": "200+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "sean o'malley": {
+      "status": "rejected",
+      "first_seen": "2026-12-27T05:42:47+00:00",
+      "game_name": "",
+      "slug": "sean-o-malley",
+      "confidence": 0.97,
+      "reason": "athlete/combat sports figure",
+      "traffic": "200+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "joan rivers": {
+      "status": "rejected",
+      "first_seen": "2026-12-27T05:42:47+00:00",
+      "game_name": "",
+      "slug": "joan-rivers",
+      "confidence": 0.99,
+      "reason": "celebrity/TV",
+      "traffic": "200+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "john mulaney": {
+      "status": "rejected",
+      "first_seen": "2026-12-27T05:42:47+00:00",
+      "game_name": "",
+      "slug": "john-mulaney",
+      "confidence": 0.99,
+      "reason": "celebrity",
+      "traffic": "2000+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "moon jupiter and mars": {
+      "status": "rejected",
+      "first_seen": "2026-12-27T05:42:47+00:00",
+      "game_name": "",
+      "slug": "moon-jupiter-and-mars",
+      "confidence": 0.99,
+      "reason": "astronomy event",
+      "traffic": "1000+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "david fincher": {
+      "status": "rejected",
+      "first_seen": "2026-12-27T05:42:47+00:00",
+      "game_name": "",
+      "slug": "david-fincher",
+      "confidence": 0.99,
+      "reason": "film director news",
+      "traffic": "500+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "cuban military": {
+      "status": "rejected",
+      "first_seen": "2026-12-27T05:42:47+00:00",
+      "game_name": "",
+      "slug": "cuban-military",
+      "confidence": 0.99,
+      "reason": "geopolitical news",
+      "traffic": "2000+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "david suchet ludwig christmas special": {
+      "status": "rejected",
+      "first_seen": "2026-12-27T05:42:47+00:00",
+      "game_name": "",
+      "slug": "david-suchet-ludwig-christmas-special",
+      "confidence": 0.99,
+      "reason": "TV special",
+      "traffic": "10000+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "mavericks vs suns": {
+      "status": "rejected",
+      "first_seen": "2026-12-27T05:42:47+00:00",
+      "game_name": "",
+      "slug": "mavericks-vs-suns",
+      "confidence": 0.99,
+      "reason": "NBA game",
+      "traffic": "500+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "bulls vs pistons": {
+      "status": "rejected",
+      "first_seen": "2026-12-27T05:42:47+00:00",
+      "game_name": "",
+      "slug": "bulls-vs-pistons",
+      "confidence": 0.99,
+      "reason": "NBA game",
+      "traffic": "200+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "canadiens vs maple leafs": {
+      "status": "rejected",
+      "first_seen": "2026-12-27T05:42:47+00:00",
+      "game_name": "",
+      "slug": "canadiens-vs-maple-leafs",
+      "confidence": 0.99,
+      "reason": "NHL game",
+      "traffic": "200+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "vikings vs commanders": {
+      "status": "rejected",
+      "first_seen": "2026-12-27T05:42:47+00:00",
+      "game_name": "",
+      "slug": "vikings-vs-commanders",
+      "confidence": 0.99,
+      "reason": "NFL game",
+      "traffic": "2000+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "anthony richardson sr.": {
+      "status": "rejected",
+      "first_seen": "2026-12-27T05:42:47+00:00",
+      "game_name": "",
+      "slug": "anthony-richardson-sr",
+      "confidence": 0.98,
+      "reason": "NFL athlete",
+      "traffic": "100+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "toronto island ferry": {
+      "status": "rejected",
+      "first_seen": "2026-12-27T05:42:47+00:00",
+      "game_name": "",
+      "slug": "toronto-island-ferry",
+      "confidence": 0.99,
+      "reason": "local news incident",
+      "traffic": "200+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "freida pinto": {
+      "status": "rejected",
+      "first_seen": "2026-12-27T05:42:47+00:00",
+      "game_name": "",
+      "slug": "freida-pinto",
+      "confidence": 0.99,
+      "reason": "celebrity/actress",
+      "traffic": "100+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "callum turner": {
+      "status": "rejected",
+      "first_seen": "2026-12-27T05:42:47+00:00",
+      "game_name": "",
+      "slug": "callum-turner",
+      "confidence": 0.99,
+      "reason": "celebrity/actor",
+      "traffic": "100+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "snow storm montreal": {
+      "status": "rejected",
+      "first_seen": "2026-12-27T05:42:47+00:00",
+      "game_name": "",
+      "slug": "snow-storm-montreal",
+      "confidence": 0.99,
+      "reason": "weather news",
+      "traffic": "500+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "chase wouters": {
+      "status": "rejected",
+      "first_seen": "2026-12-27T05:42:47+00:00",
+      "game_name": "",
+      "slug": "chase-wouters",
+      "confidence": 0.98,
+      "reason": "hockey player",
+      "traffic": "200+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "zayne parekh": {
+      "status": "rejected",
+      "first_seen": "2026-12-27T05:42:47+00:00",
+      "game_name": "",
+      "slug": "zayne-parekh",
+      "confidence": 0.98,
+      "reason": "hockey player",
+      "traffic": "100+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "flames game tonight": {
+      "status": "rejected",
+      "first_seen": "2026-12-27T05:42:47+00:00",
+      "game_name": "",
+      "slug": "flames-game-tonight",
+      "confidence": 0.99,
+      "reason": "sports schedule",
+      "traffic": "500+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "jacory croskey-merritt": {
+      "status": "rejected",
+      "first_seen": "2026-12-27T05:42:47+00:00",
+      "game_name": "",
+      "slug": "jacory-croskey-merritt",
+      "confidence": 0.98,
+      "reason": "NFL player",
+      "traffic": "100+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "maple leafs – canadiens de montréal": {
+      "status": "rejected",
+      "first_seen": "2026-12-27T05:42:47+00:00",
+      "game_name": "",
+      "slug": "maple-leafs-canadiens-de-montreal",
+      "confidence": 0.99,
+      "reason": "NHL game",
+      "traffic": "10000+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "booking.com scam": {
+      "status": "rejected",
+      "first_seen": "2026-12-27T05:42:47+00:00",
+      "game_name": "",
+      "slug": "booking-com-scam",
+      "confidence": 0.99,
+      "reason": "consumer scam news",
+      "traffic": "100+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "zach edey": {
+      "status": "rejected",
+      "first_seen": "2026-12-27T05:42:47+00:00",
+      "game_name": "",
+      "slug": "zach-edey",
+      "confidence": 0.98,
+      "reason": "NBA player",
+      "traffic": "100+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "mount warren park": {
+      "status": "rejected",
+      "first_seen": "2026-12-27T05:42:47+00:00",
+      "game_name": "",
+      "slug": "mount-warren-park",
+      "confidence": 0.99,
+      "reason": "local news/fire",
+      "traffic": "2000+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "kangaroo lake": {
+      "status": "rejected",
+      "first_seen": "2026-12-27T05:42:47+00:00",
+      "game_name": "",
+      "slug": "kangaroo-lake",
+      "confidence": 0.99,
+      "reason": "missing kayaker news",
+      "traffic": "1000+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "melbourne city vs sydney": {
+      "status": "rejected",
+      "first_seen": "2026-12-27T05:42:47+00:00",
+      "game_name": "",
+      "slug": "melbourne-city-vs-sydney",
+      "confidence": 0.98,
+      "reason": "soccer match",
+      "traffic": "200+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "beirut": {
+      "status": "rejected",
+      "first_seen": "2026-12-27T05:42:47+00:00",
+      "game_name": "",
+      "slug": "beirut",
+      "confidence": 0.99,
+      "reason": "geopolitical news",
+      "traffic": "200+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "judi dench": {
+      "status": "rejected",
+      "first_seen": "2026-12-27T05:42:47+00:00",
+      "game_name": "",
+      "slug": "judi-dench",
+      "confidence": 0.99,
+      "reason": "celebrity/actress",
+      "traffic": "200+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "parkour fighting game new codes": {
+      "status": "rejected",
+      "first_seen": "2026-12-27T05:42:47+00:00",
+      "game_name": "Parkour Fighting",
+      "slug": "parkour-fighting",
+      "confidence": 0.5,
+      "reason": "codes search for likely viral Roblox parkour fighting game; title uncertain",
+      "traffic": "+550%",
+      "sources": [
+        "rising:new game"
+      ]
+    },
+    "new fable game release date": {
+      "status": "rejected",
+      "first_seen": "2026-12-27T05:42:47+00:00",
+      "game_name": "",
+      "slug": "new-fable-game-release-date",
+      "confidence": 0.95,
+      "reason": "AAA franchise release-date news",
+      "traffic": "+50%",
+      "sources": [
+        "rising:new game"
+      ]
+    },
+    "el silbon codes roblox": {
+      "status": "live",
+      "first_seen": "2026-12-27T05:42:47+00:00",
+      "game_name": "El Silbón",
+      "slug": "el-silbon",
+      "confidence": 0.9,
+      "reason": "codes for specific Roblox game El Silbón",
+      "traffic": "+9100%",
+      "sources": [
+        "rising:roblox"
+      ],
+      "news": [],
+      "age_days": 4,
+      "age_measured": true,
+      "competitors": {
+        "pages": 3,
+        "dedicated": 1,
+        "oldest_days": 3
+      },
+      "built_at": "2026-12-27T05:43:44+00:00",
+      "url": "https://el-silbon.many.pw/",
+      "live_at": "2026-12-27T05:43:53+00:00"
+    },
+    "steam wishlist": {
+      "status": "rejected",
+      "first_seen": "2026-12-27T05:42:47+00:00",
+      "game_name": "",
+      "slug": "steam-wishlist",
+      "confidence": 0.98,
+      "reason": "generic Steam feature",
+      "traffic": "+60%",
+      "sources": [
+        "rising:steam"
+      ]
+    },
+    "small universe io": {
+      "status": "abandoned",
+      "first_seen": "2026-12-27T05:42:47+00:00",
+      "game_name": "Small Universe.io",
+      "slug": "small-universe-io",
+      "confidence": 0.85,
+      "reason": "谷歌前 10 已有 4 个专门站",
+      "traffic": "+15450%",
+      "sources": [
+        "rising:io games"
+      ],
+      "news": [],
+      "age_days": 11,
+      "age_measured": true,
+      "competitors": {
+        "pages": 2,
+        "dedicated": 4,
+        "oldest_days": 1
+      }
     }
   },
   "domains": {
