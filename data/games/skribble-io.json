@@ -1,0 +1,158 @@
+{
+  "slug": "skribble-io",
+  "game_name": "Skribble.io",
+  "keyword": "skribble io",
+  "created_at": "2026-12-27T15:22:30+00:00",
+  "links": [],
+  "image": null,
+  "videos": [
+    {
+      "id": "HpeXGZycOZc",
+      "title": "skribbl.io but we're all idiots",
+      "channel": "hxsain"
+    },
+    {
+      "id": "w8QcQo8dSbk",
+      "title": "Guess The Drawing Gets HECTIC [Skribbl.io]",
+      "channel": "Joe Bart Games"
+    },
+    {
+      "id": "E0VNmXc6ZQQ",
+      "title": "skribbl.io w/ Hxsain & Icycol",
+      "channel": "NinRants"
+    }
+  ],
+  "news": [],
+  "page": {
+    "title": "Skribble.io: Multiplayer Drawing & Word Guessing Guide",
+    "meta_description": "Skribble.io is a browser drawing and guessing game: players take turns doodling secret words while others race to type the answer. Rules, controls and tips.",
+    "tagline": "A browser party game where one player doodles a secret word and everyone else races to guess it in chat.",
+    "overview": [
+      "Skribble.io (written skribbl.io in most videos) is a multiplayer online drawing and word-guessing game that runs in a web browser. One player is picked to draw a secret word on a shared canvas, while everyone else watches the drawing appear and types guesses into the chat box. Points go to the guessers who get the word fastest, and the drawer earns points when other players successfully guess the drawing.",
+      "A match is played over several rounds. At the start of each turn the drawer is shown a small set of word choices — three in the footage we checked — and picks one. Underscore dashes at the top of the canvas show how many words there are and how many letters each one has, and hint letters are revealed over time based on the lobby's hint setting. When the timer runs out or everyone has guessed, a summary screen reveals \"The word was ...\" along with the points each player earned. After the final round, a podium screen shows the 1st, 2nd and 3rd place finishers with their avatars and total scores.",
+      "Custom lobbies are the heart of it. The host can set the maximum number of players, the draw time per turn (60 to 80 seconds in the games we watched), the number of rounds, how many word choices the drawer gets, how many hints appear, and even a custom word list with an option to use custom words only. Extra toggles include Bobbby and Hidden Words. Players also get cartoon avatars with adjustable faces, colors and accessories like sunglasses or masks, which are shown next to their names on the leaderboard.",
+      "Because a round lives or dies on how readable the drawing is, the game is less about art skill and more about quick, clear communication: rough shapes, arrows, color coding and the letter count are usually enough to get a room shouting the right answer."
+    ],
+    "facts": [
+      {
+        "label": "Platforms",
+        "value": "Web browser (multiplayer online drawing and word-guessing browser game)"
+      },
+      {
+        "label": "Genre",
+        "value": "Multiplayer drawing and word-guessing party game"
+      },
+      {
+        "label": "Players",
+        "value": "Host-set player capacity in custom lobbies"
+      },
+      {
+        "label": "Rounds",
+        "value": "Adjustable per match (e.g. 3 rounds)"
+      },
+      {
+        "label": "Draw time",
+        "value": "Adjustable per turn (e.g. 60–80 seconds)"
+      },
+      {
+        "label": "Word choices",
+        "value": "Adjustable per turn (e.g. 3 choices shown to the drawer)"
+      },
+      {
+        "label": "Hints",
+        "value": "Configurable number of hint letters revealed over time"
+      },
+      {
+        "label": "Custom words",
+        "value": "Host can enter a custom word list, including a \"use custom words only\" option"
+      }
+    ],
+    "how_to_play": [
+      "Join a custom lobby. The host sets the maximum players, draw time, number of rounds, word choices, hint count and any custom word list (with toggles for Bobbby and Hidden Words).",
+      "When it's your turn to draw, pick one of the offered words — the game presents a few choices, such as a three-word list.",
+      "Draw the word on the shared canvas using the toolbar: pick a color, choose a brush size, fill an area with the fill bucket, undo a stroke, or clear the canvas with the trash can.",
+      "Everyone else types guesses into the chat box at the bottom right. Wrong guesses show publicly in the chat; a correct guess triggers a green \"[Player Name] guessed the word!\" notice and hides the answer from the remaining guessers.",
+      "Watch the underscore dashes above the canvas — they show how many words the answer has and how many letters each word contains. Hint letters appear over time based on the lobby's hint setting.",
+      "Score points: guessers earn points based on how quickly they identify the word, and the drawer earns points when other players guess correctly.",
+      "When the timer expires or everyone guesses, the round summary reveals the word and the point breakdown (+125, +95, +60 and so on). After all rounds, the podium screen shows 1st, 2nd and 3rd place with avatars and final scores."
+    ],
+    "controls": [
+      {
+        "input": "Mouse click on the canvas",
+        "action": "Draw your word on the shared canvas"
+      },
+      {
+        "input": "Color palette",
+        "action": "Pick the active drawing color (black, grey, white, red, orange, yellow, green, light/dark blue, purple, brown, pink)"
+      },
+      {
+        "input": "Brush size selector",
+        "action": "Choose line thickness, from small and medium to large and extra-large dots"
+      },
+      {
+        "input": "Fill bucket",
+        "action": "Instantly fill an enclosed area with the active color"
+      },
+      {
+        "input": "Undo button",
+        "action": "Revert the previous stroke"
+      },
+      {
+        "input": "Trash can (clear)",
+        "action": "Erase the entire canvas"
+      },
+      {
+        "input": "Chat text box",
+        "action": "Type your guess of the secret word"
+      },
+      {
+        "input": "Word choice buttons",
+        "action": "Select one of the offered words at the start of your drawing turn"
+      }
+    ],
+    "tips": [
+      "Check the letter count first. The dashes at the top of the canvas tell you how many words and how many letters each word has, so you can rule out guesses that don't fit.",
+      "Guess fast. Points are awarded based on how quickly you identify the word, so a correct answer early in the turn is worth far more.",
+      "Drawers should aim for readable, not pretty. Big shapes and simple outlines are guessed faster than detailed scenes.",
+      "Use arrows and color coding for abstract words. In the footage we checked, drawers leaned on contextual arrows and colored elements to steer guessers toward ideas like tabletop, package or afterlife.",
+      "Writing extra hints on the canvas is an option when a concept is hard to draw — but remember the word itself can't be spelled out.",
+      "When you're the drawer, pick the word you can actually draw. The game offers you a choice, and a simple concrete noun usually beats an abstract one.",
+      "Use the fill bucket instead of scribbling. It saves draw time and makes the drawing much easier to read.",
+      "If your group has a running joke or shared vocabulary, a custom word list makes rounds much more fun — and \"use custom words only\" keeps the base list out."
+    ],
+    "faq": [
+      {
+        "q": "What is Skribble.io?",
+        "a": "It's a multiplayer online drawing and word-guessing game. Players take turns drawing a chosen secret word on a shared digital canvas while everyone else tries to guess it by typing in the chat. The highest total score at the end of all rounds wins."
+      },
+      {
+        "q": "Do I need to download Skribble.io?",
+        "a": "No download is needed — it's a browser game, played online with other players."
+      },
+      {
+        "q": "How does scoring work?",
+        "a": "Guessers earn points based on how quickly they get the word. The drawer earns points when other players successfully guess their drawing. The round summary breaks down the points awarded (for example +125, +95, +60), and the final podium shows 1st, 2nd and 3rd place."
+      },
+      {
+        "q": "How long is a turn?",
+        "a": "The host sets the draw time per turn in the lobby. In the games we watched it was set between 60 and 80 seconds."
+      },
+      {
+        "q": "Can the host customize the match?",
+        "a": "Yes. Lobby settings include maximum players, draw time, number of rounds, how many word choices the drawer gets, how many hint letters reveal over time, and a custom word list with an option to use custom words only. There are also toggles for Bobbby and Hidden Words."
+      },
+      {
+        "q": "How many words do I get to choose from when drawing?",
+        "a": "The drawer is presented with a small set of words at the start of a turn — three choices in the footage we checked (for example swim ring / needle / chandelier). The number of choices is configurable in the lobby."
+      },
+      {
+        "q": "What drawing tools are available?",
+        "a": "A color palette, selectable brush sizes (including extra-large dots), a fill bucket, an undo button and a trash can to clear the canvas."
+      },
+      {
+        "q": "Are there redeem codes for Skribble.io?",
+        "a": "None of the gameplay footage, video titles or descriptions we checked mention redeem codes for the game."
+      }
+    ]
+  }
+}

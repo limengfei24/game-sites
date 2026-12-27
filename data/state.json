@@ -54585,6 +54585,508 @@
         "dedicated": 4,
         "oldest_days": 1
       }
+    },
+    "ted turner": {
+      "status": "rejected",
+      "first_seen": "2026-12-27T15:20:39+00:00",
+      "game_name": "",
+      "slug": "ted-turner",
+      "confidence": 0.99,
+      "reason": "Media mogul/person, not a game",
+      "traffic": "500+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "red dead redemption 2": {
+      "status": "rejected",
+      "first_seen": "2026-12-27T15:20:39+00:00",
+      "game_name": "",
+      "slug": "red-dead-redemption-2",
+      "confidence": 0.97,
+      "reason": "Huge AAA evergreen franchise, no new release",
+      "traffic": "200+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "jalen coker": {
+      "status": "rejected",
+      "first_seen": "2026-12-27T15:20:39+00:00",
+      "game_name": "",
+      "slug": "jalen-coker",
+      "confidence": 0.99,
+      "reason": "NFL athlete",
+      "traffic": "200+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "rhamondre stevenson": {
+      "status": "rejected",
+      "first_seen": "2026-12-27T15:20:39+00:00",
+      "game_name": "",
+      "slug": "rhamondre-stevenson",
+      "confidence": 0.99,
+      "reason": "NFL athlete",
+      "traffic": "1000+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "kate o'flynn": {
+      "status": "rejected",
+      "first_seen": "2026-12-27T15:20:39+00:00",
+      "game_name": "",
+      "slug": "kate-o-flynn",
+      "confidence": 0.99,
+      "reason": "Actor, not a game",
+      "traffic": "200+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "princess charlotte christmas walkabout": {
+      "status": "rejected",
+      "first_seen": "2026-12-27T15:20:39+00:00",
+      "game_name": "",
+      "slug": "princess-charlotte-christmas-walkabout",
+      "confidence": 0.99,
+      "reason": "Royal family news",
+      "traffic": "200+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "sam leavitt": {
+      "status": "rejected",
+      "first_seen": "2026-12-27T15:20:39+00:00",
+      "game_name": "",
+      "slug": "sam-leavitt",
+      "confidence": 0.99,
+      "reason": "College football player",
+      "traffic": "200+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "bernie sanders": {
+      "status": "rejected",
+      "first_seen": "2026-12-27T15:20:39+00:00",
+      "game_name": "",
+      "slug": "bernie-sanders",
+      "confidence": 0.99,
+      "reason": "Politician",
+      "traffic": "200+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "gretchen whitmer": {
+      "status": "rejected",
+      "first_seen": "2026-12-27T15:20:39+00:00",
+      "game_name": "",
+      "slug": "gretchen-whitmer",
+      "confidence": 0.99,
+      "reason": "Politician",
+      "traffic": "500+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "prince george tall christmas day": {
+      "status": "rejected",
+      "first_seen": "2026-12-27T15:20:39+00:00",
+      "game_name": "",
+      "slug": "prince-george-tall-christmas-day",
+      "confidence": 0.99,
+      "reason": "Royal family news",
+      "traffic": "200+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "sydney martin": {
+      "status": "rejected",
+      "first_seen": "2026-12-27T15:20:39+00:00",
+      "game_name": "",
+      "slug": "sydney-martin",
+      "confidence": 0.98,
+      "reason": "Coronation Street actor",
+      "traffic": "200+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "anderlecht": {
+      "status": "rejected",
+      "first_seen": "2026-12-27T15:20:39+00:00",
+      "game_name": "",
+      "slug": "anderlecht",
+      "confidence": 0.99,
+      "reason": "Football club",
+      "traffic": "100+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "horse racing results": {
+      "status": "rejected",
+      "first_seen": "2026-12-27T15:20:39+00:00",
+      "game_name": "",
+      "slug": "horse-racing-results",
+      "confidence": 0.99,
+      "reason": "Sports results, not a game",
+      "traffic": "500+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "vodafone data breach": {
+      "status": "rejected",
+      "first_seen": "2026-12-27T15:20:39+00:00",
+      "game_name": "",
+      "slug": "vodafone-data-breach",
+      "confidence": 0.99,
+      "reason": "News/data breach",
+      "traffic": "2000+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "ryanair oslo gardermoen flight cuts": {
+      "status": "rejected",
+      "first_seen": "2026-12-27T15:20:39+00:00",
+      "game_name": "",
+      "slug": "ryanair-oslo-gardermoen-flight-cuts",
+      "confidence": 0.99,
+      "reason": "Airline news",
+      "traffic": "1000+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "edinburgh vs glasgow warriors": {
+      "status": "rejected",
+      "first_seen": "2026-12-27T15:20:39+00:00",
+      "game_name": "",
+      "slug": "edinburgh-vs-glasgow-warriors",
+      "confidence": 0.99,
+      "reason": "Rugby match",
+      "traffic": "500+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "aiden markram": {
+      "status": "rejected",
+      "first_seen": "2026-12-27T15:20:39+00:00",
+      "game_name": "",
+      "slug": "aiden-markram",
+      "confidence": 0.99,
+      "reason": "Cricketer",
+      "traffic": "200+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "bath rugby": {
+      "status": "rejected",
+      "first_seen": "2026-12-27T15:20:39+00:00",
+      "game_name": "",
+      "slug": "bath-rugby",
+      "confidence": 0.99,
+      "reason": "Rugby team",
+      "traffic": "200+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "exeter vs saracens": {
+      "status": "rejected",
+      "first_seen": "2026-12-27T15:20:39+00:00",
+      "game_name": "",
+      "slug": "exeter-vs-saracens",
+      "confidence": 0.99,
+      "reason": "Rugby match",
+      "traffic": "1000+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "zone911 quebec": {
+      "status": "rejected",
+      "first_seen": "2026-12-27T15:20:39+00:00",
+      "game_name": "",
+      "slug": "zone911-quebec",
+      "confidence": 0.97,
+      "reason": "Local news/fire incident",
+      "traffic": "100+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "accident du travail": {
+      "status": "rejected",
+      "first_seen": "2026-12-27T15:20:39+00:00",
+      "game_name": "",
+      "slug": "accident-du-travail",
+      "confidence": 0.99,
+      "reason": "Work accident news",
+      "traffic": "100+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "neige": {
+      "status": "rejected",
+      "first_seen": "2026-12-27T15:20:39+00:00",
+      "game_name": "",
+      "slug": "neige",
+      "confidence": 0.99,
+      "reason": "Weather term",
+      "traffic": "2000+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "chamindu wickramasinghe": {
+      "status": "rejected",
+      "first_seen": "2026-12-27T15:20:39+00:00",
+      "game_name": "",
+      "slug": "chamindu-wickramasinghe",
+      "confidence": 0.99,
+      "reason": "Cricketer",
+      "traffic": "1000+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "accident laurentienne": {
+      "status": "rejected",
+      "first_seen": "2026-12-27T15:20:39+00:00",
+      "game_name": "",
+      "slug": "accident-laurentienne",
+      "confidence": 0.99,
+      "reason": "Traffic accident news",
+      "traffic": "200+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "ind vs sl": {
+      "status": "rejected",
+      "first_seen": "2026-12-27T15:20:39+00:00",
+      "game_name": "",
+      "slug": "ind-vs-sl",
+      "confidence": 0.99,
+      "reason": "Cricket match",
+      "traffic": "20000+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "cohere": {
+      "status": "rejected",
+      "first_seen": "2026-12-27T15:20:39+00:00",
+      "game_name": "",
+      "slug": "cohere",
+      "confidence": 0.98,
+      "reason": "AI company",
+      "traffic": "500+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "finance": {
+      "status": "rejected",
+      "first_seen": "2026-12-27T15:20:39+00:00",
+      "game_name": "",
+      "slug": "finance",
+      "confidence": 0.99,
+      "reason": "Generic finance topic",
+      "traffic": "200+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "india national cricket team vs sri lanka national cricket team": {
+      "status": "rejected",
+      "first_seen": "2026-12-27T15:20:39+00:00",
+      "game_name": "",
+      "slug": "india-national-cricket-team-vs-sri-lanka-national-cricket-team",
+      "confidence": 0.99,
+      "reason": "Cricket match",
+      "traffic": "2000+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "vaibhav sooryavanshi": {
+      "status": "rejected",
+      "first_seen": "2026-12-27T15:20:39+00:00",
+      "game_name": "",
+      "slug": "vaibhav-sooryavanshi",
+      "confidence": 0.99,
+      "reason": "Cricketer",
+      "traffic": "500+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "dominic mclaughlin": {
+      "status": "rejected",
+      "first_seen": "2026-12-27T15:20:39+00:00",
+      "game_name": "",
+      "slug": "dominic-mclaughlin",
+      "confidence": 0.98,
+      "reason": "Harry Potter TV/actor news, not game",
+      "traffic": "1000+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "coventry vs chelsea": {
+      "status": "rejected",
+      "first_seen": "2026-12-27T15:20:39+00:00",
+      "game_name": "",
+      "slug": "coventry-vs-chelsea",
+      "confidence": 0.99,
+      "reason": "Football match",
+      "traffic": "2000+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "gus atkinson": {
+      "status": "rejected",
+      "first_seen": "2026-12-27T15:20:39+00:00",
+      "game_name": "",
+      "slug": "gus-atkinson",
+      "confidence": 0.99,
+      "reason": "Cricketer",
+      "traffic": "200+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "hearts vs hibernian": {
+      "status": "rejected",
+      "first_seen": "2026-12-27T15:20:39+00:00",
+      "game_name": "",
+      "slug": "hearts-vs-hibernian",
+      "confidence": 0.99,
+      "reason": "Football match",
+      "traffic": "500+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "daniel craig": {
+      "status": "rejected",
+      "first_seen": "2026-12-27T15:20:39+00:00",
+      "game_name": "",
+      "slug": "daniel-craig",
+      "confidence": 0.99,
+      "reason": "Actor",
+      "traffic": "100+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "electrolux": {
+      "status": "rejected",
+      "first_seen": "2026-12-27T15:20:39+00:00",
+      "game_name": "",
+      "slug": "electrolux",
+      "confidence": 0.98,
+      "reason": "Company/data breach news",
+      "traffic": "1000+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "jackbox tv games": {
+      "status": "rejected",
+      "first_seen": "2026-12-27T15:20:39+00:00",
+      "game_name": "",
+      "slug": "jackbox-tv-games",
+      "confidence": 0.85,
+      "reason": "Generic Jackbox franchise phrase, not one new game",
+      "traffic": "+550%",
+      "sources": [
+        "rising:games"
+      ]
+    },
+    "new fire emblem game": {
+      "status": "rejected",
+      "first_seen": "2026-12-27T15:20:39+00:00",
+      "game_name": "",
+      "slug": "new-fire-emblem-game",
+      "confidence": 0.88,
+      "reason": "Big Nintendo franchise search, not a small new title",
+      "traffic": "+50%",
+      "sources": [
+        "rising:new game"
+      ]
+    },
+    "abaddon roblox": {
+      "status": "live",
+      "first_seen": "2026-12-27T15:20:39+00:00",
+      "game_name": "Abaddon (Roblox)",
+      "slug": "abaddon-roblox",
+      "confidence": 0.72,
+      "reason": "Specific Roblox game search spike",
+      "traffic": "+800%",
+      "sources": [
+        "rising:roblox"
+      ],
+      "news": [],
+      "age_days": 2,
+      "age_measured": true,
+      "competitors": {
+        "pages": 2,
+        "dedicated": 0,
+        "oldest_days": 0
+      },
+      "built_at": "2026-12-27T15:21:10+00:00",
+      "url": "https://abaddon-roblox.many.pw/",
+      "live_at": "2026-12-27T15:22:30+00:00"
+    },
+    "steam purchase history": {
+      "status": "rejected",
+      "first_seen": "2026-12-27T15:20:39+00:00",
+      "game_name": "",
+      "slug": "steam-purchase-history",
+      "confidence": 0.97,
+      "reason": "How-to/account phrase, not a game",
+      "traffic": "+50%",
+      "sources": [
+        "rising:steam"
+      ]
+    },
+    "skribble io": {
+      "status": "live",
+      "first_seen": "2026-12-27T15:20:39+00:00",
+      "game_name": "Skribble.io",
+      "slug": "skribble-io",
+      "confidence": 0.9,
+      "reason": "Specific viral web drawing game",
+      "traffic": "+20300%",
+      "sources": [
+        "rising:io games"
+      ],
+      "news": [],
+      "age_days": 14,
+      "age_measured": true,
+      "competitors": {
+        "pages": 0,
+        "dedicated": 0,
+        "oldest_days": null
+      },
+      "built_at": "2026-12-27T15:22:30+00:00",
+      "url": "https://skribble-io.many.pw/",
+      "live_at": "2026-12-27T15:22:30+00:00"
     }
   },
   "domains": {
