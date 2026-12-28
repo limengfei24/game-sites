@@ -55546,6 +55546,595 @@
       "sources": [
         "rising:unblocked games"
       ]
+    },
+    "blueface": {
+      "status": "rejected",
+      "first_seen": "2026-12-28T06:26:29+00:00",
+      "game_name": "",
+      "slug": "blueface",
+      "confidence": 0.99,
+      "reason": "Rapper/celebrity news",
+      "traffic": "200+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "joe biden": {
+      "status": "rejected",
+      "first_seen": "2026-12-28T06:26:29+00:00",
+      "game_name": "",
+      "slug": "joe-biden",
+      "confidence": 0.99,
+      "reason": "Politician news",
+      "traffic": "200+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "brad pitt streaming movie number one": {
+      "status": "rejected",
+      "first_seen": "2026-12-28T06:26:29+00:00",
+      "game_name": "",
+      "slug": "brad-pitt-streaming-movie-number-one",
+      "confidence": 0.99,
+      "reason": "Movie streaming news",
+      "traffic": "200+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "joe russo doomsday credits scene": {
+      "status": "rejected",
+      "first_seen": "2026-12-28T06:26:29+00:00",
+      "game_name": "",
+      "slug": "joe-russo-doomsday-credits-scene",
+      "confidence": 0.99,
+      "reason": "Movie credits scene",
+      "traffic": "200+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "isaiah likely": {
+      "status": "rejected",
+      "first_seen": "2026-12-28T06:26:29+00:00",
+      "game_name": "",
+      "slug": "isaiah-likely",
+      "confidence": 0.99,
+      "reason": "NFL player",
+      "traffic": "200+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "terry crews": {
+      "status": "rejected",
+      "first_seen": "2026-12-28T06:26:29+00:00",
+      "game_name": "",
+      "slug": "terry-crews",
+      "confidence": 0.99,
+      "reason": "Celebrity",
+      "traffic": "500+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "army vs virginia tech prediction": {
+      "status": "rejected",
+      "first_seen": "2026-12-28T06:26:29+00:00",
+      "game_name": "",
+      "slug": "army-vs-virginia-tech-prediction",
+      "confidence": 0.99,
+      "reason": "Sports matchup",
+      "traffic": "200+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "harry potter series hbo max": {
+      "status": "rejected",
+      "first_seen": "2026-12-28T06:26:29+00:00",
+      "game_name": "",
+      "slug": "harry-potter-series-hbo-max",
+      "confidence": 0.99,
+      "reason": "TV series",
+      "traffic": "1000+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "australia vs new zealand": {
+      "status": "rejected",
+      "first_seen": "2026-12-28T06:26:29+00:00",
+      "game_name": "",
+      "slug": "australia-vs-new-zealand",
+      "confidence": 0.99,
+      "reason": "Cricket match",
+      "traffic": "5000+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "m": {
+      "status": "rejected",
+      "first_seen": "2026-12-28T06:26:29+00:00",
+      "game_name": "",
+      "slug": "m",
+      "confidence": 0.95,
+      "reason": "Ambiguous, box office news",
+      "traffic": "1000+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "tiakola": {
+      "status": "rejected",
+      "first_seen": "2026-12-28T06:26:29+00:00",
+      "game_name": "",
+      "slug": "tiakola",
+      "confidence": 0.99,
+      "reason": "Rapper news",
+      "traffic": "200+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "sheikh hasina": {
+      "status": "rejected",
+      "first_seen": "2026-12-28T06:26:29+00:00",
+      "game_name": "",
+      "slug": "sheikh-hasina",
+      "confidence": 0.99,
+      "reason": "Politician news",
+      "traffic": "200+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "nuggets vs pacers": {
+      "status": "rejected",
+      "first_seen": "2026-12-28T06:26:29+00:00",
+      "game_name": "",
+      "slug": "nuggets-vs-pacers",
+      "confidence": 0.99,
+      "reason": "NBA game",
+      "traffic": "100+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "clippers vs 76ers": {
+      "status": "rejected",
+      "first_seen": "2026-12-28T06:26:29+00:00",
+      "game_name": "",
+      "slug": "clippers-vs-76ers",
+      "confidence": 0.99,
+      "reason": "NBA game",
+      "traffic": "500+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "lakers vs grizzlies": {
+      "status": "rejected",
+      "first_seen": "2026-12-28T06:26:29+00:00",
+      "game_name": "",
+      "slug": "lakers-vs-grizzlies",
+      "confidence": 0.99,
+      "reason": "NBA game",
+      "traffic": "1000+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "famous birthdays": {
+      "status": "rejected",
+      "first_seen": "2026-12-28T06:26:29+00:00",
+      "game_name": "",
+      "slug": "famous-birthdays",
+      "confidence": 0.99,
+      "reason": "Generic celebrity info",
+      "traffic": "100+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "pokemon winds and waves gameplay": {
+      "status": "rejected",
+      "first_seen": "2026-12-28T06:26:29+00:00",
+      "game_name": "",
+      "slug": "pokemon-winds-and-waves-gameplay",
+      "confidence": 0.9,
+      "reason": "Huge AAA franchise, big media dominates",
+      "traffic": "500+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "chèque énergie": {
+      "status": "rejected",
+      "first_seen": "2026-12-28T06:26:29+00:00",
+      "game_name": "",
+      "slug": "cheque-energie",
+      "confidence": 0.99,
+      "reason": "Government benefit",
+      "traffic": "100+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "twilight": {
+      "status": "rejected",
+      "first_seen": "2026-12-28T06:26:29+00:00",
+      "game_name": "",
+      "slug": "twilight",
+      "confidence": 0.99,
+      "reason": "Movie/celebrity news",
+      "traffic": "100+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "sikh temple shooting": {
+      "status": "rejected",
+      "first_seen": "2026-12-28T06:26:29+00:00",
+      "game_name": "",
+      "slug": "sikh-temple-shooting",
+      "confidence": 0.99,
+      "reason": "News event",
+      "traffic": "2000+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "travis kelce taylor swift": {
+      "status": "rejected",
+      "first_seen": "2026-12-28T06:26:29+00:00",
+      "game_name": "",
+      "slug": "travis-kelce-taylor-swift",
+      "confidence": 0.99,
+      "reason": "Celebrity news",
+      "traffic": "1000+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "tsn": {
+      "status": "rejected",
+      "first_seen": "2026-12-28T06:26:29+00:00",
+      "game_name": "",
+      "slug": "tsn",
+      "confidence": 0.99,
+      "reason": "Sports network",
+      "traffic": "500+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "bad sisters": {
+      "status": "rejected",
+      "first_seen": "2026-12-28T06:26:29+00:00",
+      "game_name": "",
+      "slug": "bad-sisters",
+      "confidence": 0.99,
+      "reason": "TV series",
+      "traffic": "200+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "kate beckinsale grief": {
+      "status": "rejected",
+      "first_seen": "2026-12-28T06:26:29+00:00",
+      "game_name": "",
+      "slug": "kate-beckinsale-grief",
+      "confidence": 0.99,
+      "reason": "Celebrity news",
+      "traffic": "2000+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "ameer abdullah": {
+      "status": "rejected",
+      "first_seen": "2026-12-28T06:26:29+00:00",
+      "game_name": "",
+      "slug": "ameer-abdullah",
+      "confidence": 0.99,
+      "reason": "NFL player",
+      "traffic": "200+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "gerard gallant": {
+      "status": "rejected",
+      "first_seen": "2026-12-28T06:26:29+00:00",
+      "game_name": "",
+      "slug": "gerard-gallant",
+      "confidence": 0.99,
+      "reason": "Hockey coach",
+      "traffic": "50000+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "primetime": {
+      "status": "rejected",
+      "first_seen": "2026-12-28T06:26:29+00:00",
+      "game_name": "",
+      "slug": "primetime",
+      "confidence": 0.99,
+      "reason": "Movie streaming news",
+      "traffic": "100+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "cyber attacks": {
+      "status": "rejected",
+      "first_seen": "2026-12-28T06:26:29+00:00",
+      "game_name": "",
+      "slug": "cyber-attacks",
+      "confidence": 0.99,
+      "reason": "Generic news topic",
+      "traffic": "1000+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "golden slipper stakes": {
+      "status": "rejected",
+      "first_seen": "2026-12-28T06:26:29+00:00",
+      "game_name": "",
+      "slug": "golden-slipper-stakes",
+      "confidence": 0.99,
+      "reason": "Horse racing",
+      "traffic": "200+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "beach": {
+      "status": "rejected",
+      "first_seen": "2026-12-28T06:26:29+00:00",
+      "game_name": "",
+      "slug": "beach",
+      "confidence": 0.99,
+      "reason": "Generic news topic",
+      "traffic": "1000+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "brad pitt": {
+      "status": "rejected",
+      "first_seen": "2026-12-28T06:26:29+00:00",
+      "game_name": "",
+      "slug": "brad-pitt",
+      "confidence": 0.99,
+      "reason": "Celebrity/actor",
+      "traffic": "1000+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "reality television": {
+      "status": "rejected",
+      "first_seen": "2026-12-28T06:26:29+00:00",
+      "game_name": "",
+      "slug": "reality-television",
+      "confidence": 0.99,
+      "reason": "Generic TV topic",
+      "traffic": "200+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "glenn phillips": {
+      "status": "rejected",
+      "first_seen": "2026-12-28T06:26:29+00:00",
+      "game_name": "",
+      "slug": "glenn-phillips",
+      "confidence": 0.99,
+      "reason": "Cricket news",
+      "traffic": "1000+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "newcastle man christmas lottery win": {
+      "status": "rejected",
+      "first_seen": "2026-12-28T06:26:29+00:00",
+      "game_name": "",
+      "slug": "newcastle-man-christmas-lottery-win",
+      "confidence": 0.99,
+      "reason": "Lottery news",
+      "traffic": "500+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "golden state warriors vs timberwolves": {
+      "status": "rejected",
+      "first_seen": "2026-12-28T06:26:29+00:00",
+      "game_name": "",
+      "slug": "golden-state-warriors-vs-timberwolves",
+      "confidence": 0.99,
+      "reason": "NBA game",
+      "traffic": "200+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "mariska hargitay": {
+      "status": "rejected",
+      "first_seen": "2026-12-28T06:26:29+00:00",
+      "game_name": "",
+      "slug": "mariska-hargitay",
+      "confidence": 0.99,
+      "reason": "Celebrity",
+      "traffic": "200+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "games coming to game pass january 2027": {
+      "status": "rejected",
+      "first_seen": "2026-12-28T06:26:29+00:00",
+      "game_name": "",
+      "slug": "games-coming-to-game-pass-january-2027",
+      "confidence": 0.95,
+      "reason": "Generic list phrase, not one game",
+      "traffic": "+2200%",
+      "sources": [
+        "rising:game",
+        "rising:games"
+      ]
+    },
+    "japanese role-playing game": {
+      "status": "rejected",
+      "first_seen": "2026-12-28T06:26:29+00:00",
+      "game_name": "",
+      "slug": "japanese-role-playing-game",
+      "confidence": 0.99,
+      "reason": "Generic genre phrase",
+      "traffic": "+300%",
+      "sources": [
+        "rising:game"
+      ]
+    },
+    "the guy game": {
+      "status": "rejected",
+      "first_seen": "2026-12-28T06:26:29+00:00",
+      "game_name": "",
+      "slug": "the-guy-game",
+      "confidence": 0.9,
+      "reason": "Old 2004 game, not new/viral",
+      "traffic": "+80%",
+      "sources": [
+        "rising:game"
+      ]
+    },
+    "battlestate games": {
+      "status": "rejected",
+      "first_seen": "2026-12-28T06:26:29+00:00",
+      "game_name": "",
+      "slug": "battlestate-games",
+      "confidence": 0.95,
+      "reason": "Game developer company, not a game",
+      "traffic": "+160%",
+      "sources": [
+        "rising:games"
+      ]
+    },
+    "new fable game": {
+      "status": "rejected",
+      "first_seen": "2026-12-28T06:26:29+00:00",
+      "game_name": "",
+      "slug": "new-fable-game",
+      "confidence": 0.9,
+      "reason": "AAA franchise (Fable) news/speculation; big media dominates and no small-site angle",
+      "traffic": "+40%",
+      "sources": [
+        "rising:new game"
+      ]
+    },
+    "final fantasy new game": {
+      "status": "rejected",
+      "first_seen": "2026-12-28T06:26:29+00:00",
+      "game_name": "",
+      "slug": "final-fantasy-new-game",
+      "confidence": 0.92,
+      "reason": "Huge AAA franchise, generic query with no specific new title",
+      "traffic": "+40%",
+      "sources": [
+        "rising:new game"
+      ]
+    },
+    "stalker roblox": {
+      "status": "rejected",
+      "first_seen": "2026-12-28T06:26:29+00:00",
+      "game_name": "Stalker (Roblox)",
+      "slug": "stalker-roblox",
+      "confidence": 0.45,
+      "reason": "Likely a Roblox experience named Stalker, but ambiguous with the AAA S.T.A.L.K.E.R. franchise",
+      "traffic": "+110%",
+      "sources": [
+        "rising:roblox"
+      ]
+    },
+    "roblox on nintendo switch": {
+      "status": "rejected",
+      "first_seen": "2026-12-28T06:26:29+00:00",
+      "game_name": "",
+      "slug": "roblox-on-nintendo-switch",
+      "confidence": 0.9,
+      "reason": "Platform availability search about Roblox, not a specific new game",
+      "traffic": "+50%",
+      "sources": [
+        "rising:roblox"
+      ]
+    },
+    "upcoming steam dungeon crawler rpg": {
+      "status": "rejected",
+      "first_seen": "2026-12-28T06:26:29+00:00",
+      "game_name": "",
+      "slug": "upcoming-steam-dungeon-crawler-rpg",
+      "confidence": 0.92,
+      "reason": "Generic descriptor phrase, no specific title",
+      "traffic": "+19650%",
+      "sources": [
+        "rising:steam"
+      ]
+    },
+    "top steam deck metroidvania games": {
+      "status": "rejected",
+      "first_seen": "2026-12-28T06:26:29+00:00",
+      "game_name": "",
+      "slug": "top-steam-deck-metroidvania-games",
+      "confidence": 0.93,
+      "reason": "Generic listicle query about a genre, not a game",
+      "traffic": "+3200%",
+      "sources": [
+        "rising:steam"
+      ]
+    },
+    "new free games steam": {
+      "status": "rejected",
+      "first_seen": "2026-12-28T06:26:29+00:00",
+      "game_name": "",
+      "slug": "new-free-games-steam",
+      "confidence": 0.95,
+      "reason": "Generic phrase, no specific title",
+      "traffic": "+160%",
+      "sources": [
+        "rising:steam"
+      ]
+    },
+    "best steam games on sale right now": {
+      "status": "rejected",
+      "first_seen": "2026-12-28T06:26:29+00:00",
+      "game_name": "",
+      "slug": "best-steam-games-on-sale-right-now",
+      "confidence": 0.95,
+      "reason": "Generic deals/listicle query, not a game",
+      "traffic": "+120%",
+      "sources": [
+        "rising:steam"
+      ]
+    },
+    "abcya": {
+      "status": "rejected",
+      "first_seen": "2026-12-28T06:26:29+00:00",
+      "game_name": "",
+      "slug": "abcya",
+      "confidence": 0.85,
+      "reason": "Evergreen educational games website, not a newly released/viral specific game",
+      "traffic": "+50%",
+      "sources": [
+        "rising:unblocked games"
+      ]
     }
   },
   "domains": {
