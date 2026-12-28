@@ -56135,6 +56135,486 @@
       "sources": [
         "rising:unblocked games"
       ]
+    },
+    "cholangiocarcinoma": {
+      "status": "rejected",
+      "first_seen": "2026-12-28T19:00:23+00:00",
+      "game_name": "",
+      "slug": "cholangiocarcinoma",
+      "confidence": 0.97,
+      "reason": "Cancer research term, medical news",
+      "traffic": "200+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "michael hawkins jr": {
+      "status": "rejected",
+      "first_seen": "2026-12-28T19:00:23+00:00",
+      "game_name": "",
+      "slug": "michael-hawkins-jr",
+      "confidence": 0.96,
+      "reason": "College football quarterback",
+      "traffic": "500+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "st. brown availability lions giants": {
+      "status": "rejected",
+      "first_seen": "2026-12-28T19:00:23+00:00",
+      "game_name": "",
+      "slug": "st-brown-availability-lions-giants",
+      "confidence": 0.97,
+      "reason": "NFL injury/availability news",
+      "traffic": "2000+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "golden knights vs wild": {
+      "status": "rejected",
+      "first_seen": "2026-12-28T19:00:23+00:00",
+      "game_name": "",
+      "slug": "golden-knights-vs-wild",
+      "confidence": 0.97,
+      "reason": "NHL match",
+      "traffic": "5000+",
+      "sources": [
+        "daily:US",
+        "daily:CA"
+      ]
+    },
+    "al ahly vs al ittihad": {
+      "status": "rejected",
+      "first_seen": "2026-12-28T19:00:23+00:00",
+      "game_name": "",
+      "slug": "al-ahly-vs-al-ittihad",
+      "confidence": 0.96,
+      "reason": "Football match fixture",
+      "traffic": "200+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "robinhood": {
+      "status": "rejected",
+      "first_seen": "2026-12-28T19:00:23+00:00",
+      "game_name": "",
+      "slug": "robinhood",
+      "confidence": 0.97,
+      "reason": "Stock trading company",
+      "traffic": "1000+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "jauan jennings": {
+      "status": "rejected",
+      "first_seen": "2026-12-28T19:00:23+00:00",
+      "game_name": "",
+      "slug": "jauan-jennings",
+      "confidence": 0.96,
+      "reason": "NFL wide receiver",
+      "traffic": "1000+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "shedeur sanders stays in bounds": {
+      "status": "rejected",
+      "first_seen": "2026-12-28T19:00:23+00:00",
+      "game_name": "",
+      "slug": "shedeur-sanders-stays-in-bounds",
+      "confidence": 0.96,
+      "reason": "NFL player moment",
+      "traffic": "500+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "the irishman": {
+      "status": "rejected",
+      "first_seen": "2026-12-28T19:00:23+00:00",
+      "game_name": "",
+      "slug": "the-irishman",
+      "confidence": 0.96,
+      "reason": "Film release news",
+      "traffic": "500+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "marítimo vs braga": {
+      "status": "rejected",
+      "first_seen": "2026-12-28T19:00:23+00:00",
+      "game_name": "",
+      "slug": "maritimo-vs-braga",
+      "confidence": 0.96,
+      "reason": "Football match",
+      "traffic": "500+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "rupert grint": {
+      "status": "rejected",
+      "first_seen": "2026-12-28T19:00:23+00:00",
+      "game_name": "",
+      "slug": "rupert-grint",
+      "confidence": 0.97,
+      "reason": "Actor",
+      "traffic": "200+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "alcaraz": {
+      "status": "rejected",
+      "first_seen": "2026-12-28T19:00:23+00:00",
+      "game_name": "",
+      "slug": "alcaraz",
+      "confidence": 0.96,
+      "reason": "Tennis player",
+      "traffic": "200+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "eastenders new year trailer": {
+      "status": "rejected",
+      "first_seen": "2026-12-28T19:00:23+00:00",
+      "game_name": "",
+      "slug": "eastenders-new-year-trailer",
+      "confidence": 0.97,
+      "reason": "TV show trailer",
+      "traffic": "100+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "aljaz": {
+      "status": "rejected",
+      "first_seen": "2026-12-28T19:00:23+00:00",
+      "game_name": "",
+      "slug": "aljaz",
+      "confidence": 0.94,
+      "reason": "Strictly Come Dancing personality",
+      "traffic": "500+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "cristiano ronaldo": {
+      "status": "rejected",
+      "first_seen": "2026-12-28T19:00:23+00:00",
+      "game_name": "",
+      "slug": "cristiano-ronaldo",
+      "confidence": 0.98,
+      "reason": "Footballer",
+      "traffic": "1000+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "maggie smith": {
+      "status": "rejected",
+      "first_seen": "2026-12-28T19:00:23+00:00",
+      "game_name": "",
+      "slug": "maggie-smith",
+      "confidence": 0.97,
+      "reason": "Actress",
+      "traffic": "500+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "uk business closes after decades": {
+      "status": "rejected",
+      "first_seen": "2026-12-28T19:00:23+00:00",
+      "game_name": "",
+      "slug": "uk-business-closes-after-decades",
+      "confidence": 0.96,
+      "reason": "Local business closure news",
+      "traffic": "200+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "gta": {
+      "status": "rejected",
+      "first_seen": "2026-12-28T19:00:23+00:00",
+      "game_name": "",
+      "slug": "gta",
+      "confidence": 0.95,
+      "reason": "Huge AAA franchise, media-dominated",
+      "traffic": "1000+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "noovo info": {
+      "status": "rejected",
+      "first_seen": "2026-12-28T19:00:23+00:00",
+      "game_name": "",
+      "slug": "noovo-info",
+      "confidence": 0.97,
+      "reason": "News outlet / world news",
+      "traffic": "10000+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "i miss you vintage": {
+      "status": "rejected",
+      "first_seen": "2026-12-28T19:00:23+00:00",
+      "game_name": "",
+      "slug": "i-miss-you-vintage",
+      "confidence": 0.96,
+      "reason": "Toronto vintage store robbery",
+      "traffic": "1000+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "gta patch": {
+      "status": "rejected",
+      "first_seen": "2026-12-28T19:00:23+00:00",
+      "game_name": "",
+      "slug": "gta-patch",
+      "confidence": 0.95,
+      "reason": "GTA 6 patch news, AAA franchise",
+      "traffic": "1000+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "ron perlman": {
+      "status": "rejected",
+      "first_seen": "2026-12-28T19:00:23+00:00",
+      "game_name": "",
+      "slug": "ron-perlman",
+      "confidence": 0.94,
+      "reason": "Actor",
+      "traffic": "100+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "delta mid air collision": {
+      "status": "rejected",
+      "first_seen": "2026-12-28T19:00:23+00:00",
+      "game_name": "",
+      "slug": "delta-mid-air-collision",
+      "confidence": 0.98,
+      "reason": "Aviation incident news",
+      "traffic": "10000+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "impôt": {
+      "status": "rejected",
+      "first_seen": "2026-12-28T19:00:23+00:00",
+      "game_name": "",
+      "slug": "impot",
+      "confidence": 0.97,
+      "reason": "Tax news, generic term",
+      "traffic": "1000+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "iihf schedule": {
+      "status": "rejected",
+      "first_seen": "2026-12-28T19:00:23+00:00",
+      "game_name": "",
+      "slug": "iihf-schedule",
+      "confidence": 0.96,
+      "reason": "Hockey schedule",
+      "traffic": "500+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "canada vs latvia": {
+      "status": "rejected",
+      "first_seen": "2026-12-28T19:00:23+00:00",
+      "game_name": "",
+      "slug": "canada-vs-latvia",
+      "confidence": 0.96,
+      "reason": "World Juniors hockey match",
+      "traffic": "100+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "2027 horoscopes": {
+      "status": "rejected",
+      "first_seen": "2026-12-28T19:00:23+00:00",
+      "game_name": "",
+      "slug": "2027-horoscopes",
+      "confidence": 0.97,
+      "reason": "Astrology content",
+      "traffic": "500+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "roma": {
+      "status": "rejected",
+      "first_seen": "2026-12-28T19:00:23+00:00",
+      "game_name": "",
+      "slug": "roma",
+      "confidence": 0.93,
+      "reason": "Football club transfer news",
+      "traffic": "200+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "the times of india": {
+      "status": "rejected",
+      "first_seen": "2026-12-28T19:00:23+00:00",
+      "game_name": "",
+      "slug": "the-times-of-india",
+      "confidence": 0.97,
+      "reason": "News publication",
+      "traffic": "500+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "brisbane heat vs adelaide strikers standings": {
+      "status": "rejected",
+      "first_seen": "2026-12-28T19:00:23+00:00",
+      "game_name": "",
+      "slug": "brisbane-heat-vs-adelaide-strikers-standings",
+      "confidence": 0.97,
+      "reason": "Cricket match standings",
+      "traffic": "20000+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "afl player death": {
+      "status": "rejected",
+      "first_seen": "2026-12-28T19:00:23+00:00",
+      "game_name": "",
+      "slug": "afl-player-death",
+      "confidence": 0.96,
+      "reason": "AFL news tragedy",
+      "traffic": "1000+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "afl player missing": {
+      "status": "rejected",
+      "first_seen": "2026-12-28T19:00:23+00:00",
+      "game_name": "",
+      "slug": "afl-player-missing",
+      "confidence": 0.95,
+      "reason": "AFL boating incident news",
+      "traffic": "20000+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "game leaving nintendo switch": {
+      "status": "rejected",
+      "first_seen": "2026-12-28T19:00:23+00:00",
+      "game_name": "",
+      "slug": "game-leaving-nintendo-switch",
+      "confidence": 0.85,
+      "reason": "Generic phrase, no specific game identified",
+      "traffic": "+3000%",
+      "sources": [
+        "rising:game"
+      ]
+    },
+    "full throttle game": {
+      "status": "rejected",
+      "first_seen": "2026-12-28T19:00:23+00:00",
+      "game_name": "",
+      "slug": "full-throttle-game",
+      "confidence": 0.6,
+      "reason": "Ambiguous/generic, no clear new game release",
+      "traffic": "+180%",
+      "sources": [
+        "rising:game"
+      ]
+    },
+    "health reducer in a fighting game nyt": {
+      "status": "rejected",
+      "first_seen": "2026-12-28T19:00:23+00:00",
+      "game_name": "",
+      "slug": "health-reducer-in-a-fighting-game-nyt",
+      "confidence": 0.9,
+      "reason": "Crossword clue, not a game",
+      "traffic": "+8700%",
+      "sources": [
+        "rising:new game"
+      ]
+    },
+    "new final fantasy game": {
+      "status": "rejected",
+      "first_seen": "2026-12-28T19:00:23+00:00",
+      "game_name": "",
+      "slug": "new-final-fantasy-game",
+      "confidence": 0.93,
+      "reason": "Big AAA franchise, generic phrase",
+      "traffic": "+40%",
+      "sources": [
+        "rising:new game"
+      ]
+    },
+    "hi": {
+      "status": "rejected",
+      "first_seen": "2026-12-28T19:00:23+00:00",
+      "game_name": "",
+      "slug": "hi",
+      "confidence": 0.97,
+      "reason": "Generic one-word term",
+      "traffic": "+60%",
+      "sources": [
+        "rising:unblocked games"
+      ]
+    },
+    "kord vr itch io": {
+      "status": "live",
+      "first_seen": "2026-12-28T19:00:23+00:00",
+      "game_name": "Kord VR",
+      "slug": "kord-vr",
+      "confidence": 0.62,
+      "reason": "Specific itch.io VR game spiking hard",
+      "traffic": "+54300%",
+      "sources": [
+        "rising:io games"
+      ],
+      "news": [],
+      "age_days": 11,
+      "age_measured": true,
+      "competitors": {
+        "pages": 0,
+        "dedicated": 0,
+        "oldest_days": null
+      },
+      "built_at": "2026-12-28T19:03:12+00:00",
+      "url": "https://kord-vr.many.pw/",
+      "live_at": "2026-12-28T19:03:12+00:00"
+    },
+    "untrodden": {
+      "status": "rejected",
+      "first_seen": "2026-12-28T19:00:23+00:00",
+      "game_name": "Untrodden",
+      "slug": "untrodden",
+      "confidence": 0.4,
+      "reason": "Sharp spike, likely new indie game; low certainty",
+      "traffic": "+13050%",
+      "sources": [
+        "rising:io games"
+      ]
     }
   },
   "domains": {
