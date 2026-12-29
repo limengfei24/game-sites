@@ -56616,6 +56616,545 @@
       "sources": [
         "rising:io games"
       ]
+    },
+    "lions halftime show today": {
+      "status": "rejected",
+      "first_seen": "2026-12-29T02:58:01+00:00",
+      "game_name": "",
+      "slug": "lions-halftime-show-today",
+      "confidence": 0.99,
+      "reason": "NFL halftime show performer news, not a game.",
+      "traffic": "500+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "timberwolves vs nuggets": {
+      "status": "rejected",
+      "first_seen": "2026-12-29T02:58:01+00:00",
+      "game_name": "",
+      "slug": "timberwolves-vs-nuggets",
+      "confidence": 0.99,
+      "reason": "NBA matchup, not a video game.",
+      "traffic": "5000+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "nfc east": {
+      "status": "rejected",
+      "first_seen": "2026-12-29T02:58:01+00:00",
+      "game_name": "",
+      "slug": "nfc-east",
+      "confidence": 0.99,
+      "reason": "NFL division/standings topic, not a game.",
+      "traffic": "5000+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "is cam skattebo playing today": {
+      "status": "rejected",
+      "first_seen": "2026-12-29T02:58:01+00:00",
+      "game_name": "",
+      "slug": "is-cam-skattebo-playing-today",
+      "confidence": 0.99,
+      "reason": "NFL player availability, not a game.",
+      "traffic": "200+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "mvp race nfl": {
+      "status": "rejected",
+      "first_seen": "2026-12-29T02:58:01+00:00",
+      "game_name": "",
+      "slug": "mvp-race-nfl",
+      "confidence": 0.99,
+      "reason": "NFL awards discussion, not a game.",
+      "traffic": "200+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "oregon ducks football": {
+      "status": "rejected",
+      "first_seen": "2026-12-29T02:58:01+00:00",
+      "game_name": "",
+      "slug": "oregon-ducks-football",
+      "confidence": 0.99,
+      "reason": "College football team, not a video game.",
+      "traffic": "500+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "u of a basketball": {
+      "status": "rejected",
+      "first_seen": "2026-12-29T02:58:01+00:00",
+      "game_name": "",
+      "slug": "u-of-a-basketball",
+      "confidence": 0.99,
+      "reason": "College basketball team/topic, not a game.",
+      "traffic": "200+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "ben johnson lineup change impact": {
+      "status": "rejected",
+      "first_seen": "2026-12-29T02:58:01+00:00",
+      "game_name": "",
+      "slug": "ben-johnson-lineup-change-impact",
+      "confidence": 0.99,
+      "reason": "NFL coaching/personnel news, not a game.",
+      "traffic": "500+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "the rookie north": {
+      "status": "rejected",
+      "first_seen": "2026-12-29T02:58:01+00:00",
+      "game_name": "",
+      "slug": "the-rookie-north",
+      "confidence": 0.99,
+      "reason": "TV spinoff/crossover, not a game.",
+      "traffic": "500+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "suns vs warriors": {
+      "status": "rejected",
+      "first_seen": "2026-12-29T02:58:01+00:00",
+      "game_name": "",
+      "slug": "suns-vs-warriors",
+      "confidence": 0.99,
+      "reason": "NBA matchup, not a video game.",
+      "traffic": "200+",
+      "sources": [
+        "daily:GB",
+        "daily:AU"
+      ]
+    },
+    "dwp payments": {
+      "status": "rejected",
+      "first_seen": "2026-12-29T02:58:01+00:00",
+      "game_name": "",
+      "slug": "dwp-payments",
+      "confidence": 0.99,
+      "reason": "UK benefits/payments news, not a game.",
+      "traffic": "2000+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "lions vs giants": {
+      "status": "rejected",
+      "first_seen": "2026-12-29T02:58:01+00:00",
+      "game_name": "",
+      "slug": "lions-vs-giants",
+      "confidence": 0.99,
+      "reason": "NFL matchup, not a video game.",
+      "traffic": "1000+",
+      "sources": [
+        "daily:GB",
+        "daily:AU"
+      ]
+    },
+    "celtics vs cavaliers": {
+      "status": "rejected",
+      "first_seen": "2026-12-29T02:58:01+00:00",
+      "game_name": "",
+      "slug": "celtics-vs-cavaliers",
+      "confidence": 0.99,
+      "reason": "NBA matchup, not a video game.",
+      "traffic": "200+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "raptors vs pelicans": {
+      "status": "rejected",
+      "first_seen": "2026-12-29T02:58:01+00:00",
+      "game_name": "",
+      "slug": "raptors-vs-pelicans",
+      "confidence": 0.99,
+      "reason": "NBA matchup, not a video game.",
+      "traffic": "200+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "snooker results": {
+      "status": "rejected",
+      "first_seen": "2026-12-29T02:58:01+00:00",
+      "game_name": "",
+      "slug": "snooker-results",
+      "confidence": 0.99,
+      "reason": "Snooker sports results, not a video game.",
+      "traffic": "100+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "stephen bunting": {
+      "status": "rejected",
+      "first_seen": "2026-12-29T02:58:01+00:00",
+      "game_name": "",
+      "slug": "stephen-bunting",
+      "confidence": 0.99,
+      "reason": "Darts player, not a game.",
+      "traffic": "200+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "forces armées canadiennes": {
+      "status": "rejected",
+      "first_seen": "2026-12-29T02:58:01+00:00",
+      "game_name": "",
+      "slug": "forces-armees-canadiennes",
+      "confidence": 0.99,
+      "reason": "Canadian military/news topic, not a game.",
+      "traffic": "5000+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "dolly parton": {
+      "status": "rejected",
+      "first_seen": "2026-12-29T02:58:01+00:00",
+      "game_name": "",
+      "slug": "dolly-parton",
+      "confidence": 0.99,
+      "reason": "Celebrity/entertainment news, not a game.",
+      "traffic": "200+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "michael porter jr.": {
+      "status": "rejected",
+      "first_seen": "2026-12-29T02:58:01+00:00",
+      "game_name": "",
+      "slug": "michael-porter-jr",
+      "confidence": 0.99,
+      "reason": "NBA player news, not a game.",
+      "traffic": "100+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "the are murders": {
+      "status": "rejected",
+      "first_seen": "2026-12-29T02:58:01+00:00",
+      "game_name": "",
+      "slug": "the-are-murders",
+      "confidence": 0.99,
+      "reason": "Netflix series, not a game.",
+      "traffic": "100+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "marie philip poulin": {
+      "status": "rejected",
+      "first_seen": "2026-12-29T02:58:01+00:00",
+      "game_name": "",
+      "slug": "marie-philip-poulin",
+      "confidence": 0.99,
+      "reason": "Athlete news, not a game.",
+      "traffic": "100+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "jared goff": {
+      "status": "rejected",
+      "first_seen": "2026-12-29T02:58:01+00:00",
+      "game_name": "",
+      "slug": "jared-goff",
+      "confidence": 0.99,
+      "reason": "NFL player, not a game.",
+      "traffic": "200+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "alex wennberg": {
+      "status": "rejected",
+      "first_seen": "2026-12-29T02:58:01+00:00",
+      "game_name": "",
+      "slug": "alex-wennberg",
+      "confidence": 0.99,
+      "reason": "NHL player/news, not a game.",
+      "traffic": "200+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "cam skattebo": {
+      "status": "rejected",
+      "first_seen": "2026-12-29T02:58:01+00:00",
+      "game_name": "",
+      "slug": "cam-skattebo",
+      "confidence": 0.99,
+      "reason": "NFL player, not a game.",
+      "traffic": "100+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "météo pour demain": {
+      "status": "rejected",
+      "first_seen": "2026-12-29T02:58:01+00:00",
+      "game_name": "",
+      "slug": "meteo-pour-demain",
+      "confidence": 0.99,
+      "reason": "Weather forecast, not a game.",
+      "traffic": "10000+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "nuggets vs timberwolves": {
+      "status": "rejected",
+      "first_seen": "2026-12-29T02:58:01+00:00",
+      "game_name": "",
+      "slug": "nuggets-vs-timberwolves",
+      "confidence": 0.99,
+      "reason": "NBA matchup, not a video game.",
+      "traffic": "200+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "crime boss": {
+      "status": "rejected",
+      "first_seen": "2026-12-29T02:58:01+00:00",
+      "game_name": "",
+      "slug": "crime-boss",
+      "confidence": 0.93,
+      "reason": "Crime news topic; no specific new game spike.",
+      "traffic": "200+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "jim maxwell": {
+      "status": "rejected",
+      "first_seen": "2026-12-29T02:58:01+00:00",
+      "game_name": "",
+      "slug": "jim-maxwell",
+      "confidence": 0.99,
+      "reason": "Cricket commentator, not a game.",
+      "traffic": "1000+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "ram-raiding": {
+      "status": "rejected",
+      "first_seen": "2026-12-29T02:58:01+00:00",
+      "game_name": "",
+      "slug": "ram-raiding",
+      "confidence": 0.99,
+      "reason": "Crime news, not a game.",
+      "traffic": "1000+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "travel": {
+      "status": "rejected",
+      "first_seen": "2026-12-29T02:58:01+00:00",
+      "game_name": "",
+      "slug": "travel",
+      "confidence": 0.99,
+      "reason": "Generic travel topic, not a game.",
+      "traffic": "500+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "jack clayton": {
+      "status": "rejected",
+      "first_seen": "2026-12-29T02:58:01+00:00",
+      "game_name": "",
+      "slug": "jack-clayton",
+      "confidence": 0.99,
+      "reason": "Cricket player, not a game.",
+      "traffic": "1000+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "bushfires victoria": {
+      "status": "rejected",
+      "first_seen": "2026-12-29T02:58:01+00:00",
+      "game_name": "",
+      "slug": "bushfires-victoria",
+      "confidence": 0.99,
+      "reason": "Wildfire news, not a game.",
+      "traffic": "200+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "t-day game": {
+      "status": "rejected",
+      "first_seen": "2026-12-29T02:58:01+00:00",
+      "game_name": "",
+      "slug": "t-day-game",
+      "confidence": 0.82,
+      "reason": "Ambiguous; likely spring football event, not a specific video game.",
+      "traffic": "+1800%",
+      "sources": [
+        "rising:game"
+      ]
+    },
+    "new vr games coming 2027": {
+      "status": "rejected",
+      "first_seen": "2026-12-29T02:58:01+00:00",
+      "game_name": "",
+      "slug": "new-vr-games-coming-2027",
+      "confidence": 0.9,
+      "reason": "Generic phrase, not one specific game.",
+      "traffic": "+2200%",
+      "sources": [
+        "rising:games"
+      ]
+    },
+    "health reducer in a fighting game": {
+      "status": "rejected",
+      "first_seen": "2026-12-29T02:58:01+00:00",
+      "game_name": "",
+      "slug": "health-reducer-in-a-fighting-game",
+      "confidence": 0.88,
+      "reason": "Generic game-mechanic phrase, not a specific game.",
+      "traffic": "+18750%",
+      "sources": [
+        "rising:new game"
+      ]
+    },
+    "new coat material nyt": {
+      "status": "rejected",
+      "first_seen": "2026-12-29T02:58:01+00:00",
+      "game_name": "",
+      "slug": "new-coat-material-nyt",
+      "confidence": 0.9,
+      "reason": "Crossword/word clue, not a game.",
+      "traffic": "+13400%",
+      "sources": [
+        "rising:new game"
+      ]
+    },
+    "oenophile": {
+      "status": "rejected",
+      "first_seen": "2026-12-29T02:58:01+00:00",
+      "game_name": "",
+      "slug": "oenophile",
+      "confidence": 0.99,
+      "reason": "Vocabulary word, not a game.",
+      "traffic": "+4700%",
+      "sources": [
+        "rising:new game"
+      ]
+    },
+    "new york theater award": {
+      "status": "rejected",
+      "first_seen": "2026-12-29T02:58:01+00:00",
+      "game_name": "",
+      "slug": "new-york-theater-award",
+      "confidence": 0.97,
+      "reason": "Theater awards topic, not a game.",
+      "traffic": "+3150%",
+      "sources": [
+        "rising:new game"
+      ]
+    },
+    "tame a catboy roblox codes": {
+      "status": "live",
+      "first_seen": "2026-12-29T02:58:01+00:00",
+      "game_name": "Tame a Catboy",
+      "slug": "tame-a-catboy",
+      "confidence": 0.78,
+      "reason": "Codes for a specific Roblox game.",
+      "traffic": "+2900%",
+      "sources": [
+        "rising:roblox"
+      ],
+      "news": [],
+      "age_days": 9,
+      "age_measured": true,
+      "competitors": null,
+      "built_at": "2026-12-29T02:59:37+00:00",
+      "url": "https://tame-a-catboy.many.pw/",
+      "live_at": "2026-12-29T03:02:02+00:00"
+    },
+    "codes for calamity roblox": {
+      "status": "live",
+      "first_seen": "2026-12-29T02:58:01+00:00",
+      "game_name": "Calamity",
+      "slug": "calamity",
+      "confidence": 0.66,
+      "reason": "Codes for a specific Roblox game.",
+      "traffic": "+100%",
+      "sources": [
+        "rising:roblox"
+      ],
+      "news": [],
+      "age_days": 10,
+      "age_measured": true,
+      "competitors": null,
+      "built_at": "2026-12-29T03:01:04+00:00",
+      "url": "https://calamity.many.pw/",
+      "live_at": "2026-12-29T03:02:02+00:00"
+    },
+    "roblox calamity codes": {
+      "status": "live",
+      "first_seen": "2026-12-29T02:58:01+00:00",
+      "game_name": "Calamity (Roblox)",
+      "slug": "roblox-calamity",
+      "confidence": 0.62,
+      "reason": "Codes searches for the specific Roblox game Calamity; niche Roblox title, not a mega-franchise.",
+      "traffic": "+80%",
+      "sources": [
+        "rising:roblox"
+      ],
+      "news": [],
+      "age_days": 10,
+      "age_measured": true,
+      "competitors": null,
+      "built_at": "2026-12-29T03:02:02+00:00",
+      "url": "https://roblox-calamity.many.pw/",
+      "live_at": "2026-12-29T03:02:02+00:00"
+    },
+    "new free-to-play games steam": {
+      "status": "rejected",
+      "first_seen": "2026-12-29T02:58:01+00:00",
+      "game_name": "",
+      "slug": "new-free-to-play-games-steam",
+      "confidence": 0.95,
+      "reason": "Generic discovery phrase about free-to-play Steam games, not one specific title.",
+      "traffic": "+10100%",
+      "sources": [
+        "rising:steam"
+      ]
+    },
+    "free steam survival game deadline": {
+      "status": "rejected",
+      "first_seen": "2026-12-29T02:58:01+00:00",
+      "game_name": "",
+      "slug": "free-steam-survival-game-deadline",
+      "confidence": 0.7,
+      "reason": "Generic 'free survival game on Steam' query with ambiguous 'deadline'; no clear single identifiable game.",
+      "traffic": "+9150%",
+      "sources": [
+        "rising:steam"
+      ]
     }
   },
   "domains": {
