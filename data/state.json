@@ -57560,6 +57560,501 @@
       "url": "https://doomsday-defense.many.pw/",
       "live_at": "2026-12-29T12:40:29+00:00",
       "indexnow_at": "2026-12-29T12:40:52+00:00"
+    },
+    "ice": {
+      "status": "rejected",
+      "first_seen": "2026-12-29T22:13:52+00:00",
+      "game_name": "",
+      "slug": "ice",
+      "confidence": 0.95,
+      "reason": "News about ICE immigration arrests, not a game",
+      "traffic": "1000+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "arizona air national guard": {
+      "status": "rejected",
+      "first_seen": "2026-12-29T22:13:52+00:00",
+      "game_name": "",
+      "slug": "arizona-air-national-guard",
+      "confidence": 0.97,
+      "reason": "Military aircraft collision news",
+      "traffic": "200+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "russell crowe new action movie": {
+      "status": "rejected",
+      "first_seen": "2026-12-29T22:13:52+00:00",
+      "game_name": "",
+      "slug": "russell-crowe-new-action-movie",
+      "confidence": 0.96,
+      "reason": "Movie news, not a game",
+      "traffic": "200+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "ray dalio": {
+      "status": "rejected",
+      "first_seen": "2026-12-29T22:13:52+00:00",
+      "game_name": "",
+      "slug": "ray-dalio",
+      "confidence": 0.97,
+      "reason": "Billionaire investor / AI commentary",
+      "traffic": "200+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "shane beamer": {
+      "status": "rejected",
+      "first_seen": "2026-12-29T22:13:52+00:00",
+      "game_name": "",
+      "slug": "shane-beamer",
+      "confidence": 0.97,
+      "reason": "College football coach",
+      "traffic": "500+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "anton stach": {
+      "status": "rejected",
+      "first_seen": "2026-12-29T22:13:52+00:00",
+      "game_name": "",
+      "slug": "anton-stach",
+      "confidence": 0.97,
+      "reason": "Football player",
+      "traffic": "200+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "frontier airlines": {
+      "status": "rejected",
+      "first_seen": "2026-12-29T22:13:52+00:00",
+      "game_name": "",
+      "slug": "frontier-airlines",
+      "confidence": 0.96,
+      "reason": "Airline bomb threat news",
+      "traffic": "5000+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "new taylor sheridan thriller streaming": {
+      "status": "rejected",
+      "first_seen": "2026-12-29T22:13:52+00:00",
+      "game_name": "",
+      "slug": "new-taylor-sheridan-thriller-streaming",
+      "confidence": 0.96,
+      "reason": "TV series streaming, not a game",
+      "traffic": "500+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "google gemini ai": {
+      "status": "rejected",
+      "first_seen": "2026-12-29T22:13:52+00:00",
+      "game_name": "",
+      "slug": "google-gemini-ai",
+      "confidence": 0.97,
+      "reason": "Tech/AI security news",
+      "traffic": "500+",
+      "sources": [
+        "daily:US",
+        "daily:AU"
+      ]
+    },
+    "lakers rumors": {
+      "status": "rejected",
+      "first_seen": "2026-12-29T22:13:52+00:00",
+      "game_name": "",
+      "slug": "lakers-rumors",
+      "confidence": 0.97,
+      "reason": "NBA rumors",
+      "traffic": "200+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "luke littler girlfriend": {
+      "status": "rejected",
+      "first_seen": "2026-12-29T22:13:52+00:00",
+      "game_name": "",
+      "slug": "luke-littler-girlfriend",
+      "confidence": 0.97,
+      "reason": "Darts player's personal life",
+      "traffic": "500+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "luke littler net worth": {
+      "status": "rejected",
+      "first_seen": "2026-12-29T22:13:52+00:00",
+      "game_name": "",
+      "slug": "luke-littler-net-worth",
+      "confidence": 0.97,
+      "reason": "Darts player profile",
+      "traffic": "500+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "dewsbury hall": {
+      "status": "rejected",
+      "first_seen": "2026-12-29T22:13:52+00:00",
+      "game_name": "",
+      "slug": "dewsbury-hall",
+      "confidence": 0.97,
+      "reason": "Footballer transfer news",
+      "traffic": "200+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "football fixtures": {
+      "status": "rejected",
+      "first_seen": "2026-12-29T22:13:52+00:00",
+      "game_name": "",
+      "slug": "football-fixtures",
+      "confidence": 0.97,
+      "reason": "Sports schedule, generic",
+      "traffic": "500+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "cor dekker": {
+      "status": "rejected",
+      "first_seen": "2026-12-29T22:13:52+00:00",
+      "game_name": "",
+      "slug": "cor-dekker",
+      "confidence": 0.96,
+      "reason": "Darts player",
+      "traffic": "2000+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "un security council cuba strike": {
+      "status": "rejected",
+      "first_seen": "2026-12-29T22:13:52+00:00",
+      "game_name": "",
+      "slug": "un-security-council-cuba-strike",
+      "confidence": 0.97,
+      "reason": "Geopolitical news",
+      "traffic": "2000+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "championship standings": {
+      "status": "rejected",
+      "first_seen": "2026-12-29T22:13:52+00:00",
+      "game_name": "",
+      "slug": "championship-standings",
+      "confidence": 0.97,
+      "reason": "Football league standings",
+      "traffic": "200+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "usa vs finland": {
+      "status": "rejected",
+      "first_seen": "2026-12-29T22:13:52+00:00",
+      "game_name": "",
+      "slug": "usa-vs-finland",
+      "confidence": 0.96,
+      "reason": "World Juniors hockey match",
+      "traffic": "1000+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "local news": {
+      "status": "rejected",
+      "first_seen": "2026-12-29T22:13:52+00:00",
+      "game_name": "",
+      "slug": "local-news",
+      "confidence": 0.97,
+      "reason": "Generic news phrase",
+      "traffic": "100+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "spengler cup": {
+      "status": "rejected",
+      "first_seen": "2026-12-29T22:13:52+00:00",
+      "game_name": "",
+      "slug": "spengler-cup",
+      "confidence": 0.95,
+      "reason": "Ice hockey tournament",
+      "traffic": "100+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "benfica – sporting": {
+      "status": "rejected",
+      "first_seen": "2026-12-29T22:13:52+00:00",
+      "game_name": "",
+      "slug": "benfica-sporting",
+      "confidence": 0.97,
+      "reason": "Football match",
+      "traffic": "100+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "championship": {
+      "status": "rejected",
+      "first_seen": "2026-12-29T22:13:52+00:00",
+      "game_name": "",
+      "slug": "championship",
+      "confidence": 0.93,
+      "reason": "Fantasy football / NFL championship chatter",
+      "traffic": "100+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "toronto maple leafs coach": {
+      "status": "rejected",
+      "first_seen": "2026-12-29T22:13:52+00:00",
+      "game_name": "",
+      "slug": "toronto-maple-leafs-coach",
+      "confidence": 0.97,
+      "reason": "NHL coaching news",
+      "traffic": "2000+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "royal ottawa hospital": {
+      "status": "rejected",
+      "first_seen": "2026-12-29T22:13:52+00:00",
+      "game_name": "",
+      "slug": "royal-ottawa-hospital",
+      "confidence": 0.97,
+      "reason": "Crime news",
+      "traffic": "100+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "mike waltz": {
+      "status": "rejected",
+      "first_seen": "2026-12-29T22:13:52+00:00",
+      "game_name": "",
+      "slug": "mike-waltz",
+      "confidence": 0.96,
+      "reason": "Politics/UN news",
+      "traffic": "100+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "michael hage": {
+      "status": "rejected",
+      "first_seen": "2026-12-29T22:13:52+00:00",
+      "game_name": "",
+      "slug": "michael-hage",
+      "confidence": 0.94,
+      "reason": "Hockey prospect at Spengler Cup",
+      "traffic": "200+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "derby county vs sheffield united": {
+      "status": "rejected",
+      "first_seen": "2026-12-29T22:13:52+00:00",
+      "game_name": "",
+      "slug": "derby-county-vs-sheffield-united",
+      "confidence": 0.97,
+      "reason": "Football match",
+      "traffic": "100+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "swansea vs qpr": {
+      "status": "rejected",
+      "first_seen": "2026-12-29T22:13:52+00:00",
+      "game_name": "",
+      "slug": "swansea-vs-qpr",
+      "confidence": 0.97,
+      "reason": "Football match",
+      "traffic": "100+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "west brom vs preston": {
+      "status": "rejected",
+      "first_seen": "2026-12-29T22:13:52+00:00",
+      "game_name": "",
+      "slug": "west-brom-vs-preston",
+      "confidence": 0.97,
+      "reason": "Football match",
+      "traffic": "100+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "australia 2027 interest rate predictions": {
+      "status": "rejected",
+      "first_seen": "2026-12-29T22:13:52+00:00",
+      "game_name": "",
+      "slug": "australia-2027-interest-rate-predictions",
+      "confidence": 0.97,
+      "reason": "Finance predictions",
+      "traffic": "200+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "emilie kiser": {
+      "status": "rejected",
+      "first_seen": "2026-12-29T22:13:52+00:00",
+      "game_name": "",
+      "slug": "emilie-kiser",
+      "confidence": 0.95,
+      "reason": "Influencer personal essay news",
+      "traffic": "200+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "christian horner": {
+      "status": "rejected",
+      "first_seen": "2026-12-29T22:13:52+00:00",
+      "game_name": "",
+      "slug": "christian-horner",
+      "confidence": 0.96,
+      "reason": "F1 team boss rumor",
+      "traffic": "100+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "harbour bridge": {
+      "status": "rejected",
+      "first_seen": "2026-12-29T22:13:52+00:00",
+      "game_name": "",
+      "slug": "harbour-bridge",
+      "confidence": 0.97,
+      "reason": "Sydney car fire news",
+      "traffic": "500+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "sequence board game": {
+      "status": "rejected",
+      "first_seen": "2026-12-29T22:13:52+00:00",
+      "game_name": "",
+      "slug": "sequence-board-game",
+      "confidence": 0.72,
+      "reason": "Physical board game, evergreen, not a new video game",
+      "traffic": "+70%",
+      "sources": [
+        "rising:game"
+      ]
+    },
+    "zelda games in order": {
+      "status": "rejected",
+      "first_seen": "2026-12-29T22:13:52+00:00",
+      "game_name": "",
+      "slug": "zelda-games-in-order",
+      "confidence": 0.9,
+      "reason": "Evergreen Nintendo franchise list query",
+      "traffic": "+140%",
+      "sources": [
+        "rising:games"
+      ]
+    },
+    "new tomb raider game release date": {
+      "status": "rejected",
+      "first_seen": "2026-12-29T22:13:52+00:00",
+      "game_name": "",
+      "slug": "new-tomb-raider-game-release-date",
+      "confidence": 0.9,
+      "reason": "Huge AAA franchise, dominated by big media",
+      "traffic": "+50%",
+      "sources": [
+        "rising:new game"
+      ]
+    },
+    "el silbon roblox codes": {
+      "status": "live",
+      "first_seen": "2026-12-29T22:13:52+00:00",
+      "game_name": "El Silbón (Roblox)",
+      "slug": "el-silbon-roblox",
+      "confidence": 0.82,
+      "reason": "Codes search for a specific viral Roblox game",
+      "traffic": "+14300%",
+      "sources": [
+        "rising:roblox"
+      ],
+      "news": [],
+      "age_days": 6,
+      "age_measured": true,
+      "competitors": null,
+      "built_at": "2026-12-29T22:15:14+00:00",
+      "url": "https://el-silbon-roblox.many.pw/",
+      "live_at": "2026-12-29T22:16:20+00:00"
+    },
+    "thrift off roblox codes": {
+      "status": "live",
+      "first_seen": "2026-12-29T22:13:52+00:00",
+      "game_name": "Thrift Off (Roblox)",
+      "slug": "thrift-off-roblox",
+      "confidence": 0.62,
+      "reason": "Codes search for a specific Roblox game trending sharply",
+      "traffic": "+2150%",
+      "sources": [
+        "rising:roblox"
+      ],
+      "news": [],
+      "age_days": 5,
+      "age_measured": true,
+      "competitors": null,
+      "built_at": "2026-12-29T22:16:20+00:00",
+      "url": "https://thrift-off-roblox.many.pw/",
+      "live_at": "2026-12-29T22:16:20+00:00"
+    },
+    "steam new free games december": {
+      "status": "rejected",
+      "first_seen": "2026-12-29T22:13:52+00:00",
+      "game_name": "",
+      "slug": "steam-new-free-games-december",
+      "confidence": 0.9,
+      "reason": "Generic phrase, not one specific game",
+      "traffic": "+600%",
+      "sources": [
+        "rising:steam"
+      ]
+    },
+    "steam free game": {
+      "status": "rejected",
+      "first_seen": "2026-12-29T22:13:52+00:00",
+      "game_name": "",
+      "slug": "steam-free-game",
+      "confidence": 0.93,
+      "reason": "Generic evergreen phrase",
+      "traffic": "+60%",
+      "sources": [
+        "rising:steam"
+      ]
     }
   },
   "domains": {
