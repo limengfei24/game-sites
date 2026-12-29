@@ -57158,6 +57158,406 @@
       "sources": [
         "rising:steam"
       ]
+    },
+    "bronco sport carbon monoxide risk": {
+      "status": "rejected",
+      "first_seen": "2026-12-29T12:30:52+00:00",
+      "game_name": "",
+      "slug": "bronco-sport-carbon-monoxide-risk",
+      "confidence": 0.97,
+      "reason": "Ford SUV recall news, not a game",
+      "traffic": "100+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "south africa vs england": {
+      "status": "rejected",
+      "first_seen": "2026-12-29T12:30:52+00:00",
+      "game_name": "",
+      "slug": "south-africa-vs-england",
+      "confidence": 0.98,
+      "reason": "Cricket Test match",
+      "traffic": "500+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "snow storm weather forecast": {
+      "status": "rejected",
+      "first_seen": "2026-12-29T12:30:52+00:00",
+      "game_name": "",
+      "slug": "snow-storm-weather-forecast",
+      "confidence": 0.99,
+      "reason": "Weather news",
+      "traffic": "20000+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "power outages massachusetts": {
+      "status": "rejected",
+      "first_seen": "2026-12-29T12:30:52+00:00",
+      "game_name": "",
+      "slug": "power-outages-massachusetts",
+      "confidence": 0.99,
+      "reason": "Weather/utility news",
+      "traffic": "1000+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "the good stuff strands": {
+      "status": "rejected",
+      "first_seen": "2026-12-29T12:30:52+00:00",
+      "game_name": "",
+      "slug": "the-good-stuff-strands",
+      "confidence": 0.9,
+      "reason": "NYT Strands daily word puzzle, evergreen and not a video game",
+      "traffic": "100+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "nfc playoff scenarios week 17": {
+      "status": "rejected",
+      "first_seen": "2026-12-29T12:30:52+00:00",
+      "game_name": "",
+      "slug": "nfc-playoff-scenarios-week-17",
+      "confidence": 0.98,
+      "reason": "NFL playoff scenarios",
+      "traffic": "1000+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "amy robach": {
+      "status": "rejected",
+      "first_seen": "2026-12-29T12:30:52+00:00",
+      "game_name": "",
+      "slug": "amy-robach",
+      "confidence": 0.99,
+      "reason": "Celebrity news",
+      "traffic": "200+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "nvidia vs anthropic": {
+      "status": "rejected",
+      "first_seen": "2026-12-29T12:30:52+00:00",
+      "game_name": "",
+      "slug": "nvidia-vs-anthropic",
+      "confidence": 0.99,
+      "reason": "AI/tech business news",
+      "traffic": "200+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "thames water executives 5m payout": {
+      "status": "rejected",
+      "first_seen": "2026-12-29T12:30:52+00:00",
+      "game_name": "",
+      "slug": "thames-water-executives-5m-payout",
+      "confidence": 0.99,
+      "reason": "Corporate news",
+      "traffic": "100+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "cuba us military action trump": {
+      "status": "rejected",
+      "first_seen": "2026-12-29T12:30:52+00:00",
+      "game_name": "",
+      "slug": "cuba-us-military-action-trump",
+      "confidence": 0.99,
+      "reason": "Geopolitical news",
+      "traffic": "2000+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "welsh grand national": {
+      "status": "rejected",
+      "first_seen": "2026-12-29T12:30:52+00:00",
+      "game_name": "",
+      "slug": "welsh-grand-national",
+      "confidence": 0.98,
+      "reason": "Horse racing event",
+      "traffic": "2000+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "virus": {
+      "status": "rejected",
+      "first_seen": "2026-12-29T12:30:52+00:00",
+      "game_name": "",
+      "slug": "virus",
+      "confidence": 0.97,
+      "reason": "Health news about viruses",
+      "traffic": "100+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "ibrahima konaté": {
+      "status": "rejected",
+      "first_seen": "2026-12-29T12:30:52+00:00",
+      "game_name": "",
+      "slug": "ibrahima-konate",
+      "confidence": 0.99,
+      "reason": "Footballer",
+      "traffic": "200+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "small boat arrivals": {
+      "status": "rejected",
+      "first_seen": "2026-12-29T12:30:52+00:00",
+      "game_name": "",
+      "slug": "small-boat-arrivals",
+      "confidence": 0.99,
+      "reason": "Immigration news",
+      "traffic": "2000+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "sony january 2027 ps plus": {
+      "status": "rejected",
+      "first_seen": "2026-12-29T12:30:52+00:00",
+      "game_name": "",
+      "slug": "sony-january-2027-ps-plus",
+      "confidence": 0.85,
+      "reason": "Subscription free-games lineup, big platform/evergreen, not one specific new game",
+      "traffic": "500+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "the argus": {
+      "status": "rejected",
+      "first_seen": "2026-12-29T12:30:52+00:00",
+      "game_name": "",
+      "slug": "the-argus",
+      "confidence": 0.97,
+      "reason": "Local newspaper",
+      "traffic": "1000+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "ex rangers forward leaving team": {
+      "status": "rejected",
+      "first_seen": "2026-12-29T12:30:52+00:00",
+      "game_name": "",
+      "slug": "ex-rangers-forward-leaving-team",
+      "confidence": 0.98,
+      "reason": "Football transfer news",
+      "traffic": "200+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "lockheed martin f-35 lightning ii": {
+      "status": "rejected",
+      "first_seen": "2026-12-29T12:30:52+00:00",
+      "game_name": "",
+      "slug": "lockheed-martin-f-35-lightning-ii",
+      "confidence": 0.97,
+      "reason": "Defense/military news",
+      "traffic": "100+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "toronto maple leafs jim hiller": {
+      "status": "rejected",
+      "first_seen": "2026-12-29T12:30:52+00:00",
+      "game_name": "",
+      "slug": "toronto-maple-leafs-jim-hiller",
+      "confidence": 0.98,
+      "reason": "NHL coaching news",
+      "traffic": "5000+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "boots sutherland": {
+      "status": "rejected",
+      "first_seen": "2026-12-29T12:30:52+00:00",
+      "game_name": "",
+      "slug": "boots-sutherland",
+      "confidence": 0.99,
+      "reason": "Actor obituary",
+      "traffic": "200+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "benjamin netanyahu": {
+      "status": "rejected",
+      "first_seen": "2026-12-29T12:30:52+00:00",
+      "game_name": "",
+      "slug": "benjamin-netanyahu",
+      "confidence": 0.99,
+      "reason": "Politician",
+      "traffic": "100+",
+      "sources": [
+        "daily:CA",
+        "daily:AU"
+      ]
+    },
+    "hollywood legend dies": {
+      "status": "rejected",
+      "first_seen": "2026-12-29T12:30:52+00:00",
+      "game_name": "",
+      "slug": "hollywood-legend-dies",
+      "confidence": 0.98,
+      "reason": "Celebrity obituary",
+      "traffic": "2000+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "digger": {
+      "status": "rejected",
+      "first_seen": "2026-12-29T12:30:52+00:00",
+      "game_name": "",
+      "slug": "digger",
+      "confidence": 0.93,
+      "reason": "Film box office flop",
+      "traffic": "100+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "bbl table": {
+      "status": "rejected",
+      "first_seen": "2026-12-29T12:30:52+00:00",
+      "game_name": "",
+      "slug": "bbl-table",
+      "confidence": 0.96,
+      "reason": "Big Bash League cricket standings",
+      "traffic": "200+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "goldie hawn": {
+      "status": "rejected",
+      "first_seen": "2026-12-29T12:30:52+00:00",
+      "game_name": "",
+      "slug": "goldie-hawn",
+      "confidence": 0.98,
+      "reason": "Celebrity/business news",
+      "traffic": "200+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "2027 supercars finals format changes": {
+      "status": "rejected",
+      "first_seen": "2026-12-29T12:30:52+00:00",
+      "game_name": "",
+      "slug": "2027-supercars-finals-format-changes",
+      "confidence": 0.96,
+      "reason": "Motorsport news",
+      "traffic": "100+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "jamie smith": {
+      "status": "rejected",
+      "first_seen": "2026-12-29T12:30:52+00:00",
+      "game_name": "",
+      "slug": "jamie-smith",
+      "confidence": 0.95,
+      "reason": "Cricket player/commentary",
+      "traffic": "500+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "robbie williams denosh bennett tribute": {
+      "status": "rejected",
+      "first_seen": "2026-12-29T12:30:52+00:00",
+      "game_name": "",
+      "slug": "robbie-williams-denosh-bennett-tribute",
+      "confidence": 0.99,
+      "reason": "Musician news",
+      "traffic": "5000+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "warriors game": {
+      "status": "rejected",
+      "first_seen": "2026-12-29T12:30:52+00:00",
+      "game_name": "",
+      "slug": "warriors-game",
+      "confidence": 0.9,
+      "reason": "Generic NBA team game search",
+      "traffic": "+60%",
+      "sources": [
+        "rising:game"
+      ]
+    },
+    "baseball duels roblox codes": {
+      "status": "live",
+      "first_seen": "2026-12-29T12:30:52+00:00",
+      "game_name": "Baseball Duels",
+      "slug": "baseball-duels",
+      "confidence": 0.93,
+      "reason": "Roblox game code search, specific new viral game",
+      "traffic": "+7200%",
+      "sources": [
+        "rising:roblox"
+      ],
+      "news": [],
+      "age_days": 5,
+      "age_measured": true,
+      "competitors": null,
+      "built_at": "2026-12-29T12:34:04+00:00",
+      "url": "https://baseball-duels.many.pw/",
+      "live_at": "2026-12-29T12:40:29+00:00"
+    },
+    "codes for space civilization roblox": {
+      "status": "duplicate",
+      "first_seen": "2026-12-29T12:30:52+00:00",
+      "game_name": "Space Civilization",
+      "slug": "space-civilization",
+      "confidence": 0.9,
+      "reason": "Roblox game code search, specific game",
+      "traffic": "+4800%",
+      "sources": [
+        "rising:roblox"
+      ],
+      "news": []
+    },
+    "codes for doomsday defense roblox": {
+      "status": "live",
+      "first_seen": "2026-12-29T12:30:52+00:00",
+      "game_name": "Doomsday Defense",
+      "slug": "doomsday-defense",
+      "confidence": 0.9,
+      "reason": "Roblox game code search, specific game",
+      "traffic": "+350%",
+      "sources": [
+        "rising:roblox"
+      ],
+      "news": [],
+      "age_days": 10,
+      "age_measured": true,
+      "competitors": null,
+      "built_at": "2026-12-29T12:40:29+00:00",
+      "url": "https://doomsday-defense.many.pw/",
+      "live_at": "2026-12-29T12:40:29+00:00"
     }
   },
   "domains": {
