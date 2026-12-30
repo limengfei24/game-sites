@@ -58057,6 +58057,513 @@
       "sources": [
         "rising:steam"
       ]
+    },
+    "lakers schedule": {
+      "status": "rejected",
+      "first_seen": "2026-12-30T06:21:34+00:00",
+      "game_name": "",
+      "slug": "lakers-schedule",
+      "confidence": 0.98,
+      "reason": "NBA team schedule, sports not game",
+      "traffic": "500+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "aaron taylor johnson": {
+      "status": "rejected",
+      "first_seen": "2026-12-30T06:21:34+00:00",
+      "game_name": "",
+      "slug": "aaron-taylor-johnson",
+      "confidence": 0.99,
+      "reason": "Actor/celebrity news",
+      "traffic": "2000+",
+      "sources": [
+        "daily:US",
+        "daily:CA"
+      ]
+    },
+    "louisville football": {
+      "status": "rejected",
+      "first_seen": "2026-12-30T06:21:34+00:00",
+      "game_name": "",
+      "slug": "louisville-football",
+      "confidence": 0.98,
+      "reason": "College football team/bowl game",
+      "traffic": "2000+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "my tsa precheck id": {
+      "status": "rejected",
+      "first_seen": "2026-12-30T06:21:34+00:00",
+      "game_name": "",
+      "slug": "my-tsa-precheck-id",
+      "confidence": 0.99,
+      "reason": "Travel/TSA service",
+      "traffic": "200+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "lakers score": {
+      "status": "rejected",
+      "first_seen": "2026-12-30T06:21:34+00:00",
+      "game_name": "",
+      "slug": "lakers-score",
+      "confidence": 0.99,
+      "reason": "NBA scores",
+      "traffic": "1000+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "mar a lago": {
+      "status": "rejected",
+      "first_seen": "2026-12-30T06:21:34+00:00",
+      "game_name": "",
+      "slug": "mar-a-lago",
+      "confidence": 0.99,
+      "reason": "Political/news location",
+      "traffic": "200+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "kobe bryant": {
+      "status": "rejected",
+      "first_seen": "2026-12-30T06:21:34+00:00",
+      "game_name": "",
+      "slug": "kobe-bryant",
+      "confidence": 0.99,
+      "reason": "Basketball player",
+      "traffic": "200+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "eastenders eastenders": {
+      "status": "rejected",
+      "first_seen": "2026-12-30T06:21:34+00:00",
+      "game_name": "",
+      "slug": "eastenders-eastenders",
+      "confidence": 0.99,
+      "reason": "TV soap opera",
+      "traffic": "100+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "darts results yesterday": {
+      "status": "rejected",
+      "first_seen": "2026-12-30T06:21:34+00:00",
+      "game_name": "",
+      "slug": "darts-results-yesterday",
+      "confidence": 0.98,
+      "reason": "Darts sports results",
+      "traffic": "1000+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "playstation 5": {
+      "status": "rejected",
+      "first_seen": "2026-12-30T06:21:34+00:00",
+      "game_name": "",
+      "slug": "playstation-5",
+      "confidence": 0.95,
+      "reason": "Console platform, generic evergreen",
+      "traffic": "200+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "ricky morton": {
+      "status": "rejected",
+      "first_seen": "2026-12-30T06:21:34+00:00",
+      "game_name": "",
+      "slug": "ricky-morton",
+      "confidence": 0.97,
+      "reason": "Wrestler health news",
+      "traffic": "1000+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "kings vs 76ers": {
+      "status": "rejected",
+      "first_seen": "2026-12-30T06:21:34+00:00",
+      "game_name": "",
+      "slug": "kings-vs-76ers",
+      "confidence": 0.99,
+      "reason": "NBA match",
+      "traffic": "500+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "lakers vs rockets": {
+      "status": "rejected",
+      "first_seen": "2026-12-30T06:21:34+00:00",
+      "game_name": "",
+      "slug": "lakers-vs-rockets",
+      "confidence": 0.99,
+      "reason": "NBA match",
+      "traffic": "1000+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "nhl": {
+      "status": "rejected",
+      "first_seen": "2026-12-30T06:21:34+00:00",
+      "game_name": "",
+      "slug": "nhl",
+      "confidence": 0.99,
+      "reason": "Hockey league",
+      "traffic": "100+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "philly": {
+      "status": "rejected",
+      "first_seen": "2026-12-30T06:21:34+00:00",
+      "game_name": "",
+      "slug": "philly",
+      "confidence": 0.98,
+      "reason": "City/local news",
+      "traffic": "200+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "jonathan massaquoi": {
+      "status": "rejected",
+      "first_seen": "2026-12-30T06:21:34+00:00",
+      "game_name": "",
+      "slug": "jonathan-massaquoi",
+      "confidence": 0.98,
+      "reason": "Former NFL player obituary",
+      "traffic": "100+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "anthony stolarz": {
+      "status": "rejected",
+      "first_seen": "2026-12-30T06:21:34+00:00",
+      "game_name": "",
+      "slug": "anthony-stolarz",
+      "confidence": 0.98,
+      "reason": "NHL goalie",
+      "traffic": "100+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "dominick barlow": {
+      "status": "rejected",
+      "first_seen": "2026-12-30T06:21:34+00:00",
+      "game_name": "",
+      "slug": "dominick-barlow",
+      "confidence": 0.97,
+      "reason": "NBA player",
+      "traffic": "200+",
+      "sources": [
+        "daily:CA",
+        "daily:AU"
+      ]
+    },
+    "north korea": {
+      "status": "rejected",
+      "first_seen": "2026-12-30T06:21:34+00:00",
+      "game_name": "",
+      "slug": "north-korea",
+      "confidence": 0.99,
+      "reason": "Geopolitical news",
+      "traffic": "200+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "excavator": {
+      "status": "rejected",
+      "first_seen": "2026-12-30T06:21:34+00:00",
+      "game_name": "",
+      "slug": "excavator",
+      "confidence": 0.95,
+      "reason": "News about stolen excavator",
+      "traffic": "100+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "brisbane roar vs perth glory": {
+      "status": "rejected",
+      "first_seen": "2026-12-30T06:21:34+00:00",
+      "game_name": "",
+      "slug": "brisbane-roar-vs-perth-glory",
+      "confidence": 0.99,
+      "reason": "A-League soccer match",
+      "traffic": "200+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "will trent": {
+      "status": "rejected",
+      "first_seen": "2026-12-30T06:21:34+00:00",
+      "game_name": "",
+      "slug": "will-trent",
+      "confidence": 0.99,
+      "reason": "TV show",
+      "traffic": "200+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "rick kelly away from supercars": {
+      "status": "rejected",
+      "first_seen": "2026-12-30T06:21:34+00:00",
+      "game_name": "",
+      "slug": "rick-kelly-away-from-supercars",
+      "confidence": 0.97,
+      "reason": "Motorsport personality",
+      "traffic": "200+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "prosecutor response elizabeth holmes case": {
+      "status": "rejected",
+      "first_seen": "2026-12-30T06:21:34+00:00",
+      "game_name": "",
+      "slug": "prosecutor-response-elizabeth-holmes-case",
+      "confidence": 0.99,
+      "reason": "Legal news",
+      "traffic": "200+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "australia national cricket team vs new zealand national cricket team": {
+      "status": "rejected",
+      "first_seen": "2026-12-30T06:21:34+00:00",
+      "game_name": "",
+      "slug": "australia-national-cricket-team-vs-new-zealand-national-cricket",
+      "confidence": 0.99,
+      "reason": "Cricket match",
+      "traffic": "5000+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "jebtsundamba khutuktu": {
+      "status": "rejected",
+      "first_seen": "2026-12-30T06:21:34+00:00",
+      "game_name": "",
+      "slug": "jebtsundamba-khutuktu",
+      "confidence": 0.97,
+      "reason": "Religious leader news",
+      "traffic": "200+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "josh hazlewood": {
+      "status": "rejected",
+      "first_seen": "2026-12-30T06:21:34+00:00",
+      "game_name": "",
+      "slug": "josh-hazlewood",
+      "confidence": 0.97,
+      "reason": "Cricketer",
+      "traffic": "500+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "scott boland": {
+      "status": "rejected",
+      "first_seen": "2026-12-30T06:21:34+00:00",
+      "game_name": "",
+      "slug": "scott-boland",
+      "confidence": 0.97,
+      "reason": "Cricketer",
+      "traffic": "500+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "zelda inspired survival game revival": {
+      "status": "rejected",
+      "first_seen": "2026-12-30T06:21:34+00:00",
+      "game_name": "",
+      "slug": "zelda-inspired-survival-game-revival",
+      "confidence": 0.35,
+      "reason": "Generic/ambiguous phrase, no identifiable specific game",
+      "traffic": "+7100%",
+      "sources": [
+        "rising:game"
+      ]
+    },
+    "2027 playstation game shutdown list": {
+      "status": "rejected",
+      "first_seen": "2026-12-30T06:21:34+00:00",
+      "game_name": "",
+      "slug": "2027-playstation-game-shutdown-list",
+      "confidence": 0.85,
+      "reason": "Generic listicle phrase",
+      "traffic": "+1150%",
+      "sources": [
+        "rising:game"
+      ]
+    },
+    "survival game": {
+      "status": "rejected",
+      "first_seen": "2026-12-30T06:21:34+00:00",
+      "game_name": "",
+      "slug": "survival-game",
+      "confidence": 0.97,
+      "reason": "Generic genre phrase",
+      "traffic": "+100%",
+      "sources": [
+        "rising:game"
+      ]
+    },
+    "epl games": {
+      "status": "rejected",
+      "first_seen": "2026-12-30T06:21:34+00:00",
+      "game_name": "",
+      "slug": "epl-games",
+      "confidence": 0.98,
+      "reason": "Premier League fixtures",
+      "traffic": "+80%",
+      "sources": [
+        "rising:games"
+      ]
+    },
+    "resident evil games": {
+      "status": "rejected",
+      "first_seen": "2026-12-30T06:21:34+00:00",
+      "game_name": "",
+      "slug": "resident-evil-games",
+      "confidence": 0.95,
+      "reason": "Big evergreen AAA franchise",
+      "traffic": "+70%",
+      "sources": [
+        "rising:games"
+      ]
+    },
+    "new pokémon game release date": {
+      "status": "rejected",
+      "first_seen": "2026-12-30T06:21:34+00:00",
+      "game_name": "",
+      "slug": "new-pokemon-game-release-date",
+      "confidence": 0.97,
+      "reason": "Huge franchise, generic query",
+      "traffic": "+90%",
+      "sources": [
+        "rising:new game"
+      ]
+    },
+    "enclosed roblox codes": {
+      "status": "live",
+      "first_seen": "2026-12-30T06:21:34+00:00",
+      "game_name": "Enclosed",
+      "slug": "enclosed-codes",
+      "confidence": 0.85,
+      "reason": "Codes for growing Roblox game Enclosed",
+      "traffic": "+15050%",
+      "sources": [
+        "rising:roblox"
+      ],
+      "news": [],
+      "age_days": 2,
+      "age_measured": true,
+      "competitors": null,
+      "built_at": "2026-12-30T06:22:59+00:00",
+      "url": "https://enclosed-codes.many.pw/",
+      "live_at": "2026-12-30T06:23:16+00:00"
+    },
+    "road to glory roblox codes": {
+      "status": "abandoned",
+      "first_seen": "2026-12-30T06:21:34+00:00",
+      "game_name": "Road to Glory",
+      "slug": "road-to-glory-codes",
+      "confidence": 0.78,
+      "reason": "已经火了 91 天，超过 30 天",
+      "traffic": "+80%",
+      "sources": [
+        "rising:roblox"
+      ],
+      "news": [],
+      "age_days": 91,
+      "age_measured": true
+    },
+    "steam vr": {
+      "status": "rejected",
+      "first_seen": "2026-12-30T06:21:34+00:00",
+      "game_name": "",
+      "slug": "steam-vr",
+      "confidence": 0.95,
+      "reason": "Platform/hardware term",
+      "traffic": "+40%",
+      "sources": [
+        "rising:steam"
+      ]
+    },
+    "offline games": {
+      "status": "rejected",
+      "first_seen": "2026-12-30T06:21:34+00:00",
+      "game_name": "",
+      "slug": "offline-games",
+      "confidence": 0.97,
+      "reason": "Generic phrase",
+      "traffic": "+120%",
+      "sources": [
+        "rising:unblocked games"
+      ]
+    },
+    "yt": {
+      "status": "rejected",
+      "first_seen": "2026-12-30T06:21:34+00:00",
+      "game_name": "",
+      "slug": "yt",
+      "confidence": 0.95,
+      "reason": "Ambiguous abbreviation, not a game",
+      "traffic": "+80%",
+      "sources": [
+        "rising:unblocked games"
+      ]
+    },
+    "online games": {
+      "status": "rejected",
+      "first_seen": "2026-12-30T06:21:34+00:00",
+      "game_name": "",
+      "slug": "online-games",
+      "confidence": 0.97,
+      "reason": "Generic phrase",
+      "traffic": "+50%",
+      "sources": [
+        "rising:unblocked games"
+      ]
+    },
+    "wonderhop io": {
+      "status": "abandoned",
+      "first_seen": "2026-12-30T06:21:34+00:00",
+      "game_name": "WonderHop.io",
+      "slug": "wonderhop-io",
+      "confidence": 0.62,
+      "reason": "已经火了 34 天，超过 30 天",
+      "traffic": "+80%",
+      "sources": [
+        "rising:io games"
+      ],
+      "news": [],
+      "age_days": 34,
+      "age_measured": true
     }
   },
   "domains": {
