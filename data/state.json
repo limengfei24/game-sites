@@ -58565,6 +58565,378 @@
       "news": [],
       "age_days": 34,
       "age_measured": true
+    },
+    "meghan markle news": {
+      "status": "rejected",
+      "first_seen": "2026-12-30T16:54:08+00:00",
+      "game_name": "",
+      "slug": "meghan-markle-news",
+      "confidence": 0.99,
+      "reason": "Celebrity news",
+      "traffic": "200+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "six kings slam": {
+      "status": "rejected",
+      "first_seen": "2026-12-30T16:54:08+00:00",
+      "game_name": "",
+      "slug": "six-kings-slam",
+      "confidence": 0.99,
+      "reason": "Tennis exhibition",
+      "traffic": "500+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "2027 mock draft dolphins": {
+      "status": "rejected",
+      "first_seen": "2026-12-30T16:54:08+00:00",
+      "game_name": "",
+      "slug": "2027-mock-draft-dolphins",
+      "confidence": 0.99,
+      "reason": "NFL draft",
+      "traffic": "200+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "social security office": {
+      "status": "rejected",
+      "first_seen": "2026-12-30T16:54:08+00:00",
+      "game_name": "",
+      "slug": "social-security-office",
+      "confidence": 0.99,
+      "reason": "Government benefits",
+      "traffic": "200+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "ben roethlisberger": {
+      "status": "rejected",
+      "first_seen": "2026-12-30T16:54:08+00:00",
+      "game_name": "",
+      "slug": "ben-roethlisberger",
+      "confidence": 0.99,
+      "reason": "Athlete",
+      "traffic": "5000+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "vxus": {
+      "status": "rejected",
+      "first_seen": "2026-12-30T16:54:08+00:00",
+      "game_name": "",
+      "slug": "vxus",
+      "confidence": 0.99,
+      "reason": "ETF/finance",
+      "traffic": "200+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "louisville vs auburn": {
+      "status": "rejected",
+      "first_seen": "2026-12-30T16:54:08+00:00",
+      "game_name": "",
+      "slug": "louisville-vs-auburn",
+      "confidence": 0.99,
+      "reason": "College football game",
+      "traffic": "100000+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "daryl gurney": {
+      "status": "rejected",
+      "first_seen": "2026-12-30T16:54:08+00:00",
+      "game_name": "",
+      "slug": "daryl-gurney",
+      "confidence": 0.99,
+      "reason": "Darts player",
+      "traffic": "2000+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "apple tv mick herron thriller": {
+      "status": "rejected",
+      "first_seen": "2026-12-30T16:54:08+00:00",
+      "game_name": "",
+      "slug": "apple-tv-mick-herron-thriller",
+      "confidence": 0.98,
+      "reason": "TV show",
+      "traffic": "100+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "kia": {
+      "status": "rejected",
+      "first_seen": "2026-12-30T16:54:08+00:00",
+      "game_name": "",
+      "slug": "kia",
+      "confidence": 0.99,
+      "reason": "Automaker settlement",
+      "traffic": "200+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "mo missanga": {
+      "status": "rejected",
+      "first_seen": "2026-12-30T16:54:08+00:00",
+      "game_name": "",
+      "slug": "mo-missanga",
+      "confidence": 0.99,
+      "reason": "Football transfer",
+      "traffic": "100+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "gary anderson": {
+      "status": "rejected",
+      "first_seen": "2026-12-30T16:54:08+00:00",
+      "game_name": "",
+      "slug": "gary-anderson",
+      "confidence": 0.99,
+      "reason": "Darts player",
+      "traffic": "10000+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "tess daly supports vernon kay": {
+      "status": "rejected",
+      "first_seen": "2026-12-30T16:54:08+00:00",
+      "game_name": "",
+      "slug": "tess-daly-supports-vernon-kay",
+      "confidence": 0.99,
+      "reason": "Celebrity news",
+      "traffic": "500+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "mark labbett intensive care update": {
+      "status": "rejected",
+      "first_seen": "2026-12-30T16:54:08+00:00",
+      "game_name": "",
+      "slug": "mark-labbett-intensive-care-update",
+      "confidence": 0.99,
+      "reason": "TV personality health news",
+      "traffic": "2000+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "gucci ceo": {
+      "status": "rejected",
+      "first_seen": "2026-12-30T16:54:08+00:00",
+      "game_name": "",
+      "slug": "gucci-ceo",
+      "confidence": 0.99,
+      "reason": "Business news",
+      "traffic": "500+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "six kings slam 2026": {
+      "status": "rejected",
+      "first_seen": "2026-12-30T16:54:08+00:00",
+      "game_name": "",
+      "slug": "six-kings-slam-2026",
+      "confidence": 0.99,
+      "reason": "Tennis exhibition",
+      "traffic": "200+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "niagara regional police service": {
+      "status": "rejected",
+      "first_seen": "2026-12-30T16:54:08+00:00",
+      "game_name": "",
+      "slug": "niagara-regional-police-service",
+      "confidence": 0.99,
+      "reason": "Police/crime news",
+      "traffic": "200+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "brigitte boisjoli": {
+      "status": "rejected",
+      "first_seen": "2026-12-30T16:54:08+00:00",
+      "game_name": "",
+      "slug": "brigitte-boisjoli",
+      "confidence": 0.99,
+      "reason": "Singer news",
+      "traffic": "100+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "happy new year": {
+      "status": "rejected",
+      "first_seen": "2026-12-30T16:54:08+00:00",
+      "game_name": "",
+      "slug": "happy-new-year",
+      "confidence": 0.99,
+      "reason": "Generic holiday phrase",
+      "traffic": "200+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "north korea cuba": {
+      "status": "rejected",
+      "first_seen": "2026-12-30T16:54:08+00:00",
+      "game_name": "",
+      "slug": "north-korea-cuba",
+      "confidence": 0.99,
+      "reason": "Geopolitical news",
+      "traffic": "2000+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "australian road rule changes": {
+      "status": "rejected",
+      "first_seen": "2026-12-30T16:54:08+00:00",
+      "game_name": "",
+      "slug": "australian-road-rule-changes",
+      "confidence": 0.99,
+      "reason": "Transport news",
+      "traffic": "10000+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "跨年夜": {
+      "status": "rejected",
+      "first_seen": "2026-12-30T16:54:08+00:00",
+      "game_name": "",
+      "slug": "",
+      "confidence": 0.99,
+      "reason": "New Year's Eve / weather",
+      "traffic": "100+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "diogenes": {
+      "status": "rejected",
+      "first_seen": "2026-12-30T16:54:08+00:00",
+      "game_name": "",
+      "slug": "diogenes",
+      "confidence": 0.99,
+      "reason": "Death of athlete",
+      "traffic": "100+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "new year's eve": {
+      "status": "rejected",
+      "first_seen": "2026-12-30T16:54:08+00:00",
+      "game_name": "",
+      "slug": "new-year-s-eve",
+      "confidence": 0.99,
+      "reason": "Holiday event",
+      "traffic": "20000+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "diogenes santos": {
+      "status": "rejected",
+      "first_seen": "2026-12-30T16:54:08+00:00",
+      "game_name": "",
+      "slug": "diogenes-santos",
+      "confidence": 0.99,
+      "reason": "Death of athlete",
+      "traffic": "200+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "s-400 missile system": {
+      "status": "rejected",
+      "first_seen": "2026-12-30T16:54:08+00:00",
+      "game_name": "",
+      "slug": "s-400-missile-system",
+      "confidence": 0.99,
+      "reason": "Military news",
+      "traffic": "200+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "sydney thunder vs perth scorchers standings": {
+      "status": "rejected",
+      "first_seen": "2026-12-30T16:54:08+00:00",
+      "game_name": "",
+      "slug": "sydney-thunder-vs-perth-scorchers-standings",
+      "confidence": 0.99,
+      "reason": "Cricket match",
+      "traffic": "10000+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "golf card game rules": {
+      "status": "rejected",
+      "first_seen": "2026-12-30T16:54:08+00:00",
+      "game_name": "",
+      "slug": "golf-card-game-rules",
+      "confidence": 0.85,
+      "reason": "Generic card game rules, not a specific new game",
+      "traffic": "+170%",
+      "sources": [
+        "rising:game"
+      ]
+    },
+    "nertz card game": {
+      "status": "rejected",
+      "first_seen": "2026-12-30T16:54:08+00:00",
+      "game_name": "",
+      "slug": "nertz-card-game",
+      "confidence": 0.8,
+      "reason": "Evergreen card game, no new release",
+      "traffic": "+90%",
+      "sources": [
+        "rising:game"
+      ]
+    },
+    "new free steam games": {
+      "status": "rejected",
+      "first_seen": "2026-12-30T16:54:08+00:00",
+      "game_name": "",
+      "slug": "new-free-steam-games",
+      "confidence": 0.95,
+      "reason": "Generic phrase",
+      "traffic": "+2500%",
+      "sources": [
+        "rising:games"
+      ]
+    },
+    "the soul of wit per shakespeare": {
+      "status": "rejected",
+      "first_seen": "2026-12-30T16:54:08+00:00",
+      "game_name": "",
+      "slug": "the-soul-of-wit-per-shakespeare",
+      "confidence": 0.97,
+      "reason": "Literary quote, not a game",
+      "traffic": "+5950%",
+      "sources": [
+        "rising:new game"
+      ]
     }
   },
   "domains": {
