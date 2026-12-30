@@ -58937,6 +58937,458 @@
       "sources": [
         "rising:new game"
       ]
+    },
+    "cantante": {
+      "status": "rejected",
+      "first_seen": "2026-12-30T22:05:16+00:00",
+      "game_name": "",
+      "slug": "cantante",
+      "confidence": 0.95,
+      "reason": "Spanish generic term 'singer', not a game",
+      "traffic": "200+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "amelia gray": {
+      "status": "rejected",
+      "first_seen": "2026-12-30T22:05:16+00:00",
+      "game_name": "",
+      "slug": "amelia-gray",
+      "confidence": 0.98,
+      "reason": "Celebrity engagement news",
+      "traffic": "2000+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "federico chiesa": {
+      "status": "rejected",
+      "first_seen": "2026-12-30T22:05:16+00:00",
+      "game_name": "",
+      "slug": "federico-chiesa",
+      "confidence": 0.98,
+      "reason": "Footballer transfer news",
+      "traffic": "200+",
+      "sources": [
+        "daily:US",
+        "daily:GB"
+      ]
+    },
+    "navy basketball": {
+      "status": "rejected",
+      "first_seen": "2026-12-30T22:05:16+00:00",
+      "game_name": "",
+      "slug": "navy-basketball",
+      "confidence": 0.97,
+      "reason": "College basketball team",
+      "traffic": "200+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "byd company": {
+      "status": "rejected",
+      "first_seen": "2026-12-30T22:05:16+00:00",
+      "game_name": "",
+      "slug": "byd-company",
+      "confidence": 0.99,
+      "reason": "EV company news",
+      "traffic": "2000+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "busy philipps": {
+      "status": "rejected",
+      "first_seen": "2026-12-30T22:05:16+00:00",
+      "game_name": "",
+      "slug": "busy-philipps",
+      "confidence": 0.98,
+      "reason": "Celebrity health news",
+      "traffic": "1000+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "viento": {
+      "status": "rejected",
+      "first_seen": "2026-12-30T22:05:16+00:00",
+      "game_name": "",
+      "slug": "viento",
+      "confidence": 0.9,
+      "reason": "Spanish word for wind/weather",
+      "traffic": "200+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "is anthony davis playing tonight": {
+      "status": "rejected",
+      "first_seen": "2026-12-30T22:05:16+00:00",
+      "game_name": "",
+      "slug": "is-anthony-davis-playing-tonight",
+      "confidence": 0.98,
+      "reason": "NBA player availability",
+      "traffic": "5000+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "oregon vs ohio state": {
+      "status": "rejected",
+      "first_seen": "2026-12-30T22:05:16+00:00",
+      "game_name": "",
+      "slug": "oregon-vs-ohio-state",
+      "confidence": 0.97,
+      "reason": "College sports matchup",
+      "traffic": "2000+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "chiesa": {
+      "status": "rejected",
+      "first_seen": "2026-12-30T22:05:16+00:00",
+      "game_name": "",
+      "slug": "chiesa",
+      "confidence": 0.97,
+      "reason": "Footballer transfer news",
+      "traffic": "1000+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "ryan joyce": {
+      "status": "rejected",
+      "first_seen": "2026-12-30T22:05:16+00:00",
+      "game_name": "",
+      "slug": "ryan-joyce",
+      "confidence": 0.96,
+      "reason": "Darts player",
+      "traffic": "2000+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "alexis mac allister": {
+      "status": "rejected",
+      "first_seen": "2026-12-30T22:05:16+00:00",
+      "game_name": "",
+      "slug": "alexis-mac-allister",
+      "confidence": 0.98,
+      "reason": "Footballer contract news",
+      "traffic": "500+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "morgan rogers": {
+      "status": "rejected",
+      "first_seen": "2026-12-30T22:05:16+00:00",
+      "game_name": "",
+      "slug": "morgan-rogers",
+      "confidence": 0.95,
+      "reason": "Premier League/FPL news story",
+      "traffic": "1000+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "rio ngumoha": {
+      "status": "rejected",
+      "first_seen": "2026-12-30T22:05:16+00:00",
+      "game_name": "",
+      "slug": "rio-ngumoha",
+      "confidence": 0.98,
+      "reason": "Footballer transfer news",
+      "traffic": "500+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "isak": {
+      "status": "rejected",
+      "first_seen": "2026-12-30T22:05:16+00:00",
+      "game_name": "",
+      "slug": "isak",
+      "confidence": 0.97,
+      "reason": "Footballer Alexander Isak",
+      "traffic": "200+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "david brooks": {
+      "status": "rejected",
+      "first_seen": "2026-12-30T22:05:16+00:00",
+      "game_name": "",
+      "slug": "david-brooks",
+      "confidence": 0.95,
+      "reason": "Journalist/commentator",
+      "traffic": "200+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "英超": {
+      "status": "rejected",
+      "first_seen": "2026-12-30T22:05:16+00:00",
+      "game_name": "",
+      "slug": "",
+      "confidence": 0.97,
+      "reason": "Premier League keyword",
+      "traffic": "200+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "jour de l'an": {
+      "status": "rejected",
+      "first_seen": "2026-12-30T22:05:16+00:00",
+      "game_name": "",
+      "slug": "jour-de-l-an",
+      "confidence": 0.95,
+      "reason": "New Year holiday",
+      "traffic": "100+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "adenoviruses": {
+      "status": "rejected",
+      "first_seen": "2026-12-30T22:05:16+00:00",
+      "game_name": "",
+      "slug": "adenoviruses",
+      "confidence": 0.98,
+      "reason": "Medical topic",
+      "traffic": "500+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "karine vanasse": {
+      "status": "rejected",
+      "first_seen": "2026-12-30T22:05:16+00:00",
+      "game_name": "",
+      "slug": "karine-vanasse",
+      "confidence": 0.98,
+      "reason": "Celebrity news",
+      "traffic": "100+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "connor storrie": {
+      "status": "rejected",
+      "first_seen": "2026-12-30T22:05:16+00:00",
+      "game_name": "",
+      "slug": "connor-storrie",
+      "confidence": 0.95,
+      "reason": "Actor casting news",
+      "traffic": "100+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "united states": {
+      "status": "rejected",
+      "first_seen": "2026-12-30T22:05:16+00:00",
+      "game_name": "",
+      "slug": "united-states",
+      "confidence": 0.98,
+      "reason": "Country/politics",
+      "traffic": "1000+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "harry potter tv season 2": {
+      "status": "rejected",
+      "first_seen": "2026-12-30T22:05:16+00:00",
+      "game_name": "",
+      "slug": "harry-potter-tv-season-2",
+      "confidence": 0.97,
+      "reason": "TV series news",
+      "traffic": "5000+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "conner floyd": {
+      "status": "rejected",
+      "first_seen": "2026-12-30T22:05:16+00:00",
+      "game_name": "",
+      "slug": "conner-floyd",
+      "confidence": 0.97,
+      "reason": "TV actor personal news",
+      "traffic": "100+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "california storms flooding": {
+      "status": "rejected",
+      "first_seen": "2026-12-30T22:05:16+00:00",
+      "game_name": "",
+      "slug": "california-storms-flooding",
+      "confidence": 0.99,
+      "reason": "Weather news",
+      "traffic": "200+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "maddox dagenais": {
+      "status": "rejected",
+      "first_seen": "2026-12-30T22:05:16+00:00",
+      "game_name": "",
+      "slug": "maddox-dagenais",
+      "confidence": 0.97,
+      "reason": "Hockey prospect",
+      "traffic": "100+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "epl table": {
+      "status": "rejected",
+      "first_seen": "2026-12-30T22:05:16+00:00",
+      "game_name": "",
+      "slug": "epl-table",
+      "confidence": 0.97,
+      "reason": "Premier League standings",
+      "traffic": "500+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "aud forecast despite rate cuts": {
+      "status": "rejected",
+      "first_seen": "2026-12-30T22:05:16+00:00",
+      "game_name": "",
+      "slug": "aud-forecast-despite-rate-cuts",
+      "confidence": 0.99,
+      "reason": "Currency forecast",
+      "traffic": "200+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "simon katich": {
+      "status": "rejected",
+      "first_seen": "2026-12-30T22:05:16+00:00",
+      "game_name": "",
+      "slug": "simon-katich",
+      "confidence": 0.96,
+      "reason": "Cricket figure",
+      "traffic": "200+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "world darts championship 2027": {
+      "status": "rejected",
+      "first_seen": "2026-12-30T22:05:16+00:00",
+      "game_name": "",
+      "slug": "world-darts-championship-2027",
+      "confidence": 0.97,
+      "reason": "Darts tournament",
+      "traffic": "200+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "pat cummins": {
+      "status": "rejected",
+      "first_seen": "2026-12-30T22:05:16+00:00",
+      "game_name": "",
+      "slug": "pat-cummins",
+      "confidence": 0.97,
+      "reason": "Cricket player",
+      "traffic": "1000+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "premier league results": {
+      "status": "rejected",
+      "first_seen": "2026-12-30T22:05:16+00:00",
+      "game_name": "",
+      "slug": "premier-league-results",
+      "confidence": 0.97,
+      "reason": "Football results",
+      "traffic": "500+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "the chase star mark labbett": {
+      "status": "rejected",
+      "first_seen": "2026-12-30T22:05:16+00:00",
+      "game_name": "",
+      "slug": "the-chase-star-mark-labbett",
+      "confidence": 0.97,
+      "reason": "TV personality health news",
+      "traffic": "2000+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "roblox space civilization codes": {
+      "status": "live",
+      "first_seen": "2026-12-30T22:05:16+00:00",
+      "game_name": "Space Civilization",
+      "slug": "space-civilization-codes",
+      "confidence": 0.85,
+      "reason": "Codes for a specific Roblox game, viral search spike",
+      "traffic": "+4150%",
+      "sources": [
+        "rising:roblox"
+      ],
+      "news": [],
+      "age_days": 9,
+      "age_measured": true,
+      "competitors": null,
+      "built_at": "2026-12-30T22:06:58+00:00",
+      "url": "https://space-civilization-codes.many.pw/",
+      "live_at": "2026-12-30T22:06:58+00:00"
+    },
+    "classroom6x": {
+      "status": "rejected",
+      "first_seen": "2026-12-30T22:05:16+00:00",
+      "game_name": "",
+      "slug": "classroom6x",
+      "confidence": 0.6,
+      "reason": "Generic unblocked-games website, not one specific game",
+      "traffic": "+150%",
+      "sources": [
+        "rising:unblocked games"
+      ]
+    },
+    "free games": {
+      "status": "rejected",
+      "first_seen": "2026-12-30T22:05:16+00:00",
+      "game_name": "",
+      "slug": "free-games",
+      "confidence": 0.95,
+      "reason": "Generic phrase",
+      "traffic": "+70%",
+      "sources": [
+        "rising:unblocked games"
+      ]
+    },
+    "itch io browser games": {
+      "status": "rejected",
+      "first_seen": "2026-12-30T22:05:16+00:00",
+      "game_name": "",
+      "slug": "itch-io-browser-games",
+      "confidence": 0.9,
+      "reason": "Generic platform/term, not a specific game",
+      "traffic": "+90%",
+      "sources": [
+        "rising:io games"
+      ]
     }
   },
   "domains": {
