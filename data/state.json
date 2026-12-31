@@ -59871,7 +59871,7 @@
       "live_at": "2026-12-31T06:23:18+00:00"
     },
     "rise piece codes roblox": {
-      "status": "candidate",
+      "status": "live",
       "first_seen": "2026-12-31T06:17:28+00:00",
       "game_name": "Rise Piece (Roblox)",
       "slug": "rise-piece",
@@ -59881,7 +59881,13 @@
       "sources": [
         "rising:roblox"
       ],
-      "news": []
+      "news": [],
+      "age_days": 9,
+      "age_measured": true,
+      "competitors": null,
+      "built_at": "2026-12-31T16:27:49+00:00",
+      "url": "https://rise-piece.many.pw/",
+      "live_at": "2026-12-31T16:27:49+00:00"
     },
     "how to update roblox on mac": {
       "status": "rejected",
@@ -59941,6 +59947,506 @@
       "traffic": "+40%",
       "sources": [
         "rising:io games"
+      ]
+    },
+    "uber": {
+      "status": "rejected",
+      "first_seen": "2026-12-31T16:24:45+00:00",
+      "game_name": "",
+      "slug": "uber",
+      "confidence": 0.01,
+      "reason": "Rideshare/news topic, not a game",
+      "traffic": "1000+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "new year eve events near me": {
+      "status": "rejected",
+      "first_seen": "2026-12-31T16:24:45+00:00",
+      "game_name": "",
+      "slug": "new-year-eve-events-near-me",
+      "confidence": 0.01,
+      "reason": "Local events query",
+      "traffic": "200+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "january social security payment schedule": {
+      "status": "rejected",
+      "first_seen": "2026-12-31T16:24:45+00:00",
+      "game_name": "",
+      "slug": "january-social-security-payment-schedule",
+      "confidence": 0.01,
+      "reason": "Government payment info",
+      "traffic": "500+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "appetizers for new years eve": {
+      "status": "rejected",
+      "first_seen": "2026-12-31T16:24:45+00:00",
+      "game_name": "",
+      "slug": "appetizers-for-new-years-eve",
+      "confidence": 0.01,
+      "reason": "Recipe/food query",
+      "traffic": "200+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "jj gabriel": {
+      "status": "rejected",
+      "first_seen": "2026-12-31T16:24:45+00:00",
+      "game_name": "",
+      "slug": "jj-gabriel",
+      "confidence": 0.01,
+      "reason": "Football transfer news",
+      "traffic": "500+",
+      "sources": [
+        "daily:US",
+        "daily:GB"
+      ]
+    },
+    "upcoming green card changes 2027": {
+      "status": "rejected",
+      "first_seen": "2026-12-31T16:24:45+00:00",
+      "game_name": "",
+      "slug": "upcoming-green-card-changes-2027",
+      "confidence": 0.01,
+      "reason": "Immigration news",
+      "traffic": "1000+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "collision": {
+      "status": "rejected",
+      "first_seen": "2026-12-31T16:24:45+00:00",
+      "game_name": "",
+      "slug": "collision",
+      "confidence": 0.02,
+      "reason": "Aviation news, ambiguous term",
+      "traffic": "2000+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "covid news today": {
+      "status": "rejected",
+      "first_seen": "2026-12-31T16:24:45+00:00",
+      "game_name": "",
+      "slug": "covid-news-today",
+      "confidence": 0.01,
+      "reason": "Health news",
+      "traffic": "2000+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "jay leno": {
+      "status": "rejected",
+      "first_seen": "2026-12-31T16:24:45+00:00",
+      "game_name": "",
+      "slug": "jay-leno",
+      "confidence": 0.01,
+      "reason": "Celebrity/car news",
+      "traffic": "1000+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "gerwyn price statement darts": {
+      "status": "rejected",
+      "first_seen": "2026-12-31T16:24:45+00:00",
+      "game_name": "",
+      "slug": "gerwyn-price-statement-darts",
+      "confidence": 0.01,
+      "reason": "Darts sports news",
+      "traffic": "200+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "the day": {
+      "status": "rejected",
+      "first_seen": "2026-12-31T16:24:45+00:00",
+      "game_name": "",
+      "slug": "the-day",
+      "confidence": 0.02,
+      "reason": "Generic/ambiguous news term",
+      "traffic": "100+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "tank": {
+      "status": "rejected",
+      "first_seen": "2026-12-31T16:24:45+00:00",
+      "game_name": "",
+      "slug": "tank",
+      "confidence": 0.02,
+      "reason": "Military news/generic term",
+      "traffic": "500+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "aberdeen maternity hospital": {
+      "status": "rejected",
+      "first_seen": "2026-12-31T16:24:45+00:00",
+      "game_name": "",
+      "slug": "aberdeen-maternity-hospital",
+      "confidence": 0.01,
+      "reason": "Local hospital news",
+      "traffic": "100+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "star wars": {
+      "status": "rejected",
+      "first_seen": "2026-12-31T16:24:45+00:00",
+      "game_name": "",
+      "slug": "star-wars",
+      "confidence": 0.01,
+      "reason": "Big franchise/entertainment news",
+      "traffic": "200+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "daniel farke": {
+      "status": "rejected",
+      "first_seen": "2026-12-31T16:24:45+00:00",
+      "game_name": "",
+      "slug": "daniel-farke",
+      "confidence": 0.01,
+      "reason": "Football manager news",
+      "traffic": "500+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "boeing": {
+      "status": "rejected",
+      "first_seen": "2026-12-31T16:24:45+00:00",
+      "game_name": "",
+      "slug": "boeing",
+      "confidence": 0.01,
+      "reason": "Aviation news",
+      "traffic": "500+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "ola aina": {
+      "status": "rejected",
+      "first_seen": "2026-12-31T16:24:45+00:00",
+      "game_name": "",
+      "slug": "ola-aina",
+      "confidence": 0.01,
+      "reason": "Football transfer news",
+      "traffic": "100+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "hong kong": {
+      "status": "rejected",
+      "first_seen": "2026-12-31T16:24:45+00:00",
+      "game_name": "",
+      "slug": "hong-kong",
+      "confidence": 0.01,
+      "reason": "Place/news topic",
+      "traffic": "100+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "mapleton": {
+      "status": "rejected",
+      "first_seen": "2026-12-31T16:24:45+00:00",
+      "game_name": "",
+      "slug": "mapleton",
+      "confidence": 0.01,
+      "reason": "Local news topic",
+      "traffic": "100+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "7 jours": {
+      "status": "rejected",
+      "first_seen": "2026-12-31T16:24:45+00:00",
+      "game_name": "",
+      "slug": "7-jours",
+      "confidence": 0.01,
+      "reason": "Media/entertainment query",
+      "traffic": "500+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "mustafa suleyman": {
+      "status": "rejected",
+      "first_seen": "2026-12-31T16:24:45+00:00",
+      "game_name": "",
+      "slug": "mustafa-suleyman",
+      "confidence": 0.01,
+      "reason": "AI executive news",
+      "traffic": "500+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "horoscope 2027": {
+      "status": "rejected",
+      "first_seen": "2026-12-31T16:24:45+00:00",
+      "game_name": "",
+      "slug": "horoscope-2027",
+      "confidence": 0.01,
+      "reason": "Astrology query",
+      "traffic": "500+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "judgment": {
+      "status": "rejected",
+      "first_seen": "2026-12-31T16:24:45+00:00",
+      "game_name": "",
+      "slug": "judgment",
+      "confidence": 0.02,
+      "reason": "Legal news/ambiguous term",
+      "traffic": "100+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "michael burry": {
+      "status": "rejected",
+      "first_seen": "2026-12-31T16:24:45+00:00",
+      "game_name": "",
+      "slug": "michael-burry",
+      "confidence": 0.01,
+      "reason": "Finance/news topic",
+      "traffic": "200+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "will and testament": {
+      "status": "rejected",
+      "first_seen": "2026-12-31T16:24:45+00:00",
+      "game_name": "",
+      "slug": "will-and-testament",
+      "confidence": 0.01,
+      "reason": "Legal/estate news",
+      "traffic": "100+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "new york time": {
+      "status": "rejected",
+      "first_seen": "2026-12-31T16:24:45+00:00",
+      "game_name": "",
+      "slug": "new-york-time",
+      "confidence": 0.01,
+      "reason": "News/media query",
+      "traffic": "100+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "prince": {
+      "status": "rejected",
+      "first_seen": "2026-12-31T16:24:45+00:00",
+      "game_name": "",
+      "slug": "prince",
+      "confidence": 0.02,
+      "reason": "Royal/celebrity news",
+      "traffic": "1000+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "countdown to midnight": {
+      "status": "rejected",
+      "first_seen": "2026-12-31T16:24:45+00:00",
+      "game_name": "",
+      "slug": "countdown-to-midnight",
+      "confidence": 0.01,
+      "reason": "New Year/event query",
+      "traffic": "500+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "new years clock": {
+      "status": "rejected",
+      "first_seen": "2026-12-31T16:24:45+00:00",
+      "game_name": "",
+      "slug": "new-years-clock",
+      "confidence": 0.01,
+      "reason": "New Year/event query",
+      "traffic": "200+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "7news": {
+      "status": "rejected",
+      "first_seen": "2026-12-31T16:24:45+00:00",
+      "game_name": "",
+      "slug": "7news",
+      "confidence": 0.01,
+      "reason": "News outlet query",
+      "traffic": "100+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "sbs": {
+      "status": "rejected",
+      "first_seen": "2026-12-31T16:24:45+00:00",
+      "game_name": "",
+      "slug": "sbs",
+      "confidence": 0.01,
+      "reason": "Broadcaster/awards news",
+      "traffic": "100+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "radio": {
+      "status": "rejected",
+      "first_seen": "2026-12-31T16:24:45+00:00",
+      "game_name": "",
+      "slug": "radio",
+      "confidence": 0.01,
+      "reason": "Music/news/generic term",
+      "traffic": "200+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "nye countdown": {
+      "status": "rejected",
+      "first_seen": "2026-12-31T16:24:45+00:00",
+      "game_name": "",
+      "slug": "nye-countdown",
+      "confidence": 0.01,
+      "reason": "New Year event query",
+      "traffic": "10000+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "aggravation board game": {
+      "status": "rejected",
+      "first_seen": "2026-12-31T16:24:45+00:00",
+      "game_name": "",
+      "slug": "aggravation-board-game",
+      "confidence": 0.05,
+      "reason": "Board game, not video/web/mobile game",
+      "traffic": "+90%",
+      "sources": [
+        "rising:game"
+      ]
+    },
+    "wii games": {
+      "status": "rejected",
+      "first_seen": "2026-12-31T16:24:45+00:00",
+      "game_name": "",
+      "slug": "wii-games",
+      "confidence": 0.01,
+      "reason": "Generic games query",
+      "traffic": "+50%",
+      "sources": [
+        "rising:games"
+      ]
+    },
+    "amazon games": {
+      "status": "rejected",
+      "first_seen": "2026-12-31T16:24:45+00:00",
+      "game_name": "",
+      "slug": "amazon-games",
+      "confidence": 0.01,
+      "reason": "Generic platform query",
+      "traffic": "+50%",
+      "sources": [
+        "rising:games"
+      ]
+    },
+    "spider man brand new day": {
+      "status": "rejected",
+      "first_seen": "2026-12-31T16:24:45+00:00",
+      "game_name": "",
+      "slug": "spider-man-brand-new-day",
+      "confidence": 0.01,
+      "reason": "Film/entertainment title",
+      "traffic": "+50%",
+      "sources": [
+        "rising:new game"
+      ]
+    },
+    "sovereign": {
+      "status": "rejected",
+      "first_seen": "2026-12-31T16:24:45+00:00",
+      "game_name": "",
+      "slug": "sovereign",
+      "confidence": 0.1,
+      "reason": "Ambiguous; not clearly a specific game",
+      "traffic": "+3400%",
+      "sources": [
+        "rising:roblox"
+      ]
+    },
+    "project zomboid valve steam cut": {
+      "status": "live",
+      "first_seen": "2026-12-31T16:24:45+00:00",
+      "game_name": "Project Zomboid",
+      "slug": "project-zomboid",
+      "confidence": 0.6,
+      "reason": "Specific Steam indie game named in spiking query",
+      "traffic": "+3400%",
+      "sources": [
+        "rising:steam"
+      ],
+      "news": [],
+      "age_days": 0,
+      "age_measured": true,
+      "competitors": null,
+      "built_at": "2026-12-31T16:25:12+00:00",
+      "url": "https://project-zomboid.many.pw/",
+      "live_at": "2026-12-31T16:27:49+00:00"
+    },
+    "friv": {
+      "status": "rejected",
+      "first_seen": "2026-12-31T16:24:45+00:00",
+      "game_name": "",
+      "slug": "friv",
+      "confidence": 0.02,
+      "reason": "Generic web game portal",
+      "traffic": "+500%",
+      "sources": [
+        "rising:unblocked games"
+      ]
+    },
+    "coolmath": {
+      "status": "rejected",
+      "first_seen": "2026-12-31T16:24:45+00:00",
+      "game_name": "",
+      "slug": "coolmath",
+      "confidence": 0.9,
+      "reason": "Evergreen web-games portal (Coolmath Games), generic site name not a specific game release",
+      "traffic": "+80%",
+      "sources": [
+        "rising:unblocked games"
       ]
     }
   },

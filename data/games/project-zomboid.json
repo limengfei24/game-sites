@@ -1,0 +1,147 @@
+{
+  "slug": "project-zomboid",
+  "game_name": "Project Zomboid",
+  "keyword": "project zomboid valve steam cut",
+  "created_at": "2026-12-31T16:25:12+00:00",
+  "links": [
+    {
+      "label": "Steam store",
+      "url": "https://store.steampowered.com/app/108600/"
+    },
+    {
+      "label": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Project_Zomboid"
+    }
+  ],
+  "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/108600/header.jpg?t=1794338497",
+  "videos": [
+    {
+      "id": "mvCYWhSYS_k",
+      "title": "The Definitive Project Zomboid Starter Guide: Beginner Walkthrough",
+      "channel": "greybord"
+    },
+    {
+      "id": "4W1oOprhVgo",
+      "title": "Project Zomboid Playthrough #1 (no commentary)",
+      "channel": "EmptyVine"
+    },
+    {
+      "id": "Ooc2RAxen0k",
+      "title": "300 Days, Building the Ultimate Survival World in Project Zomboid (Full Movie)",
+      "channel": "Kezza"
+    }
+  ],
+  "news": [],
+  "page": {
+    "title": "Project Zomboid: Zombie Survival Sandbox Guide",
+    "meta_description": "How Project Zomboid works: a hardcore zombie survival sandbox set in 1993 Kentucky. Looting, base building, farming, multiplayer and Build 42 explained.",
+    "tagline": "Project Zomboid drops you into quarantined Knox Country and asks one question: how will you die?",
+    "overview": [
+      "Project Zomboid is an open-ended zombie survival sandbox from The Indie Stone, built around a single question — how will you die? The game is set in 1993 inside the zombie-infested, government-quarantined exclusion zone of the fictional Knox Country, Kentucky. You pick a character, choose an occupation, and are then left to survive for as long as possible before the inevitable bite.",
+      "Survival here is deliberately grounded. You loot houses, barricade windows, chop trees and saw wood to build zombie-proof forts, and craft weapons, tools and meals from whatever you scavenge. The map is vast and loosely based on real-world Kentucky, and the danger is systemic: hundreds of zombies with swarm mechanics, a full line of sight system, real-time lighting and sound, and hordes that migrate as day turns to night. Vehicles run on full physics, and your character has to cope with hunger, thirst, boredom, depression and illness while skills and perks develop from what you actually do in-game.",
+      "Default zombies don't run — unless you turn that on in the sandbox menu — and the sandbox itself is heavily customisable, sitting alongside scenarios like Outbreak, Rising, Apocalypse and Extinction. Beyond solo play there's online multiplayer with persistent player-run servers, local split-screen co-op, full Lua modding support, and Xbox Controller gamepad support on Windows. Project Zomboid has been in early access since 2013, and the latest stable release is Build 42, which introduced animals, an overhauled crafting system and map updates."
+    ],
+    "facts": [
+      {
+        "label": "Developer",
+        "value": "The Indie Stone (British and Canadian independent studio)"
+      },
+      {
+        "label": "Publisher",
+        "value": "The Indie Stone"
+      },
+      {
+        "label": "Platforms",
+        "value": "Windows, macOS, Linux"
+      },
+      {
+        "label": "Release",
+        "value": "8 Nov, 2013 on Steam (Wikipedia dates the early access launch to December 2013)"
+      },
+      {
+        "label": "Genre",
+        "value": "Indie, RPG, Simulation — Early Access"
+      },
+      {
+        "label": "Price",
+        "value": "17,07€"
+      },
+      {
+        "label": "Setting",
+        "value": "1993, Knox Country, Kentucky (quarantined exclusion zone)"
+      },
+      {
+        "label": "Latest stable build",
+        "value": "Build 42 (July 2026) — added animals, overhauled crafting, map updates"
+      },
+      {
+        "label": "Multiplayer",
+        "value": "Online multiplayer with persistent player-run servers; local split-screen co-op"
+      },
+      {
+        "label": "Modding",
+        "value": "Full, open Lua modding support"
+      },
+      {
+        "label": "Controller",
+        "value": "Xbox Controller support on Windows; other gamepads can be set up manually"
+      }
+    ],
+    "how_to_play": [
+      "Create your survivor: choose appearance, occupation, skills and perks — character customisation is part of the build.",
+      "Pick a mode or scenario, from Outbreak, Rising, Apocalypse and Extinction to a sandbox you tune yourself (including whether zombies run).",
+      "Loot houses and buildings for food, tools, weapons and supplies — every item can be put to use.",
+      "Set up a base: barricade windows, chop trees, saw wood and build zombie-proof defences.",
+      "Manage your survival stats: hunger, thirst, boredom, depression and illness all need attention while you're trying to stay alive.",
+      "Keep yourself fed long-term with farming, fishing, trapping and cooking.",
+      "Stay out of sight — the game runs a full line of sight system with real-time lighting, sound and visibility; fire a gun and you're in trouble.",
+      "Use vehicles for travel and loot runs; they run on full physics and deep mechanics.",
+      "Bring friends: join online multiplayer with persistent player-run servers or play local split-screen co-op."
+    ],
+    "controls": [],
+    "tips": [
+      "Fire a gun and every zombie nearby knows where you are — the sound and visibility systems are unforgiving.",
+      "Zombies don't run by default, so use line of sight, lighting and noise to control fights instead of picking open battles.",
+      "Barricade early: chopping trees and sawing wood gives you the materials for zombie-proof fortifications.",
+      "Don't ignore the mental side — boredom and depression are real survival stats, not flavour text.",
+      "Skills and perks develop based on what you actually do, so the activities you lean on will shape your survivor.",
+      "Plan for the world changing on its own: day turns to night, electricity falters, hordes migrate and winter draws in.",
+      "If you're on Windows with an Xbox controller, you can play with a gamepad; other gamepads need manual setup.",
+      "Build 42 changed a lot — animals, an overhauled crafting system and map updates mean older guides may not match."
+    ],
+    "faq": [
+      {
+        "q": "Is Project Zomboid free?",
+        "a": "No. It's a paid game listed at 17,07€ on Steam."
+      },
+      {
+        "q": "What platforms is Project Zomboid on?",
+        "a": "Windows, macOS and Linux, per its Steam store page."
+      },
+      {
+        "q": "Does Project Zomboid have multiplayer?",
+        "a": "Yes. It supports online multiplayer with persistent player-run servers as well as local split-screen co-op."
+      },
+      {
+        "q": "Is the game still in Early Access?",
+        "a": "Yes. It launched in early access in 2013 and is still listed as Early Access while development continues."
+      },
+      {
+        "q": "What is Build 42?",
+        "a": "The latest stable release, out in July 2026. It added animals, an overhauled crafting system and map updates."
+      },
+      {
+        "q": "Do zombies run in Project Zomboid?",
+        "a": "Not by default — the game's zombies don't run unless you tell them to in the sandbox menu."
+      },
+      {
+        "q": "Where is Project Zomboid set?",
+        "a": "In 1993, inside the quarantined Knox Country exclusion zone in Kentucky — a vast map loosely based on the real-world region."
+      },
+      {
+        "q": "Can I play Project Zomboid with a controller?",
+        "a": "Xbox Controller gamepad support is listed for Windows; other gamepads can be set up manually."
+      }
+    ]
+  }
+}
