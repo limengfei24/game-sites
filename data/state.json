@@ -59389,6 +59389,559 @@
       "sources": [
         "rising:io games"
       ]
+    },
+    "hawaii women's basketball": {
+      "status": "rejected",
+      "first_seen": "2026-12-31T06:17:28+00:00",
+      "game_name": "",
+      "slug": "hawaii-women-s-basketball",
+      "confidence": 0.97,
+      "reason": "College basketball team, sports result",
+      "traffic": "200+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "2026": {
+      "status": "rejected",
+      "first_seen": "2026-12-31T06:17:28+00:00",
+      "game_name": "",
+      "slug": "2026",
+      "confidence": 0.98,
+      "reason": "Generic year / World Cup news",
+      "traffic": "200+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "tia chan": {
+      "status": "rejected",
+      "first_seen": "2026-12-31T06:17:28+00:00",
+      "game_name": "",
+      "slug": "tia-chan",
+      "confidence": 0.97,
+      "reason": "Hockey player (PWHL)",
+      "traffic": "500+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "alex laferriere": {
+      "status": "rejected",
+      "first_seen": "2026-12-31T06:17:28+00:00",
+      "game_name": "",
+      "slug": "alex-laferriere",
+      "confidence": 0.97,
+      "reason": "NHL player",
+      "traffic": "500+",
+      "sources": [
+        "daily:US",
+        "daily:CA"
+      ]
+    },
+    "countdown nye": {
+      "status": "rejected",
+      "first_seen": "2026-12-31T06:17:28+00:00",
+      "game_name": "",
+      "slug": "countdown-nye",
+      "confidence": 0.96,
+      "reason": "New Year's Eve event",
+      "traffic": "200+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "what day is it": {
+      "status": "rejected",
+      "first_seen": "2026-12-31T06:17:28+00:00",
+      "game_name": "",
+      "slug": "what-day-is-it",
+      "confidence": 0.99,
+      "reason": "Generic question about date",
+      "traffic": "200+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "is today new year's eve": {
+      "status": "rejected",
+      "first_seen": "2026-12-31T06:17:28+00:00",
+      "game_name": "",
+      "slug": "is-today-new-year-s-eve",
+      "confidence": 0.99,
+      "reason": "Calendar question",
+      "traffic": "200+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "kiribati": {
+      "status": "rejected",
+      "first_seen": "2026-12-31T06:17:28+00:00",
+      "game_name": "",
+      "slug": "kiribati",
+      "confidence": 0.99,
+      "reason": "Country, New Year timezone story",
+      "traffic": "200+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "daredevil": {
+      "status": "rejected",
+      "first_seen": "2026-12-31T06:17:28+00:00",
+      "game_name": "",
+      "slug": "daredevil",
+      "confidence": 0.95,
+      "reason": "Marvel TV series news",
+      "traffic": "200+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "warriors": {
+      "status": "rejected",
+      "first_seen": "2026-12-31T06:17:28+00:00",
+      "game_name": "",
+      "slug": "warriors",
+      "confidence": 0.97,
+      "reason": "NBA team / Anthony Davis trade",
+      "traffic": "10000+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "hotels": {
+      "status": "rejected",
+      "first_seen": "2026-12-31T06:17:28+00:00",
+      "game_name": "",
+      "slug": "hotels",
+      "confidence": 0.98,
+      "reason": "Generic travel term, news context",
+      "traffic": "100+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "sylwester": {
+      "status": "rejected",
+      "first_seen": "2026-12-31T06:17:28+00:00",
+      "game_name": "",
+      "slug": "sylwester",
+      "confidence": 0.97,
+      "reason": "Polish for New Year's Eve",
+      "traffic": "100+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "warriors vs rockets": {
+      "status": "rejected",
+      "first_seen": "2026-12-31T06:17:28+00:00",
+      "game_name": "",
+      "slug": "warriors-vs-rockets",
+      "confidence": 0.98,
+      "reason": "NBA matchup",
+      "traffic": "1000+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "suns vs 76ers": {
+      "status": "rejected",
+      "first_seen": "2026-12-31T06:17:28+00:00",
+      "game_name": "",
+      "slug": "suns-vs-76ers",
+      "confidence": 0.98,
+      "reason": "NBA matchup",
+      "traffic": "500+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "yaxel lendeborg": {
+      "status": "rejected",
+      "first_seen": "2026-12-31T06:17:28+00:00",
+      "game_name": "",
+      "slug": "yaxel-lendeborg",
+      "confidence": 0.96,
+      "reason": "NBA player",
+      "traffic": "1000+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "veille du jour de l'an": {
+      "status": "rejected",
+      "first_seen": "2026-12-31T06:17:28+00:00",
+      "game_name": "",
+      "slug": "veille-du-jour-de-l-an",
+      "confidence": 0.98,
+      "reason": "New Year's Eve in French",
+      "traffic": "1000+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "jabari smith jr.": {
+      "status": "rejected",
+      "first_seen": "2026-12-31T06:17:28+00:00",
+      "game_name": "",
+      "slug": "jabari-smith-jr",
+      "confidence": 0.97,
+      "reason": "NBA player",
+      "traffic": "1000+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "sports experts": {
+      "status": "rejected",
+      "first_seen": "2026-12-31T06:17:28+00:00",
+      "game_name": "",
+      "slug": "sports-experts",
+      "confidence": 0.98,
+      "reason": "Retailer / cybersecurity news",
+      "traffic": "200+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "dejounte murray": {
+      "status": "rejected",
+      "first_seen": "2026-12-31T06:17:28+00:00",
+      "game_name": "",
+      "slug": "dejounte-murray",
+      "confidence": 0.97,
+      "reason": "NBA player",
+      "traffic": "100+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "malevy leons": {
+      "status": "rejected",
+      "first_seen": "2026-12-31T06:17:28+00:00",
+      "game_name": "",
+      "slug": "malevy-leons",
+      "confidence": 0.96,
+      "reason": "NBA player",
+      "traffic": "200+",
+      "sources": [
+        "daily:CA",
+        "daily:AU"
+      ]
+    },
+    "oilers standings": {
+      "status": "rejected",
+      "first_seen": "2026-12-31T06:17:28+00:00",
+      "game_name": "",
+      "slug": "oilers-standings",
+      "confidence": 0.98,
+      "reason": "NHL standings",
+      "traffic": "100+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "central coast mariners vs melbourne city": {
+      "status": "rejected",
+      "first_seen": "2026-12-31T06:17:28+00:00",
+      "game_name": "",
+      "slug": "central-coast-mariners-vs-melbourne-city",
+      "confidence": 0.98,
+      "reason": "A-League soccer match",
+      "traffic": "100+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "new zealand cricket": {
+      "status": "rejected",
+      "first_seen": "2026-12-31T06:17:28+00:00",
+      "game_name": "",
+      "slug": "new-zealand-cricket",
+      "confidence": 0.98,
+      "reason": "Cricket team",
+      "traffic": "200+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "port lincoln races": {
+      "status": "rejected",
+      "first_seen": "2026-12-31T06:17:28+00:00",
+      "game_name": "",
+      "slug": "port-lincoln-races",
+      "confidence": 0.97,
+      "reason": "Horse racing",
+      "traffic": "200+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "blake shinn": {
+      "status": "rejected",
+      "first_seen": "2026-12-31T06:17:28+00:00",
+      "game_name": "",
+      "slug": "blake-shinn",
+      "confidence": 0.97,
+      "reason": "Jockey",
+      "traffic": "500+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "new years eve movie": {
+      "status": "rejected",
+      "first_seen": "2026-12-31T06:17:28+00:00",
+      "game_name": "",
+      "slug": "new-years-eve-movie",
+      "confidence": 0.96,
+      "reason": "Movie listicle topic",
+      "traffic": "100+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "amelia gray hamlin": {
+      "status": "rejected",
+      "first_seen": "2026-12-31T06:17:28+00:00",
+      "game_name": "",
+      "slug": "amelia-gray-hamlin",
+      "confidence": 0.98,
+      "reason": "Celebrity news",
+      "traffic": "200+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "barry cutler": {
+      "status": "rejected",
+      "first_seen": "2026-12-31T06:17:28+00:00",
+      "game_name": "",
+      "slug": "barry-cutler",
+      "confidence": 0.98,
+      "reason": "Actor obituary",
+      "traffic": "2000+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "new zealand police": {
+      "status": "rejected",
+      "first_seen": "2026-12-31T06:17:28+00:00",
+      "game_name": "",
+      "slug": "new-zealand-police",
+      "confidence": 0.98,
+      "reason": "Cyber incident news",
+      "traffic": "500+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "i played her game better than her": {
+      "status": "rejected",
+      "first_seen": "2026-12-31T06:17:28+00:00",
+      "game_name": "",
+      "slug": "i-played-her-game-better-than-her",
+      "confidence": 0.75,
+      "reason": "Viral meme phrase, not a specific game",
+      "traffic": "+1100%",
+      "sources": [
+        "rising:game"
+      ]
+    },
+    "edward 40 hands game": {
+      "status": "rejected",
+      "first_seen": "2026-12-31T06:17:28+00:00",
+      "game_name": "",
+      "slug": "edward-40-hands-game",
+      "confidence": 0.85,
+      "reason": "Drinking game / meme, not a video game",
+      "traffic": "+450%",
+      "sources": [
+        "rising:game"
+      ]
+    },
+    "fable game": {
+      "status": "rejected",
+      "first_seen": "2026-12-31T06:17:28+00:00",
+      "game_name": "",
+      "slug": "fable-game",
+      "confidence": 0.7,
+      "reason": "Big established franchise, no clear new small release",
+      "traffic": "+70%",
+      "sources": [
+        "rising:game"
+      ]
+    },
+    "playstation plus january 2027 games": {
+      "status": "rejected",
+      "first_seen": "2026-12-31T06:17:28+00:00",
+      "game_name": "",
+      "slug": "playstation-plus-january-2027-games",
+      "confidence": 0.85,
+      "reason": "Subscription lineup query, not one game",
+      "traffic": "+1850%",
+      "sources": [
+        "rising:games"
+      ]
+    },
+    "2 player card games": {
+      "status": "rejected",
+      "first_seen": "2026-12-31T06:17:28+00:00",
+      "game_name": "",
+      "slug": "2-player-card-games",
+      "confidence": 0.95,
+      "reason": "Generic phrase",
+      "traffic": "+50%",
+      "sources": [
+        "rising:games"
+      ]
+    },
+    "sovereign codes": {
+      "status": "live",
+      "first_seen": "2026-12-31T06:17:28+00:00",
+      "game_name": "Sovereign (Roblox)",
+      "slug": "sovereign-roblox",
+      "confidence": 0.72,
+      "reason": "Codes demand for a Roblox game named Sovereign",
+      "traffic": "+10000%",
+      "sources": [
+        "rising:roblox"
+      ],
+      "news": [],
+      "age_days": 4,
+      "age_measured": true,
+      "competitors": null,
+      "built_at": "2026-12-31T06:18:56+00:00",
+      "url": "https://sovereign-roblox.many.pw/",
+      "live_at": "2026-12-31T06:23:18+00:00"
+    },
+    "crash palace roblox codes": {
+      "status": "live",
+      "first_seen": "2026-12-31T06:17:28+00:00",
+      "game_name": "Crash Palace (Roblox)",
+      "slug": "crash-palace",
+      "confidence": 0.8,
+      "reason": "Roblox game code searches",
+      "traffic": "+8050%",
+      "sources": [
+        "rising:roblox"
+      ],
+      "news": [],
+      "age_days": 4,
+      "age_measured": true,
+      "competitors": null,
+      "built_at": "2026-12-31T06:21:39+00:00",
+      "url": "https://crash-palace.many.pw/",
+      "live_at": "2026-12-31T06:23:18+00:00"
+    },
+    "codes for sovereign roblox": {
+      "status": "duplicate",
+      "first_seen": "2026-12-31T06:17:28+00:00",
+      "game_name": "Sovereign (Roblox)",
+      "slug": "sovereign-roblox",
+      "confidence": 0.75,
+      "reason": "Same Roblox game code searches",
+      "traffic": "+6250%",
+      "sources": [
+        "rising:roblox"
+      ],
+      "news": []
+    },
+    "realistic basketball codes roblox": {
+      "status": "live",
+      "first_seen": "2026-12-31T06:17:28+00:00",
+      "game_name": "Realistic Basketball (Roblox)",
+      "slug": "realistic-basketball",
+      "confidence": 0.78,
+      "reason": "Roblox basketball game codes",
+      "traffic": "+1750%",
+      "sources": [
+        "rising:roblox"
+      ],
+      "news": [],
+      "age_days": 7,
+      "age_measured": true,
+      "competitors": null,
+      "built_at": "2026-12-31T06:23:18+00:00",
+      "url": "https://realistic-basketball.many.pw/",
+      "live_at": "2026-12-31T06:23:18+00:00"
+    },
+    "rise piece codes roblox": {
+      "status": "candidate",
+      "first_seen": "2026-12-31T06:17:28+00:00",
+      "game_name": "Rise Piece (Roblox)",
+      "slug": "rise-piece",
+      "confidence": 0.78,
+      "reason": "Roblox game codes",
+      "traffic": "+350%",
+      "sources": [
+        "rising:roblox"
+      ],
+      "news": []
+    },
+    "how to update roblox on mac": {
+      "status": "rejected",
+      "first_seen": "2026-12-31T06:17:28+00:00",
+      "game_name": "",
+      "slug": "how-to-update-roblox-on-mac",
+      "confidence": 0.9,
+      "reason": "Platform how-to, not a game",
+      "traffic": "+250%",
+      "sources": [
+        "rising:roblox"
+      ]
+    },
+    "2026 top steam deck titles": {
+      "status": "rejected",
+      "first_seen": "2026-12-31T06:17:28+00:00",
+      "game_name": "",
+      "slug": "2026-top-steam-deck-titles",
+      "confidence": 0.05,
+      "reason": "Generic listicle query, not a specific game",
+      "traffic": "+2300%",
+      "sources": [
+        "rising:steam"
+      ]
+    },
+    "is fortnite on steam": {
+      "status": "rejected",
+      "first_seen": "2026-12-31T06:17:28+00:00",
+      "game_name": "",
+      "slug": "is-fortnite-on-steam",
+      "confidence": 0.03,
+      "reason": "Evergreen AAA franchise availability question, not a new game",
+      "traffic": "+60%",
+      "sources": [
+        "rising:steam"
+      ]
+    },
+    "games to play": {
+      "status": "rejected",
+      "first_seen": "2026-12-31T06:17:28+00:00",
+      "game_name": "",
+      "slug": "games-to-play",
+      "confidence": 0.02,
+      "reason": "Generic phrase with no specific title",
+      "traffic": "+50%",
+      "sources": [
+        "rising:unblocked games"
+      ]
+    },
+    "solitaire io": {
+      "status": "rejected",
+      "first_seen": "2026-12-31T06:17:28+00:00",
+      "game_name": "Solitaire.io",
+      "slug": "solitaire-io",
+      "confidence": 0.5,
+      "reason": "Named browser solitaire game, likely a small web title spiking",
+      "traffic": "+40%",
+      "sources": [
+        "rising:io games"
+      ]
     }
   },
   "domains": {
