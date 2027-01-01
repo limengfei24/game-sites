@@ -60448,6 +60448,477 @@
       "sources": [
         "rising:unblocked games"
       ]
+    },
+    "john mayer": {
+      "status": "rejected",
+      "first_seen": "2027-01-01T01:24:24+00:00",
+      "game_name": "",
+      "slug": "john-mayer",
+      "confidence": 0.98,
+      "reason": "Musician, not a game",
+      "traffic": "2000+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "derrick henry": {
+      "status": "rejected",
+      "first_seen": "2027-01-01T01:24:24+00:00",
+      "game_name": "",
+      "slug": "derrick-henry",
+      "confidence": 0.98,
+      "reason": "NFL player",
+      "traffic": "2000+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "rangers vs stars": {
+      "status": "rejected",
+      "first_seen": "2027-01-01T01:24:24+00:00",
+      "game_name": "",
+      "slug": "rangers-vs-stars",
+      "confidence": 0.98,
+      "reason": "NHL match",
+      "traffic": "1000+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "bud dupree": {
+      "status": "rejected",
+      "first_seen": "2027-01-01T01:24:24+00:00",
+      "game_name": "",
+      "slug": "bud-dupree",
+      "confidence": 0.98,
+      "reason": "NFL player",
+      "traffic": "500+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "betty white": {
+      "status": "rejected",
+      "first_seen": "2027-01-01T01:24:24+00:00",
+      "game_name": "",
+      "slug": "betty-white",
+      "confidence": 0.98,
+      "reason": "Celebrity news",
+      "traffic": "500+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "nashville weather": {
+      "status": "rejected",
+      "first_seen": "2027-01-01T01:24:24+00:00",
+      "game_name": "",
+      "slug": "nashville-weather",
+      "confidence": 0.99,
+      "reason": "Weather",
+      "traffic": "200+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "mark andrews": {
+      "status": "rejected",
+      "first_seen": "2027-01-01T01:24:24+00:00",
+      "game_name": "",
+      "slug": "mark-andrews",
+      "confidence": 0.98,
+      "reason": "NFL player",
+      "traffic": "200+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "hulu live tv": {
+      "status": "rejected",
+      "first_seen": "2027-01-01T01:24:24+00:00",
+      "game_name": "",
+      "slug": "hulu-live-tv",
+      "confidence": 0.97,
+      "reason": "Streaming service",
+      "traffic": "200+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "halle berry": {
+      "status": "rejected",
+      "first_seen": "2027-01-01T01:24:24+00:00",
+      "game_name": "",
+      "slug": "halle-berry",
+      "confidence": 0.98,
+      "reason": "Celebrity news",
+      "traffic": "500+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "kylie": {
+      "status": "rejected",
+      "first_seen": "2027-01-01T01:24:24+00:00",
+      "game_name": "",
+      "slug": "kylie",
+      "confidence": 0.97,
+      "reason": "Celebrity (Kylie Jenner)",
+      "traffic": "200+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "glastonbury": {
+      "status": "rejected",
+      "first_seen": "2027-01-01T01:24:24+00:00",
+      "game_name": "",
+      "slug": "glastonbury",
+      "confidence": 0.96,
+      "reason": "Music festival/honours news",
+      "traffic": "200+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "the traitors": {
+      "status": "rejected",
+      "first_seen": "2027-01-01T01:24:24+00:00",
+      "game_name": "",
+      "slug": "the-traitors",
+      "confidence": 0.96,
+      "reason": "TV show",
+      "traffic": "2000+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "ryan clark": {
+      "status": "rejected",
+      "first_seen": "2027-01-01T01:24:24+00:00",
+      "game_name": "",
+      "slug": "ryan-clark",
+      "confidence": 0.98,
+      "reason": "Sports pundit",
+      "traffic": "100+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "bengals vs ravens": {
+      "status": "rejected",
+      "first_seen": "2027-01-01T01:24:24+00:00",
+      "game_name": "",
+      "slug": "bengals-vs-ravens",
+      "confidence": 0.98,
+      "reason": "NFL match",
+      "traffic": "500+",
+      "sources": [
+        "daily:GB",
+        "daily:AU"
+      ]
+    },
+    "thunder vs heat": {
+      "status": "rejected",
+      "first_seen": "2027-01-01T01:24:24+00:00",
+      "game_name": "",
+      "slug": "thunder-vs-heat",
+      "confidence": 0.98,
+      "reason": "NBA match",
+      "traffic": "200+",
+      "sources": [
+        "daily:GB",
+        "daily:AU"
+      ]
+    },
+    "king charles stripped honours list": {
+      "status": "rejected",
+      "first_seen": "2027-01-01T01:24:24+00:00",
+      "game_name": "",
+      "slug": "king-charles-stripped-honours-list",
+      "confidence": 0.98,
+      "reason": "Royal news",
+      "traffic": "1000+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "power cuts": {
+      "status": "rejected",
+      "first_seen": "2027-01-01T01:24:24+00:00",
+      "game_name": "",
+      "slug": "power-cuts",
+      "confidence": 0.98,
+      "reason": "Energy news",
+      "traffic": "2000+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "knicks vs suns": {
+      "status": "rejected",
+      "first_seen": "2027-01-01T01:24:24+00:00",
+      "game_name": "",
+      "slug": "knicks-vs-suns",
+      "confidence": 0.98,
+      "reason": "NBA match",
+      "traffic": "200+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "nashville new years eve bash 2027": {
+      "status": "rejected",
+      "first_seen": "2027-01-01T01:24:24+00:00",
+      "game_name": "",
+      "slug": "nashville-new-years-eve-bash-2027",
+      "confidence": 0.97,
+      "reason": "TV special",
+      "traffic": "100+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "wayne gretzky": {
+      "status": "rejected",
+      "first_seen": "2027-01-01T01:24:24+00:00",
+      "game_name": "",
+      "slug": "wayne-gretzky",
+      "confidence": 0.98,
+      "reason": "Hockey figure",
+      "traffic": "200+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "jack nesbitt": {
+      "status": "rejected",
+      "first_seen": "2027-01-01T01:24:24+00:00",
+      "game_name": "",
+      "slug": "jack-nesbitt",
+      "confidence": 0.97,
+      "reason": "Hockey player",
+      "traffic": "200+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "team canada roster": {
+      "status": "rejected",
+      "first_seen": "2027-01-01T01:24:24+00:00",
+      "game_name": "",
+      "slug": "team-canada-roster",
+      "confidence": 0.97,
+      "reason": "Hockey roster",
+      "traffic": "200+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "fireworks near me tonight": {
+      "status": "rejected",
+      "first_seen": "2027-01-01T01:24:24+00:00",
+      "game_name": "",
+      "slug": "fireworks-near-me-tonight",
+      "confidence": 0.98,
+      "reason": "Local events",
+      "traffic": "100+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "fireworks montreal": {
+      "status": "rejected",
+      "first_seen": "2027-01-01T01:24:24+00:00",
+      "game_name": "",
+      "slug": "fireworks-montreal",
+      "confidence": 0.98,
+      "reason": "Local events",
+      "traffic": "100+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "glorilla": {
+      "status": "rejected",
+      "first_seen": "2027-01-01T01:24:24+00:00",
+      "game_name": "",
+      "slug": "glorilla",
+      "confidence": 0.98,
+      "reason": "Musician news",
+      "traffic": "100+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "linda nosková": {
+      "status": "rejected",
+      "first_seen": "2027-01-01T01:24:24+00:00",
+      "game_name": "",
+      "slug": "linda-noskova",
+      "confidence": 0.98,
+      "reason": "Tennis player",
+      "traffic": "200+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "gta vi patch": {
+      "status": "rejected",
+      "first_seen": "2027-01-01T01:24:24+00:00",
+      "game_name": "",
+      "slug": "gta-vi-patch",
+      "confidence": 0.9,
+      "reason": "Huge AAA franchise news, too competitive",
+      "traffic": "100+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "pelicans vs lakers": {
+      "status": "rejected",
+      "first_seen": "2027-01-01T01:24:24+00:00",
+      "game_name": "",
+      "slug": "pelicans-vs-lakers",
+      "confidence": 0.98,
+      "reason": "NBA match",
+      "traffic": "1000+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "country": {
+      "status": "rejected",
+      "first_seen": "2027-01-01T01:24:24+00:00",
+      "game_name": "",
+      "slug": "country",
+      "confidence": 0.95,
+      "reason": "Generic/geopolitical term",
+      "traffic": "200+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "woolworths online shopping restoration": {
+      "status": "rejected",
+      "first_seen": "2027-01-01T01:24:24+00:00",
+      "game_name": "",
+      "slug": "woolworths-online-shopping-restoration",
+      "confidence": 0.97,
+      "reason": "Retail/cyberattack news",
+      "traffic": "5000+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "vehicle": {
+      "status": "rejected",
+      "first_seen": "2027-01-01T01:24:24+00:00",
+      "game_name": "",
+      "slug": "vehicle",
+      "confidence": 0.95,
+      "reason": "Generic EV news",
+      "traffic": "200+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "singapore changi airport": {
+      "status": "rejected",
+      "first_seen": "2027-01-01T01:24:24+00:00",
+      "game_name": "",
+      "slug": "singapore-changi-airport",
+      "confidence": 0.97,
+      "reason": "Travel news",
+      "traffic": "500+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "games to play on new years eve": {
+      "status": "rejected",
+      "first_seen": "2027-01-01T01:24:24+00:00",
+      "game_name": "",
+      "slug": "games-to-play-on-new-years-eve",
+      "confidence": 0.93,
+      "reason": "Generic list phrase, not a specific game",
+      "traffic": "+1800%",
+      "sources": [
+        "rising:games"
+      ]
+    },
+    "does hogwarts legacy have new game plus": {
+      "status": "rejected",
+      "first_seen": "2027-01-01T01:24:24+00:00",
+      "game_name": "",
+      "slug": "does-hogwarts-legacy-have-new-game-plus",
+      "confidence": 0.9,
+      "reason": "Evergreen AAA title, no new release",
+      "traffic": "+180%",
+      "sources": [
+        "rising:new game"
+      ]
+    },
+    "sovereign codes roblox": {
+      "status": "duplicate",
+      "first_seen": "2027-01-01T01:24:24+00:00",
+      "game_name": "Sovereign",
+      "slug": "sovereign-roblox",
+      "confidence": 0.72,
+      "reason": "Codes searches for a specific Roblox game surging",
+      "traffic": "+36850%",
+      "sources": [
+        "rising:roblox"
+      ],
+      "news": []
+    },
+    "roblox redeem robux": {
+      "status": "rejected",
+      "first_seen": "2027-01-01T01:24:24+00:00",
+      "game_name": "",
+      "slug": "roblox-redeem-robux",
+      "confidence": 0.9,
+      "reason": "Generic platform how-to, not a specific game",
+      "traffic": "+120%",
+      "sources": [
+        "rising:roblox"
+      ]
+    },
+    "how to return a game on steam": {
+      "status": "rejected",
+      "first_seen": "2027-01-01T01:24:24+00:00",
+      "game_name": "",
+      "slug": "how-to-return-a-game-on-steam",
+      "confidence": 0.95,
+      "reason": "Generic how-to query",
+      "traffic": "+40%",
+      "sources": [
+        "rising:steam"
+      ]
+    },
+    "free online games": {
+      "status": "rejected",
+      "first_seen": "2027-01-01T01:24:24+00:00",
+      "game_name": "",
+      "slug": "free-online-games",
+      "confidence": 0.97,
+      "reason": "Generic phrase",
+      "traffic": "+120%",
+      "sources": [
+        "rising:unblocked games"
+      ]
+    },
+    "toca boca": {
+      "status": "rejected",
+      "first_seen": "2027-01-01T01:24:24+00:00",
+      "game_name": "",
+      "slug": "toca-boca",
+      "confidence": 0.85,
+      "reason": "Big evergreen kids franchise, no new release",
+      "traffic": "+70%",
+      "sources": [
+        "rising:unblocked games"
+      ]
     }
   },
   "domains": {
