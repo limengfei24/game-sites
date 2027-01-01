@@ -61454,6 +61454,529 @@
       "sources": [
         "rising:io games"
       ]
+    },
+    "aj dybantsa": {
+      "status": "rejected",
+      "first_seen": "2027-01-01T22:15:34+00:00",
+      "game_name": "",
+      "slug": "aj-dybantsa",
+      "confidence": 0.97,
+      "reason": "Basketball player, not a video game",
+      "traffic": "500+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "spurs game today": {
+      "status": "rejected",
+      "first_seen": "2027-01-01T22:15:34+00:00",
+      "game_name": "",
+      "slug": "spurs-game-today",
+      "confidence": 0.98,
+      "reason": "NBA game schedule search",
+      "traffic": "500+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "chad morris": {
+      "status": "rejected",
+      "first_seen": "2027-01-01T22:15:34+00:00",
+      "game_name": "",
+      "slug": "chad-morris",
+      "confidence": 0.97,
+      "reason": "American football coach",
+      "traffic": "200+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "wild vs penguins": {
+      "status": "rejected",
+      "first_seen": "2027-01-01T22:15:34+00:00",
+      "game_name": "",
+      "slug": "wild-vs-penguins",
+      "confidence": 0.98,
+      "reason": "NHL match",
+      "traffic": "200+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "beekeeper 2": {
+      "status": "rejected",
+      "first_seen": "2027-01-01T22:15:34+00:00",
+      "game_name": "",
+      "slug": "beekeeper-2",
+      "confidence": 0.96,
+      "reason": "Action movie sequel",
+      "traffic": "1000+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "nba starting lineups": {
+      "status": "rejected",
+      "first_seen": "2027-01-01T22:15:34+00:00",
+      "game_name": "",
+      "slug": "nba-starting-lineups",
+      "confidence": 0.95,
+      "reason": "Generic sports phrase",
+      "traffic": "1000+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "oliver moore": {
+      "status": "rejected",
+      "first_seen": "2027-01-01T22:15:34+00:00",
+      "game_name": "",
+      "slug": "oliver-moore",
+      "confidence": 0.96,
+      "reason": "Hockey player",
+      "traffic": "200+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "democratic congress": {
+      "status": "rejected",
+      "first_seen": "2027-01-01T22:15:34+00:00",
+      "game_name": "",
+      "slug": "democratic-congress",
+      "confidence": 0.99,
+      "reason": "Politics news",
+      "traffic": "10000+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "heath ledger": {
+      "status": "rejected",
+      "first_seen": "2027-01-01T22:15:34+00:00",
+      "game_name": "",
+      "slug": "heath-ledger",
+      "confidence": 0.99,
+      "reason": "Celebrity",
+      "traffic": "200+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "charly alcaraz": {
+      "status": "rejected",
+      "first_seen": "2027-01-01T22:15:34+00:00",
+      "game_name": "",
+      "slug": "charly-alcaraz",
+      "confidence": 0.97,
+      "reason": "Footballer",
+      "traffic": "500+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "luke littler watch": {
+      "status": "rejected",
+      "first_seen": "2027-01-01T22:15:34+00:00",
+      "game_name": "",
+      "slug": "luke-littler-watch",
+      "confidence": 0.97,
+      "reason": "Darts streaming query",
+      "traffic": "2000+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "tyrique george": {
+      "status": "rejected",
+      "first_seen": "2027-01-01T22:15:34+00:00",
+      "game_name": "",
+      "slug": "tyrique-george",
+      "confidence": 0.97,
+      "reason": "Footballer",
+      "traffic": "100+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "sharks vs flyers": {
+      "status": "rejected",
+      "first_seen": "2027-01-01T22:15:34+00:00",
+      "game_name": "",
+      "slug": "sharks-vs-flyers",
+      "confidence": 0.98,
+      "reason": "NHL match",
+      "traffic": "100+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "fall": {
+      "status": "rejected",
+      "first_seen": "2027-01-01T22:15:34+00:00",
+      "game_name": "",
+      "slug": "fall",
+      "confidence": 0.95,
+      "reason": "Energy bills news",
+      "traffic": "2000+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "the fall": {
+      "status": "rejected",
+      "first_seen": "2027-01-01T22:15:34+00:00",
+      "game_name": "",
+      "slug": "the-fall",
+      "confidence": 0.95,
+      "reason": "TV show discussions",
+      "traffic": "2000+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "rob cross wife": {
+      "status": "rejected",
+      "first_seen": "2027-01-01T22:15:34+00:00",
+      "game_name": "",
+      "slug": "rob-cross-wife",
+      "confidence": 0.97,
+      "reason": "Darts player personal news",
+      "traffic": "200+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "king kenny": {
+      "status": "rejected",
+      "first_seen": "2027-01-01T22:15:34+00:00",
+      "game_name": "",
+      "slug": "king-kenny",
+      "confidence": 0.93,
+      "reason": "Celebrity Traitors contestant",
+      "traffic": "200+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "alex gallant": {
+      "status": "rejected",
+      "first_seen": "2027-01-01T22:15:34+00:00",
+      "game_name": "",
+      "slug": "alex-gallant",
+      "confidence": 0.96,
+      "reason": "Hockey player signing",
+      "traffic": "200+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "st hubert": {
+      "status": "rejected",
+      "first_seen": "2027-01-01T22:15:34+00:00",
+      "game_name": "",
+      "slug": "st-hubert",
+      "confidence": 0.95,
+      "reason": "Restaurant ad news",
+      "traffic": "1000+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "les échos": {
+      "status": "rejected",
+      "first_seen": "2027-01-01T22:15:34+00:00",
+      "game_name": "",
+      "slug": "les-echos",
+      "confidence": 0.99,
+      "reason": "News publication",
+      "traffic": "100+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "brendan dassey": {
+      "status": "rejected",
+      "first_seen": "2027-01-01T22:15:34+00:00",
+      "game_name": "",
+      "slug": "brendan-dassey",
+      "confidence": 0.97,
+      "reason": "Making a Murderer subject",
+      "traffic": "200+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "personnalité": {
+      "status": "rejected",
+      "first_seen": "2027-01-01T22:15:34+00:00",
+      "game_name": "",
+      "slug": "personnalite",
+      "confidence": 0.98,
+      "reason": "Generic French phrase",
+      "traffic": "100+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "spurs vs wizards": {
+      "status": "rejected",
+      "first_seen": "2027-01-01T22:15:34+00:00",
+      "game_name": "",
+      "slug": "spurs-vs-wizards",
+      "confidence": 0.98,
+      "reason": "NBA match",
+      "traffic": "2000+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "infant": {
+      "status": "rejected",
+      "first_seen": "2027-01-01T22:15:34+00:00",
+      "game_name": "",
+      "slug": "infant",
+      "confidence": 0.95,
+      "reason": "News about boat accident",
+      "traffic": "100+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "us cuba crisis castro response": {
+      "status": "rejected",
+      "first_seen": "2027-01-01T22:15:34+00:00",
+      "game_name": "",
+      "slug": "us-cuba-crisis-castro-response",
+      "confidence": 0.99,
+      "reason": "Geopolitics news",
+      "traffic": "100+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "georgia vs byu": {
+      "status": "rejected",
+      "first_seen": "2027-01-01T22:15:34+00:00",
+      "game_name": "",
+      "slug": "georgia-vs-byu",
+      "confidence": 0.98,
+      "reason": "College football",
+      "traffic": "100+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "sydney test": {
+      "status": "rejected",
+      "first_seen": "2027-01-01T22:15:34+00:00",
+      "game_name": "",
+      "slug": "sydney-test",
+      "confidence": 0.95,
+      "reason": "Cricket",
+      "traffic": "100+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "championship table": {
+      "status": "rejected",
+      "first_seen": "2027-01-01T22:15:34+00:00",
+      "game_name": "",
+      "slug": "championship-table",
+      "confidence": 0.96,
+      "reason": "Football league standings",
+      "traffic": "100+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "alex de minaur": {
+      "status": "rejected",
+      "first_seen": "2027-01-01T22:15:34+00:00",
+      "game_name": "",
+      "slug": "alex-de-minaur",
+      "confidence": 0.98,
+      "reason": "Tennis player",
+      "traffic": "200+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "wizards vs spurs": {
+      "status": "rejected",
+      "first_seen": "2027-01-01T22:15:34+00:00",
+      "game_name": "",
+      "slug": "wizards-vs-spurs",
+      "confidence": 0.98,
+      "reason": "NBA match",
+      "traffic": "500+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "luke littler": {
+      "status": "rejected",
+      "first_seen": "2027-01-01T22:15:34+00:00",
+      "game_name": "",
+      "slug": "luke-littler",
+      "confidence": 0.98,
+      "reason": "Darts player",
+      "traffic": "500+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "arthur sales": {
+      "status": "rejected",
+      "first_seen": "2027-01-01T22:15:34+00:00",
+      "game_name": "",
+      "slug": "arthur-sales",
+      "confidence": 0.96,
+      "reason": "Footballer death news",
+      "traffic": "200+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "mobile home": {
+      "status": "rejected",
+      "first_seen": "2027-01-01T22:15:34+00:00",
+      "game_name": "",
+      "slug": "mobile-home",
+      "confidence": 0.97,
+      "reason": "Weather/housing news",
+      "traffic": "200+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "commonwealth bank scam warning 2027": {
+      "status": "rejected",
+      "first_seen": "2027-01-01T22:15:34+00:00",
+      "game_name": "",
+      "slug": "commonwealth-bank-scam-warning-2027",
+      "confidence": 0.99,
+      "reason": "Bank scam news",
+      "traffic": "1000+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "nd game": {
+      "status": "rejected",
+      "first_seen": "2027-01-01T22:15:34+00:00",
+      "game_name": "",
+      "slug": "nd-game",
+      "confidence": 0.8,
+      "reason": "Likely Notre Dame sports game, not a video game",
+      "traffic": "+350%",
+      "sources": [
+        "rising:game"
+      ]
+    },
+    "the escape game": {
+      "status": "rejected",
+      "first_seen": "2027-01-01T22:15:34+00:00",
+      "game_name": "",
+      "slug": "the-escape-game",
+      "confidence": 0.9,
+      "reason": "Escape room franchise, not a video game",
+      "traffic": "+40%",
+      "sources": [
+        "rising:game"
+      ]
+    },
+    "breakout games": {
+      "status": "rejected",
+      "first_seen": "2027-01-01T22:15:34+00:00",
+      "game_name": "",
+      "slug": "breakout-games",
+      "confidence": 0.85,
+      "reason": "Generic phrase / escape room brand",
+      "traffic": "+60%",
+      "sources": [
+        "rising:games"
+      ]
+    },
+    "hockey games today": {
+      "status": "rejected",
+      "first_seen": "2027-01-01T22:15:34+00:00",
+      "game_name": "",
+      "slug": "hockey-games-today",
+      "confidence": 0.97,
+      "reason": "Sports schedule query",
+      "traffic": "+40%",
+      "sources": [
+        "rising:games"
+      ]
+    },
+    "new silent hill game": {
+      "status": "rejected",
+      "first_seen": "2027-01-01T22:15:34+00:00",
+      "game_name": "",
+      "slug": "new-silent-hill-game",
+      "confidence": 0.9,
+      "reason": "Big franchise news, not a specific small new game",
+      "traffic": "+50%",
+      "sources": [
+        "rising:new game"
+      ]
+    },
+    "the escape game new orleans": {
+      "status": "rejected",
+      "first_seen": "2027-01-01T22:15:34+00:00",
+      "game_name": "",
+      "slug": "the-escape-game-new-orleans",
+      "confidence": 0.93,
+      "reason": "Escape room venue",
+      "traffic": "+50%",
+      "sources": [
+        "rising:new game"
+      ]
+    },
+    "is roblox shutting down in 2027": {
+      "status": "rejected",
+      "first_seen": "2027-01-01T22:15:34+00:00",
+      "game_name": "",
+      "slug": "is-roblox-shutting-down-in-2027",
+      "confidence": 0.0,
+      "reason": "Generic question about Roblox platform, not a specific game",
+      "traffic": "+1400%",
+      "sources": [
+        "rising:roblox"
+      ]
+    },
+    "grow an apartment roblox codes": {
+      "status": "live",
+      "first_seen": "2027-01-01T22:15:34+00:00",
+      "game_name": "Grow an Apartment",
+      "slug": "grow-an-apartment",
+      "confidence": 0.8,
+      "reason": "Specific Roblox game with codes search trend",
+      "traffic": "+450%",
+      "sources": [
+        "rising:roblox"
+      ],
+      "news": [],
+      "age_days": 6,
+      "age_measured": true,
+      "competitors": null,
+      "built_at": "2027-01-01T22:20:02+00:00",
+      "url": "https://grow-an-apartment.many.pw/",
+      "live_at": "2027-01-01T22:20:02+00:00"
+    },
+    "yt music": {
+      "status": "rejected",
+      "first_seen": "2027-01-01T22:15:34+00:00",
+      "game_name": "",
+      "slug": "yt-music",
+      "confidence": 0.0,
+      "reason": "YouTube Music, not a game",
+      "traffic": "+16350%",
+      "sources": [
+        "rising:unblocked games"
+      ]
     }
   },
   "domains": {
