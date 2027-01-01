@@ -60919,6 +60919,541 @@
       "sources": [
         "rising:unblocked games"
       ]
+    },
+    "donald trump cuban": {
+      "status": "rejected",
+      "first_seen": "2027-01-01T12:48:04+00:00",
+      "game_name": "",
+      "slug": "donald-trump-cuban",
+      "confidence": 0.99,
+      "reason": "Political news, not a game.",
+      "traffic": "200+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "college gameday": {
+      "status": "rejected",
+      "first_seen": "2027-01-01T12:48:04+00:00",
+      "game_name": "",
+      "slug": "college-gameday",
+      "confidence": 0.98,
+      "reason": "Sports TV/college football, not a game.",
+      "traffic": "1000+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "nancy mace": {
+      "status": "rejected",
+      "first_seen": "2027-01-01T12:48:04+00:00",
+      "game_name": "",
+      "slug": "nancy-mace",
+      "confidence": 0.99,
+      "reason": "Political figure, not a game.",
+      "traffic": "5000+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "michael douglas": {
+      "status": "rejected",
+      "first_seen": "2027-01-01T12:48:04+00:00",
+      "game_name": "",
+      "slug": "michael-douglas",
+      "confidence": 0.99,
+      "reason": "Celebrity, not a game.",
+      "traffic": "200+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "u.s. cuba news": {
+      "status": "rejected",
+      "first_seen": "2027-01-01T12:48:04+00:00",
+      "game_name": "",
+      "slug": "u-s-cuba-news",
+      "confidence": 0.99,
+      "reason": "News topic, not a game.",
+      "traffic": "100+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "new years eve movies on netflix": {
+      "status": "rejected",
+      "first_seen": "2027-01-01T12:48:04+00:00",
+      "game_name": "",
+      "slug": "new-years-eve-movies-on-netflix",
+      "confidence": 0.99,
+      "reason": "Movies/streaming, not a game.",
+      "traffic": "100+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "naomi judd": {
+      "status": "rejected",
+      "first_seen": "2027-01-01T12:48:04+00:00",
+      "game_name": "",
+      "slug": "naomi-judd",
+      "confidence": 0.99,
+      "reason": "Celebrity/news, not a game.",
+      "traffic": "100+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "jeremiah smith nfl draft deadline": {
+      "status": "rejected",
+      "first_seen": "2027-01-01T12:48:04+00:00",
+      "game_name": "",
+      "slug": "jeremiah-smith-nfl-draft-deadline",
+      "confidence": 0.99,
+      "reason": "Sports/athlete, not a game.",
+      "traffic": "200+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "millwall vs wolves": {
+      "status": "rejected",
+      "first_seen": "2027-01-01T12:48:04+00:00",
+      "game_name": "",
+      "slug": "millwall-vs-wolves",
+      "confidence": 0.99,
+      "reason": "Football match, not a game.",
+      "traffic": "1000+",
+      "sources": [
+        "daily:US",
+        "daily:GB",
+        "daily:AU"
+      ]
+    },
+    "anna woolhouse": {
+      "status": "rejected",
+      "first_seen": "2027-01-01T12:48:04+00:00",
+      "game_name": "",
+      "slug": "anna-woolhouse",
+      "confidence": 0.99,
+      "reason": "Sports presenter, not a game.",
+      "traffic": "200+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "insurer denies fire payout costs": {
+      "status": "rejected",
+      "first_seen": "2027-01-01T12:48:04+00:00",
+      "game_name": "",
+      "slug": "insurer-denies-fire-payout-costs",
+      "confidence": 0.99,
+      "reason": "News/insurance, not a game.",
+      "traffic": "100+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "jeremie frimpong": {
+      "status": "rejected",
+      "first_seen": "2027-01-01T12:48:04+00:00",
+      "game_name": "",
+      "slug": "jeremie-frimpong",
+      "confidence": 0.99,
+      "reason": "Football player, not a game.",
+      "traffic": "200+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "university skilled worker visas uk": {
+      "status": "rejected",
+      "first_seen": "2027-01-01T12:48:04+00:00",
+      "game_name": "",
+      "slug": "university-skilled-worker-visas-uk",
+      "confidence": 0.99,
+      "reason": "Immigration/news, not a game.",
+      "traffic": "500+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "adenovirus": {
+      "status": "rejected",
+      "first_seen": "2027-01-01T12:48:04+00:00",
+      "game_name": "",
+      "slug": "adenovirus",
+      "confidence": 0.99,
+      "reason": "Health topic, not a game.",
+      "traffic": "500+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "downing street declaration": {
+      "status": "rejected",
+      "first_seen": "2027-01-01T12:48:04+00:00",
+      "game_name": "",
+      "slug": "downing-street-declaration",
+      "confidence": 0.99,
+      "reason": "Historical/political topic, not a game.",
+      "traffic": "200+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "jessie earl harry potter review": {
+      "status": "rejected",
+      "first_seen": "2027-01-01T12:48:04+00:00",
+      "game_name": "",
+      "slug": "jessie-earl-harry-potter-review",
+      "confidence": 0.99,
+      "reason": "TV review/news, not a game.",
+      "traffic": "200+",
+      "sources": [
+        "daily:GB",
+        "daily:CA"
+      ]
+    },
+    "pdc darts schedule today": {
+      "status": "rejected",
+      "first_seen": "2027-01-01T12:48:04+00:00",
+      "game_name": "",
+      "slug": "pdc-darts-schedule-today",
+      "confidence": 0.99,
+      "reason": "Darts sports schedule, not a video game.",
+      "traffic": "200+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "globe and mail": {
+      "status": "rejected",
+      "first_seen": "2027-01-01T12:48:04+00:00",
+      "game_name": "",
+      "slug": "globe-and-mail",
+      "confidence": 0.99,
+      "reason": "News publication, not a game.",
+      "traffic": "100+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "journal de québec": {
+      "status": "rejected",
+      "first_seen": "2027-01-01T12:48:04+00:00",
+      "game_name": "",
+      "slug": "journal-de-quebec",
+      "confidence": 0.99,
+      "reason": "News publication, not a game.",
+      "traffic": "1000+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "new canadian regulations 2027": {
+      "status": "rejected",
+      "first_seen": "2027-01-01T12:48:04+00:00",
+      "game_name": "",
+      "slug": "new-canadian-regulations-2027",
+      "confidence": 0.99,
+      "reason": "Regulation/news, not a game.",
+      "traffic": "5000+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "new year countdown vancouver bc": {
+      "status": "rejected",
+      "first_seen": "2027-01-01T12:48:04+00:00",
+      "game_name": "",
+      "slug": "new-year-countdown-vancouver-bc",
+      "confidence": 0.99,
+      "reason": "Event/local news, not a game.",
+      "traffic": "100+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "northern lights aurora borealis forecast": {
+      "status": "rejected",
+      "first_seen": "2027-01-01T12:48:04+00:00",
+      "game_name": "",
+      "slug": "northern-lights-aurora-borealis-forecast",
+      "confidence": 0.99,
+      "reason": "Weather/astronomy, not a game.",
+      "traffic": "2000+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "robinio vaz": {
+      "status": "rejected",
+      "first_seen": "2027-01-01T12:48:04+00:00",
+      "game_name": "",
+      "slug": "robinio-vaz",
+      "confidence": 0.99,
+      "reason": "Football player, not a game.",
+      "traffic": "100+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "jerome kym": {
+      "status": "rejected",
+      "first_seen": "2027-01-01T12:48:04+00:00",
+      "game_name": "",
+      "slug": "jerome-kym",
+      "confidence": 0.99,
+      "reason": "Tennis player, not a game.",
+      "traffic": "200+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "bevon jacobs": {
+      "status": "rejected",
+      "first_seen": "2027-01-01T12:48:04+00:00",
+      "game_name": "",
+      "slug": "bevon-jacobs",
+      "confidence": 0.99,
+      "reason": "Cricket player, not a game.",
+      "traffic": "200+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "fireworks perth tonight": {
+      "status": "rejected",
+      "first_seen": "2027-01-01T12:48:04+00:00",
+      "game_name": "",
+      "slug": "fireworks-perth-tonight",
+      "confidence": 0.99,
+      "reason": "Event/local news, not a game.",
+      "traffic": "200+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "hobart hurricanes vs brisbane heat standings": {
+      "status": "rejected",
+      "first_seen": "2027-01-01T12:48:04+00:00",
+      "game_name": "",
+      "slug": "hobart-hurricanes-vs-brisbane-heat-standings",
+      "confidence": 0.99,
+      "reason": "Cricket standings, not a game.",
+      "traffic": "10000+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "non-birth mother parental rights ruling": {
+      "status": "rejected",
+      "first_seen": "2027-01-01T12:48:04+00:00",
+      "game_name": "",
+      "slug": "non-birth-mother-parental-rights-ruling",
+      "confidence": 0.99,
+      "reason": "Legal news, not a game.",
+      "traffic": "500+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "maja chwalińska": {
+      "status": "rejected",
+      "first_seen": "2027-01-01T12:48:04+00:00",
+      "game_name": "",
+      "slug": "maja-chwalinska",
+      "confidence": 0.99,
+      "reason": "Tennis player, not a game.",
+      "traffic": "200+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "steam free game window extended": {
+      "status": "rejected",
+      "first_seen": "2027-01-01T12:48:04+00:00",
+      "game_name": "",
+      "slug": "steam-free-game-window-extended",
+      "confidence": 0.95,
+      "reason": "Generic Steam promotion phrase, not a specific game title.",
+      "traffic": "+4800%",
+      "sources": [
+        "rising:game",
+        "rising:steam"
+      ]
+    },
+    "animal crossing survival horror game": {
+      "status": "rejected",
+      "first_seen": "2027-01-01T12:48:04+00:00",
+      "game_name": "",
+      "slug": "animal-crossing-survival-horror-game",
+      "confidence": 0.85,
+      "reason": "Descriptive phrase, no specific game title identified.",
+      "traffic": "+4050%",
+      "sources": [
+        "rising:game"
+      ]
+    },
+    "ride the bus drinking game rules": {
+      "status": "rejected",
+      "first_seen": "2027-01-01T12:48:04+00:00",
+      "game_name": "",
+      "slug": "ride-the-bus-drinking-game-rules",
+      "confidence": 0.98,
+      "reason": "Drinking game rules, not a video game.",
+      "traffic": "+250%",
+      "sources": [
+        "rising:game"
+      ]
+    },
+    "steam free games december 31": {
+      "status": "rejected",
+      "first_seen": "2027-01-01T12:48:04+00:00",
+      "game_name": "",
+      "slug": "steam-free-games-december-31",
+      "confidence": 0.97,
+      "reason": "Generic free games phrase, not a specific game.",
+      "traffic": "+11650%",
+      "sources": [
+        "rising:games",
+        "rising:steam"
+      ]
+    },
+    "drinking card games": {
+      "status": "rejected",
+      "first_seen": "2027-01-01T12:48:04+00:00",
+      "game_name": "",
+      "slug": "drinking-card-games",
+      "confidence": 0.98,
+      "reason": "Generic party/drinking games, not a video game.",
+      "traffic": "+90%",
+      "sources": [
+        "rising:games"
+      ]
+    },
+    "new year's day": {
+      "status": "rejected",
+      "first_seen": "2027-01-01T12:48:04+00:00",
+      "game_name": "",
+      "slug": "new-year-s-day",
+      "confidence": 0.99,
+      "reason": "Calendar/holiday, not a game.",
+      "traffic": "+1700%",
+      "sources": [
+        "rising:new game"
+      ]
+    },
+    "new years eve games": {
+      "status": "rejected",
+      "first_seen": "2027-01-01T12:48:04+00:00",
+      "game_name": "",
+      "slug": "new-years-eve-games",
+      "confidence": 0.97,
+      "reason": "Generic holiday games phrase, not a specific video game.",
+      "traffic": "+1500%",
+      "sources": [
+        "rising:new game"
+      ]
+    },
+    "new phone who dis game rules": {
+      "status": "rejected",
+      "first_seen": "2027-01-01T12:48:04+00:00",
+      "game_name": "",
+      "slug": "new-phone-who-dis-game-rules",
+      "confidence": 0.95,
+      "reason": "Party card game rules, not a video game.",
+      "traffic": "+180%",
+      "sources": [
+        "rising:new game"
+      ]
+    },
+    "pickup basketball codes roblox": {
+      "status": "live",
+      "first_seen": "2027-01-01T12:48:04+00:00",
+      "game_name": "Pickup Basketball",
+      "slug": "pickup-basketball",
+      "confidence": 0.9,
+      "reason": "Specific Roblox game code searches.",
+      "traffic": "+6800%",
+      "sources": [
+        "rising:roblox"
+      ],
+      "news": [],
+      "age_days": 4,
+      "age_measured": true,
+      "competitors": null,
+      "built_at": "2027-01-01T12:50:16+00:00",
+      "url": "https://pickup-basketball.many.pw/",
+      "live_at": "2027-01-01T12:51:34+00:00"
+    },
+    "thrift it roblox codes": {
+      "status": "live",
+      "first_seen": "2027-01-01T12:48:04+00:00",
+      "game_name": "Thrift It",
+      "slug": "thrift-it",
+      "confidence": 0.9,
+      "reason": "Specific Roblox game code searches.",
+      "traffic": "+550%",
+      "sources": [
+        "rising:roblox"
+      ],
+      "news": [],
+      "age_days": 11,
+      "age_measured": true,
+      "competitors": null,
+      "built_at": "2027-01-01T12:51:34+00:00",
+      "url": "https://thrift-it.many.pw/",
+      "live_at": "2027-01-01T12:51:34+00:00"
+    },
+    "calamity": {
+      "status": "rejected",
+      "first_seen": "2027-01-01T12:48:04+00:00",
+      "game_name": "",
+      "slug": "calamity",
+      "confidence": 0.8,
+      "reason": "Ambiguous term; not clearly a specific new game.",
+      "traffic": "+170%",
+      "sources": [
+        "rising:roblox"
+      ]
+    },
+    "top free rpgs steam": {
+      "status": "rejected",
+      "first_seen": "2027-01-01T12:48:04+00:00",
+      "game_name": "",
+      "slug": "top-free-rpgs-steam",
+      "confidence": 0.95,
+      "reason": "Generic phrase about Steam RPGs, not one specific game",
+      "traffic": "+22800%",
+      "sources": [
+        "rising:steam"
+      ]
+    },
+    "free retro rpg on steam": {
+      "status": "rejected",
+      "first_seen": "2027-01-01T12:48:04+00:00",
+      "game_name": "",
+      "slug": "free-retro-rpg-on-steam",
+      "confidence": 0.95,
+      "reason": "Generic search phrase, not a specific game title",
+      "traffic": "+5850%",
+      "sources": [
+        "rising:steam"
+      ]
+    },
+    "checkers game": {
+      "status": "rejected",
+      "first_seen": "2027-01-01T12:48:04+00:00",
+      "game_name": "",
+      "slug": "checkers-game",
+      "confidence": 0.9,
+      "reason": "Generic evergreen board game term, not a newly released or viral specific game",
+      "traffic": "+60%",
+      "sources": [
+        "rising:io games"
+      ]
     }
   },
   "domains": {
