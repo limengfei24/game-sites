@@ -61977,6 +61977,657 @@
       "sources": [
         "rising:unblocked games"
       ]
+    },
+    "oklahoma vs wisconsin prediction": {
+      "status": "rejected",
+      "first_seen": "2027-01-02T06:08:16+00:00",
+      "game_name": "",
+      "slug": "oklahoma-vs-wisconsin-prediction",
+      "confidence": 0.0,
+      "reason": "Sports match prediction, not a video game",
+      "traffic": "10000+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "hayden christensen": {
+      "status": "rejected",
+      "first_seen": "2027-01-02T06:08:16+00:00",
+      "game_name": "",
+      "slug": "hayden-christensen",
+      "confidence": 0.0,
+      "reason": "Celebrity/actor, not a game",
+      "traffic": "200+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "superbad": {
+      "status": "rejected",
+      "first_seen": "2027-01-02T06:08:16+00:00",
+      "game_name": "",
+      "slug": "superbad",
+      "confidence": 0.0,
+      "reason": "Movie reference, not a game",
+      "traffic": "1000+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "rosario dawson": {
+      "status": "rejected",
+      "first_seen": "2027-01-02T06:08:16+00:00",
+      "game_name": "",
+      "slug": "rosario-dawson",
+      "confidence": 0.0,
+      "reason": "Celebrity/actress, not a game",
+      "traffic": "2000+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "fundraiser": {
+      "status": "rejected",
+      "first_seen": "2027-01-02T06:08:16+00:00",
+      "game_name": "",
+      "slug": "fundraiser",
+      "confidence": 0.0,
+      "reason": "Generic event term, not a game",
+      "traffic": "1000+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "phoenix weather": {
+      "status": "rejected",
+      "first_seen": "2027-01-02T06:08:16+00:00",
+      "game_name": "",
+      "slug": "phoenix-weather",
+      "confidence": 0.0,
+      "reason": "Weather news, not a game",
+      "traffic": "500+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "holger rune": {
+      "status": "rejected",
+      "first_seen": "2027-01-02T06:08:16+00:00",
+      "game_name": "",
+      "slug": "holger-rune",
+      "confidence": 0.0,
+      "reason": "Athlete/tennis player, not a game",
+      "traffic": "200+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "jumanji cast": {
+      "status": "rejected",
+      "first_seen": "2027-01-02T06:08:16+00:00",
+      "game_name": "",
+      "slug": "jumanji-cast",
+      "confidence": 0.0,
+      "reason": "Movie cast, not a game",
+      "traffic": "200+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "uae missiles": {
+      "status": "rejected",
+      "first_seen": "2027-01-02T06:08:16+00:00",
+      "game_name": "",
+      "slug": "uae-missiles",
+      "confidence": 0.0,
+      "reason": "Geopolitical news, not a game",
+      "traffic": "200+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "fentanyl": {
+      "status": "rejected",
+      "first_seen": "2027-01-02T06:08:16+00:00",
+      "game_name": "",
+      "slug": "fentanyl",
+      "confidence": 0.0,
+      "reason": "Drug/news topic, not a game",
+      "traffic": "100+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "qatar": {
+      "status": "rejected",
+      "first_seen": "2027-01-02T06:08:16+00:00",
+      "game_name": "",
+      "slug": "qatar",
+      "confidence": 0.0,
+      "reason": "Country/news, not a game",
+      "traffic": "200+",
+      "sources": [
+        "daily:GB",
+        "daily:CA"
+      ]
+    },
+    "jazz vs celtics": {
+      "status": "rejected",
+      "first_seen": "2027-01-02T06:08:16+00:00",
+      "game_name": "",
+      "slug": "jazz-vs-celtics",
+      "confidence": 0.0,
+      "reason": "NBA sports match, not a video game",
+      "traffic": "500+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "blue light card cyber attack": {
+      "status": "rejected",
+      "first_seen": "2027-01-02T06:08:16+00:00",
+      "game_name": "",
+      "slug": "blue-light-card-cyber-attack",
+      "confidence": 0.0,
+      "reason": "Cybersecurity news, not a game",
+      "traffic": "500+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "ww3": {
+      "status": "rejected",
+      "first_seen": "2027-01-02T06:08:16+00:00",
+      "game_name": "",
+      "slug": "ww3",
+      "confidence": 0.0,
+      "reason": "Geopolitical term, not a specific game",
+      "traffic": "100+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "emirates": {
+      "status": "rejected",
+      "first_seen": "2027-01-02T06:08:16+00:00",
+      "game_name": "",
+      "slug": "emirates",
+      "confidence": 0.0,
+      "reason": "Airline/region news, not a game",
+      "traffic": "2000+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "سعید جلیلی": {
+      "status": "rejected",
+      "first_seen": "2027-01-02T06:08:16+00:00",
+      "game_name": "",
+      "slug": "",
+      "confidence": 0.0,
+      "reason": "Person/news, not a game",
+      "traffic": "200+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "gold price": {
+      "status": "rejected",
+      "first_seen": "2027-01-02T06:08:16+00:00",
+      "game_name": "",
+      "slug": "gold-price",
+      "confidence": 0.0,
+      "reason": "Finance topic, not a game",
+      "traffic": "100+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "starry night painting": {
+      "status": "rejected",
+      "first_seen": "2027-01-02T06:08:16+00:00",
+      "game_name": "",
+      "slug": "starry-night-painting",
+      "confidence": 0.0,
+      "reason": "Art/news, not a game",
+      "traffic": "500+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "etats unis attaque iran": {
+      "status": "rejected",
+      "first_seen": "2027-01-02T06:08:16+00:00",
+      "game_name": "",
+      "slug": "etats-unis-attaque-iran",
+      "confidence": 0.0,
+      "reason": "Geopolitical news, not a game",
+      "traffic": "2000+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "lauri markkanen": {
+      "status": "rejected",
+      "first_seen": "2027-01-02T06:08:16+00:00",
+      "game_name": "",
+      "slug": "lauri-markkanen",
+      "confidence": 0.0,
+      "reason": "Athlete/NBA player, not a game",
+      "traffic": "100+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "yellowjackets": {
+      "status": "rejected",
+      "first_seen": "2027-01-02T06:08:16+00:00",
+      "game_name": "",
+      "slug": "yellowjackets",
+      "confidence": 0.0,
+      "reason": "TV show, not a game",
+      "traffic": "200+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "jetblue plane crash fort lauderdale": {
+      "status": "rejected",
+      "first_seen": "2027-01-02T06:08:16+00:00",
+      "game_name": "",
+      "slug": "jetblue-plane-crash-fort-lauderdale",
+      "confidence": 0.0,
+      "reason": "News event, not a game",
+      "traffic": "5000+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "nikita kucherov hockey": {
+      "status": "rejected",
+      "first_seen": "2027-01-02T06:08:16+00:00",
+      "game_name": "",
+      "slug": "nikita-kucherov-hockey",
+      "confidence": 0.0,
+      "reason": "Athlete/hockey player, not a game",
+      "traffic": "2000+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "aljazeera arabic": {
+      "status": "rejected",
+      "first_seen": "2027-01-02T06:08:16+00:00",
+      "game_name": "",
+      "slug": "aljazeera-arabic",
+      "confidence": 0.0,
+      "reason": "News outlet, not a game",
+      "traffic": "100+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "sydney vs brisbane roar": {
+      "status": "rejected",
+      "first_seen": "2027-01-02T06:08:16+00:00",
+      "game_name": "",
+      "slug": "sydney-vs-brisbane-roar",
+      "confidence": 0.0,
+      "reason": "Sports match, not a video game",
+      "traffic": "200+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "cobolli": {
+      "status": "rejected",
+      "first_seen": "2027-01-02T06:08:16+00:00",
+      "game_name": "",
+      "slug": "cobolli",
+      "confidence": 0.0,
+      "reason": "Athlete/tennis player, not a game",
+      "traffic": "100+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "dyson daniels": {
+      "status": "rejected",
+      "first_seen": "2027-01-02T06:08:16+00:00",
+      "game_name": "",
+      "slug": "dyson-daniels",
+      "confidence": 0.0,
+      "reason": "Athlete/NBA player, not a game",
+      "traffic": "200+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "tasmania jackjumpers": {
+      "status": "rejected",
+      "first_seen": "2027-01-02T06:08:16+00:00",
+      "game_name": "",
+      "slug": "tasmania-jackjumpers",
+      "confidence": 0.0,
+      "reason": "Sports team, not a game",
+      "traffic": "2000+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "michelle randolph": {
+      "status": "rejected",
+      "first_seen": "2027-01-02T06:08:16+00:00",
+      "game_name": "",
+      "slug": "michelle-randolph",
+      "confidence": 0.0,
+      "reason": "Celebrity, not a game",
+      "traffic": "500+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "volkanovski joe lopez split": {
+      "status": "rejected",
+      "first_seen": "2027-01-02T06:08:16+00:00",
+      "game_name": "",
+      "slug": "volkanovski-joe-lopez-split",
+      "confidence": 0.0,
+      "reason": "Sports coaching news, not a game",
+      "traffic": "1000+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "bushfire perth": {
+      "status": "rejected",
+      "first_seen": "2027-01-02T06:08:16+00:00",
+      "game_name": "",
+      "slug": "bushfire-perth",
+      "confidence": 0.0,
+      "reason": "Natural disaster news, not a game",
+      "traffic": "500+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "park bo young": {
+      "status": "rejected",
+      "first_seen": "2027-01-02T06:08:16+00:00",
+      "game_name": "",
+      "slug": "park-bo-young",
+      "confidence": 0.0,
+      "reason": "Celebrity, not a game",
+      "traffic": "100+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "inheritance": {
+      "status": "rejected",
+      "first_seen": "2027-01-02T06:08:16+00:00",
+      "game_name": "",
+      "slug": "inheritance",
+      "confidence": 0.0,
+      "reason": "Generic/legal topic, not a game",
+      "traffic": "500+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "driveway": {
+      "status": "rejected",
+      "first_seen": "2027-01-02T06:08:16+00:00",
+      "game_name": "",
+      "slug": "driveway",
+      "confidence": 0.0,
+      "reason": "Generic term, not a game",
+      "traffic": "200+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "game pass 2027 launch games": {
+      "status": "rejected",
+      "first_seen": "2027-01-02T06:08:16+00:00",
+      "game_name": "",
+      "slug": "game-pass-2027-launch-games",
+      "confidence": 0.05,
+      "reason": "Generic Xbox Game Pass phrase, not a specific game",
+      "traffic": "+1250%",
+      "sources": [
+        "rising:game",
+        "rising:games"
+      ]
+    },
+    "rose bowl game": {
+      "status": "rejected",
+      "first_seen": "2027-01-02T06:08:16+00:00",
+      "game_name": "",
+      "slug": "rose-bowl-game",
+      "confidence": 0.0,
+      "reason": "College football bowl game, not a video game",
+      "traffic": "+1000%",
+      "sources": [
+        "rising:game",
+        "rising:new game"
+      ]
+    },
+    "elevator horror game": {
+      "status": "rejected",
+      "first_seen": "2027-01-02T06:08:16+00:00",
+      "game_name": "",
+      "slug": "elevator-horror-game",
+      "confidence": 0.1,
+      "reason": "Genre description, not a specific game title",
+      "traffic": "+130%",
+      "sources": [
+        "rising:game"
+      ]
+    },
+    "city-building game": {
+      "status": "rejected",
+      "first_seen": "2027-01-02T06:08:16+00:00",
+      "game_name": "",
+      "slug": "city-building-game",
+      "confidence": 0.0,
+      "reason": "Generic genre, not a specific game",
+      "traffic": "+100%",
+      "sources": [
+        "rising:game"
+      ]
+    },
+    "penguins game": {
+      "status": "rejected",
+      "first_seen": "2027-01-02T06:08:16+00:00",
+      "game_name": "",
+      "slug": "penguins-game",
+      "confidence": 0.05,
+      "reason": "Ambiguous/generic, likely sports or generic game",
+      "traffic": "+70%",
+      "sources": [
+        "rising:game"
+      ]
+    },
+    "college basketball video game": {
+      "status": "rejected",
+      "first_seen": "2027-01-02T06:08:16+00:00",
+      "game_name": "",
+      "slug": "college-basketball-video-game",
+      "confidence": 0.0,
+      "reason": "Generic genre, not a specific game",
+      "traffic": "+70%",
+      "sources": [
+        "rising:game"
+      ]
+    },
+    "new year's day football games 2027": {
+      "status": "rejected",
+      "first_seen": "2027-01-02T06:08:16+00:00",
+      "game_name": "",
+      "slug": "new-year-s-day-football-games-2027",
+      "confidence": 0.99,
+      "reason": "sports matches, not video games",
+      "traffic": "+850%",
+      "sources": [
+        "rising:games"
+      ]
+    },
+    "hockey games": {
+      "status": "rejected",
+      "first_seen": "2027-01-02T06:08:16+00:00",
+      "game_name": "",
+      "slug": "hockey-games",
+      "confidence": 0.98,
+      "reason": "generic sports query",
+      "traffic": "+40%",
+      "sources": [
+        "rising:games"
+      ]
+    },
+    "baylor football game brawl": {
+      "status": "rejected",
+      "first_seen": "2027-01-02T06:08:16+00:00",
+      "game_name": "",
+      "slug": "baylor-football-game-brawl",
+      "confidence": 0.99,
+      "reason": "sports news, not a video game",
+      "traffic": "+10200%",
+      "sources": [
+        "rising:new game"
+      ]
+    },
+    "21 year old game rerelease": {
+      "status": "rejected",
+      "first_seen": "2027-01-02T06:08:16+00:00",
+      "game_name": "",
+      "slug": "21-year-old-game-rerelease",
+      "confidence": 0.85,
+      "reason": "vague phrase, no specific game identified",
+      "traffic": "+7500%",
+      "sources": [
+        "rising:new game"
+      ]
+    },
+    "popcorn universe": {
+      "status": "live",
+      "first_seen": "2027-01-02T06:08:16+00:00",
+      "game_name": "Popcorn Universe",
+      "slug": "popcorn-universe",
+      "confidence": 0.62,
+      "reason": "specific new/viral game name, likely Roblox or web game",
+      "traffic": "+3100%",
+      "sources": [
+        "rising:new game"
+      ],
+      "news": [],
+      "age_days": 1,
+      "age_measured": true,
+      "competitors": null,
+      "built_at": "2027-01-02T06:15:11+00:00",
+      "url": "https://popcorn-universe.many.pw/",
+      "live_at": "2027-01-02T06:16:57+00:00"
+    },
+    "hogwarts legacy new game plus": {
+      "status": "rejected",
+      "first_seen": "2027-01-02T06:08:16+00:00",
+      "game_name": "",
+      "slug": "hogwarts-legacy-new-game-plus",
+      "confidence": 0.9,
+      "reason": "big AAA franchise update, dominated by large gaming media",
+      "traffic": "+350%",
+      "sources": [
+        "rising:new game"
+      ]
+    },
+    "new college basketball video game": {
+      "status": "rejected",
+      "first_seen": "2027-01-02T06:08:16+00:00",
+      "game_name": "",
+      "slug": "new-college-basketball-video-game",
+      "confidence": 0.9,
+      "reason": "generic phrase, not a specific game",
+      "traffic": "+70%",
+      "sources": [
+        "rising:new game"
+      ]
+    },
+    "loot and scoot codes roblox": {
+      "status": "live",
+      "first_seen": "2027-01-02T06:08:16+00:00",
+      "game_name": "Loot and Scoot",
+      "slug": "loot-and-scoot",
+      "confidence": 0.9,
+      "reason": "specific Roblox game with codes searches",
+      "traffic": "+7600%",
+      "sources": [
+        "rising:roblox"
+      ],
+      "news": [],
+      "age_days": 3,
+      "age_measured": true,
+      "competitors": null,
+      "built_at": "2027-01-02T06:15:54+00:00",
+      "url": "https://loot-and-scoot.many.pw/",
+      "live_at": "2027-01-02T06:16:57+00:00"
+    },
+    "star wars tower defense roblox codes": {
+      "status": "live",
+      "first_seen": "2027-01-02T06:08:16+00:00",
+      "game_name": "Star Wars Tower Defense",
+      "slug": "star-wars-tower-defense",
+      "confidence": 0.85,
+      "reason": "specific Roblox game with codes searches",
+      "traffic": "+500%",
+      "sources": [
+        "rising:roblox"
+      ],
+      "news": [],
+      "age_days": 5,
+      "age_measured": true,
+      "competitors": null,
+      "built_at": "2027-01-02T06:16:57+00:00",
+      "url": "https://star-wars-tower-defense.many.pw/",
+      "live_at": "2027-01-02T06:16:57+00:00"
+    },
+    "bit life": {
+      "status": "candidate",
+      "first_seen": "2027-01-02T06:08:16+00:00",
+      "game_name": "BitLife",
+      "slug": "bitlife",
+      "confidence": 0.65,
+      "reason": "specific mobile game spiking, not a huge AAA franchise",
+      "traffic": "+250%",
+      "sources": [
+        "rising:unblocked games"
+      ],
+      "news": []
+    },
+    "the never ending war itch io": {
+      "status": "candidate",
+      "first_seen": "2027-01-02T06:08:16+00:00",
+      "game_name": "The Never Ending War",
+      "slug": "the-never-ending-war",
+      "confidence": 0.8,
+      "reason": "specific itch.io web game",
+      "traffic": "+22250%",
+      "sources": [
+        "rising:io games"
+      ],
+      "news": []
+    },
+    "cuberealm io": {
+      "status": "candidate",
+      "first_seen": "2027-01-02T06:08:16+00:00",
+      "game_name": "Cuberealm.io",
+      "slug": "cuberealm-io",
+      "confidence": 0.85,
+      "reason": "specific .io web game",
+      "traffic": "+12350%",
+      "sources": [
+        "rising:io games"
+      ],
+      "news": []
     }
   },
   "domains": {
