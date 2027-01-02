@@ -1,0 +1,120 @@
+{
+  "slug": "cuberealm-io",
+  "game_name": "Cuberealm.io",
+  "keyword": "cuberealm io",
+  "created_at": "2027-01-02T15:30:37+00:00",
+  "links": [],
+  "image": null,
+  "videos": [
+    {
+      "id": "GsCEd635ypo",
+      "title": "CubeRealm.io Gameplay",
+      "channel": "LastHeroesGameplays"
+    },
+    {
+      "id": "Bo1bkX4PT1Y",
+      "title": "The FASTEST way to get INFERNIUM in CubeRealm.io | 2025 | Tutorial",
+      "channel": "Voxiom Hamburg"
+    },
+    {
+      "id": "1m1qBABf21A",
+      "title": "Cuberealm og trying the new CubeRealm.io",
+      "channel": "cooluser1481"
+    }
+  ],
+  "news": [],
+  "page": {
+    "title": "CubeRealm.io: Sandbox Survival & Infernium Guide",
+    "meta_description": "Explore CubeRealm.io, a voxel sandbox inspired by Minecraft and Terraria. Learn how to find Infernium, survive lava caves, and use /home.",
+    "tagline": "A block-building sandbox where you gather, craft, build, and brave lava caves for Infernium.",
+    "overview": [
+      "CubeRealm.io is an online block-building sandbox game inspired by classics like Minecraft and Terraria. Players gather resources, craft tools, and explore diverse biomes, from skylands to underground caverns.",
+      "The game supports building, battling, and exploring, with multiplayer options and evolving game modes. Its world includes a Nether-style hell dimension filled with red stone blocks, underground caves, glowing ambient light, and large lava oceans.",
+      "In that lava dimension, the key target is Infernium Ore: an orange, glowing ore found in cave walls and ceilings. Getting it safely is a progression challenge that requires the right gear, healing supplies, and a smart use of home teleports."
+    ],
+    "facts": [
+      {
+        "label": "Genre",
+        "value": "Voxel sandbox survival / block-building"
+      },
+      {
+        "label": "Website",
+        "value": "cuberealm.io"
+      },
+      {
+        "label": "Inspiration",
+        "value": "Minecraft and Terraria"
+      },
+      {
+        "label": "Multiplayer",
+        "value": "Multiplayer options are mentioned in the game description"
+      },
+      {
+        "label": "Notable resource",
+        "value": "Infernium Ore"
+      },
+      {
+        "label": "Chat commands",
+        "value": "/sethome and /home"
+      }
+    ],
+    "how_to_play": [
+      "Gather resources, craft tools, and explore biomes ranging from skylands to underground caverns.",
+      "Build, battle, and explore; the game description also mentions multiplayer options.",
+      "To hunt Infernium, prepare full diamond armor, a high-tier pickaxe, and 1–2 stacks of pumpkin slices for healing.",
+      "Find a lava cave entrance by searching along the edge of lava lakes for terrain that suggests a submerged cave.",
+      "Set a home point at the lava edge with /sethome, then teleport with /home to gain 10 seconds of invulnerability.",
+      "Swim through the lava during that window to an air bubble, eat pumpkin slices to heal, and mine orange-glowing Infernium Ore from cave walls and ceilings.",
+      "If a cave has no Infernium, use /home to return safely and try another location."
+    ],
+    "controls": [
+      {
+        "input": "/sethome (chat command)",
+        "action": "Sets your current position as your home point"
+      },
+      {
+        "input": "/home or /home 1 (chat command)",
+        "action": "Teleports you to your home point and grants temporary invulnerability"
+      }
+    ],
+    "tips": [
+      "Bring full diamond armor before entering the lava dimension.",
+      "Carry 1–2 stacks of pumpkin slices and eat them quickly to heal lava burn damage.",
+      "Set your home point right on the lava edge before swimming in.",
+      "Use the 10-second invulnerability from teleporting to cross lava safely.",
+      "Aim for air bubbles—open pockets under the lava ceiling where you can breathe.",
+      "Scan cave ceilings and walls for the orange glow of Infernium Ore.",
+      "Use /home to escape a cave that has no Infernium instead of risking the lava."
+    ],
+    "faq": [
+      {
+        "q": "What is CubeRealm.io?",
+        "a": "CubeRealm.io is an online block-building sandbox game inspired by Minecraft and Terraria, with resource gathering, crafting, building, battling, exploring, and multiplayer options."
+      },
+      {
+        "q": "Is CubeRealm.io like Minecraft?",
+        "a": "Yes. The sources describe it as a voxel/block sandbox inspired by Minecraft and Terraria, and one creator calls it a Minecraft knockoff."
+      },
+      {
+        "q": "How do you get Infernium in CubeRealm.io?",
+        "a": "Find a lava cave in the Nether-style dimension, swim through lava to an air pocket, then look for orange-glowing Infernium Ore on cave walls and ceilings and mine it with a high-tier pickaxe."
+      },
+      {
+        "q": "What gear do I need for Infernium?",
+        "a": "The tutorial recommends full diamond armor, a high-tier pickaxe, and 1–2 stacks of pumpkin slices for healing."
+      },
+      {
+        "q": "How do I survive the lava?",
+        "a": "Set a home point at the lava edge with /sethome, teleport with /home for 10 seconds of invulnerability, then eat pumpkin slices to heal after it expires."
+      },
+      {
+        "q": "Does CubeRealm.io have multiplayer?",
+        "a": "Yes. The game description mentions multiplayer options."
+      },
+      {
+        "q": "Where can I play CubeRealm.io?",
+        "a": "The game's website is cuberealm.io. The provided sources do not list specific platforms."
+      }
+    ]
+  }
+}

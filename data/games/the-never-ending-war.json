@@ -1,0 +1,195 @@
+{
+  "slug": "the-never-ending-war",
+  "game_name": "The Never Ending War",
+  "keyword": "the never ending war itch io",
+  "created_at": "2027-01-02T15:28:44+00:00",
+  "links": [],
+  "image": null,
+  "videos": [
+    {
+      "id": "11D_KVoWwBc",
+      "title": "This Update Changed The Never Ending War FOREVER!",
+      "channel": "DraxVR"
+    },
+    {
+      "id": "O8OqeAcV3N8",
+      "title": "The Never Ending War is crazy.",
+      "channel": "RecMonkeyVR"
+    },
+    {
+      "id": "Q0QGsuZOwXs",
+      "title": "This… IS WAR!",
+      "channel": "ArminYagami"
+    }
+  ],
+  "news": [],
+  "page": {
+    "title": "The Never Ending War: VR Gorilla vs Capuchin Shooter",
+    "meta_description": "The Never Ending War is a VR multiplayer shooter on itch.io where gorilla and capuchin factions fight with rifles, tanks, jeeps, helicopters and drones.",
+    "tagline": "A gorilla-vs-capuchin war that never stops, fought in VR with real weapons, vehicles and squads of other players.",
+    "overview": [
+      "The Never Ending War (often shortened to TNEW) is a VR multiplayer shooter hosted on itch.io where the fight is gorilla against capuchin. The avatars and physics-driven movement are in the Gorilla Tag / Capuchin style, but the action is a full military war: assault rifles, shotguns, grenades, rocket launchers, tanks, jeeps, helicopters and even a recon drone.",
+      "You drop into a battlefield with other players, pick a faction, customize your avatar color at a terminal in the spawn room, and then vote on the next map and mode between matches. Community creators covering the game have shown Team Deathmatch — where the most kills wins and the first team to rack up the target kill count takes the round — alongside King of the Hill.",
+      "Coverage of the game in late 2026 and early 2027 highlighted a large update that brought players back to the front line, with creators squadding up and going spec ops on maps like Forest, Trench, Treeline, Warzone and Suburbs. If you search \"the never ending war itch io\", the game's page is at thugbabysef.itch.io/theneverendingwar."
+    ],
+    "facts": [
+      {
+        "label": "Developer",
+        "value": "thugbabysef (itch.io creator page)"
+      },
+      {
+        "label": "Platforms",
+        "value": "VR — played on Meta Quest headsets in community videos"
+      },
+      {
+        "label": "Genre",
+        "value": "Multiplayer VR tactical shooter"
+      },
+      {
+        "label": "Store",
+        "value": "itch.io (thugbabysef.itch.io/theneverendingwar)"
+      },
+      {
+        "label": "Teams",
+        "value": "Gorilla Tag vs Capuchin"
+      },
+      {
+        "label": "Game modes",
+        "value": "Team Deathmatch, King of the Hill"
+      },
+      {
+        "label": "Maps",
+        "value": "Forest, Trench, Treeline, Warzone, Suburbs"
+      },
+      {
+        "label": "Weapons",
+        "value": "AR-15 assault rifle, double-barrel shotgun, frag grenades, RPG, mounted machine guns"
+      },
+      {
+        "label": "Vehicles",
+        "value": "Military jeep, battle tank, transport helicopter, FPV recon drone"
+      }
+    ],
+    "how_to_play": [
+      "Load the game, point at a faction in the lobby and pull the trigger to join either Gorilla Tag or Capuchin.",
+      "Find a PC terminal in the spawn room to change your avatar color, set or join a room code, check stats and see the server and player lists.",
+      "Grab a rifle or shotgun, then reload properly: pull ammo from your chest, seat the magazine, and chamber a round before firing.",
+      "When a match ends, hit the screen panels in the lobby to vote for the next map — Forest, Trench, Treeline, Warzone or Suburbs.",
+      "Fight for the objective: in Team Deathmatch the team with the most kills wins, while King of the Hill is about holding the point.",
+      "Use vehicles when you can — crew a tank, drive a jeep with a gunner in the back, ride or pilot the transport helicopter, or throw out an FPV drone to scout."
+    ],
+    "controls": [
+      {
+        "input": "Trigger (on lobby menu)",
+        "action": "Select your team and click the screen panels to vote on maps"
+      },
+      {
+        "input": "Grab own chest",
+        "action": "Pull ammo for your weapon"
+      },
+      {
+        "input": "B",
+        "action": "Chamber a round on the AR-15 (or pull the slide manually)"
+      },
+      {
+        "input": "A",
+        "action": "Break open the double-barrel shotgun to load shells"
+      },
+      {
+        "input": "Grab + pull pin (grenade)",
+        "action": "Prime and throw a frag grenade"
+      },
+      {
+        "input": "Both hands on RPG",
+        "action": "Aim and fire the rocket launcher (2 rockets per life)"
+      },
+      {
+        "input": "Steering wheel + right trigger",
+        "action": "Steer and accelerate the jeep"
+      },
+      {
+        "input": "Left trigger (jeep)",
+        "action": "Brake / reverse"
+      },
+      {
+        "input": "Both tank sticks",
+        "action": "Push both forward to drive, pull back to reverse, push one to turn"
+      },
+      {
+        "input": "Red handle (tank)",
+        "action": "Shut the hatch"
+      },
+      {
+        "input": "Eye to sight + grab gun + trigger",
+        "action": "Aim and fire the tank's main gun"
+      },
+      {
+        "input": "Right trigger / other trigger + flight joystick (helicopter)",
+        "action": "Ascend, descend and maneuver"
+      },
+      {
+        "input": "Grab seat (helicopter cabin)",
+        "action": "Sit down and man the side-mounted machine gun"
+      },
+      {
+        "input": "Press and hold right stick for 1 second",
+        "action": "Exit the helicopter"
+      },
+      {
+        "input": "Throw the drone",
+        "action": "Launch the FPV recon drone"
+      },
+      {
+        "input": "Look (drone)",
+        "action": "Steer the drone"
+      },
+      {
+        "input": "Right trigger / left trigger (drone)",
+        "action": "Fly forward / fly back"
+      },
+      {
+        "input": "B (drone)",
+        "action": "Leave the drone view"
+      }
+    ],
+    "tips": [
+      "Reload like it matters: grab ammo from your chest, insert the mag, then chamber a round — a rifle you haven't chambered won't fire.",
+      "Holster big guns on your back so you can switch to a shotgun or grab a vehicle without losing your primary.",
+      "The RPG only gives you two rockets per life, so save them for vehicles or clustered enemies.",
+      "Mounted machine guns are already zeroed in trenches, on jeeps and in the helicopter cabin — use them instead of standing in the open.",
+      "Shut the tank hatch when you're under fire, and let a teammate take the machine gunner seat while you drive.",
+      "Throw the recon drone first on a new map: the HUD shows height, distance and battery so you can spot pushes before your squad walks into them.",
+      "Vote as a group between rounds — chaining a map you know well keeps the momentum going."
+    ],
+    "faq": [
+      {
+        "q": "Where can I play The Never Ending War?",
+        "a": "The game is hosted on itch.io at thugbabysef.itch.io/theneverendingwar. It's a VR title, and community videos show it being played on Meta Quest headsets."
+      },
+      {
+        "q": "Is The Never Ending War free?",
+        "a": "The sources we checked don't list a price, so check the itch.io page for the current price and availability."
+      },
+      {
+        "q": "What are the teams in The Never Ending War?",
+        "a": "Two factions: Gorilla Tag and Capuchin. You pick one at the start by pointing at it and pulling the trigger."
+      },
+      {
+        "q": "Which game modes and maps are in the game?",
+        "a": "Team Deathmatch and King of the Hill, played across Forest, Trench, Treeline, Warzone and Suburbs. Players vote for the next map in the lobby."
+      },
+      {
+        "q": "Can I drive vehicles?",
+        "a": "Yes. There's a military jeep with a rear machine gun, a battle tank with driver, main gunner and machine gunner roles, a transport helicopter with side guns, and a throwable FPV recon drone."
+      },
+      {
+        "q": "Does The Never Ending War have redeem codes?",
+        "a": "No redeem codes have been shown in the videos or descriptions we reviewed, so we have none to list."
+      },
+      {
+        "q": "What was in the new update?",
+        "a": "Creators covering the game in early 2027 promoted a large update and went spec ops with squads to try it, but the sources don't break down the individual changes."
+      }
+    ]
+  }
+}

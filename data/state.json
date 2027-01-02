@@ -62591,20 +62591,22 @@
       "live_at": "2027-01-02T06:16:57+00:00"
     },
     "bit life": {
-      "status": "candidate",
+      "status": "abandoned",
       "first_seen": "2027-01-02T06:08:16+00:00",
       "game_name": "BitLife",
       "slug": "bitlife",
       "confidence": 0.65,
-      "reason": "specific mobile game spiking, not a huge AAA franchise",
+      "reason": "已经火了 92 天，超过 30 天",
       "traffic": "+250%",
       "sources": [
         "rising:unblocked games"
       ],
-      "news": []
+      "news": [],
+      "age_days": 92,
+      "age_measured": true
     },
     "the never ending war itch io": {
-      "status": "candidate",
+      "status": "live",
       "first_seen": "2027-01-02T06:08:16+00:00",
       "game_name": "The Never Ending War",
       "slug": "the-never-ending-war",
@@ -62614,10 +62616,16 @@
       "sources": [
         "rising:io games"
       ],
-      "news": []
+      "news": [],
+      "age_days": 9,
+      "age_measured": true,
+      "competitors": null,
+      "built_at": "2027-01-02T15:28:44+00:00",
+      "url": "https://the-never-ending-war.many.pw/",
+      "live_at": "2027-01-02T15:30:38+00:00"
     },
     "cuberealm io": {
-      "status": "candidate",
+      "status": "live",
       "first_seen": "2027-01-02T06:08:16+00:00",
       "game_name": "Cuberealm.io",
       "slug": "cuberealm-io",
@@ -62627,7 +62635,491 @@
       "sources": [
         "rising:io games"
       ],
-      "news": []
+      "news": [],
+      "age_days": 5,
+      "age_measured": true,
+      "competitors": null,
+      "built_at": "2027-01-02T15:30:37+00:00",
+      "url": "https://cuberealm-io.many.pw/",
+      "live_at": "2027-01-02T15:30:38+00:00"
+    },
+    "dan caine": {
+      "status": "rejected",
+      "first_seen": "2027-01-02T15:19:53+00:00",
+      "game_name": "",
+      "slug": "dan-caine",
+      "confidence": 0.97,
+      "reason": "US general, news figure",
+      "traffic": "500+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "nebraska basketball": {
+      "status": "rejected",
+      "first_seen": "2027-01-02T15:19:53+00:00",
+      "game_name": "",
+      "slug": "nebraska-basketball",
+      "confidence": 0.98,
+      "reason": "college basketball team",
+      "traffic": "200+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "kirk herbstreit peach bowl comments": {
+      "status": "rejected",
+      "first_seen": "2027-01-02T15:19:53+00:00",
+      "game_name": "",
+      "slug": "kirk-herbstreit-peach-bowl-comments",
+      "confidence": 0.98,
+      "reason": "sports commentary",
+      "traffic": "10000+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "ndsu football": {
+      "status": "rejected",
+      "first_seen": "2027-01-02T15:19:53+00:00",
+      "game_name": "",
+      "slug": "ndsu-football",
+      "confidence": 0.98,
+      "reason": "college football team",
+      "traffic": "500+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "joey jones": {
+      "status": "rejected",
+      "first_seen": "2027-01-02T15:19:53+00:00",
+      "game_name": "",
+      "slug": "joey-jones",
+      "confidence": 0.96,
+      "reason": "footballer / statue news",
+      "traffic": "200+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "secretary of state": {
+      "status": "rejected",
+      "first_seen": "2027-01-02T15:19:53+00:00",
+      "game_name": "",
+      "slug": "secretary-of-state",
+      "confidence": 0.99,
+      "reason": "political office",
+      "traffic": "200+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "christian laettner": {
+      "status": "rejected",
+      "first_seen": "2027-01-02T15:19:53+00:00",
+      "game_name": "",
+      "slug": "christian-laettner",
+      "confidence": 0.97,
+      "reason": "former basketball player",
+      "traffic": "200+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "october 7th attack": {
+      "status": "rejected",
+      "first_seen": "2027-01-02T15:19:53+00:00",
+      "game_name": "",
+      "slug": "october-7th-attack",
+      "confidence": 0.99,
+      "reason": "news event",
+      "traffic": "2000+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "paul mescal": {
+      "status": "rejected",
+      "first_seen": "2027-01-02T15:19:53+00:00",
+      "game_name": "",
+      "slug": "paul-mescal",
+      "confidence": 0.98,
+      "reason": "actor",
+      "traffic": "1000+",
+      "sources": [
+        "daily:US",
+        "daily:GB",
+        "daily:CA"
+      ]
+    },
+    "janeese lewis george": {
+      "status": "rejected",
+      "first_seen": "2027-01-02T15:19:53+00:00",
+      "game_name": "",
+      "slug": "janeese-lewis-george",
+      "confidence": 0.97,
+      "reason": "politician",
+      "traffic": "200+",
+      "sources": [
+        "daily:US"
+      ]
+    },
+    "cornish pirates vs worcester": {
+      "status": "rejected",
+      "first_seen": "2027-01-02T15:19:53+00:00",
+      "game_name": "",
+      "slug": "cornish-pirates-vs-worcester",
+      "confidence": 0.99,
+      "reason": "rugby match",
+      "traffic": "200+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "fylde vs boreham wood": {
+      "status": "rejected",
+      "first_seen": "2027-01-02T15:19:53+00:00",
+      "game_name": "",
+      "slug": "fylde-vs-boreham-wood",
+      "confidence": 0.99,
+      "reason": "football match",
+      "traffic": "200+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "arsenal game today": {
+      "status": "rejected",
+      "first_seen": "2027-01-02T15:19:53+00:00",
+      "game_name": "",
+      "slug": "arsenal-game-today",
+      "confidence": 0.99,
+      "reason": "football fixture",
+      "traffic": "200+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "altrincham vs yeovil town": {
+      "status": "rejected",
+      "first_seen": "2027-01-02T15:19:53+00:00",
+      "game_name": "",
+      "slug": "altrincham-vs-yeovil-town",
+      "confidence": 0.99,
+      "reason": "football match",
+      "traffic": "200+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "j. p. mcmanus": {
+      "status": "rejected",
+      "first_seen": "2027-01-02T15:19:53+00:00",
+      "game_name": "",
+      "slug": "j-p-mcmanus",
+      "confidence": 0.96,
+      "reason": "racehorse owner",
+      "traffic": "200+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "rubio": {
+      "status": "rejected",
+      "first_seen": "2027-01-02T15:19:53+00:00",
+      "game_name": "",
+      "slug": "rubio",
+      "confidence": 0.99,
+      "reason": "politician",
+      "traffic": "200+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "lazio": {
+      "status": "rejected",
+      "first_seen": "2027-01-02T15:19:53+00:00",
+      "game_name": "",
+      "slug": "lazio",
+      "confidence": 0.98,
+      "reason": "football club",
+      "traffic": "500+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "newcastle united january transfer move": {
+      "status": "rejected",
+      "first_seen": "2027-01-02T15:19:53+00:00",
+      "game_name": "",
+      "slug": "newcastle-united-january-transfer-move",
+      "confidence": 0.98,
+      "reason": "transfer news",
+      "traffic": "200+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "karen carney": {
+      "status": "rejected",
+      "first_seen": "2027-01-02T15:19:53+00:00",
+      "game_name": "",
+      "slug": "karen-carney",
+      "confidence": 0.97,
+      "reason": "football pundit",
+      "traffic": "100+",
+      "sources": [
+        "daily:GB"
+      ]
+    },
+    "pewdiepie": {
+      "status": "rejected",
+      "first_seen": "2027-01-02T15:19:53+00:00",
+      "game_name": "",
+      "slug": "pewdiepie",
+      "confidence": 0.95,
+      "reason": "YouTuber / AI news",
+      "traffic": "200+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "jim farley": {
+      "status": "rejected",
+      "first_seen": "2027-01-02T15:19:53+00:00",
+      "game_name": "",
+      "slug": "jim-farley",
+      "confidence": 0.97,
+      "reason": "Ford CEO",
+      "traffic": "100+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "frappes américaines cuba": {
+      "status": "rejected",
+      "first_seen": "2027-01-02T15:19:53+00:00",
+      "game_name": "",
+      "slug": "frappes-americaines-cuba",
+      "confidence": 0.99,
+      "reason": "geopolitical news",
+      "traffic": "100+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "lnh canadiens": {
+      "status": "rejected",
+      "first_seen": "2027-01-02T15:19:53+00:00",
+      "game_name": "",
+      "slug": "lnh-canadiens",
+      "confidence": 0.98,
+      "reason": "NHL hockey",
+      "traffic": "100+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "cathay pacific": {
+      "status": "rejected",
+      "first_seen": "2027-01-02T15:19:53+00:00",
+      "game_name": "",
+      "slug": "cathay-pacific",
+      "confidence": 0.98,
+      "reason": "airline",
+      "traffic": "100+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "pete hegseth": {
+      "status": "rejected",
+      "first_seen": "2027-01-02T15:19:53+00:00",
+      "game_name": "",
+      "slug": "pete-hegseth",
+      "confidence": 0.98,
+      "reason": "politician",
+      "traffic": "500+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "sunderland vs hull": {
+      "status": "rejected",
+      "first_seen": "2027-01-02T15:19:53+00:00",
+      "game_name": "",
+      "slug": "sunderland-vs-hull",
+      "confidence": 0.99,
+      "reason": "football match",
+      "traffic": "200+",
+      "sources": [
+        "daily:CA",
+        "daily:AU"
+      ]
+    },
+    "olympique béja – club africain": {
+      "status": "rejected",
+      "first_seen": "2027-01-02T15:19:53+00:00",
+      "game_name": "",
+      "slug": "olympique-beja-club-africain",
+      "confidence": 0.99,
+      "reason": "football match",
+      "traffic": "100+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "marco rubio": {
+      "status": "rejected",
+      "first_seen": "2027-01-02T15:19:53+00:00",
+      "game_name": "",
+      "slug": "marco-rubio",
+      "confidence": 0.98,
+      "reason": "politician",
+      "traffic": "500+",
+      "sources": [
+        "daily:CA"
+      ]
+    },
+    "brentford vs palace": {
+      "status": "rejected",
+      "first_seen": "2027-01-02T15:19:53+00:00",
+      "game_name": "",
+      "slug": "brentford-vs-palace",
+      "confidence": 0.99,
+      "reason": "football match",
+      "traffic": "200+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "fiorentina vs lazio": {
+      "status": "rejected",
+      "first_seen": "2027-01-02T15:19:53+00:00",
+      "game_name": "",
+      "slug": "fiorentina-vs-lazio",
+      "confidence": 0.99,
+      "reason": "football match",
+      "traffic": "200+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "pascal gross": {
+      "status": "rejected",
+      "first_seen": "2027-01-02T15:19:53+00:00",
+      "game_name": "",
+      "slug": "pascal-gross",
+      "confidence": 0.97,
+      "reason": "footballer",
+      "traffic": "200+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "liverpool vs coventry": {
+      "status": "rejected",
+      "first_seen": "2027-01-02T15:19:53+00:00",
+      "game_name": "",
+      "slug": "liverpool-vs-coventry",
+      "confidence": 0.99,
+      "reason": "football match",
+      "traffic": "2000+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "arsenal vs ipswich town": {
+      "status": "rejected",
+      "first_seen": "2027-01-02T15:19:53+00:00",
+      "game_name": "",
+      "slug": "arsenal-vs-ipswich-town",
+      "confidence": 0.99,
+      "reason": "football match",
+      "traffic": "2000+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "bbc news": {
+      "status": "rejected",
+      "first_seen": "2027-01-02T15:19:53+00:00",
+      "game_name": "",
+      "slug": "bbc-news",
+      "confidence": 0.99,
+      "reason": "news outlet",
+      "traffic": "200+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "cyprus": {
+      "status": "rejected",
+      "first_seen": "2027-01-02T15:19:53+00:00",
+      "game_name": "",
+      "slug": "cyprus",
+      "confidence": 0.97,
+      "reason": "country / war news",
+      "traffic": "200+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "iran strikes israel": {
+      "status": "rejected",
+      "first_seen": "2027-01-02T15:19:53+00:00",
+      "game_name": "",
+      "slug": "iran-strikes-israel",
+      "confidence": 0.99,
+      "reason": "geopolitical news",
+      "traffic": "2000+",
+      "sources": [
+        "daily:AU"
+      ]
+    },
+    "crash palace codes roblox": {
+      "status": "live",
+      "first_seen": "2027-01-02T15:19:53+00:00",
+      "game_name": "Crash Palace",
+      "slug": "crash-palace-roblox",
+      "confidence": 0.62,
+      "reason": "codes searches for a specific Roblox game",
+      "traffic": "+5250%",
+      "sources": [
+        "rising:roblox"
+      ],
+      "news": [],
+      "age_days": 6,
+      "age_measured": true,
+      "competitors": null,
+      "built_at": "2027-01-02T15:22:01+00:00",
+      "url": "https://crash-palace-roblox.many.pw/",
+      "live_at": "2027-01-02T15:30:38+00:00"
+    },
+    "codes for thrift off in roblox": {
+      "status": "rejected",
+      "first_seen": "2027-01-02T15:19:53+00:00",
+      "game_name": "Thrift Off",
+      "slug": "thrift-off-roblox",
+      "confidence": 0.55,
+      "reason": "codes searches for a specific Roblox game",
+      "traffic": "+250%",
+      "sources": [
+        "rising:roblox"
+      ]
+    },
+    "humble bundle steam deck games": {
+      "status": "rejected",
+      "first_seen": "2027-01-02T15:19:53+00:00",
+      "game_name": "",
+      "slug": "humble-bundle-steam-deck-games",
+      "confidence": 0.9,
+      "reason": "generic bundle/deals phrase, not one game",
+      "traffic": "+2100%",
+      "sources": [
+        "rising:steam"
+      ]
     }
   },
   "domains": {
